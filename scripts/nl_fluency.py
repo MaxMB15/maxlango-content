@@ -455,7 +455,7 @@ VERBS = [
     verb("meedoen", "doe", "to take part, to join in", ["scheidbare-werkwoorden"], prefix="mee",
          past="deed deden", pp="meegedaan",
          example="Doe je mee?", example_en="Are you joining in?"),
-    verb("ophouden", "houd", "to stop", ["scheidbare-werkwoorden"], prefix="op",
+    verb("ophouden", "houd", "to stop", ["scheidbare-werkwoorden"], prefix="op", aux="zijn",
          present="houd houdt houdt houden houden houden", past="hield hielden", pp="opgehouden",
          example="Hou op!", example_en="Stop it!"),
     verb("toegeven", "geef", "to admit; to give in", ["scheidbare-werkwoorden"], prefix="toe",
@@ -634,7 +634,7 @@ LABELS = {
 
 PACK = pack(
     "nl-fluency-v1",
-    7,
+    8,
     "nl",
     "Nederlands · Vloeiend (B1)",
     ITEMS,

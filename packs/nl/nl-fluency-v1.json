@@ -1,7 +1,7 @@
 {
   "$schema": "https://maxmb15.github.io/maxlango-content/schema/pack-v1.json",
   "id": "nl-fluency-v1",
-  "version": 7,
+  "version": 8,
   "language": "nl",
   "name": "Nederlands · Vloeiend (B1)",
   "author": "Max Boksem",
@@ -3021,7 +3021,7 @@
       "primary_form": "ophouden",
       "gloss": "to stop",
       "extras": {
-        "auxiliary": "hebben",
+        "auxiliary": "zijn",
         "participle": "opgehouden",
         "past": "hield / hielden",
         "separable": "op",
@@ -3042,12 +3042,12 @@
           "3p": "houden op"
         },
         "voltooid-tegenwoordige-tijd": {
-          "1s": "heb opgehouden",
-          "2s": "hebt opgehouden",
-          "3s": "heeft opgehouden",
-          "1p": "hebben opgehouden",
-          "2p": "hebben opgehouden",
-          "3p": "hebben opgehouden"
+          "1s": "ben opgehouden",
+          "2s": "bent opgehouden",
+          "3s": "is opgehouden",
+          "1p": "zijn opgehouden",
+          "2p": "zijn opgehouden",
+          "3p": "zijn opgehouden"
         },
         "onvoltooid-verleden-tijd": {
           "1s": "hield op",
