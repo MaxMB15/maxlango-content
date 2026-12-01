@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://maxmb15.github.io/maxlango-content/schema/lexicon-v1.json",
+  "title": "MaxLango lexicon",
+  "description": "One language's nouns and verbs, for the words a learner adds that no pack has. Written by scripts/lexicon.py from Wiktionary.",
+  "type": "object",
+  "required": ["format", "language", "source", "license", "tenses", "nouns", "verbs"],
+  "properties": {
+    "format": { "const": 1 },
+    "language": { "type": "string", "pattern": "^[a-z]{2,3}$" },
+    "source": { "type": "string" },
+    "license": { "type": "string" },
+    "tenses": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "minLength": 1 },
+      "description": "The profile's tense ids, in the order each verb's table lists them."
+    },
+    "nouns": {
+      "type": "object",
+      "description": "Word to one row per gender, the main one first. A row is [gender, plural], or [gender, plural, definite singular] in a language with a definite suffix (Swedish). An empty plural means Wiktionary gives none.",
+      "additionalProperties": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 3,
+          "items": { "type": "string" },
+          "prefixItems": [{ "type": "string", "minLength": 1 }]
+        }
+      }
+    },
+    "verbs": {
+      "type": "object",
+      "description": "Infinitive to [extras, table]. extras are the ones a pack verb carries (auxiliary, participle, ...). table has one row of six forms (1s 2s 3s 1p 2p 3p) per tense, in `tenses` order.",
+      "additionalProperties": {
+        "type": "array",
+        "prefixItems": [
+          { "type": "object", "required": ["auxiliary"] },
+          {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "array",
+              "minItems": 6,
+              "maxItems": 6,
+              "items": { "type": "string", "minLength": 1 }
+            }
+          }
+        ],
+        "minItems": 2,
+        "maxItems": 2
+      }
+    }
+  }
+}

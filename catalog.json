@@ -297,5 +297,62 @@
       "level": "B1",
       "description": "After A2. The passive and the conditional, society and history, idioms, lagom and fika, false friends and Swedish as it is spoken."
     }
+  ],
+  "lexicons": [
+    {
+      "language": "fr",
+      "url": "lexicons/fr.json",
+      "sha256": "ed5033f7bf23279555e89f3be4be83be91e1e6999a35ebac2e638f3694f7a96b",
+      "size": 6735049,
+      "requires": 1,
+      "nouns": 52622,
+      "verbs": 7643,
+      "source": "Wiktionary, via kaikki.org (2026-10-30)",
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "language": "nl",
+      "url": "lexicons/nl.json",
+      "sha256": "a7bc565d595bd28a7d50306475d118514a6c1ad3c7fec2c08c6a560d848f5780",
+      "size": 4546281,
+      "requires": 1,
+      "nouns": 42228,
+      "verbs": 6317,
+      "source": "Wiktionary, via kaikki.org (2026-10-30)",
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "language": "es",
+      "url": "lexicons/es.json",
+      "sha256": "d2ae55247e3a55da7d0b5ce819bb41f6ae04f5ff833366329c4c7a13fa1bc91c",
+      "size": 11551425,
+      "requires": 1,
+      "nouns": 67837,
+      "verbs": 12412,
+      "source": "Wiktionary, via kaikki.org (2026-10-30)",
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "language": "it",
+      "url": "lexicons/it.json",
+      "sha256": "7aad6a744225a6e811a4a735d4548edc9a304280f16a44baf408e7543ffbd598",
+      "size": 10022621,
+      "requires": 1,
+      "nouns": 66518,
+      "verbs": 10829,
+      "source": "Wiktionary, via kaikki.org (2026-10-30)",
+      "license": "CC-BY-SA-4.0"
+    },
+    {
+      "language": "sv",
+      "url": "lexicons/sv.json",
+      "sha256": "15b152ecbda0e9cfa779aacc7456dfbed1fad6eb4b38ed814bc2fe69825daa0f",
+      "size": 4867737,
+      "requires": 1,
+      "nouns": 37489,
+      "verbs": 6314,
+      "source": "Wiktionary, via kaikki.org (2026-10-30)",
+      "license": "CC-BY-SA-4.0"
+    }
   ]
 }

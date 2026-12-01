@@ -71,10 +71,14 @@ def _join(base: str, ending: str) -> str:
     return base + ending
 
 
-def _refl(forms: list[str]) -> list[str]:
+def _refl(forms: list[str], aspirate: bool = False) -> list[str]:
+    """Put the reflexive pronoun before each form, eliding me, te and se
+    before a vowel or a mute h. An aspirated h (se hâter) keeps them whole,
+    though the auxiliary's vowel still elides them (s'est hâté)."""
     out = []
     for pron, form in zip(REFL, forms):
-        if pron in ("me", "te", "se") and form.startswith(VOWELS):
+        starts_open = form.startswith(VOWELS) and not (aspirate and form.startswith("h"))
+        if pron in ("me", "te", "se") and starts_open:
             out.append(pron[0] + "'" + form)
         else:
             out.append(pron + " " + form)
@@ -91,12 +95,15 @@ def conjugate(
     subj: str | None = None,
     imp: str | None = None,
     refl: bool = False,
+    aspirate: bool = False,
 ) -> dict[str, dict[str, str]]:
     """All six profile tenses, keyed tense -> person -> form.
 
     `present` and `subj` are six space-separated forms. `fut` is the future and
     conditional stem (default: the infinitive, minus the final e of -re).
     `imp` is the imperfect stem (default: the nous form minus -ons).
+    `aspirate` marks a verb whose h is aspirated, so a reflexive pronoun
+    before it stays whole: se hâte, not s'hâte.
     """
     pres = present.split() if present else _regular_present(inf)
     assert len(pres) == 6, inf
@@ -122,7 +129,7 @@ def conjugate(
 
     table = [pres, pc, imparfait, futur, cond, subjonctif]
     if refl:
-        table = [_refl(forms) for forms in table]
+        table = [_refl(forms, aspirate) for forms in table]
     return {t: dict(zip(PERSONS, forms)) for t, forms in zip(TENSES, table)}
 
 

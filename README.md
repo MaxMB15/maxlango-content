@@ -9,10 +9,11 @@ starting from [`catalog.json`](https://maxmb15.github.io/maxlango-content/catalo
 
 | Path                           | What it is                                                              |
 | ------------------------------ | ----------------------------------------------------------------------- |
-| `catalog.json`                 | Every pack with its version, location, size and SHA-256                 |
+| `catalog.json`                 | Every pack and lexicon with its version, location, size and SHA-256     |
 | `packs/<lang>/<id>.json`       | The packs: French `fr`, Dutch `nl`, Spanish `es`, Italian `it`, Swedish `sv` |
 | `languages/<lang>/profile.json` | Each language's grammar concepts (tenses, word classes) the packs use  |
-| `schema/`                      | JSON Schemas for a pack and a catalog                                   |
+| `lexicons/<lang>.json`         | Each language's nouns (gender, plural) and verb tables, from Wiktionary |
+| `schema/`                      | JSON Schemas for a pack, a catalog and a lexicon                        |
 | `scripts/`                     | The Python that generates the packs and the catalog, and checks them    |
 
 ## How the app installs and updates packs
@@ -34,6 +35,33 @@ starting from [`catalog.json`](https://maxmb15.github.io/maxlango-content/catalo
 
 Every pack belongs to the source it was installed from and only updates from
 there. A source can't replace a pack that another source installed.
+
+## Lexicons
+
+A learner can add a word no pack has. The app looks it up in the language's
+lexicon first, for a noun's gender and plural or a verb's full table, and asks
+its on-device model only for a word the lexicon lacks.
+
+The app downloads a language's lexicon once, when the language is installed,
+and again only when the catalog lists a different `sha256` for it. A lexicon
+is 4 to 12 MB of JSON, about a sixth of that compressed.
+
+`scripts/lexicon.py` writes them from the language's Wiktionary extract on
+[kaikki.org](https://kaikki.org/dictionary/). The packs' own conjugation code
+writes each verb table, and a verb is left out when a derived form disagrees
+with Wiktionary. Each language keeps to its flag country's standard: Belgian,
+Latin American and Swiss forms, and archaic or slang senses, don't count.
+
+```sh
+python3 scripts/lexicon.py nl --dump kaikki.org-dictionary-Dutch.jsonl.gz --date 2026-10-30
+python3 scripts/build.py            # updates the lexicon's sha256 in catalog.json
+python3 -m unittest discover -s scripts -p 'test_lexicon.py'
+```
+
+CI doesn't rebuild the lexicons, since the extract isn't in the repo. It
+checks the committed files against the schema and every pack noun and verb
+against its lexicon. The few standard variants where they differ (*zonen* and
+*zoons*) are listed in `scripts/test_lexicon.py`.
 
 ## Changing a pack
 
@@ -151,4 +179,8 @@ pack that needs a newer app gets a higher `requires`, which older apps skip.
 - The content (`packs/`, `languages/`, `catalog.json`) is licensed
   [CC BY-SA 4.0](LICENSE). You may share and adapt it, with credit, under the
   same licence.
+- The lexicons (`lexicons/`) are derived from
+  [Wiktionary](https://en.wiktionary.org/) through
+  [kaikki.org](https://kaikki.org/), by Wiktionary's contributors, and are
+  licensed CC BY-SA 4.0 like their source.
 - The scripts and schemas (`scripts/`, `schema/`) are [MIT](LICENSE-CODE).

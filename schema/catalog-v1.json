@@ -56,6 +56,36 @@
           }
         }
       }
+    },
+    "lexicons": {
+      "type": "array",
+      "description": "At most one dictionary per language: the gender and plural of its nouns and the tables of its verbs, for words no pack has. An app downloads one when it installs the language, and again when its sha256 changes.",
+      "items": {
+        "type": "object",
+        "required": ["language", "url", "sha256", "size", "requires"],
+        "properties": {
+          "language": { "type": "string", "pattern": "^[a-z]{2,3}$" },
+          "url": {
+            "type": "string",
+            "description": "Where the lexicon file is, relative to this catalog or absolute (https only). Its shape is schema/lexicon-v1.json."
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$",
+            "description": "Hex SHA-256 of the file's bytes. The app refuses a download that doesn't match, and downloads again when it changes."
+          },
+          "size": { "type": "integer", "minimum": 1 },
+          "requires": {
+            "type": "integer",
+            "minimum": 1,
+            "description": "The lexicon's own format. An app that knows an older one skips the lexicon."
+          },
+          "nouns": { "type": "integer", "minimum": 0 },
+          "verbs": { "type": "integer", "minimum": 0 },
+          "source": { "type": "string", "description": "Where the data comes from, with the extract's date." },
+          "license": { "type": "string" }
+        }
+      }
     }
   }
 }
