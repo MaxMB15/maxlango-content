@@ -2,7 +2,7 @@
   "$schema": "https://maxlango/schemas/profile-v1.json",
   "code": "es",
   "name": "Spanish",
-  "version": 1,
+  "version": 2,
   "capitalizeNouns": false,
   "pronouns": {
     "1s": "yo",
@@ -108,7 +108,30 @@
       "label": "Pretérito perfecto",
       "labelGloss": "present perfect",
       "order": 1,
-      "dependsOn": ["presente"]
+      "dependsOn": ["presente"],
+      "patterns": [
+        {
+          "matchSuffix": "ar",
+          "stemStrip": 2,
+          "rule": "Use **haber** in the present (he, has, ha, hemos, habéis, han), then the past participle: drop **-ar** and add **-ado**.",
+          "subtitle": "Haber in the present plus a past participle that never changes.",
+          "endings": ["-ado", "-ado", "-ado", "-ado", "-ado", "-ado"]
+        },
+        {
+          "matchSuffix": "er",
+          "stemStrip": 2,
+          "rule": "Use **haber** in the present (he, has, ha, hemos, habéis, han), then the past participle: drop **-er** and add **-ido**.",
+          "subtitle": "Haber in the present plus a past participle that never changes.",
+          "endings": ["-ido", "-ido", "-ido", "-ido", "-ido", "-ido"]
+        },
+        {
+          "matchSuffix": "ir",
+          "stemStrip": 2,
+          "rule": "Use **haber** in the present (he, has, ha, hemos, habéis, han), then the past participle: drop **-ir** and add **-ido**.",
+          "subtitle": "Haber in the present plus a past participle that never changes.",
+          "endings": ["-ido", "-ido", "-ido", "-ido", "-ido", "-ido"]
+        }
+      ]
     },
     {
       "id": "pretérito-indefinido",
@@ -116,7 +139,30 @@
       "label": "Pretérito indefinido",
       "labelGloss": "simple past (preterite)",
       "order": 2,
-      "dependsOn": ["presente"]
+      "dependsOn": ["presente"],
+      "patterns": [
+        {
+          "matchSuffix": "ar",
+          "stemStrip": 2,
+          "rule": "Drop **-ar** and add the endings. Yo and él/ella carry an accent: hablé, habló.",
+          "subtitle": "For finished actions at a set time in the past: ayer hablé con ella.",
+          "endings": ["-é", "-aste", "-ó", "-amos", "-asteis", "-aron"]
+        },
+        {
+          "matchSuffix": "er",
+          "stemStrip": 2,
+          "rule": "Drop **-er** and add the endings. Yo and él/ella carry an accent: comí, comió.",
+          "subtitle": "For finished actions at a set time in the past: ayer hablé con ella.",
+          "endings": ["-í", "-iste", "-ió", "-imos", "-isteis", "-ieron"]
+        },
+        {
+          "matchSuffix": "ir",
+          "stemStrip": 2,
+          "rule": "Drop **-ir** and add the same endings as -er verbs: viví, vivió.",
+          "subtitle": "For finished actions at a set time in the past: ayer hablé con ella.",
+          "endings": ["-í", "-iste", "-ió", "-imos", "-isteis", "-ieron"]
+        }
+      ]
     },
     {
       "id": "imperfecto",
@@ -124,7 +170,30 @@
       "label": "Imperfecto",
       "labelGloss": "imperfect",
       "order": 3,
-      "dependsOn": ["presente"]
+      "dependsOn": ["presente"],
+      "patterns": [
+        {
+          "matchSuffix": "ar",
+          "stemStrip": 2,
+          "rule": "Drop **-ar** and add the endings. Only nosotros carries an accent: hablábamos.",
+          "subtitle": "For how things were and what used to happen: de niño jugaba aquí.",
+          "endings": ["-aba", "-abas", "-aba", "-ábamos", "-abais", "-aban"]
+        },
+        {
+          "matchSuffix": "er",
+          "stemStrip": 2,
+          "rule": "Drop **-er** and add the endings. Every ending starts with an accented **í**.",
+          "subtitle": "For how things were and what used to happen: de niño jugaba aquí.",
+          "endings": ["-ía", "-ías", "-ía", "-íamos", "-íais", "-ían"]
+        },
+        {
+          "matchSuffix": "ir",
+          "stemStrip": 2,
+          "rule": "Drop **-ir** and add the same endings as -er verbs.",
+          "subtitle": "For how things were and what used to happen: de niño jugaba aquí.",
+          "endings": ["-ía", "-ías", "-ía", "-íamos", "-íais", "-ían"]
+        }
+      ]
     },
     {
       "id": "futuro",
@@ -132,7 +201,16 @@
       "label": "Futuro",
       "labelGloss": "simple future",
       "order": 4,
-      "dependsOn": ["presente"]
+      "dependsOn": ["presente"],
+      "patterns": [
+        {
+          "matchSuffix": "r",
+          "stemStrip": 0,
+          "rule": "Add the endings to the whole infinitive. They are the same for -ar, -er and -ir verbs.",
+          "subtitle": "One set of endings for every verb group, added to the infinitive.",
+          "endings": ["-é", "-ás", "-á", "-emos", "-éis", "-án"]
+        }
+      ]
     },
     {
       "id": "condicional",
@@ -140,7 +218,16 @@
       "label": "Condicional",
       "labelGloss": "conditional",
       "order": 5,
-      "dependsOn": ["presente"]
+      "dependsOn": ["presente"],
+      "patterns": [
+        {
+          "matchSuffix": "r",
+          "stemStrip": 0,
+          "rule": "Add the endings to the whole infinitive. They are the same for -ar, -er and -ir verbs.",
+          "subtitle": "The infinitive plus the -er imperfecto endings, for what would happen.",
+          "endings": ["-ía", "-ías", "-ía", "-íamos", "-íais", "-ían"]
+        }
+      ]
     },
     {
       "id": "subjuntivo",
@@ -148,7 +235,38 @@
       "label": "Subjuntivo",
       "labelGloss": "present subjunctive",
       "order": 6,
-      "dependsOn": ["presente"]
+      "dependsOn": ["presente"],
+      "pronouns": {
+        "1s": "que yo",
+        "2s": "que tú",
+        "3s": "que él/ella",
+        "1p": "que nosotros",
+        "2p": "que vosotros",
+        "3p": "que ellos/ellas"
+      },
+      "patterns": [
+        {
+          "matchSuffix": "ar",
+          "stemStrip": 2,
+          "rule": "Drop **-ar** and add the endings: -ar verbs take the **e** of the -er present (hable).",
+          "subtitle": "The form after que with wishes, doubts and feelings: quiero que vengas.",
+          "endings": ["-e", "-es", "-e", "-emos", "-éis", "-en"]
+        },
+        {
+          "matchSuffix": "er",
+          "stemStrip": 2,
+          "rule": "Drop **-er** and add the endings: -er verbs take the **a** of the -ar present (coma).",
+          "subtitle": "The form after que with wishes, doubts and feelings: quiero que vengas.",
+          "endings": ["-a", "-as", "-a", "-amos", "-áis", "-an"]
+        },
+        {
+          "matchSuffix": "ir",
+          "stemStrip": 2,
+          "rule": "Drop **-ir** and add the endings: -ir verbs take the **a** of the -ar present (viva).",
+          "subtitle": "The form after que with wishes, doubts and feelings: quiero que vengas.",
+          "endings": ["-a", "-as", "-a", "-amos", "-áis", "-an"]
+        }
+      ]
     },
     {
       "id": "negación",

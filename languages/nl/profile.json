@@ -2,7 +2,7 @@
   "$schema": "https://maxlango/schemas/profile-v1.json",
   "code": "nl",
   "name": "Dutch",
-  "version": 2,
+  "version": 3,
   "capitalizeNouns": false,
   "pronouns": {
     "1s": "ik",
@@ -101,7 +101,16 @@
       "label": "Toekomende tijd",
       "labelGloss": "future",
       "order": 3,
-      "dependsOn": ["tegenwoordige-tijd"]
+      "dependsOn": ["tegenwoordige-tijd"],
+      "patterns": [
+        {
+          "matchSuffix": "",
+          "stemStrip": 0,
+          "rule": "Put a form of **zullen** before the infinitive: ik zal, jij zult, hij zal, wij, jullie and zij zullen. In a longer sentence the infinitive goes to the end.",
+          "subtitle": "Everyday Dutch often uses the present with a time word instead: ik kom morgen.",
+          "endings": ["∅", "∅", "∅", "∅", "∅", "∅"]
+        }
+      ]
     },
     {
       "id": "ontkenning",

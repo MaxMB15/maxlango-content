@@ -2,7 +2,7 @@
   "$schema": "https://maxlango/schemas/profile-v1.json",
   "code": "it",
   "name": "Italian",
-  "version": 1,
+  "version": 2,
   "capitalizeNouns": false,
   "pronouns": {
     "1s": "io",
@@ -115,7 +115,51 @@
       "label": "Passato prossimo",
       "labelGloss": "present perfect",
       "order": 1,
-      "dependsOn": ["presente"]
+      "dependsOn": ["presente"],
+      "patterns": [
+        {
+          "matchSuffix": "are",
+          "stemStrip": 3,
+          "rule": "Use **avere** in the present, or **essere** for many verbs of movement and change. Then add the past participle: drop **-are** and add **-ato**. After essere it agrees like an adjective.",
+          "subtitle": "Avere or essere in the present plus the past participle.",
+          "endings": [
+            "-ato / -ato/a",
+            "-ato / -ato/a",
+            "-ato / -ato/a",
+            "-ato / -ati/e",
+            "-ato / -ati/e",
+            "-ato / -ati/e"
+          ]
+        },
+        {
+          "matchSuffix": "ere",
+          "stemStrip": 3,
+          "rule": "Use **avere** in the present, or **essere** for many verbs of movement and change. Then add the past participle: drop **-ere** and add **-uto**. After essere it agrees like an adjective.",
+          "subtitle": "Avere or essere in the present plus the past participle.",
+          "endings": [
+            "-uto / -uto/a",
+            "-uto / -uto/a",
+            "-uto / -uto/a",
+            "-uto / -uti/e",
+            "-uto / -uti/e",
+            "-uto / -uti/e"
+          ]
+        },
+        {
+          "matchSuffix": "ire",
+          "stemStrip": 3,
+          "rule": "Use **avere** in the present, or **essere** for many verbs of movement and change. Then add the past participle: drop **-ire** and add **-ito**. After essere it agrees like an adjective.",
+          "subtitle": "Avere or essere in the present plus the past participle.",
+          "endings": [
+            "-ito / -ito/a",
+            "-ito / -ito/a",
+            "-ito / -ito/a",
+            "-ito / -iti/e",
+            "-ito / -iti/e",
+            "-ito / -iti/e"
+          ]
+        }
+      ]
     },
     {
       "id": "imperfetto",
@@ -123,7 +167,16 @@
       "label": "Imperfetto",
       "labelGloss": "imperfect",
       "order": 2,
-      "dependsOn": ["presente"]
+      "dependsOn": ["presente"],
+      "patterns": [
+        {
+          "matchSuffix": "re",
+          "stemStrip": 2,
+          "rule": "Drop the **-re** of the infinitive and add the endings (parlare → parlavo, dormire → dormivo).",
+          "subtitle": "One pattern for every verb group, for how things were and what used to happen.",
+          "endings": ["-vo", "-vi", "-va", "-vamo", "-vate", "-vano"]
+        }
+      ]
     },
     {
       "id": "futuro-semplice",
@@ -131,7 +184,65 @@
       "label": "Futuro semplice",
       "labelGloss": "simple future",
       "order": 3,
-      "dependsOn": ["presente"]
+      "dependsOn": ["presente"],
+      "patterns": [
+        {
+          "matchSuffix": "are",
+          "stemStrip": 3,
+          "rule": "Drop **-are** and add the endings: the **a** turns into **e** (parlare → parlerò).",
+          "subtitle": "-are and -ere verbs share their endings: parlerò, crederò.",
+          "endings": ["-erò", "-erai", "-erà", "-eremo", "-erete", "-eranno"]
+        },
+        {
+          "matchSuffix": "ciare",
+          "stemStrip": 4,
+          "rule": "Drop **-iare** and add the endings: the **i** goes too (cominciare → comincerò).",
+          "subtitle": "-are and -ere verbs share their endings: parlerò, crederò.",
+          "endings": ["-erò", "-erai", "-erà", "-eremo", "-erete", "-eranno"]
+        },
+        {
+          "matchSuffix": "giare",
+          "stemStrip": 4,
+          "rule": "Drop **-iare** and add the endings: the **i** goes too (mangiare → mangerò).",
+          "subtitle": "-are and -ere verbs share their endings: parlerò, crederò.",
+          "endings": ["-erò", "-erai", "-erà", "-eremo", "-erete", "-eranno"]
+        },
+        {
+          "matchSuffix": "care",
+          "stemStrip": 3,
+          "rule": "Drop **-are** and add the endings with an **h**, which keeps the hard c (cercare → cercherò).",
+          "subtitle": "-are and -ere verbs share their endings: parlerò, crederò.",
+          "endings": ["-herò", "-herai", "-herà", "-heremo", "-herete", "-heranno"]
+        },
+        {
+          "matchSuffix": "gare",
+          "stemStrip": 3,
+          "rule": "Drop **-are** and add the endings with an **h**, which keeps the hard g (pagare → pagherò).",
+          "subtitle": "-are and -ere verbs share their endings: parlerò, crederò.",
+          "endings": ["-herò", "-herai", "-herà", "-heremo", "-herete", "-heranno"]
+        },
+        {
+          "matchSuffix": "ere",
+          "stemStrip": 3,
+          "rule": "Drop **-ere** and add the endings (credere → crederò).",
+          "subtitle": "-are and -ere verbs share their endings: parlerò, crederò.",
+          "endings": ["-erò", "-erai", "-erà", "-eremo", "-erete", "-eranno"]
+        },
+        {
+          "matchSuffix": "ire",
+          "stemStrip": 3,
+          "rule": "Drop **-ire** and add the endings (dormire → dormirò).",
+          "subtitle": "-are and -ere verbs share their endings: parlerò, crederò.",
+          "endings": ["-irò", "-irai", "-irà", "-iremo", "-irete", "-iranno"]
+        },
+        {
+          "matchSuffix": "re",
+          "stemStrip": 0,
+          "rule": "Some verbs put these endings on a short stem: andare → andrò, essere → sarò.",
+          "subtitle": "-are and -ere verbs share their endings: parlerò, crederò.",
+          "endings": ["-ò", "-ai", "-à", "-emo", "-ete", "-anno"]
+        }
+      ]
     },
     {
       "id": "condizionale",
@@ -139,7 +250,65 @@
       "label": "Condizionale",
       "labelGloss": "conditional",
       "order": 4,
-      "dependsOn": ["presente"]
+      "dependsOn": ["presente"],
+      "patterns": [
+        {
+          "matchSuffix": "are",
+          "stemStrip": 3,
+          "rule": "Drop **-are** and add the endings: the **a** turns into **e** (parlare → parlerei).",
+          "subtitle": "The futuro stem with its own endings, for what would happen.",
+          "endings": ["-erei", "-eresti", "-erebbe", "-eremmo", "-ereste", "-erebbero"]
+        },
+        {
+          "matchSuffix": "ciare",
+          "stemStrip": 4,
+          "rule": "Drop **-iare** and add the endings: the **i** goes too (cominciare → comincerei).",
+          "subtitle": "The futuro stem with its own endings, for what would happen.",
+          "endings": ["-erei", "-eresti", "-erebbe", "-eremmo", "-ereste", "-erebbero"]
+        },
+        {
+          "matchSuffix": "giare",
+          "stemStrip": 4,
+          "rule": "Drop **-iare** and add the endings: the **i** goes too (mangiare → mangerei).",
+          "subtitle": "The futuro stem with its own endings, for what would happen.",
+          "endings": ["-erei", "-eresti", "-erebbe", "-eremmo", "-ereste", "-erebbero"]
+        },
+        {
+          "matchSuffix": "care",
+          "stemStrip": 3,
+          "rule": "Drop **-are** and add the endings with an **h**, which keeps the hard c (cercare → cercherei).",
+          "subtitle": "The futuro stem with its own endings, for what would happen.",
+          "endings": ["-herei", "-heresti", "-herebbe", "-heremmo", "-hereste", "-herebbero"]
+        },
+        {
+          "matchSuffix": "gare",
+          "stemStrip": 3,
+          "rule": "Drop **-are** and add the endings with an **h**, which keeps the hard g (pagare → pagherei).",
+          "subtitle": "The futuro stem with its own endings, for what would happen.",
+          "endings": ["-herei", "-heresti", "-herebbe", "-heremmo", "-hereste", "-herebbero"]
+        },
+        {
+          "matchSuffix": "ere",
+          "stemStrip": 3,
+          "rule": "Drop **-ere** and add the endings (credere → crederei).",
+          "subtitle": "The futuro stem with its own endings, for what would happen.",
+          "endings": ["-erei", "-eresti", "-erebbe", "-eremmo", "-ereste", "-erebbero"]
+        },
+        {
+          "matchSuffix": "ire",
+          "stemStrip": 3,
+          "rule": "Drop **-ire** and add the endings (dormire → dormirei).",
+          "subtitle": "The futuro stem with its own endings, for what would happen.",
+          "endings": ["-irei", "-iresti", "-irebbe", "-iremmo", "-ireste", "-irebbero"]
+        },
+        {
+          "matchSuffix": "re",
+          "stemStrip": 0,
+          "rule": "Some verbs put these endings on a short stem: andare → andrei, essere → sarei.",
+          "subtitle": "The futuro stem with its own endings, for what would happen.",
+          "endings": ["-ei", "-esti", "-ebbe", "-emmo", "-este", "-ebbero"]
+        }
+      ]
     },
     {
       "id": "congiuntivo",
@@ -147,7 +316,59 @@
       "label": "Congiuntivo",
       "labelGloss": "present subjunctive",
       "order": 5,
-      "dependsOn": ["presente"]
+      "dependsOn": ["presente"],
+      "pronouns": {
+        "1s": "che io",
+        "2s": "che tu",
+        "3s": "che lui/lei",
+        "1p": "che noi",
+        "2p": "che voi",
+        "3p": "che loro"
+      },
+      "patterns": [
+        {
+          "matchSuffix": "are",
+          "stemStrip": 3,
+          "rule": "Drop **-are** and add the endings. The three singular forms are the same.",
+          "subtitle": "The form after che with opinions, wishes and doubts: penso che sia vero.",
+          "endings": ["-i", "-i", "-i", "-iamo", "-iate", "-ino"]
+        },
+        {
+          "matchSuffix": "care",
+          "stemStrip": 3,
+          "rule": "Drop **-are** and add the endings with an **h**, which keeps the hard c (cercare → che io cerchi).",
+          "subtitle": "The form after che with opinions, wishes and doubts: penso che sia vero.",
+          "endings": ["-hi", "-hi", "-hi", "-hiamo", "-hiate", "-hino"]
+        },
+        {
+          "matchSuffix": "gare",
+          "stemStrip": 3,
+          "rule": "Drop **-are** and add the endings with an **h**, which keeps the hard g (pagare → che io paghi).",
+          "subtitle": "The form after che with opinions, wishes and doubts: penso che sia vero.",
+          "endings": ["-hi", "-hi", "-hi", "-hiamo", "-hiate", "-hino"]
+        },
+        {
+          "matchSuffix": "ere",
+          "stemStrip": 3,
+          "rule": "Drop **-ere** and add the endings. The three singular forms are the same.",
+          "subtitle": "The form after che with opinions, wishes and doubts: penso che sia vero.",
+          "endings": ["-a", "-a", "-a", "-iamo", "-iate", "-ano"]
+        },
+        {
+          "matchSuffix": "ire",
+          "stemStrip": 3,
+          "rule": "Drop **-ire** and add the endings. The three singular forms are the same.",
+          "subtitle": "The form after che with opinions, wishes and doubts: penso che sia vero.",
+          "endings": ["-a", "-a", "-a", "-iamo", "-iate", "-ano"]
+        },
+        {
+          "matchSuffix": "ire",
+          "stemStrip": 3,
+          "rule": "Drop **-ire** and add **-isc-** before the ending in io, tu, lui/lei and loro, as in the present.",
+          "subtitle": "The form after che with opinions, wishes and doubts: penso che sia vero.",
+          "endings": ["-isca", "-isca", "-isca", "-iamo", "-iate", "-iscano"]
+        }
+      ]
     },
     {
       "id": "negazione",

@@ -2,7 +2,7 @@
   "$schema": "https://maxlango/schemas/profile-v1.json",
   "code": "fr",
   "name": "French",
-  "version": 2,
+  "version": 3,
   "capitalizeNouns": false,
   "pronouns": {
     "1s": "je",
@@ -108,7 +108,51 @@
       "label": "Passé composé",
       "labelGloss": "present perfect",
       "order": 1,
-      "dependsOn": ["présent"]
+      "dependsOn": ["présent"],
+      "patterns": [
+        {
+          "matchSuffix": "er",
+          "stemStrip": 2,
+          "rule": "Use **avoir** in the present, or **être** for some verbs of movement and every reflexive verb. Then add the past participle: drop **-er** and add **-é**. After être it agrees like an adjective.",
+          "subtitle": "A helper verb in the present plus the past participle: j'ai parlé, je suis allé(e).",
+          "endings": [
+            "-é / -é(e)",
+            "-é / -é(e)",
+            "-é / -é(e)",
+            "-é / -é(e)s",
+            "-é / -é(e)s",
+            "-é / -é(e)s"
+          ]
+        },
+        {
+          "matchSuffix": "ir",
+          "stemStrip": 2,
+          "rule": "Use **avoir** in the present, or **être** for some verbs of movement and every reflexive verb. Then add the past participle: drop **-ir** and add **-i**. After être it agrees like an adjective.",
+          "subtitle": "A helper verb in the present plus the past participle: j'ai parlé, je suis allé(e).",
+          "endings": [
+            "-i / -i(e)",
+            "-i / -i(e)",
+            "-i / -i(e)",
+            "-i / -i(e)s",
+            "-i / -i(e)s",
+            "-i / -i(e)s"
+          ]
+        },
+        {
+          "matchSuffix": "re",
+          "stemStrip": 2,
+          "rule": "Use **avoir** in the present, or **être** for some verbs of movement and every reflexive verb. Then add the past participle: drop **-re** and add **-u**. After être it agrees like an adjective.",
+          "subtitle": "A helper verb in the present plus the past participle: j'ai parlé, je suis allé(e).",
+          "endings": [
+            "-u / -u(e)",
+            "-u / -u(e)",
+            "-u / -u(e)",
+            "-u / -u(e)s",
+            "-u / -u(e)s",
+            "-u / -u(e)s"
+          ]
+        }
+      ]
     },
     {
       "id": "imparfait",
@@ -116,7 +160,51 @@
       "label": "Imparfait",
       "labelGloss": "imperfect",
       "order": 2,
-      "dependsOn": ["présent"]
+      "dependsOn": ["présent"],
+      "patterns": [
+        {
+          "matchSuffix": "er",
+          "stemStrip": 2,
+          "rule": "Drop **-er** and add the endings.",
+          "subtitle": "For how things were and what used to happen: quand j'étais petit, je jouais ici.",
+          "endings": ["-ais", "-ais", "-ait", "-ions", "-iez", "-aient"]
+        },
+        {
+          "matchSuffix": "ger",
+          "stemStrip": 2,
+          "rule": "Drop **-er** and add the endings. Keep the **e** before **a** so the g stays soft (mangeais), but not before **i** (mangions).",
+          "subtitle": "For how things were and what used to happen: quand j'étais petit, je jouais ici.",
+          "endings": ["-eais", "-eais", "-eait", "-ions", "-iez", "-eaient"]
+        },
+        {
+          "matchSuffix": "cer",
+          "stemStrip": 3,
+          "rule": "Drop **-cer** and add the endings. Write **ç** before **a** so the c stays soft (commençais), but **c** before **i** (commencions).",
+          "subtitle": "For how things were and what used to happen: quand j'étais petit, je jouais ici.",
+          "endings": ["-çais", "-çais", "-çait", "-cions", "-ciez", "-çaient"]
+        },
+        {
+          "matchSuffix": "ir",
+          "stemStrip": 2,
+          "rule": "Drop **-ir** and add **-iss-** before every ending, as in nous finissons.",
+          "subtitle": "For how things were and what used to happen: quand j'étais petit, je jouais ici.",
+          "endings": ["-issais", "-issais", "-issait", "-issions", "-issiez", "-issaient"]
+        },
+        {
+          "matchSuffix": "ir",
+          "stemStrip": 2,
+          "rule": "Drop **-ir** and add the endings.",
+          "subtitle": "For how things were and what used to happen: quand j'étais petit, je jouais ici.",
+          "endings": ["-ais", "-ais", "-ait", "-ions", "-iez", "-aient"]
+        },
+        {
+          "matchSuffix": "re",
+          "stemStrip": 2,
+          "rule": "Drop **-re** and add the endings.",
+          "subtitle": "For how things were and what used to happen: quand j'étais petit, je jouais ici.",
+          "endings": ["-ais", "-ais", "-ait", "-ions", "-iez", "-aient"]
+        }
+      ]
     },
     {
       "id": "futur-simple",
@@ -124,7 +212,30 @@
       "label": "Futur simple",
       "labelGloss": "simple future",
       "order": 3,
-      "dependsOn": ["présent"]
+      "dependsOn": ["présent"],
+      "patterns": [
+        {
+          "matchSuffix": "er",
+          "stemStrip": 0,
+          "rule": "Add the endings to the whole infinitive (parler → parlerai).",
+          "subtitle": "The endings sound like the present of avoir: ai, as, a, (av)ons, (av)ez, ont.",
+          "endings": ["-ai", "-as", "-a", "-ons", "-ez", "-ont"]
+        },
+        {
+          "matchSuffix": "ir",
+          "stemStrip": 0,
+          "rule": "Add the endings to the whole infinitive (finir → finirai).",
+          "subtitle": "The endings sound like the present of avoir: ai, as, a, (av)ons, (av)ez, ont.",
+          "endings": ["-ai", "-as", "-a", "-ons", "-ez", "-ont"]
+        },
+        {
+          "matchSuffix": "re",
+          "stemStrip": 1,
+          "rule": "Drop the final **-e** of the infinitive and add the endings (vendre → vendrai).",
+          "subtitle": "The endings sound like the present of avoir: ai, as, a, (av)ons, (av)ez, ont.",
+          "endings": ["-ai", "-as", "-a", "-ons", "-ez", "-ont"]
+        }
+      ]
     },
     {
       "id": "conditionnel",
@@ -132,7 +243,30 @@
       "label": "Conditionnel",
       "labelGloss": "conditional",
       "order": 4,
-      "dependsOn": ["présent"]
+      "dependsOn": ["présent"],
+      "patterns": [
+        {
+          "matchSuffix": "er",
+          "stemStrip": 0,
+          "rule": "Add the imparfait endings to the whole infinitive (parler → parlerais).",
+          "subtitle": "The futur stem with the imparfait endings, for what would happen.",
+          "endings": ["-ais", "-ais", "-ait", "-ions", "-iez", "-aient"]
+        },
+        {
+          "matchSuffix": "ir",
+          "stemStrip": 0,
+          "rule": "Add the imparfait endings to the whole infinitive (finir → finirais).",
+          "subtitle": "The futur stem with the imparfait endings, for what would happen.",
+          "endings": ["-ais", "-ais", "-ait", "-ions", "-iez", "-aient"]
+        },
+        {
+          "matchSuffix": "re",
+          "stemStrip": 1,
+          "rule": "Drop the final **-e** of the infinitive and add the imparfait endings (vendre → vendrais).",
+          "subtitle": "The futur stem with the imparfait endings, for what would happen.",
+          "endings": ["-ais", "-ais", "-ait", "-ions", "-iez", "-aient"]
+        }
+      ]
     },
     {
       "id": "subjonctif",
@@ -140,7 +274,45 @@
       "label": "Subjonctif",
       "labelGloss": "subjunctive",
       "order": 5,
-      "dependsOn": ["présent"]
+      "dependsOn": ["présent"],
+      "pronouns": {
+        "1s": "que je",
+        "2s": "que tu",
+        "3s": "qu'il/elle",
+        "1p": "que nous",
+        "2p": "que vous",
+        "3p": "qu'ils/elles"
+      },
+      "patterns": [
+        {
+          "matchSuffix": "er",
+          "stemStrip": 2,
+          "rule": "Drop **-er** and add the endings. Only nous and vous sound different from the present (que nous parlions).",
+          "subtitle": "The form after que with wishes, feelings and il faut que.",
+          "endings": ["-e", "-es", "-e", "-ions", "-iez", "-ent"]
+        },
+        {
+          "matchSuffix": "ir",
+          "stemStrip": 2,
+          "rule": "Drop **-ir** and add **-iss-** before every ending, as in ils finissent.",
+          "subtitle": "The form after que with wishes, feelings and il faut que.",
+          "endings": ["-isse", "-isses", "-isse", "-issions", "-issiez", "-issent"]
+        },
+        {
+          "matchSuffix": "ir",
+          "stemStrip": 2,
+          "rule": "Drop **-ir** and add the endings (partir → que je parte).",
+          "subtitle": "The form after que with wishes, feelings and il faut que.",
+          "endings": ["-e", "-es", "-e", "-ions", "-iez", "-ent"]
+        },
+        {
+          "matchSuffix": "re",
+          "stemStrip": 2,
+          "rule": "Drop **-re** and add the endings (vendre → que je vende).",
+          "subtitle": "The form after que with wishes, feelings and il faut que.",
+          "endings": ["-e", "-es", "-e", "-ions", "-iez", "-ent"]
+        }
+      ]
     },
     {
       "id": "négation",
