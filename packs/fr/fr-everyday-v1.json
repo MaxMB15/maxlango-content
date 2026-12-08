@@ -1,7 +1,7 @@
 {
   "$schema": "https://maxmb15.github.io/maxlango-content/schema/pack-v1.json",
   "id": "fr-everyday-v1",
-  "version": 8,
+  "version": 9,
   "language": "fr",
   "name": "Français · Au quotidien (A2)",
   "author": "Max Boksem",
@@ -121,7 +121,7 @@
       "kind": "misc",
       "id": "fr-passe-compose",
       "title": "The passé composé",
-      "body_md": "The **passé composé** is the everyday past tense for things that happened: *I ate*, *I have eaten* and *I did eat* are all *j'ai mangé*.\n\nIt has two parts: the present of **avoir** (or **être**, see the next page) and the **past participle**.\n\n| | manger |\n| --- | --- |\n| j' | ai mangé |\n| tu | as mangé |\n| il / elle | a mangé |\n| nous | avons mangé |\n| vous | avez mangé |\n| ils / elles | ont mangé |\n\n## Regular participles\n\n| Infinitive | Participle | Example |\n| --- | --- | --- |\n| -er | -é | parler → parlé |\n| -ir | -i | finir → fini |\n| -re | -u | vendre → vendu |\n\n## Irregular participles worth learning now\n\n| | | |\n| --- | --- | --- |\n| être → été | avoir → eu | faire → fait |\n| prendre → pris | mettre → mis | dire → dit |\n| écrire → écrit | voir → vu | lire → lu |\n| boire → bu | pouvoir → pu | vouloir → voulu |\n| devoir → dû | savoir → su | venir → venu |\n| ouvrir → ouvert | naître → né | mourir → mort |\n\n:::examples\n- J'ai mangé une pizza hier soir. — I ate a pizza last night.\n- Nous avons fini le travail. — We've finished the work.\n- Tu as vu ce film ? — Have you seen this film?\n:::\n\n## Negation and questions\n\n*Ne ... pas* wraps the helper verb, not the participle: *Je n'ai pas mangé.* With inversion, the helper moves too: *As-tu mangé ?*\n\n:::predict{prompt=\"nous (choisir)\" answer=\"avons choisi\"}\n:::",
+      "body_md": "The **passé composé** is the everyday past tense for things that happened: *I ate*, *I have eaten* and *I did eat* are all *j'ai mangé*.\n\nIt has two parts: the present of **avoir** (or **être**, see the next page) and the **past participle**.\n\n| | manger |\n| --- | --- |\n| j' | ai mangé |\n| tu | as mangé |\n| il / elle | a mangé |\n| nous | avons mangé |\n| vous | avez mangé |\n| ils / elles | ont mangé |\n\n## Regular participles\n\n| Infinitive | Participle | Example |\n| --- | --- | --- |\n| -er | -é | parler → parlé |\n| -ir | -i | finir → fini |\n| -re | -u | vendre → vendu |\n\n## Irregular participles worth learning now\n\n| | | |\n| --- | --- | --- |\n| être → été | avoir → eu | faire → fait |\n| prendre → pris | mettre → mis | dire → dit |\n| écrire → écrit | voir → vu | lire → lu |\n| boire → bu | pouvoir → pu | vouloir → voulu |\n| devoir → dû | savoir → su | venir → venu |\n| ouvrir → ouvert | naître → né | mourir → mort |\n\n:::examples\n- J'ai mangé une pizza hier soir. — I ate a pizza last night.\n- Nous avons fini le travail. — We've finished the work.\n- Tu as vu ce film ? — Have you seen this movie?\n:::\n\n## Negation and questions\n\n*Ne ... pas* wraps the helper verb, not the participle: *Je n'ai pas mangé.* With inversion, the helper moves too: *As-tu mangé ?*\n\n:::predict{prompt=\"nous (choisir)\" answer=\"avons choisi\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:fr-passe-compose"
@@ -152,7 +152,7 @@
       "kind": "misc",
       "id": "fr-imparfait",
       "title": "Imparfait or passé composé?",
-      "body_md": "French has two main past tenses, and the choice between them is about how you see the action, not when it happened.\n\n- **Passé composé**: a completed event. Something happened. *J'ai mangé une pizza.*\n- **Imparfait**: the background, a habit, or a state. What things were like. *Je mangeais une pizza* (I was eating a pizza / I used to eat pizza).\n\n## Forming the imparfait\n\nTake the **nous** form of the present, drop **-ons**, add **-ais, -ais, -ait, -ions, -iez, -aient**. Only *être* is irregular (stem *ét-*).\n\n| | parler (nous parlons) | être |\n| --- | --- | --- |\n| je | parlais | étais |\n| tu | parlais | étais |\n| il | parlait | était |\n| nous | parlions | étions |\n| vous | parliez | étiez |\n| ils | parlaient | étaient |\n\n## The film test\n\nImagine the past as a film. The **imparfait** is the scenery and what was already going on. The **passé composé** is the action that moves the plot.\n\n:::examples\n- Il pleuvait quand je suis sorti. — It was raining when I went out.\n- Quand j'étais petit, j'habitais à Nice. — When I was little, I lived in Nice.\n- Tous les étés, nous allions à la mer. — Every summer, we used to go to the sea.\n- Soudain, le téléphone a sonné. — Suddenly, the phone rang.\n:::\n\nSignal words help: *tous les jours*, *souvent*, *d'habitude*, *quand j'étais...* point to the imparfait; *soudain*, *un jour*, *hier*, *tout à coup* point to the passé composé.",
+      "body_md": "French has two main past tenses, and the choice between them is about how you see the action, not when it happened.\n\n- **Passé composé**: a completed event. Something happened. *J'ai mangé une pizza.*\n- **Imparfait**: the background, a habit, or a state. What things were like. *Je mangeais une pizza* (I was eating a pizza / I used to eat pizza).\n\n## Forming the imparfait\n\nTake the **nous** form of the present, drop **-ons**, add **-ais, -ais, -ait, -ions, -iez, -aient**. Only *être* is irregular (stem *ét-*).\n\n| | parler (nous parlons) | être |\n| --- | --- | --- |\n| je | parlais | étais |\n| tu | parlais | étais |\n| il | parlait | était |\n| nous | parlions | étions |\n| vous | parliez | étiez |\n| ils | parlaient | étaient |\n\n## The movie test\n\nImagine the past as a movie. The **imparfait** is the scenery and what was already going on. The **passé composé** is the action that moves the plot.\n\n:::examples\n- Il pleuvait quand je suis sorti. — It was raining when I went out.\n- Quand j'étais petit, j'habitais à Nice. — When I was little, I lived in Nice.\n- Tous les étés, nous allions à la mer. — Every summer, we used to go to the sea.\n- Soudain, le téléphone a sonné. — Suddenly, the phone rang.\n:::\n\nSignal words help: *tous les jours*, *souvent*, *d'habitude*, *quand j'étais...* point to the imparfait; *soudain*, *un jour*, *hier*, *tout à coup* point to the passé composé.",
       "extras": {
         "unlocks": [
           "concept:fr-imparfait"
@@ -251,7 +251,7 @@
       "kind": "misc",
       "id": "fr-gender-patterns",
       "title": "Guessing a noun's gender",
-      "body_md": "There's no rule that always works, but word endings are right far more often than guessing.\n\n## Usually feminine\n\n| Ending | Examples |\n| --- | --- |\n| -tion, -sion | la nation, la télévision |\n| -té | la liberté, la société (but *l'été*, summer, is masculine) |\n| -ure | la voiture, la culture |\n| -ette | la baguette, la fourchette |\n| -ence, -ance | la patience, la chance |\n| -ie | la vie, la boulangerie |\n| -ée | l'année, la journée (but *le musée*, *le lycée*) |\n\n## Usually masculine\n\n| Ending | Examples |\n| --- | --- |\n| -ment | le moment, le gouvernement |\n| -age | le fromage, le voyage (but *la plage*, *la page*, *l'image*) |\n| -eau | le bateau, le gâteau (but *l'eau*, *la peau*) |\n| -isme | le tourisme |\n| -er, -ier | le boucher, le papier |\n| -oir | le soir, le miroir |\n\nDays, months, seasons, languages, metals and trees are masculine: *le lundi*, *le français*, *le chêne*.\n\n:::examples\n- La voiture est devant le garage. — The car is in front of the garage.\n- Le fromage et la baguette sont sur la table. — The cheese and the baguette are on the table.\n- Le musée est fermé le lundi. — The museum is closed on Mondays.\n:::\n\n## Same word, two genders\n\nA few nouns change meaning with gender. They're worth knowing because the wrong one sounds funny:\n\n| masculine | feminine |\n| --- | --- |\n| le livre (book) | la livre (pound) |\n| le tour (tour, turn) | la tour (tower) |\n| le poste (job, post) | la poste (post office) |\n| le mode (method, mood) | la mode (fashion) |\n| le vase (vase) | la vase (mud) |\n| le moule (mould) | la moule (mussel) |\n| le manche (handle) | la manche (sleeve); la Manche (English Channel) |",
+      "body_md": "There's no rule that always works, but word endings are right far more often than guessing.\n\n## Usually feminine\n\n| Ending | Examples |\n| --- | --- |\n| -tion, -sion | la nation, la télévision |\n| -té | la liberté, la société (but *l'été*, summer, is masculine) |\n| -ure | la voiture, la culture |\n| -ette | la baguette, la fourchette |\n| -ence, -ance | la patience, la chance |\n| -ie | la vie, la boulangerie |\n| -ée | l'année, la journée (but *le musée*, *le lycée*) |\n\n## Usually masculine\n\n| Ending | Examples |\n| --- | --- |\n| -ment | le moment, le gouvernement |\n| -age | le fromage, le voyage (but *la plage*, *la page*, *l'image*) |\n| -eau | le bateau, le gâteau (but *l'eau*, *la peau*) |\n| -isme | le tourisme |\n| -er, -ier | le boucher, le papier |\n| -oir | le soir, le miroir |\n\nDays, months, seasons, languages, metals and trees are masculine: *le lundi*, *le français*, *le chêne*.\n\n:::examples\n- La voiture est devant le garage. — The car is in front of the garage.\n- Le fromage et la baguette sont sur la table. — The cheese and the baguette are on the table.\n- Le musée est fermé le lundi. — The museum is closed on Mondays.\n:::\n\n## Same word, two genders\n\nA few nouns change meaning with gender. They're worth knowing because the wrong one sounds funny:\n\n| masculine | feminine |\n| --- | --- |\n| le livre (book) | la livre (pound) |\n| le tour (tour, turn) | la tour (tower) |\n| le poste (job, post) | la poste (post office) |\n| le mode (method, mood) | la mode (fashion) |\n| le vase (vase) | la vase (mud) |\n| le moule (mold) | la moule (mussel) |\n| le manche (handle) | la manche (sleeve); la Manche (English Channel) |",
       "extras": {
         "unlocks": [
           "concept:fr-gender-patterns"
@@ -275,7 +275,7 @@
         "gender": "m",
         "article": "le",
         "example": "Elle range ses vêtements dans l'armoire.",
-        "example_en": "She puts her clothes away in the wardrobe."
+        "example_en": "She puts her clothes away in the closet."
       },
       "tags": [
         "clothing",
@@ -427,12 +427,12 @@
       "kind": "noun",
       "id": "pantalon",
       "primary_form": "pantalon",
-      "gloss": "trousers",
+      "gloss": "pants",
       "extras": {
         "gender": "m",
         "article": "le",
         "example": "Ce pantalon est un peu trop long.",
-        "example_en": "These trousers are a bit too long."
+        "example_en": "These pants are a bit too long."
       },
       "tags": [
         "clothing",
@@ -602,7 +602,7 @@
           "fp": "tristes"
         },
         "example": "Ce film me rend triste.",
-        "example_en": "This film makes me sad."
+        "example_en": "This movie makes me sad."
       },
       "tags": [
         "adjectifs",
@@ -738,7 +738,7 @@
       "kind": "noun",
       "id": "pull",
       "primary_form": "pull",
-      "gloss": "jumper, sweater",
+      "gloss": "sweater",
       "extras": {
         "gender": "m",
         "article": "le",
@@ -1074,7 +1074,7 @@
           "fp": "calmes"
         },
         "example": "Le quartier est très calme le soir.",
-        "example_en": "The neighbourhood is very quiet in the evening."
+        "example_en": "The neighborhood is very quiet in the evening."
       },
       "tags": [
         "adjectifs",
@@ -1386,7 +1386,7 @@
         "article": "le",
         "plural": "cieux",
         "example": "Le ciel est tout gris ce matin.",
-        "example_en": "The sky is all grey this morning."
+        "example_en": "The sky is all gray this morning."
       },
       "tags": [
         "weather",
@@ -1725,7 +1725,7 @@
         "gender": "f",
         "article": "la",
         "example": "L'automne est ma saison préférée.",
-        "example_en": "Autumn is my favourite season."
+        "example_en": "Autumn is my favorite season."
       },
       "tags": [
         "weather",
@@ -2452,7 +2452,7 @@
       "kind": "noun",
       "id": "avion",
       "primary_form": "avion",
-      "gloss": "aeroplane",
+      "gloss": "airplane",
       "extras": {
         "gender": "m",
         "article": "l'",
@@ -2642,7 +2642,7 @@
       "kind": "noun",
       "id": "metro",
       "primary_form": "métro",
-      "gloss": "underground, metro",
+      "gloss": "subway, metro",
       "extras": {
         "gender": "m",
         "article": "le",
@@ -2966,7 +2966,7 @@
         "auxiliary": "avoir",
         "participle": "fermé",
         "example": "Le magasin ferme à sept heures.",
-        "example_en": "The shop closes at seven."
+        "example_en": "The store closes at seven."
       },
       "tags": [
         "présent"
@@ -3061,7 +3061,7 @@
         "gender": "m",
         "article": "le",
         "example": "Mon patron est en vacances cette semaine.",
-        "example_en": "My boss is on holiday this week."
+        "example_en": "My boss is on vacation this week."
       },
       "tags": [
         "work",
@@ -3112,7 +3112,7 @@
         "auxiliary": "avoir",
         "participle": "connu",
         "example": "J'ai connu Marie à l'université.",
-        "example_en": "I got to know Marie at university."
+        "example_en": "I got to know Marie in college."
       },
       "tags": [
         "présent"
@@ -3347,11 +3347,11 @@
       "kind": "phrase",
       "id": "ca-te-dit",
       "primary_form": "ça te dit ?",
-      "gloss": "do you fancy it?",
+      "gloss": "are you up for it?",
       "extras": {
         "literal": "does that say to you?",
         "example": "Un petit café, ça te dit ?",
-        "example_en": "A quick coffee, do you fancy it?"
+        "example_en": "A quick coffee, are you up for it?"
       },
       "tags": [
         "expressions"
@@ -3564,7 +3564,7 @@
         "gender": "f",
         "article": "la",
         "example": "Le sport est bon pour la santé.",
-        "example_en": "Sport is good for your health."
+        "example_en": "Sports are good for your health."
       },
       "tags": [
         "health",
@@ -3604,7 +3604,7 @@
       "kind": "noun",
       "id": "pharmacie",
       "primary_form": "pharmacie",
-      "gloss": "chemist's, pharmacy",
+      "gloss": "pharmacy, drugstore",
       "extras": {
         "gender": "f",
         "article": "la",
@@ -3639,7 +3639,7 @@
         "auxiliary": "avoir",
         "participle": "payé",
         "example": "Nous avons payé l'addition.",
-        "example_en": "We paid the bill."
+        "example_en": "We paid the check."
       },
       "tags": [
         "présent",
@@ -3739,7 +3739,7 @@
       "extras": {
         "literal": "so much the worse",
         "example": "Le magasin est fermé, tant pis.",
-        "example_en": "The shop is closed, oh well."
+        "example_en": "The store is closed, oh well."
       },
       "tags": [
         "expressions"
@@ -3978,12 +3978,12 @@
       "kind": "noun",
       "id": "film",
       "primary_form": "film",
-      "gloss": "film",
+      "gloss": "movie",
       "extras": {
         "gender": "m",
         "article": "le",
         "example": "On regarde un film ce soir ?",
-        "example_en": "Shall we watch a film tonight?"
+        "example_en": "Shall we watch a movie tonight?"
       },
       "tags": [
         "leisure",
@@ -4143,7 +4143,7 @@
         "gender": "m",
         "article": "le",
         "example": "Tu fais du sport le week-end ?",
-        "example_en": "Do you do any sport at the weekend?"
+        "example_en": "Do you play any sports on the weekend?"
       },
       "tags": [
         "leisure",
@@ -4758,12 +4758,12 @@
       "kind": "noun",
       "id": "caisse",
       "primary_form": "caisse",
-      "gloss": "till, checkout",
+      "gloss": "register, checkout",
       "extras": {
         "gender": "f",
         "article": "la",
         "example": "Il faut payer à la caisse.",
-        "example_en": "You have to pay at the till."
+        "example_en": "You have to pay at the register."
       },
       "tags": [
         "shopping",
@@ -4790,12 +4790,12 @@
       "kind": "noun",
       "id": "boutique",
       "primary_form": "boutique",
-      "gloss": "small shop",
+      "gloss": "small store",
       "extras": {
         "gender": "f",
         "article": "la",
         "example": "Elle a une petite boutique de vêtements.",
-        "example_en": "She has a small clothes shop."
+        "example_en": "She has a small clothing store."
       },
       "tags": [
         "shopping",
@@ -5441,11 +5441,11 @@
       "kind": "phrase",
       "id": "faire-la-queue",
       "primary_form": "faire la queue",
-      "gloss": "to queue",
+      "gloss": "to wait in line",
       "extras": {
         "literal": "to make the tail",
         "example": "Je déteste faire la queue à la poste.",
-        "example_en": "I hate queuing at the post office."
+        "example_en": "I hate waiting in line at the post office."
       },
       "tags": [
         "expressions"
@@ -5593,7 +5593,7 @@
           "fp": "dernières"
         },
         "example": "C'est le dernier jour des vacances.",
-        "example_en": "It's the last day of the holidays."
+        "example_en": "It's the last day of vacation."
       },
       "tags": [
         "adjectifs"
@@ -5865,7 +5865,7 @@
         "robe",
         "manteau"
       ],
-      "subtitle": "Shirt, trousers, skirt, dress and coat"
+      "subtitle": "Shirt, pants, skirt, dress and coat"
     },
     {
       "title": "Chaussures et accessoires",
@@ -5877,7 +5877,7 @@
         "chapeau",
         "sac"
       ],
-      "subtitle": "Jacket, jumper, shoes, socks, hat, bag"
+      "subtitle": "Jacket, sweater, shoes, socks, hat, bag"
     },
     {
       "title": "Phrases toutes faites",
@@ -5916,7 +5916,7 @@
         "faire-la-queue",
         "faire-les-courses"
       ],
-      "subtitle": "To need, feel like, seem, queue, shop"
+      "subtitle": "To need, feel like, seem, wait in line, shop"
     },
     {
       "title": "La météo",
@@ -6008,7 +6008,7 @@
         "anniversaire",
         "cadeau"
       ],
-      "subtitle": "Films, music, sport, games, parties, gifts"
+      "subtitle": "Movies, music, sports, games, parties, gifts"
     },
     {
       "title": "Les achats",
@@ -6021,7 +6021,7 @@
         "supermarche",
         "boutique"
       ],
-      "subtitle": "Prices, change, bank card, till, shops"
+      "subtitle": "Prices, change, bank card, register, stores"
     },
     {
       "title": "Mettre la table",

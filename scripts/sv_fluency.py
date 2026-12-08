@@ -102,7 +102,7 @@ When a bisats opens the sentence, the main clause starts with its verb. The comm
 - *Mannen **som** bor bredvid är polis.* (The man who lives next door is a police officer.)
 - *Boken **som** ligger på bordet är min.* (The book that's on the table is mine.)
 
-A relative clause is a bisats, so *inte* and the other short adverbs go before its verb: *en film som jag **aldrig** har sett* (a film I've never seen).
+A relative clause is a bisats, so *inte* and the other short adverbs go before its verb: *en film som jag **aldrig** har sett* (a movie I've never seen).
 
 ## When som can go
 
@@ -139,7 +139,7 @@ Swedish likes to put the important part first with *det är ... som*: *Det är A
 
 :::examples
 - Det är en låt som alla kan. — It's a song everyone knows.
-- Var är tröjan jag köpte i lördags? — Where's the jumper I bought on Saturday?
+- Var är tröjan jag köpte i lördags? — Where's the sweater I bought on Saturday?
 - Det är min bror som bor i Umeå. — It's my brother who lives in Umeå.
 :::
 
@@ -174,7 +174,7 @@ In group 2 the *-er* of the present usually goes too: *stänger → stängs, kö
 The s-passive is everywhere in news, instructions and signs:
 
 - *Här talas svenska.* (Swedish is spoken here.)
-- *Biljetter säljs i kassan.* (Tickets are sold at the till.)
+- *Biljetter säljs i kassan.* (Tickets are sold at the box office.)
 - *Vägen stängs i natt.* (The road is being closed tonight.)
 
 ## Av: by
@@ -385,7 +385,7 @@ Some Swedish words carry an idea that English needs a whole sentence for. They a
 
 ## Lagom
 
-Not too much and not too little: just right. Coffee can be *lagom varmt*, a flat *lagom stor*, a party *lagom lång*. *Lagom är bäst* is close to a national motto. *Lagom* never takes an ending: *en lagom portion*.
+Not too much and not too little: just right. Coffee can be *lagom varmt*, an apartment *lagom stor*, a party *lagom lång*. *Lagom är bäst* is close to a national motto. *Lagom* never takes an ending: *en lagom portion*.
 
 ## Fika
 
@@ -401,11 +401,11 @@ The "Jante law": the unwritten rule that you shouldn't think you're better than 
 
 ## Fredagsmys
 
-"Friday cosiness": an evening on the sofa with the family, tacos or crisps, and a film. *Mys* is the noun behind *mysig*. Saturday has its own ritual, *lördagsgodis*: the one day of the week many children get sweets.
+"Friday coziness": an evening on the sofa with the family, tacos or chips, and a movie. *Mys* is the noun behind *mysig*. Saturday has its own ritual, *lördagsgodis*: the one day of the week many children get candy.
 
 ## Smultronställe
 
-Literally "a wild strawberry patch": a small, special place you love and don't tell everyone about. Ingmar Bergman's film *Smultronstället* (Wild Strawberries) takes its title from it.
+Literally "a wild strawberry patch": a small, special place you love and don't tell everyone about. Ingmar Bergman's movie *Smultronstället* (Wild Strawberries) takes its title from it.
 
 ## Gökotta
 
@@ -446,7 +446,7 @@ Swedish and English share a lot of words, and learners guess, usually right. The
 | ett prov | a test | a proof (*ett bevis*) |
 | en chef | a boss | a chef (*en kock*) |
 | ett barn | a child | a barn (*en lada*) |
-| en semester | a holiday | a semester (*en termin*) |
+| en semester | a vacation | a semester (*en termin*) |
 | en fabrik | a factory | fabric (*ett tyg*) |
 | kissa | to pee | to kiss (*pussa, kyssa*) |
 | slut | finished, over; sold out | |
@@ -538,13 +538,13 @@ sjukvård | en | sjukvården | - | health care | society | Sjukvården är en vi
 miljö | en | miljön | miljöer | environment | society | Vi måste tänka på miljön. | We have to think about the environment.
 ekonomi | en | ekonomin | ekonomier | economy; finances | society | Min ekonomi är lite dålig just nu. | My finances are a bit tight right now.
 # history and culture
-historia | en | historien | historier | history; story | society | Jag läser historia på universitetet. | I'm studying history at university.
+historia | en | historien | historier | history; story | society | Jag läser historia på universitetet. | I'm studying history in college.
 krig | ett | kriget | krig | war | society | Sverige har inte varit i krig sedan 1814. | Sweden hasn't been at war since 1814.
 fred | en | freden | - | peace | society | Alla vill leva i fred. | Everyone wants to live in peace.
 kung | en | kungen | kungar | king | society | Kungen har ingen politisk makt. | The king has no political power.
 drottning | en | drottningen | drottningar | queen | society | Drottning Kristina abdikerade 1654. | Queen Christina abdicated in 1654.
 århundrade | ett | århundradet | århundraden | century | society | Det tog nästan ett århundrade att bygga kyrkan. | It took almost a century to build the church.
-viking | en | vikingen | vikingar | Viking | society | Vikingarna reste ända till Konstantinopel. | The Vikings travelled all the way to Constantinople.
+viking | en | vikingen | vikingar | Viking | society | Vikingarna reste ända till Konstantinopel. | The Vikings traveled all the way to Constantinople.
 tradition | en | traditionen | traditioner | tradition | society | Midsommar är en viktig tradition i Sverige. | Midsummer is an important tradition in Sweden.
 kultur | en | kulturen | kulturer | culture | society | Jag är intresserad av svensk kultur. | I'm interested in Swedish culture.
 # opinions
@@ -567,7 +567,7 @@ roman | en | romanen | romaner | novel | falska-vanner | Jag läser en tjock rom
 allemansrätt | en | allemansrätten | - | the right of public access (to nature) | idioms | Allemansrätten gör att vi får tälta här. | The right of public access means we can camp here.
 jantelag | en | jantelagen | - | the Jante law (don't think you're special) | idioms | Jantelagen lever kvar i Sverige. | The Jante law is still alive in Sweden.
 smultronställe | ett | smultronstället | smultronställen | a special place of your own | idioms | Den här lilla stranden är mitt smultronställe. | This little beach is my special place.
-fredagsmys | ett | fredagsmyset | - | a cosy Friday night in | idioms | Vi har fredagsmys med tacos och film. | We're having a cosy Friday night in with tacos and a film.
+fredagsmys | ett | fredagsmyset | - | a cozy Friday night in | idioms | Vi har fredagsmys med tacos och film. | We're having a cozy Friday night in with tacos and a movie.
 gökotta | en | gökottan | gökottor | going out at dawn to hear the birds | idioms | Vi gick upp klockan fyra för en gökotta. | We got up at four to go out and hear the birds.
 mellanmål | ett | mellanmålet | mellanmål | snack (between meals) | idioms | Barnen äter en frukt som mellanmål. | The children have a piece of fruit as a snack.
 """
@@ -595,7 +595,7 @@ lagom, lagom, lagom | just right, just enough | Portionen var precis lagom. | Th
 rolig, roligt, roliga | fun; funny | Det var en jätterolig kväll! | It was a really fun evening!
 stressad, stressat, stressade | stressed | Jag är så stressad på jobbet just nu. | I'm so stressed at work at the moment.
 förvånad, förvånat, förvånade | surprised | Alla blev förvånade när hon kom. | Everyone was surprised when she came.
-avundsjuk, avundsjukt, avundsjuka | jealous, envious | Jag är lite avundsjuk på din semester. | I'm a bit jealous of your holiday.
+avundsjuk, avundsjukt, avundsjuka | jealous, envious | Jag är lite avundsjuk på din semester. | I'm a bit jealous of your vacation.
 tacksam, tacksamt, tacksamma | grateful | Vi är så tacksamma för hjälpen. | We're so grateful for the help.
 envis, envist, envisa | stubborn | Min dotter är lika envis som jag. | My daughter is as stubborn as I am.
 ärlig, ärligt, ärliga | honest | Var ärlig, vad tycker du egentligen? | Be honest, what do you really think?
@@ -632,7 +632,7 @@ VERBS = [
          sup="ansett", fut=KA,
          example="Många anser att skatten är för hög.", example_en="Many people think taxes are too high."),
     verb("undra", "to wonder", [], group="1", fut=KA,
-         example="Jag undrar om hon har fått mitt mejl.", example_en="I wonder if she's got my email."),
+         example="Jag undrar om hon har fått mitt mejl.", example_en="I wonder if she got my email."),
     verb("påstå", "to claim", [], group="4", pres="påstår", pret="påstod", sup="påstått", fut=KA,
          example="Han påstår att han aldrig har varit här.", example_en="He claims he's never been here."),
     verb("bestämma", "to decide", [], group="2a",
@@ -672,7 +672,7 @@ VERBS = [
          pres="skäms", pret="skämdes", sup="skämts", fut=KA,
          example="Jag skäms över att jag glömde din födelsedag.", example_en="I'm embarrassed that I forgot your birthday."),
     verb("oroa sig", "to worry", ["reflexiva-verb"], group="1", fut=KA,
-         example="Mamma oroar sig alltid för mig.", example_en="Mum always worries about me."),
+         example="Mamma oroar sig alltid för mig.", example_en="Mom always worries about me."),
     verb("bry sig om", "to care about", ["reflexiva-verb"], group="3", fut=KA,
          example="Han bryr sig inte om vad andra tycker.", example_en="He doesn't care what other people think."),
     verb("erkänna", "to admit", [], group="2a",
@@ -693,7 +693,7 @@ ha tummen mitt i handen | to be all thumbs, to be clumsy | Min pappa har tummen 
 inte för allt smör i Småland | not for anything, not for all the tea in China | Jag skulle inte bo där för allt smör i Småland. | I wouldn't live there for all the tea in China. | not for all the butter in Småland
 gå som katten kring het gröt | to beat about the bush | Sluta gå som katten kring het gröt! | Stop beating about the bush! | to walk like the cat around hot porridge
 vara ute och cykla | to be way off, to be completely wrong | Nej, där är du ute och cyklar! | No, you're way off there! | to be out cycling
-lägga rabarber på något | to grab something, to claim something for yourself | Grannen har lagt rabarber på vår parkeringsplats. | The neighbour has grabbed our parking space. | to put rhubarb on something
+lägga rabarber på något | to grab something, to claim something for yourself | Grannen har lagt rabarber på vår parkeringsplats. | The neighbor has grabbed our parking space. | to put rhubarb on something
 köpa grisen i säcken | to buy a pig in a poke | Provkör bilen, köp inte grisen i säcken. | Test-drive the car, don't buy a pig in a poke. | to buy the pig in the sack
 dra alla över en kam | to tar everyone with the same brush | Man ska inte dra alla över en kam. | You shouldn't tar everyone with the same brush. | to pull everyone over one comb
 göra en höna av en fjäder | to make a mountain out of a molehill | Nu gör du en höna av en fjäder. | Now you're making a mountain out of a molehill. | to make a hen out of a feather
@@ -763,9 +763,9 @@ CONNECTIVES = connectors(
     "connective",
     """
 däremot | on the other hand, however | conn-contrast | Hotellet var dyrt. Maten var däremot billig. | The hotel was expensive. The food, on the other hand, was cheap.
-å andra sidan | on the other hand | conn-contrast | Lägenheten är liten, men å andra sidan är den billig. | The flat is small, but on the other hand it's cheap. | Lägenheten är liten, men den är å andra sidan billig.
+å andra sidan | on the other hand | conn-contrast | Lägenheten är liten, men å andra sidan är den billig. | The apartment is small, but on the other hand it's cheap. | Lägenheten är liten, men den är å andra sidan billig.
 trots allt | after all, despite everything | conn-contrast | Det regnade, men vi hade trots allt en fin dag. | It rained, but we had a nice day after all. | Det regnade, men trots allt hade vi en fin dag.
-alltså | so, therefore | conn-consequence | Tåget är inställt, vi får alltså ta bussen. | The train's cancelled, so we'll have to take the bus. | Tåget är inställt, alltså får vi ta bussen.
+alltså | so, therefore | conn-consequence | Tåget är inställt, vi får alltså ta bussen. | The train's canceled, so we'll have to take the bus. | Tåget är inställt, alltså får vi ta bussen.
 kort sagt | in short | conn-consequence | Kort sagt var det en lyckad kväll. | In short, it was a successful evening. | Det var kort sagt en lyckad kväll.
 för övrigt | incidentally, besides | conn-addition | Maten var god, och vinet var för övrigt också bra. | The food was good, and the wine was good too, incidentally.
 till exempel | for example | conn-addition | Här kan man till exempel vandra eller fiska. | Here you can go hiking or fishing, for example. | Man kan till exempel vandra eller fiska här.
@@ -869,7 +869,7 @@ LABELS = {
 
 PACK = pack(
     "sv-fluency-v1",
-    1,
+    2,
     "sv",
     "Svenska · Flyt (B1)",
     ITEMS,

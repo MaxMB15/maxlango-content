@@ -567,7 +567,7 @@
         "auxiliary": "haber",
         "participle": "hecho",
         "example": "¿Qué haces el fin de semana?",
-        "example_en": "What are you doing at the weekend?",
+        "example_en": "What are you doing on the weekend?",
         "note": "Also the weather: hace frío, hace sol."
       },
       "tags": [
@@ -2751,7 +2751,7 @@
         "article": "el",
         "plural": "hombres",
         "example": "Ese hombre es mi vecino.",
-        "example_en": "That man is my neighbour."
+        "example_en": "That man is my neighbor."
       },
       "tags": [
         "people",
@@ -2917,7 +2917,7 @@
       "extras": {
         "note": "A group with even one man in it is ellos.",
         "example": "Ellos viven en el centro.",
-        "example_en": "They live in the centre."
+        "example_en": "They live downtown."
       },
       "tags": [
         "pronombres"
@@ -3929,7 +3929,7 @@
       "extras": {
         "role": "conn-sequence",
         "example": "Comemos y luego vamos al cine.",
-        "example_en": "We'll eat and then go to the cinema."
+        "example_en": "We'll eat and then go to the movies."
       },
       "tags": [
         "conectores"
@@ -4085,7 +4085,7 @@
         "auxiliary": "haber",
         "participle": "esperado",
         "example": "Te espero en la puerta del cine.",
-        "example_en": "I'll wait for you outside the cinema."
+        "example_en": "I'll wait for you outside the movie theater."
       },
       "tags": [
         "presente"
@@ -4244,7 +4244,7 @@
       "kind": "noun",
       "id": "cuenta",
       "primary_form": "cuenta",
-      "gloss": "bill; account",
+      "gloss": "check, bill; account",
       "extras": {
         "gender": "f",
         "article": "la",
@@ -4438,7 +4438,7 @@
       "extras": {
         "role": "conn-consequence",
         "example": "—No tengo coche. —Entonces vamos en metro.",
-        "example_en": "\"I haven't got a car.\" \"Then let's take the metro.\""
+        "example_en": "\"I don't have a car.\" \"Then let's take the metro.\""
       },
       "tags": [
         "conectores"
@@ -4607,7 +4607,7 @@
       "extras": {
         "role": "conn-addition",
         "example": "La película es larga y, además, es aburrida.",
-        "example_en": "The film is long, and on top of that it's boring."
+        "example_en": "The movie is long, and on top of that it's boring."
       },
       "tags": [
         "conectores"
@@ -4953,7 +4953,7 @@
       "kind": "phrase",
       "id": "hacia",
       "primary_form": "hacia",
-      "gloss": "towards",
+      "gloss": "toward",
       "tags": []
     },
     {
@@ -5079,7 +5079,7 @@
       "extras": {
         "role": "conn-sequence",
         "example": "Primero comemos y después vamos al cine.",
-        "example_en": "First we'll eat and then we'll go to the cinema."
+        "example_en": "First we'll eat and then we'll go to the movies."
       },
       "tags": [
         "conectores"
@@ -5263,7 +5263,7 @@
       "kind": "noun",
       "id": "punto",
       "primary_form": "punto",
-      "gloss": "point; dot, full stop",
+      "gloss": "point; dot, period",
       "extras": {
         "gender": "m",
         "article": "el",
@@ -5685,7 +5685,7 @@
           "fp": "pequeñas"
         },
         "example": "Tengo un piso pequeño en el centro.",
-        "example_en": "I have a small flat in the centre."
+        "example_en": "I have a small apartment downtown."
       },
       "tags": [
         "adjetivos"
@@ -6267,7 +6267,7 @@
       "kind": "noun",
       "id": "favor",
       "primary_form": "favor",
-      "gloss": "favour (por favor: please)",
+      "gloss": "favor (por favor: please)",
       "extras": {
         "gender": "m",
         "article": "el",
@@ -6525,7 +6525,7 @@
         "auxiliary": "haber",
         "participle": "buscado",
         "example": "Busco un piso en el centro.",
-        "example_en": "I'm looking for a flat in the centre.",
+        "example_en": "I'm looking for an apartment downtown.",
         "note": "No word for \"for\": busco las llaves."
       },
       "tags": [
@@ -6754,7 +6754,7 @@
         "auxiliary": "haber",
         "participle": "jugado",
         "example": "Los sábados juego al fútbol.",
-        "example_en": "On Saturdays I play football.",
+        "example_en": "On Saturdays I play soccer.",
         "note": "An instrument takes tocar: toco la guitarra."
       },
       "tags": [
@@ -7628,7 +7628,7 @@
         "participle": "realizado",
         "example": "Realizamos una encuesta a mil personas.",
         "example_en": "We carried out a survey of a thousand people.",
-        "note": "Not \"to realise\": that's darse cuenta."
+        "note": "Not \"to realize\": that's darse cuenta."
       },
       "tags": [
         "presente",
@@ -8002,7 +8002,7 @@
       "kind": "noun",
       "id": "centro",
       "primary_form": "centro",
-      "gloss": "centre",
+      "gloss": "center",
       "extras": {
         "gender": "m",
         "article": "el",
@@ -8863,13 +8863,13 @@
       "kind": "noun",
       "id": "pelicula",
       "primary_form": "película",
-      "gloss": "film",
+      "gloss": "movie",
       "extras": {
         "gender": "f",
         "article": "la",
         "plural": "películas",
         "example": "¿Vemos una película esta noche?",
-        "example_en": "Shall we watch a film tonight?"
+        "example_en": "Shall we watch a movie tonight?"
       },
       "tags": [
         "leisure",
@@ -9882,7 +9882,7 @@
       "kind": "noun",
       "id": "programa",
       "primary_form": "programa",
-      "gloss": "programme",
+      "gloss": "program",
       "extras": {
         "gender": "m",
         "article": "el",
@@ -10180,7 +10180,7 @@
       "kind": "noun",
       "id": "organizacion",
       "primary_form": "organización",
-      "gloss": "organisation",
+      "gloss": "organization",
       "extras": {
         "gender": "f",
         "article": "la",
@@ -12550,7 +12550,7 @@
         "article": "el",
         "plural": "chicos",
         "example": "El chico de la tienda es muy simpático.",
-        "example_en": "The guy in the shop is very nice."
+        "example_en": "The guy in the store is very nice."
       },
       "tags": [
         "people",
@@ -14075,7 +14075,7 @@
         "article": "la",
         "plural": "oficinas",
         "example": "Trabajo en una oficina en el centro.",
-        "example_en": "I work in an office in the centre."
+        "example_en": "I work in an office downtown."
       },
       "tags": [
         "work",
@@ -14202,7 +14202,7 @@
       "kind": "noun",
       "id": "color",
       "primary_form": "color",
-      "gloss": "colour",
+      "gloss": "color",
       "extras": {
         "gender": "m",
         "article": "el",
@@ -15378,7 +15378,7 @@
       "kind": "noun",
       "id": "departamento",
       "primary_form": "departamento",
-      "gloss": "department; flat (Latin America)",
+      "gloss": "department; apartment (Latin America)",
       "extras": {
         "gender": "m",
         "article": "el",
@@ -15577,7 +15577,7 @@
       "kind": "noun",
       "id": "puerto",
       "primary_form": "puerto",
-      "gloss": "port, harbour",
+      "gloss": "port, harbor",
       "extras": {
         "gender": "m",
         "article": "el",
@@ -15605,7 +15605,7 @@
       "kind": "verb",
       "id": "cumplir",
       "primary_form": "cumplir",
-      "gloss": "to fulfil, to keep; to turn (an age)",
+      "gloss": "to fulfill, to keep; to turn (an age)",
       "extras": {
         "auxiliary": "haber",
         "participle": "cumplido"
@@ -15711,7 +15711,7 @@
       "kind": "noun",
       "id": "metro",
       "primary_form": "metro",
-      "gloss": "underground, metro",
+      "gloss": "subway, metro",
       "extras": {
         "gender": "m",
         "article": "el",
@@ -16125,7 +16125,7 @@
         "auxiliary": "haber",
         "participle": "viajado",
         "example": "Me encanta viajar en tren.",
-        "example_en": "I love travelling by train."
+        "example_en": "I love traveling by train."
       },
       "tags": [
         "presente"
@@ -16420,7 +16420,7 @@
       "kind": "verb",
       "id": "reconocer",
       "primary_form": "reconocer",
-      "gloss": "to recognise; to admit",
+      "gloss": "to recognize; to admit",
       "extras": {
         "auxiliary": "haber",
         "participle": "reconocido"
@@ -17103,7 +17103,7 @@
       "kind": "noun",
       "id": "defensa",
       "primary_form": "defensa",
-      "gloss": "defence",
+      "gloss": "defense",
       "extras": {
         "gender": "f",
         "article": "la",
@@ -17661,7 +17661,7 @@
         "plural": "compañeros",
         "example": "Como con mis compañeros de trabajo.",
         "example_en": "I have lunch with my workmates.",
-        "note": "Compañero de piso: flatmate."
+        "note": "Compañero de piso: roommate."
       },
       "tags": [
         "work",
@@ -17724,12 +17724,12 @@
       "kind": "noun",
       "id": "futbol",
       "primary_form": "fútbol",
-      "gloss": "football",
+      "gloss": "soccer",
       "extras": {
         "gender": "m",
         "article": "el",
         "example": "El fútbol es el deporte más popular de España.",
-        "example_en": "Football is Spain's most popular sport."
+        "example_en": "Soccer is Spain's most popular sport."
       },
       "tags": [
         "leisure",
@@ -18148,7 +18148,7 @@
         "auxiliary": "haber",
         "participle": "cerrado",
         "example": "Las tiendas cierran a las nueve.",
-        "example_en": "The shops close at nine."
+        "example_en": "The stores close at nine."
       },
       "tags": [
         "presente"
@@ -19619,7 +19619,7 @@
           "fp": "imposibles"
         },
         "example": "Es imposible aparcar en el centro.",
-        "example_en": "It's impossible to park in the centre."
+        "example_en": "It's impossible to park downtown."
       },
       "tags": [
         "adjetivos"
@@ -19732,7 +19732,7 @@
       "kind": "noun",
       "id": "juicio",
       "primary_form": "juicio",
-      "gloss": "trial; judgement",
+      "gloss": "trial; judgment",
       "extras": {
         "gender": "m",
         "article": "el",
@@ -19817,7 +19817,7 @@
       "kind": "noun",
       "id": "maestro",
       "primary_form": "maestro",
-      "gloss": "(primary school) teacher; master",
+      "gloss": "(elementary school) teacher; master",
       "extras": {
         "gender": "m",
         "article": "el",
@@ -19940,7 +19940,7 @@
       "kind": "noun",
       "id": "mama",
       "primary_form": "mamá",
-      "gloss": "mum",
+      "gloss": "mom",
       "extras": {
         "gender": "f",
         "article": "la",
@@ -20281,7 +20281,7 @@
       "kind": "noun",
       "id": "vecino",
       "primary_form": "vecino",
-      "gloss": "neighbour",
+      "gloss": "neighbor",
       "extras": {
         "gender": "m",
         "article": "el",
@@ -20309,13 +20309,13 @@
       "kind": "noun",
       "id": "cine",
       "primary_form": "cine",
-      "gloss": "cinema",
+      "gloss": "movie theater",
       "extras": {
         "gender": "m",
         "article": "el",
         "plural": "cines",
         "example": "Vamos al cine el viernes.",
-        "example_en": "We're going to the cinema on Friday."
+        "example_en": "We're going to the movies on Friday."
       },
       "tags": [
         "leisure",
@@ -20415,7 +20415,7 @@
       "kind": "noun",
       "id": "instituto",
       "primary_form": "instituto",
-      "gloss": "secondary school; institute",
+      "gloss": "high school; institute",
       "extras": {
         "gender": "m",
         "article": "el",
@@ -20552,7 +20552,7 @@
           "fp": "verdes"
         },
         "example": "Las manzanas verdes son mis favoritas.",
-        "example_en": "Green apples are my favourites."
+        "example_en": "Green apples are my favorites."
       },
       "tags": [
         "adjetivos",
@@ -20775,7 +20775,7 @@
       "kind": "noun",
       "id": "barrio",
       "primary_form": "barrio",
-      "gloss": "neighbourhood, district",
+      "gloss": "neighborhood, district",
       "extras": {
         "gender": "m",
         "article": "el",
@@ -21367,7 +21367,7 @@
       "kind": "noun",
       "id": "nota",
       "primary_form": "nota",
-      "gloss": "note; mark (grade)",
+      "gloss": "note; grade",
       "extras": {
         "gender": "f",
         "article": "la",
@@ -21784,7 +21784,7 @@
         "plural": "colegios",
         "example": "Los niños van al colegio a pie.",
         "example_en": "The children walk to school.",
-        "note": "For children; a secondary school is un instituto."
+        "note": "For children; a high school is un instituto."
       },
       "tags": [
         "city",
@@ -22289,7 +22289,7 @@
       "kind": "noun",
       "id": "caja",
       "primary_form": "caja",
-      "gloss": "box; till",
+      "gloss": "box; register",
       "extras": {
         "gender": "f",
         "article": "la",
@@ -23446,7 +23446,7 @@
       "kind": "noun",
       "id": "plazo",
       "primary_form": "plazo",
-      "gloss": "period; deadline; instalment",
+      "gloss": "period; deadline; installment",
       "extras": {
         "gender": "m",
         "article": "el",
@@ -23460,7 +23460,7 @@
       "kind": "noun",
       "id": "delito",
       "primary_form": "delito",
-      "gloss": "crime, offence",
+      "gloss": "crime, offense",
       "extras": {
         "gender": "m",
         "article": "el",
@@ -24155,7 +24155,7 @@
       "kind": "verb",
       "id": "organizar",
       "primary_form": "organizar",
-      "gloss": "to organise",
+      "gloss": "to organize",
       "extras": {
         "auxiliary": "haber",
         "participle": "organizado"

@@ -72,7 +72,7 @@ Where English uses *to* + verb, Dutch uses **te** + infinitive, often inside **o
 ## Om ... te: in order to
 
 :::examples
-- Ik ga naar de winkel om brood te kopen. — I'm going to the shop to buy bread.
+- Ik ga naar de winkel om brood te kopen. — I'm going to the store to buy bread.
 - Het is te koud om buiten te zitten. — It's too cold to sit outside.
 - Ik heb geen tijd om te koken. — I have no time to cook.
 :::
@@ -102,7 +102,7 @@ The modal verbs (*kunnen, willen, moeten, mogen, zullen*) and a few others (*gaa
 The relative pronoun follows the noun's article: **die** for de-words and all plurals, **dat** for singular het-words.
 
 :::examples
-- De man die daar staat, is mijn buurman. — The man who's standing there is my neighbour.
+- De man die daar staat, is mijn buurman. — The man who's standing there is my neighbor.
 - Het boek dat ik lees, is spannend. — The book I'm reading is exciting.
 - De boeken die ik lees, zijn spannend. — The books I'm reading are exciting.
 :::
@@ -194,7 +194,7 @@ Missed chances use *had* or *was*: *Als ik het had geweten, was ik gekomen.* (If
 
 ## Hearsay
 
-Like French, the conditional marks a rumour: *De minister zou ontslag nemen.* (The minister is said to be resigning.)
+Like French, the conditional marks a rumor: *De minister zou ontslag nemen.* (The minister is said to be resigning.)
 """,
         ["voorwaardelijke-wijs"],
         "nl-conditional",
@@ -208,7 +208,7 @@ Some Dutch words carry a whole idea that English needs a sentence for. You'll he
 
 ## Gezellig
 
-A place, an evening, a person or a conversation can be *gezellig*: cosy, convivial, relaxed, warm, with people you like. A birthday party is *gezellig*. So is a crowded café, a candle on a table, or a chat with a neighbour. *Ongezellig* is the opposite, and a real criticism.
+A place, an evening, a person or a conversation can be *gezellig*: cozy, convivial, relaxed, warm, with people you like. A birthday party is *gezellig*. So is a crowded café, a candle on a table, or a chat with a neighbor. *Ongezellig* is the opposite, and a real criticism.
 
 *Het was heel gezellig!* is the standard thing to say when leaving.
 
@@ -226,7 +226,7 @@ To officially tolerate something that's technically illegal. The Dutch coffeesho
 
 ## Polderen
 
-To reach a decision by long consensus between everyone involved. Named after the polders, reclaimed land that only stayed dry because neighbours cooperated.
+To reach a decision by long consensus between everyone involved. Named after the polders, reclaimed land that only stayed dry because neighbors cooperated.
 
 ## Borrel
 
@@ -259,7 +259,7 @@ Dutch and English share so much that learners guess, and usually guess right. Th
 | de rok | skirt | rock (*de rots*) |
 | eerlijk | honest; fair | early (*vroeg*) |
 | wandelen | to go for a walk | to wander (*zwerven*) |
-| de winkel | shop | winkle |
+| de winkel | store | winkle |
 | door | through; by | door (*de deur*) |
 | durven | to dare | |
 | de map | folder | map (*de kaart*) |
@@ -367,7 +367,7 @@ liefde | de | - | love | feelings
 vriendschap | de | vriendschappen | friendship | feelings
 # the Netherlands
 borrel | de | borrels | after-work drinks | idioms
-gezelligheid | de | - | cosiness, conviviality | idioms
+gezelligheid | de | - | coziness, conviviality | idioms
 polder | de | polders | reclaimed land | nature
 dijk | de | dijken | dyke | nature
 klomp | de | klompen | clog | clothing
@@ -384,7 +384,7 @@ gift | de | giften | donation | valse-vrienden
 
 ADJECTIVES = adjectives(
     """
-gezellig, gezellige | cosy, convivial, fun
+gezellig, gezellige | cozy, convivial, fun
 eerlijk, eerlijke | honest; fair
 brutaal, brutale | cheeky
 slim, slimme | clever
@@ -634,7 +634,7 @@ LABELS = {
 
 PACK = pack(
     "nl-fluency-v1",
-    8,
+    9,
     "nl",
     "Nederlands · Vloeiend (B1)",
     ITEMS,

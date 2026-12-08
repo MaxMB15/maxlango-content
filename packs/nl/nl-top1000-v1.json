@@ -443,7 +443,7 @@
       "kind": "phrase",
       "id": "naar",
       "primary_form": "naar",
-      "gloss": "to, towards",
+      "gloss": "to, toward",
       "tags": []
     },
     {
@@ -1647,7 +1647,7 @@
       "extras": {
         "note": "unstressed: je",
         "example": "Ben jij de nieuwe buurman?",
-        "example_en": "Are you the new neighbour?"
+        "example_en": "Are you the new neighbor?"
       },
       "tags": [
         "voornaamwoorden"
@@ -1683,7 +1683,7 @@
         "article": "de",
         "plural": "mannen",
         "example": "Ik ga met mijn man op vakantie.",
-        "example_en": "I'm going on holiday with my husband."
+        "example_en": "I'm going on vacation with my husband."
       },
       "tags": [
         "family",
@@ -2040,7 +2040,7 @@
         "participle": "gekeken",
         "past": "keek / keken",
         "example": "We kijken een film.",
-        "example_en": "We're watching a film."
+        "example_en": "We're watching a movie."
       },
       "tags": [
         "tegenwoordige-tijd"
@@ -2383,7 +2383,7 @@
         "participle": "begonnen",
         "past": "begon / begonnen",
         "example": "De film begint om acht uur.",
-        "example_en": "The film starts at eight."
+        "example_en": "The movie starts at eight."
       },
       "tags": [
         "tegenwoordige-tijd"
@@ -3063,7 +3063,7 @@
       "kind": "phrase",
       "id": "toe",
       "primary_form": "toe",
-      "gloss": "to, towards; shut",
+      "gloss": "to, toward; shut",
       "tags": []
     },
     {
@@ -3709,7 +3709,7 @@
       "kind": "conjunction",
       "id": "wanneer",
       "primary_form": "wanneer",
-      "gloss": "when (whenever, or in future)",
+      "gloss": "when (whenever, or in the future)",
       "extras": {
         "role": "conj-subordinating",
         "example": "Wanneer het mooi weer is, fietsen we.",
@@ -4177,12 +4177,12 @@
       "kind": "noun",
       "id": "film",
       "primary_form": "film",
-      "gloss": "film",
+      "gloss": "movie",
       "extras": {
         "article": "de",
         "plural": "films",
         "example": "Welke film wil je zien?",
-        "example_en": "Which film do you want to see?"
+        "example_en": "Which movie do you want to see?"
       },
       "tags": [
         "leisure",
@@ -4350,7 +4350,7 @@
       "extras": {
         "article": "de",
         "example": "Ik ga met een vriend naar de film.",
-        "example_en": "I'm going to the cinema with a friend."
+        "example_en": "I'm going to the movies with a friend."
       },
       "tags": [
         "people",
@@ -4539,7 +4539,7 @@
       "kind": "noun",
       "id": "zaak",
       "primary_form": "zaak",
-      "gloss": "matter, case; shop",
+      "gloss": "matter, case; store",
       "extras": {
         "article": "de",
         "plural": "zaken"
@@ -7181,7 +7181,7 @@
       "kind": "noun",
       "id": "punt",
       "primary_form": "punt",
-      "gloss": "point; full stop",
+      "gloss": "point; period",
       "extras": {
         "article": "het",
         "plural": "punten"
@@ -7284,7 +7284,7 @@
         "participle": "geopend",
         "past": "opende / openden",
         "example": "De winkel opent om negen uur.",
-        "example_en": "The shop opens at nine."
+        "example_en": "The store opens at nine."
       },
       "tags": [
         "tegenwoordige-tijd"
@@ -7373,7 +7373,7 @@
       "kind": "noun",
       "id": "programma",
       "primary_form": "programma",
-      "gloss": "programme",
+      "gloss": "program",
       "extras": {
         "article": "het",
         "plural": "programma's"
@@ -7625,7 +7625,7 @@
       "kind": "noun",
       "id": "organisatie",
       "primary_form": "organisatie",
-      "gloss": "organisation",
+      "gloss": "organization",
       "extras": {
         "article": "de",
         "plural": "organisaties"
@@ -7758,7 +7758,7 @@
         "article": "de",
         "plural": "kamers",
         "example": "Ik huur een kamer in het centrum.",
-        "example_en": "I rent a room in the city centre."
+        "example_en": "I rent a room downtown."
       },
       "tags": [
         "valse-vrienden",
@@ -7969,7 +7969,7 @@
       "kind": "noun",
       "id": "kleur",
       "primary_form": "kleur",
-      "gloss": "colour",
+      "gloss": "color",
       "extras": {
         "article": "de",
         "plural": "kleuren"
@@ -9066,7 +9066,7 @@
       "kind": "noun",
       "id": "wijk",
       "primary_form": "wijk",
-      "gloss": "district, neighbourhood",
+      "gloss": "district, neighborhood",
       "extras": {
         "article": "de",
         "plural": "wijken"
@@ -9259,7 +9259,7 @@
       "kind": "noun",
       "id": "buurt",
       "primary_form": "buurt",
-      "gloss": "neighbourhood",
+      "gloss": "neighborhood",
       "extras": {
         "article": "de",
         "plural": "buurten"
@@ -9361,7 +9361,7 @@
       "gloss": "six",
       "extras": {
         "example": "De winkel gaat om zes uur dicht.",
-        "example_en": "The shop closes at six."
+        "example_en": "The store closes at six."
       },
       "tags": [
         "getallen"
@@ -10158,7 +10158,7 @@
       "kind": "phrase",
       "id": "heen",
       "primary_form": "heen",
-      "gloss": "to, towards (waar ga je heen?)",
+      "gloss": "to, toward (waar ga je heen?)",
       "tags": []
     },
     {
@@ -10255,7 +10255,7 @@
       "kind": "noun",
       "id": "centrum",
       "primary_form": "centrum",
-      "gloss": "centre",
+      "gloss": "center",
       "extras": {
         "article": "het",
         "plural": "centra"
@@ -10405,7 +10405,7 @@
       "kind": "verb",
       "id": "organiseren",
       "primary_form": "organiseren",
-      "gloss": "to organise",
+      "gloss": "to organize",
       "extras": {
         "auxiliary": "hebben",
         "participle": "georganiseerd",
@@ -10814,7 +10814,7 @@
       "kind": "noun",
       "id": "meter",
       "primary_form": "meter",
-      "gloss": "metre",
+      "gloss": "meter",
       "extras": {
         "article": "de",
         "plural": "meters"
@@ -12951,7 +12951,7 @@
       "extras": {
         "role": "conn-addition",
         "example": "De film is lang, bovendien is hij saai.",
-        "example_en": "The film is long, and what's more, it's boring."
+        "example_en": "The movie is long, and what's more, it's boring."
       },
       "tags": [
         "verbindingswoorden"
@@ -13887,7 +13887,7 @@
         "article": "de",
         "plural": "zondagen",
         "example": "Op zondag zijn veel winkels dicht.",
-        "example_en": "On Sundays many shops are closed.",
+        "example_en": "On Sundays many stores are closed.",
         "example_alternatives": [
           "Veel winkels zijn op zondag dicht."
         ]
@@ -13975,7 +13975,7 @@
       "kind": "noun",
       "id": "band",
       "primary_form": "band",
-      "gloss": "band; tie; tyre",
+      "gloss": "band; tie; tire",
       "extras": {
         "article": "de",
         "plural": "banden"
@@ -14446,12 +14446,12 @@
       "kind": "noun",
       "id": "winkel",
       "primary_form": "winkel",
-      "gloss": "shop",
+      "gloss": "store",
       "extras": {
         "article": "de",
         "plural": "winkels",
         "example": "De winkel gaat om zes uur dicht.",
-        "example_en": "The shop closes at six."
+        "example_en": "The store closes at six."
       },
       "tags": [
         "city",
@@ -15158,7 +15158,7 @@
       "kind": "noun",
       "id": "kilometer",
       "primary_form": "kilometer",
-      "gloss": "kilometre",
+      "gloss": "kilometer",
       "extras": {
         "article": "de",
         "plural": "kilometers"
@@ -15252,7 +15252,7 @@
         "participle": "gereisd",
         "past": "reisde / reisden",
         "example": "Ik reis graag.",
-        "example_en": "I like travelling."
+        "example_en": "I like traveling."
       },
       "tags": [
         "tegenwoordige-tijd",
@@ -15297,12 +15297,12 @@
       "kind": "noun",
       "id": "vakantie",
       "primary_form": "vakantie",
-      "gloss": "holiday",
+      "gloss": "vacation",
       "extras": {
         "article": "de",
         "plural": "vakanties",
         "example": "Waar ga je naartoe op vakantie?",
-        "example_en": "Where are you going on holiday?"
+        "example_en": "Where are you going on vacation?"
       },
       "tags": [
         "travel",
@@ -17074,7 +17074,7 @@
       "kind": "noun",
       "id": "leerling",
       "primary_form": "leerling",
-      "gloss": "pupil",
+      "gloss": "student",
       "extras": {
         "article": "de",
         "plural": "leerlingen"
@@ -18450,7 +18450,7 @@
       "kind": "noun",
       "id": "cijfer",
       "primary_form": "cijfer",
-      "gloss": "figure; mark (grade)",
+      "gloss": "figure; grade",
       "extras": {
         "article": "het",
         "plural": "cijfers"
@@ -18646,7 +18646,7 @@
         "article": "de",
         "plural": "sporten",
         "example": "Voetbal is de populairste sport in Nederland.",
-        "example_en": "Football is the most popular sport in the Netherlands."
+        "example_en": "Soccer is the most popular sport in the Netherlands."
       },
       "tags": [
         "leisure",
@@ -18807,7 +18807,7 @@
       "kind": "noun",
       "id": "gedrag",
       "primary_form": "gedrag",
-      "gloss": "behaviour",
+      "gloss": "behavior",
       "extras": {
         "article": "het"
       },
@@ -18852,7 +18852,7 @@
       "kind": "noun",
       "id": "mama",
       "primary_form": "mama",
-      "gloss": "mum",
+      "gloss": "mom",
       "extras": {
         "article": "de",
         "plural": "mama's"
@@ -19066,7 +19066,7 @@
           "inflected": "aardige"
         },
         "example": "Onze nieuwe buren zijn heel aardig.",
-        "example_en": "Our new neighbours are very nice."
+        "example_en": "Our new neighbors are very nice."
       },
       "tags": [
         "bijvoeglijke-naamwoorden"
@@ -19585,7 +19585,7 @@
       "kind": "noun",
       "id": "voetbal",
       "primary_form": "voetbal",
-      "gloss": "football",
+      "gloss": "soccer",
       "extras": {
         "article": "het"
       },

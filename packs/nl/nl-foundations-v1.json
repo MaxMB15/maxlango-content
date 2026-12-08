@@ -1,7 +1,7 @@
 {
   "$schema": "https://maxmb15.github.io/maxlango-content/schema/pack-v1.json",
   "id": "nl-foundations-v1",
-  "version": 7,
+  "version": 8,
   "language": "nl",
   "name": "Nederlands · Basis (A1)",
   "author": "Max Boksem",
@@ -95,7 +95,7 @@
       "id": "colors",
       "kind": "topic",
       "label": "Kleuren",
-      "labelGloss": "colours",
+      "labelGloss": "colors",
       "dependsOn": [
         "bijvoeglijke-naamwoorden"
       ]
@@ -106,7 +106,7 @@
       "kind": "misc",
       "id": "nl-pronunciation",
       "title": "Reading Dutch aloud",
-      "body_md": "Dutch spelling is close to phonetic: once you know the sound of each letter group, you can read almost any word. A few sounds have no English equivalent.\n\n## The sounds English doesn't have\n\n| Spelling | Sound | Example |\n| --- | --- | --- |\n| g, ch | a rasp at the back of the throat, like Scottish *loch* | *[goed](lango:say)*, *[acht](lango:say)* |\n| ui | between \"ow\" and \"oy\", lips rounded | *[huis](lango:say)*, *[uit](lango:say)* |\n| eu | like French *peu*, \"e\" with rounded lips | *[leuk](lango:say)*, *[neus](lango:say)* |\n| ij, ei | \"ay\" as in *day*, a bit wider | *[ijs](lango:say)*, *[klein](lango:say)* |\n| u | like French *tu*: \"ee\" with rounded lips | *[u](lango:say)*, *[nu](lango:say)* |\n| oe | \"oo\" as in *food* | *[boek](lango:say)*, *[goed](lango:say)* |\n| ou, au | \"ow\" as in *how* | *[oud](lango:say)*, *[blauw](lango:say)* |\n| sch | s + the g sound | *[school](lango:say)* (\"s-gohl\", never \"skool\") |\n\nIn the south of the Netherlands and in Flanders, the **g** is soft. In the north it's harsh. Both are correct.\n\n## Long and short vowels\n\nA double vowel is long: *[maan](lango:say)* (moon), *[boom](lango:say)* (tree). A single vowel is long when it ends a syllable (*[ma-ken](lango:say/maken)*) and short when a consonant closes it (*[man](lango:say)*, *[bed](lango:say)*). This one rule explains most Dutch spelling. The next pages use it.\n\n## Endings\n\n- **-en** at the end of a word is usually said as a short \"uh\": *[maken](lango:say)* sounds like \"maakuh\".\n- **-d** at the end of a word is said as **t**: *[hond](lango:say)* sounds like \"hont\".\n- **v** and **z** soften towards f and s at the start of a word in many accents.\n\n## W\n\nThe Dutch **w** is softer than English w, somewhere between v and w, made with the lower lip against the top teeth.\n\n## This unit's words\n\n- *[goedemorgen](lango:say)*: the g twice and the oe, with the -en said as \"uh\": \"ghoo-duh-mor-ghuh\".\n- *[dank je wel](lango:say)*: the soft w.\n- *[alsjeblieft](lango:say)*: sj is \"sh\" and ie is \"ee\".\n- *[hallo](lango:say)*, *[sorry](lango:say)* and *[pardon](lango:say)*: the first vowel is short and closed by a consonant (hal-, sor-, par-). *Pardon* puts the stress on the end: par-DON.",
+      "body_md": "Dutch spelling is close to phonetic: once you know the sound of each letter group, you can read almost any word. A few sounds have no English equivalent.\n\n## The sounds English doesn't have\n\n| Spelling | Sound | Example |\n| --- | --- | --- |\n| g, ch | a rasp at the back of the throat, like Scottish *loch* | *[goed](lango:say)*, *[acht](lango:say)* |\n| ui | between \"ow\" and \"oy\", lips rounded | *[huis](lango:say)*, *[uit](lango:say)* |\n| eu | like French *peu*, \"e\" with rounded lips | *[leuk](lango:say)*, *[neus](lango:say)* |\n| ij, ei | \"ay\" as in *day*, a bit wider | *[ijs](lango:say)*, *[klein](lango:say)* |\n| u | like French *tu*: \"ee\" with rounded lips | *[u](lango:say)*, *[nu](lango:say)* |\n| oe | \"oo\" as in *food* | *[boek](lango:say)*, *[goed](lango:say)* |\n| ou, au | \"ow\" as in *how* | *[oud](lango:say)*, *[blauw](lango:say)* |\n| sch | s + the g sound | *[school](lango:say)* (\"s-gohl\", never \"skool\") |\n\nIn the south of the Netherlands and in Flanders, the **g** is soft. In the north it's harsh. Both are correct.\n\n## Long and short vowels\n\nA double vowel is long: *[maan](lango:say)* (moon), *[boom](lango:say)* (tree). A single vowel is long when it ends a syllable (*[ma-ken](lango:say/maken)*) and short when a consonant closes it (*[man](lango:say)*, *[bed](lango:say)*). This one rule explains most Dutch spelling. The next pages use it.\n\n## Endings\n\n- **-en** at the end of a word is usually said as a short \"uh\": *[maken](lango:say)* sounds like \"maakuh\".\n- **-d** at the end of a word is said as **t**: *[hond](lango:say)* sounds like \"hont\".\n- **v** and **z** soften toward f and s at the start of a word in many accents.\n\n## W\n\nThe Dutch **w** is softer than English w, somewhere between v and w, made with the lower lip against the top teeth.\n\n## This unit's words\n\n- *[goedemorgen](lango:say)*: the g twice and the oe, with the -en said as \"uh\": \"ghoo-duh-mor-ghuh\".\n- *[dank je wel](lango:say)*: the soft w.\n- *[alsjeblieft](lango:say)*: sj is \"sh\" and ie is \"ee\".\n- *[hallo](lango:say)*, *[sorry](lango:say)* and *[pardon](lango:say)*: the first vowel is short and closed by a consonant (hal-, sor-, par-). *Pardon* puts the stress on the end: par-DON.",
       "extras": {
         "unlocks": [
           "concept:nl-pronunciation"
@@ -239,7 +239,7 @@
       "kind": "misc",
       "id": "nl-diminutives",
       "title": "Verkleinwoorden: -je, -tje, -pje",
-      "body_md": "Dutch uses diminutives constantly, and not only for small things. A *biertje* is just a beer, and ordering one sounds friendlier than ordering *een bier*. Diminutives mark affection, informality, or that something is small.\n\n**Every diminutive is a het-word**, whatever the original article: *de tafel → het tafeltje*. This is one of the few reliable de/het rules.\n\n## Which ending?\n\n| Ending | When | Example |\n| --- | --- | --- |\n| -je | most words | huis → huisje, boek → boekje |\n| -tje | after a vowel, or -l, -n, -r, -w after a long vowel | stoel → stoeltje, auto → autootje |\n| -pje | after -m after a long vowel | boom → boompje |\n| -etje | after -l, -m, -n, -ng, -r after a short vowel | bal → balletje, ring → ringetje |\n| -kje | after unstressed -ing | koning → koninkje |\n\nSome words exist mostly as diminutives: *meisje* (girl), *koekje* (biscuit), *broodje* (bread roll), *kopje* (cup), *ijsje* (ice cream). The plural takes **-s**: *meisjes*, *broodjes*.\n\n:::examples\n- Zullen we een biertje drinken? — Shall we have a beer?\n- Wil je een kopje koffie? — Would you like a cup of coffee?\n- Ik neem een broodje kaas. — I'll have a cheese roll.\n:::",
+      "body_md": "Dutch uses diminutives constantly, and not only for small things. A *biertje* is just a beer, and ordering one sounds friendlier than ordering *een bier*. Diminutives mark affection, informality, or that something is small.\n\n**Every diminutive is a het-word**, whatever the original article: *de tafel → het tafeltje*. This is one of the few reliable de/het rules.\n\n## Which ending?\n\n| Ending | When | Example |\n| --- | --- | --- |\n| -je | most words | huis → huisje, boek → boekje |\n| -tje | after a vowel, or -l, -n, -r, -w after a long vowel | stoel → stoeltje, auto → autootje |\n| -pje | after -m after a long vowel | boom → boompje |\n| -etje | after -l, -m, -n, -ng, -r after a short vowel | bal → balletje, ring → ringetje |\n| -kje | after unstressed -ing | koning → koninkje |\n\nSome words exist mostly as diminutives: *meisje* (girl), *koekje* (cookie), *broodje* (bread roll), *kopje* (cup), *ijsje* (ice cream). The plural takes **-s**: *meisjes*, *broodjes*.\n\n:::examples\n- Zullen we een biertje drinken? — Shall we have a beer?\n- Wil je een kopje koffie? — Would you like a cup of coffee?\n- Ik neem een broodje kaas. — I'll have a cheese roll.\n:::",
       "extras": {
         "unlocks": [
           "concept:nl-diminutives"
@@ -619,7 +619,7 @@
         "article": "de",
         "plural": "mannen",
         "example": "Ik ga met mijn man op vakantie.",
-        "example_en": "I'm going on holiday with my husband."
+        "example_en": "I'm going on vacation with my husband."
       },
       "tags": [
         "family",
@@ -647,7 +647,7 @@
       "extras": {
         "note": "unstressed: je",
         "example": "Ben jij de nieuwe buurman?",
-        "example_en": "Are you the new neighbour?"
+        "example_en": "Are you the new neighbor?"
       },
       "tags": [
         "voornaamwoorden"
@@ -1168,12 +1168,12 @@
       "kind": "noun",
       "id": "buurman",
       "primary_form": "buurman",
-      "gloss": "neighbour",
+      "gloss": "neighbor",
       "extras": {
         "article": "de",
         "plural": "buren",
         "example": "De buurman helpt ons met de tuin.",
-        "example_en": "The neighbour is helping us with the garden."
+        "example_en": "The neighbor is helping us with the garden."
       },
       "tags": [
         "people",
@@ -2188,7 +2188,7 @@
           "inflected": "aardige"
         },
         "example": "Onze nieuwe buren zijn heel aardig.",
-        "example_en": "Our new neighbours are very nice."
+        "example_en": "Our new neighbors are very nice."
       },
       "tags": [
         "bijvoeglijke-naamwoorden"
@@ -2468,7 +2468,7 @@
         "participle": "gekeken",
         "past": "keek / keken",
         "example": "We kijken een film.",
-        "example_en": "We're watching a film."
+        "example_en": "We're watching a movie."
       },
       "tags": [
         "tegenwoordige-tijd"
@@ -3054,12 +3054,12 @@
       "kind": "noun",
       "id": "koekje",
       "primary_form": "koekje",
-      "gloss": "biscuit, cookie",
+      "gloss": "cookie",
       "extras": {
         "article": "het",
         "plural": "koekjes",
         "example": "Mag ik nog een koekje?",
-        "example_en": "May I have another biscuit?"
+        "example_en": "May I have another cookie?"
       },
       "tags": [
         "food",
@@ -3780,7 +3780,7 @@
       "kind": "noun",
       "id": "appartement",
       "primary_form": "appartement",
-      "gloss": "flat, apartment",
+      "gloss": "apartment",
       "extras": {
         "article": "het",
         "plural": "appartementen",
@@ -3803,7 +3803,7 @@
           "inflected": "goedkope"
         },
         "example": "Deze winkel is heel goedkoop.",
-        "example_en": "This shop is very cheap."
+        "example_en": "This store is very cheap."
       },
       "tags": [
         "bijvoeglijke-naamwoorden"
@@ -4149,13 +4149,13 @@
       "kind": "phrase",
       "id": "mag-ik-de-rekening",
       "primary_form": "mag ik de rekening?",
-      "gloss": "may I have the bill?",
+      "gloss": "may I have the check?",
       "tags": [
         "greetings"
       ],
       "extras": {
         "example": "Het was heerlijk, mag ik de rekening?",
-        "example_en": "It was lovely, may I have the bill?"
+        "example_en": "It was lovely, may I have the check?"
       }
     },
     {
@@ -4184,7 +4184,7 @@
         "participle": "begonnen",
         "past": "begon / begonnen",
         "example": "De film begint om acht uur.",
-        "example_en": "The film starts at eight."
+        "example_en": "The movie starts at eight."
       },
       "tags": [
         "tegenwoordige-tijd"
@@ -4291,13 +4291,13 @@
       "kind": "phrase",
       "id": "waar-is-de-wc",
       "primary_form": "waar is de wc?",
-      "gloss": "where is the toilet?",
+      "gloss": "where is the bathroom?",
       "tags": [
         "greetings"
       ],
       "extras": {
         "example": "Meneer, waar is de wc?",
-        "example_en": "Excuse me, sir, where is the toilet?"
+        "example_en": "Excuse me, sir, where is the bathroom?"
       }
     },
     {
@@ -4440,7 +4440,7 @@
       ],
       "extras": {
         "example": "Er is koffie en er zijn koekjes.",
-        "example_en": "There's coffee and there are biscuits."
+        "example_en": "There's coffee and there are cookies."
       }
     },
     {
@@ -4519,7 +4519,7 @@
       ],
       "extras": {
         "example": "De winkel gaat om zes uur dicht.",
-        "example_en": "The shop closes at six."
+        "example_en": "The store closes at six."
       }
     },
     {
@@ -4660,7 +4660,7 @@
         "article": "de",
         "plural": "zondagen",
         "example": "Op zondag zijn veel winkels dicht.",
-        "example_en": "On Sundays many shops are closed.",
+        "example_en": "On Sundays many stores are closed.",
         "example_alternatives": [
           "Veel winkels zijn op zondag dicht."
         ]
@@ -4801,12 +4801,12 @@
       "kind": "noun",
       "id": "winkel",
       "primary_form": "winkel",
-      "gloss": "shop",
+      "gloss": "store",
       "extras": {
         "article": "de",
         "plural": "winkels",
         "example": "De winkel gaat om zes uur dicht.",
-        "example_en": "The shop closes at six."
+        "example_en": "The store closes at six."
       },
       "tags": [
         "city",
@@ -5643,7 +5643,7 @@
         "stad"
       ],
       "page_id": "nl-plurals",
-      "subtitle": "Boy, girl, baby, neighbour, name, egg and town"
+      "subtitle": "Boy, girl, baby, neighbor, name, egg and town"
     },
     {
       "title": "Koekje, kopje en ijsje",
@@ -5656,7 +5656,7 @@
         "stukje"
       ],
       "page_id": "nl-diminutives",
-      "subtitle": "Biscuit, roll, a beer, cup, ice cream, a bit"
+      "subtitle": "Cookie, roll, a beer, cup, ice cream, a bit"
     },
     {
       "title": "Van één tot tien",
@@ -5744,7 +5744,7 @@
         "fijne-dag",
         "fijn-weekend"
       ],
-      "subtitle": "Nice to meet you, the bill, cheers, enjoy your meal"
+      "subtitle": "Nice to meet you, the check, cheers, enjoy your meal"
     },
     {
       "title": "Familie",
@@ -5827,7 +5827,7 @@
         "stroopwafel",
         "drop"
       ],
-      "subtitle": "Sugar, salt, rice, butter, cake and Dutch sweets"
+      "subtitle": "Sugar, salt, rice, butter, cake and Dutch candy"
     },
     {
       "title": "Kamers in huis",
@@ -5842,7 +5842,7 @@
         "tuin",
         "bank"
       ],
-      "subtitle": "Rooms, a bed, a flat, the garden and keys"
+      "subtitle": "Rooms, a bed, an apartment, the garden and keys"
     },
     {
       "title": "Week, maand en jaar",
@@ -5882,7 +5882,7 @@
         "school",
         "kerk"
       ],
-      "subtitle": "Street, shop, market, bakery, station, school, church"
+      "subtitle": "Street, store, market, bakery, station, school, church"
     },
     {
       "title": "Gracht, plein en brug",

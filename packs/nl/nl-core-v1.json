@@ -1,7 +1,7 @@
 {
   "$schema": "https://maxmb15.github.io/maxlango-content/schema/pack-v1.json",
   "id": "nl-core-v1",
-  "version": 9,
+  "version": 10,
   "language": "nl",
   "name": "Nederlands Kern",
   "author": "Max Boksem",
@@ -353,7 +353,7 @@
       "extras": {
         "article": "de",
         "example": "Ik ga met een vriend naar de film.",
-        "example_en": "I'm going to the cinema with a friend."
+        "example_en": "I'm going to the movies with a friend."
       },
       "tags": [
         "people",
@@ -609,7 +609,7 @@
       "extras": {
         "role": "conn-addition",
         "example": "De film is lang, bovendien is hij saai.",
-        "example_en": "The film is long, and what's more, it's boring."
+        "example_en": "The movie is long, and what's more, it's boring."
       },
       "tags": [
         "verbindingswoorden"
@@ -761,7 +761,7 @@
       "kind": "misc",
       "id": "nl-addition-connectives",
       "title": "Ook and bovendien",
-      "body_md": "An addition connective adds one more point to what was said.\n\n| Dutch | English |\n| --- | --- |\n| ook | also, too |\n| bovendien | moreover, besides |\n| verder | apart from that, further |\n| trouwens | by the way, besides |\n| overigens | incidentally |\n\n## Word order\n\nLike other adverbs, they take the first place when they start a clause, and the verb follows: *Bovendien **is** hij saai.* *Verder **heb** ik niets nodig.* Inside a main clause they come after the verb: *Ik spreek **ook** Frans.*\n\n*Trouwens* often stands apart at the start, with a comma, and the sentence after it keeps its own order: *Trouwens, heb je mijn sleutels gezien?*\n\n## En\n\nThe conjunction **en** (and) adds too, but it joins two clauses without taking a place in either: *Ik spreek Engels en ik spreek ook Frans.*\n\n:::examples\n- Ik spreek Engels, en ik spreek ook Frans. — I speak English, and I also speak French.\n- De film is lang, bovendien is hij saai. — The film is long; besides, it's boring.\n- Verder heb ik niets nodig. — Apart from that, I don't need anything.\n- Trouwens, heb je mijn sleutels gezien? — By the way, have you seen my keys?\n:::",
+      "body_md": "An addition connective adds one more point to what was said.\n\n| Dutch | English |\n| --- | --- |\n| ook | also, too |\n| bovendien | moreover, besides |\n| verder | apart from that, further |\n| trouwens | by the way, besides |\n| overigens | incidentally |\n\n## Word order\n\nLike other adverbs, they take the first place when they start a clause, and the verb follows: *Bovendien **is** hij saai.* *Verder **heb** ik niets nodig.* Inside a main clause they come after the verb: *Ik spreek **ook** Frans.*\n\n*Trouwens* often stands apart at the start, with a comma, and the sentence after it keeps its own order: *Trouwens, heb je mijn sleutels gezien?*\n\n## En\n\nThe conjunction **en** (and) adds too, but it joins two clauses without taking a place in either: *Ik spreek Engels en ik spreek ook Frans.*\n\n:::examples\n- Ik spreek Engels, en ik spreek ook Frans. — I speak English, and I also speak French.\n- De film is lang, bovendien is hij saai. — The movie is long; besides, it's boring.\n- Verder heb ik niets nodig. — Apart from that, I don't need anything.\n- Trouwens, heb je mijn sleutels gezien? — By the way, have you seen my keys?\n:::",
       "extras": {
         "explains": [
           "conn-addition"

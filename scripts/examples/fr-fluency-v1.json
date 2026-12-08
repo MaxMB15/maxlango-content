@@ -21,11 +21,11 @@
  },
  "ancien": {
   "example": "C'est mon ancien professeur de maths.",
-  "example_en": "That's my former maths teacher."
+  "example_en": "That's my former math teacher."
  },
  "appeler-un-chat-un-chat": {
   "example": "Appelons un chat un chat, ce plan est nul.",
-  "example_en": "Let's call a spade a spade, this plan is rubbish."
+  "example_en": "Let's call a spade a spade, this plan is garbage."
  },
  "avenir": {
   "example": "Personne ne sait ce que l'avenir nous réserve.",
@@ -53,7 +53,7 @@
  },
  "avoir-le-cafard": {
   "example": "J'ai le cafard depuis la fin des vacances.",
-  "example_en": "I've been feeling down since the holidays ended."
+  "example_en": "I've been feeling down since vacation ended."
  },
  "avoir-le-coup-de-foudre": {
   "example": "J'ai eu le coup de foudre pour Lisbonne.",
@@ -65,7 +65,7 @@
  },
  "avoir-un-poil-dans-la-main": {
   "example": "Mon colocataire a un poil dans la main.",
-  "example_en": "My flatmate is bone idle."
+  "example_en": "My roommate is incredibly lazy."
  },
  "bete": {
   "example": "Ne sois pas bête, viens avec nous !",
@@ -73,11 +73,11 @@
  },
  "bibliotheque": {
   "example": "Je vais à la bibliothèque pour réviser.",
-  "example_en": "I'm going to the library to revise."
+  "example_en": "I'm going to the library to study."
  },
  "bof": {
   "example": "Bof, ce film ne m'a pas vraiment plu.",
-  "example_en": "Meh, I didn't really like that film."
+  "example_en": "Meh, I didn't really like that movie."
  },
  "bref": {
   "example": "Bref, la soirée a été un vrai désastre.",
@@ -93,7 +93,7 @@
  },
  "ca-marche": {
   "example": "Ça marche, je t'attends devant le cinéma.",
-  "example_en": "Sounds good, I'll wait for you outside the cinema."
+  "example_en": "Sounds good, I'll wait for you outside the movie theater."
  },
  "ca-me-fait-une-belle-jambe": {
   "example": "Ses excuses, ça me fait une belle jambe.",
@@ -125,7 +125,7 @@
  },
  "colere": {
   "example": "Elle était en colère contre son voisin.",
-  "example_en": "She was angry with her neighbour."
+  "example_en": "She was angry with her neighbor."
  },
  "couter-la-peau-des-fesses": {
   "example": "Ce mariage va coûter la peau des fesses.",
@@ -137,7 +137,7 @@
  },
  "creve": {
   "example": "Je suis crevé, je vais me coucher.",
-  "example_en": "I'm knackered, I'm going to bed."
+  "example_en": "I'm wiped out, I'm going to bed."
  },
  "culture": {
   "example": "Elle s'intéresse beaucoup à la culture japonaise.",
@@ -149,7 +149,7 @@
  },
  "depaysement": {
   "example": "Elle adore voyager pour le dépaysement.",
-  "example_en": "She loves travelling for the feeling of being somewhere new."
+  "example_en": "She loves traveling for the feeling of being somewhere new."
  },
  "donner-sa-langue-au-chat": {
   "example": "Je donne ma langue au chat, c'est quoi la réponse ?",
@@ -157,7 +157,7 @@
  },
  "doux": {
   "example": "Ce pull en laine est vraiment doux.",
-  "example_en": "This wool jumper is really soft."
+  "example_en": "This wool sweater is really soft."
  },
  "droit": {
   "example": "Tout le monde a le droit de se tromper.",
@@ -253,7 +253,7 @@
  },
  "honte": {
   "example": "J'ai eu honte de mon comportement.",
-  "example_en": "I was ashamed of my behaviour."
+  "example_en": "I was ashamed of my behavior."
  },
  "idee": {
   "example": "J'ai une idée, si on allait à la plage ?",
@@ -281,7 +281,7 @@
  },
  "j-ai-hate": {
   "example": "J'ai hâte de partir en vacances !",
-  "example_en": "I can't wait to go on holiday!"
+  "example_en": "I can't wait to go on vacation!"
  },
  "jaloux": {
   "example": "Mon chien est jaloux quand je caresse le chat.",
@@ -333,7 +333,7 @@
  },
  "librairie": {
   "example": "J'ai acheté ce roman dans une petite librairie.",
-  "example_en": "I bought this novel in a small bookshop."
+  "example_en": "I bought this novel in a small bookstore."
  },
  "location": {
   "example": "La location de voitures coûte cher en été.",
@@ -425,7 +425,7 @@
  },
  "revenir-a-nos-moutons": {
   "example": "Pour revenir à nos moutons, qui paie l'addition ?",
-  "example_en": "To get back to the subject, who's paying the bill?"
+  "example_en": "To get back to the subject, who's paying the check?"
  },
  "se-prendre-un-rateau": {
   "example": "Il s'est pris un râteau à la soirée.",

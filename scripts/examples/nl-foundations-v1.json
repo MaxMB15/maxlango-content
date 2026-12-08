@@ -5,7 +5,7 @@
  },
  "aardig": {
   "example": "Onze nieuwe buren zijn heel aardig.",
-  "example_en": "Our new neighbours are very nice."
+  "example_en": "Our new neighbors are very nice."
  },
  "acht": {
   "example": "Ik slaap acht uur per nacht.",
@@ -109,7 +109,7 @@
  },
  "buurman": {
   "example": "De buurman helpt ons met de tuin.",
-  "example_en": "The neighbour is helping us with the garden."
+  "example_en": "The neighbor is helping us with the garden."
  },
  "dank-je-wel": {
   "example": "Dank je wel voor het cadeau!",
@@ -161,7 +161,7 @@
  },
  "er-is-er-zijn": {
   "example": "Er is koffie en er zijn koekjes.",
-  "example_en": "There's coffee and there are biscuits."
+  "example_en": "There's coffee and there are cookies."
  },
  "fiets": {
   "example": "Mijn fiets is gestolen.",
@@ -222,7 +222,7 @@
  },
  "goedkoop": {
   "example": "Deze winkel is heel goedkoop.",
-  "example_en": "This shop is very cheap."
+  "example_en": "This store is very cheap."
  },
  "graag-gedaan": {
   "example": "Graag gedaan, het was geen moeite.",
@@ -325,7 +325,7 @@
  },
  "jij": {
   "example": "Ben jij de nieuwe buurman?",
-  "example_en": "Are you the new neighbour?"
+  "example_en": "Are you the new neighbor?"
  },
  "jong": {
   "example": "Mijn moeder ziet er jong uit.",
@@ -361,7 +361,7 @@
  },
  "koekje": {
   "example": "Mag ik nog een koekje?",
-  "example_en": "May I have another biscuit?"
+  "example_en": "May I have another cookie?"
  },
  "koffie": {
   "example": "Deze koffie is te sterk.",
@@ -401,7 +401,7 @@
  },
  "mag-ik-de-rekening": {
   "example": "Het was heerlijk, mag ik de rekening?",
-  "example_en": "It was lovely, may I have the bill?"
+  "example_en": "It was lovely, may I have the check?"
  },
  "makkelijk": {
   "example": "Nederlands is niet makkelijk.",
@@ -409,7 +409,7 @@
  },
  "man": {
   "example": "Ik ga met mijn man op vakantie.",
-  "example_en": "I'm going on holiday with my husband."
+  "example_en": "I'm going on vacation with my husband."
  },
  "markt": {
   "example": "Op de markt is alles vers.",
@@ -727,7 +727,7 @@
  },
  "waar-is-de-wc": {
   "example": "Meneer, waar is de wc?",
-  "example_en": "Excuse me, sir, where is the toilet?"
+  "example_en": "Excuse me, sir, where is the bathroom?"
  },
  "warm": {
   "example": "Vandaag is het erg warm.",
@@ -759,7 +759,7 @@
  },
  "winkel": {
   "example": "De winkel gaat om zes uur dicht.",
-  "example_en": "The shop closes at six."
+  "example_en": "The store closes at six."
  },
  "wit": {
   "example": "Wil je rode of witte wijn?",
@@ -784,7 +784,7 @@
  },
  "zes": {
   "example": "De winkel gaat om zes uur dicht.",
-  "example_en": "The shop closes at six."
+  "example_en": "The store closes at six."
  },
  "zeven": {
   "example": "Een week heeft zeven dagen.",
@@ -806,7 +806,7 @@
  },
  "zondag": {
   "example": "Op zondag zijn veel winkels dicht.",
-  "example_en": "On Sundays many shops are closed.",
+  "example_en": "On Sundays many stores are closed.",
   "example_alternatives": [
    "Veel winkels zijn op zondag dicht."
   ]

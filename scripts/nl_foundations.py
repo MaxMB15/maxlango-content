@@ -15,7 +15,7 @@ DELTA = [
     topic("body", "Lichaam", "body", ["lidwoorden"]),
     topic("city", "Stad", "city and places", ["lidwoorden"]),
     topic("greetings", "Begroetingen", "greetings and politeness", []),
-    topic("colors", "Kleuren", "colours", ["bijvoeglijke-naamwoorden"]),
+    topic("colors", "Kleuren", "colors", ["bijvoeglijke-naamwoorden"]),
 ]
 
 PAGES = [
@@ -48,7 +48,7 @@ A double vowel is long: *[maan](lango:say)* (moon), *[boom](lango:say)* (tree). 
 
 - **-en** at the end of a word is usually said as a short "uh": *[maken](lango:say)* sounds like "maakuh".
 - **-d** at the end of a word is said as **t**: *[hond](lango:say)* sounds like "hont".
-- **v** and **z** soften towards f and s at the start of a word in many accents.
+- **v** and **z** soften toward f and s at the start of a word in many accents.
 
 ## W
 
@@ -375,7 +375,7 @@ Dutch uses diminutives constantly, and not only for small things. A *biertje* is
 | -etje | after -l, -m, -n, -ng, -r after a short vowel | bal → balletje, ring → ringetje |
 | -kje | after unstressed -ing | koning → koninkje |
 
-Some words exist mostly as diminutives: *meisje* (girl), *koekje* (biscuit), *broodje* (bread roll), *kopje* (cup), *ijsje* (ice cream). The plural takes **-s**: *meisjes*, *broodjes*.
+Some words exist mostly as diminutives: *meisje* (girl), *koekje* (cookie), *broodje* (bread roll), *kopje* (cup), *ijsje* (ice cream). The plural takes **-s**: *meisjes*, *broodjes*.
 
 :::examples
 - Zullen we een biertje drinken? — Shall we have a beer?
@@ -492,7 +492,7 @@ nicht | de | nichten | niece; female cousin | family
 jongen | de | jongens | boy | people
 meisje | het | meisjes | girl | people
 baby | de | baby's | baby | people
-buurman | de | buren | neighbour | people
+buurman | de | buren | neighbor | people
 naam | de | namen | name | people
 mens | de | mensen | person, human being | people
 # body
@@ -533,7 +533,7 @@ zout | het | - | salt | food
 rijst | de | - | rice | food
 boter | de | - | butter | food
 taart | de | taarten | cake, tart | food
-koekje | het | koekjes | biscuit, cookie | food
+koekje | het | koekjes | cookie | food
 broodje | het | broodjes | bread roll, sandwich | food
 hagelslag | de | - | chocolate sprinkles (on bread) | food
 stroopwafel | de | stroopwafels | syrup waffle | food
@@ -550,7 +550,7 @@ badkamer | de | badkamers | bathroom | home
 woonkamer | de | woonkamers | living room | home
 bed | het | bedden | bed | home
 sleutel | de | sleutels | key | home
-appartement | het | appartementen | flat, apartment | home
+appartement | het | appartementen | apartment | home
 tuin | de | tuinen | garden | home
 bank | de | banken | sofa; bank | home
 # time
@@ -573,7 +573,7 @@ zondag | de | zondagen | Sunday | time
 # city
 stad | de | steden | town, city | city
 straat | de | straten | street | city
-winkel | de | winkels | shop | city
+winkel | de | winkels | store | city
 markt | de | markten | market | city
 bakker | de | bakkers | baker; bakery | city
 station | het | stations | station | city
@@ -665,7 +665,7 @@ VERBS = [
     verb("spelen", "speel", "to play", [],
          example="De kinderen spelen buiten.", example_en="The children are playing outside."),
     verb("kijken", "kijk", "to look, to watch", [], past="keek keken", pp="gekeken",
-         example="We kijken een film.", example_en="We're watching a film."),
+         example="We kijken een film.", example_en="We're watching a movie."),
     verb("luisteren", "luister", "to listen", [],
          example="Ik luister naar muziek.", example_en="I'm listening to music."),
     verb("lezen", "lees", "to read", [], past="las lazen", pp="gelezen",
@@ -693,7 +693,7 @@ VERBS = [
     verb("nemen", "neem", "to take", [], past="nam namen", pp="genomen",
          example="Ik neem de trein.", example_en="I take the train."),
     verb("beginnen", "begin", "to begin", [], aux="zijn", past="begon begonnen", pp="begonnen",
-         example="De film begint om acht uur.", example_en="The film starts at eight."),
+         example="De film begint om acht uur.", example_en="The movie starts at eight."),
     verb("blijven", "blijf", "to stay", [], aux="zijn", past="bleef bleven", pp="gebleven",
          example="Ik blijf thuis.", example_en="I'm staying home."),
     verb("staan", "sta", "to stand", [], present="sta staat staat staan staan staan", past="stond stonden", pp="gestaan",
@@ -748,8 +748,8 @@ kunt u dat herhalen? | could you repeat that?
 spreekt u Engels? | do you speak English?
 ik weet het niet | I don't know
 hoeveel kost het? | how much does it cost?
-mag ik de rekening? | may I have the bill?
-waar is de wc? | where is the toilet?
+mag ik de rekening? | may I have the check?
+waar is de wc? | where is the bathroom?
 er is, er zijn | there is, there are
 wat is dat? | what's that?
 hoe laat is het? | what time is it? | how late is it?
@@ -910,7 +910,7 @@ LABELS = {
 
 PACK = pack(
     "nl-foundations-v1",
-    7,
+    8,
     "nl",
     "Nederlands · Basis (A1)",
     ITEMS,

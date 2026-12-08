@@ -1,7 +1,7 @@
 {
   "$schema": "https://maxmb15.github.io/maxlango-content/schema/pack-v1.json",
   "id": "es-everyday-v1",
-  "version": 2,
+  "version": 3,
   "language": "es",
   "name": "Español · Día a día (A2)",
   "author": "Max Boksem",
@@ -161,7 +161,7 @@
       "kind": "misc",
       "id": "es-preterite",
       "title": "Comí: the preterite",
-      "body_md": "The **pretérito indefinido** tells what happened at a finished moment in the past: *Ayer comí paella* (Yesterday I had paella). Grammars also call it the *pretérito perfecto simple*.\n\n| | hablar | comer | vivir |\n| --- | --- | --- | --- |\n| yo | hablé | comí | viví |\n| tú | hablaste | comiste | viviste |\n| él, ella, usted | habló | comió | vivió |\n| nosotros | hablamos | comimos | vivimos |\n| vosotros | hablasteis | comisteis | vivisteis |\n| ellos, ellas, ustedes | hablaron | comieron | vivieron |\n\nThe written accent matters: *hablo* is \"I speak\", *habló* is \"he spoke\". The nosotros form of -ar and -ir verbs is the same as in the present, so *hablamos* is \"we speak\" or \"we spoke\". The rest of the sentence tells you which.\n\n## Spelling changes\n\n- In the yo form, verbs in **-car**, **-gar** and **-zar** change their spelling to keep their sound: *buscar*, *busqué*; *llegar*, *llegué*; *empezar*, *empecé*.\n- **-ir** verbs with a stem change switch e to i and o to u in the él and ellos forms: *pedir*, *pidió*; *dormir*, *durmió*.\n- *Leer* and *oír* take a y: *leyó*, *oyeron*.\n\n## The irregular preterites\n\nThe commonest verbs have a new stem, their own endings and no written accent:\n\n| Verb | Stem | yo | él, ella |\n| --- | --- | --- | --- |\n| estar | estuv- | estuve | estuvo |\n| tener | tuv- | tuve | tuvo |\n| poder | pud- | pude | pudo |\n| poner | pus- | puse | puso |\n| saber | sup- | supe | supo |\n| querer | quis- | quise | quiso |\n| venir | vin- | vine | vino |\n| hacer | hic- | hice | hizo |\n| decir | dij- | dije | dijo |\n| traer | traj- | traje | trajo |\n\nThe endings are -e, -iste, -o, -imos, -isteis, -ieron. After a j the last one is -eron.\n\n**Ser** and **ir** share one set of forms: *fui, fuiste, fue, fuimos, fuisteis, fueron*. *Fui a Cádiz* is \"I went to Cádiz\"; *Fue un día precioso* is \"It was a lovely day\". **Dar** and **ver** take short endings with no accent: *di, dio*; *vi, vio*.\n\n## Perfecto or indefinido?\n\nSpain decides by the time words. If the period is over, use the indefinido. If you're still in it, use the perfect.\n\n| Indefinido: the time is over | Perfecto: the time isn't over |\n| --- | --- |\n| ayer | hoy |\n| el lunes pasado | esta semana |\n| el año pasado | este año |\n| hace dos días | alguna vez |\n\n*Ayer fui al cine* (I went to the cinema yesterday), but *Hoy he ido al cine* (I've been to the cinema today).\n\nLatin America and the Canary Islands use the indefinido for nearly all of these: *Hoy fui al cine.*\n\n:::examples\n- Ayer cené con mis padres. — Yesterday I had dinner with my parents.\n- ¿Qué hiciste el fin de semana? — What did you do at the weekend?\n- El año pasado estuvimos en Perú. — Last year we were in Peru.\n- No pude dormir anoche. — I couldn't sleep last night.\n:::\n\n:::sort{groups=\"Perfecto (time not over): esta mañana, este mes, nunca | Indefinido (time over): anoche, la semana pasada, en 2010\"}\n:::\n\n:::predict{prompt=\"nosotros (tener)\" answer=\"tuvimos\"}\n:::\n\n:::predict{prompt=\"ellos (conducir)\" answer=\"condujeron\"}\n:::",
+      "body_md": "The **pretérito indefinido** tells what happened at a finished moment in the past: *Ayer comí paella* (Yesterday I had paella). Grammars also call it the *pretérito perfecto simple*.\n\n| | hablar | comer | vivir |\n| --- | --- | --- | --- |\n| yo | hablé | comí | viví |\n| tú | hablaste | comiste | viviste |\n| él, ella, usted | habló | comió | vivió |\n| nosotros | hablamos | comimos | vivimos |\n| vosotros | hablasteis | comisteis | vivisteis |\n| ellos, ellas, ustedes | hablaron | comieron | vivieron |\n\nThe written accent matters: *hablo* is \"I speak\", *habló* is \"he spoke\". The nosotros form of -ar and -ir verbs is the same as in the present, so *hablamos* is \"we speak\" or \"we spoke\". The rest of the sentence tells you which.\n\n## Spelling changes\n\n- In the yo form, verbs in **-car**, **-gar** and **-zar** change their spelling to keep their sound: *buscar*, *busqué*; *llegar*, *llegué*; *empezar*, *empecé*.\n- **-ir** verbs with a stem change switch e to i and o to u in the él and ellos forms: *pedir*, *pidió*; *dormir*, *durmió*.\n- *Leer* and *oír* take a y: *leyó*, *oyeron*.\n\n## The irregular preterites\n\nThe commonest verbs have a new stem, their own endings and no written accent:\n\n| Verb | Stem | yo | él, ella |\n| --- | --- | --- | --- |\n| estar | estuv- | estuve | estuvo |\n| tener | tuv- | tuve | tuvo |\n| poder | pud- | pude | pudo |\n| poner | pus- | puse | puso |\n| saber | sup- | supe | supo |\n| querer | quis- | quise | quiso |\n| venir | vin- | vine | vino |\n| hacer | hic- | hice | hizo |\n| decir | dij- | dije | dijo |\n| traer | traj- | traje | trajo |\n\nThe endings are -e, -iste, -o, -imos, -isteis, -ieron. After a j the last one is -eron.\n\n**Ser** and **ir** share one set of forms: *fui, fuiste, fue, fuimos, fuisteis, fueron*. *Fui a Cádiz* is \"I went to Cádiz\"; *Fue un día precioso* is \"It was a lovely day\". **Dar** and **ver** take short endings with no accent: *di, dio*; *vi, vio*.\n\n## Perfecto or indefinido?\n\nSpain decides by the time words. If the period is over, use the indefinido. If you're still in it, use the perfect.\n\n| Indefinido: the time is over | Perfecto: the time isn't over |\n| --- | --- |\n| ayer | hoy |\n| el lunes pasado | esta semana |\n| el año pasado | este año |\n| hace dos días | alguna vez |\n\n*Ayer fui al cine* (I went to the movies yesterday), but *Hoy he ido al cine* (I've been to the movies today).\n\nLatin America and the Canary Islands use the indefinido for nearly all of these: *Hoy fui al cine.*\n\n:::examples\n- Ayer cené con mis padres. — Yesterday I had dinner with my parents.\n- ¿Qué hiciste el fin de semana? — What did you do on the weekend?\n- El año pasado estuvimos en Perú. — Last year we were in Peru.\n- No pude dormir anoche. — I couldn't sleep last night.\n:::\n\n:::sort{groups=\"Perfecto (time not over): esta mañana, este mes, nunca | Indefinido (time over): anoche, la semana pasada, en 2010\"}\n:::\n\n:::predict{prompt=\"nosotros (tener)\" answer=\"tuvimos\"}\n:::\n\n:::predict{prompt=\"ellos (conducir)\" answer=\"condujeron\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:es-preterite"
@@ -178,7 +178,7 @@
       "kind": "misc",
       "id": "es-imperfect",
       "title": "Comía: the imperfect",
-      "body_md": "The **imperfecto** shows the past as it was going on: what used to happen, what things were like, and what was in progress.\n\n| | hablar | comer | vivir |\n| --- | --- | --- | --- |\n| yo | hablaba | comía | vivía |\n| tú | hablabas | comías | vivías |\n| él, ella, usted | hablaba | comía | vivía |\n| nosotros | hablábamos | comíamos | vivíamos |\n| vosotros | hablabais | comíais | vivíais |\n| ellos, ellas, ustedes | hablaban | comían | vivían |\n\nThe yo and él forms are the same, so Spanish keeps the pronoun more often here: *yo vivía*, *ella vivía*.\n\nOnly three verbs are irregular:\n\n| Verb | Imperfect |\n| --- | --- |\n| ser | era, eras, era, éramos, erais, eran |\n| ir | iba, ibas, iba, íbamos, ibais, iban |\n| ver | veía, veías, veía, veíamos, veíais, veían |\n\n## When to use it\n\n- **Habits**, what used to happen: *De pequeño, iba andando al colegio.* (As a boy, I used to walk to school.) Words like *siempre*, *todos los días*, *a menudo*, *de niño* and *antes* point to it.\n- **Description**: the time, age, weather, and what people and places were like: *Eran las once de la noche. Mi abuelo era muy alto.*\n- **Something in progress** when something else happened: *Dormía cuando llegaste.*\n- **Politeness**: *Quería un café, por favor.* (I'd like a coffee, please.)\n\n## Imperfecto or indefinido?\n\nIn a story the imperfect sets the scene and the preterite moves the action along. Think of a film: the imperfect is the background, and the preterite is what happens in front of it.\n\n*Hacía buen tiempo y la playa estaba llena. De repente, empezó a llover y todos se fueron a casa.* (The weather was nice and the beach was full. Suddenly it started to rain and everyone went home.)\n\nOne finished event takes the indefinido: *Ayer fui al médico.* A repeated or ongoing one takes the imperfect: *Iba al médico cada semana.*\n\nA few verbs change their meaning. *Conocí a Ana* is \"I met Ana\"; *conocía a Ana* is \"I knew Ana\". *Supe la verdad* is \"I found out the truth\"; *sabía la verdad* is \"I knew the truth\".\n\n:::examples\n- Cuando era pequeña, vivía en un pueblo. — When I was little, I lived in a village.\n- Todos los veranos íbamos a la playa. — Every summer we went to the beach.\n- Estaba en la ducha cuando llamaste. — I was in the shower when you called.\n:::\n\n:::cloze{sentence=\"Mi padre ___ al fútbol todos los sábados.\" blank=\"jugaba\"}\n:::\n\n:::cloze{sentence=\"Leía en el sofá cuando ___ el teléfono.\" blank=\"sonó\"}\n:::\n\n:::sort{groups=\"Imperfecto (background): hacía frío, había mucha gente, estaba cansado | Indefinido (event): sonó el teléfono, llegó el tren, se rompió el vaso\"}\n:::",
+      "body_md": "The **imperfecto** shows the past as it was going on: what used to happen, what things were like, and what was in progress.\n\n| | hablar | comer | vivir |\n| --- | --- | --- | --- |\n| yo | hablaba | comía | vivía |\n| tú | hablabas | comías | vivías |\n| él, ella, usted | hablaba | comía | vivía |\n| nosotros | hablábamos | comíamos | vivíamos |\n| vosotros | hablabais | comíais | vivíais |\n| ellos, ellas, ustedes | hablaban | comían | vivían |\n\nThe yo and él forms are the same, so Spanish keeps the pronoun more often here: *yo vivía*, *ella vivía*.\n\nOnly three verbs are irregular:\n\n| Verb | Imperfect |\n| --- | --- |\n| ser | era, eras, era, éramos, erais, eran |\n| ir | iba, ibas, iba, íbamos, ibais, iban |\n| ver | veía, veías, veía, veíamos, veíais, veían |\n\n## When to use it\n\n- **Habits**, what used to happen: *De pequeño, iba andando al colegio.* (As a boy, I used to walk to school.) Words like *siempre*, *todos los días*, *a menudo*, *de niño* and *antes* point to it.\n- **Description**: the time, age, weather, and what people and places were like: *Eran las once de la noche. Mi abuelo era muy alto.*\n- **Something in progress** when something else happened: *Dormía cuando llegaste.*\n- **Politeness**: *Quería un café, por favor.* (I'd like a coffee, please.)\n\n## Imperfecto or indefinido?\n\nIn a story the imperfect sets the scene and the preterite moves the action along. Think of a movie: the imperfect is the background, and the preterite is what happens in front of it.\n\n*Hacía buen tiempo y la playa estaba llena. De repente, empezó a llover y todos se fueron a casa.* (The weather was nice and the beach was full. Suddenly it started to rain and everyone went home.)\n\nOne finished event takes the indefinido: *Ayer fui al médico.* A repeated or ongoing one takes the imperfect: *Iba al médico cada semana.*\n\nA few verbs change their meaning. *Conocí a Ana* is \"I met Ana\"; *conocía a Ana* is \"I knew Ana\". *Supe la verdad* is \"I found out the truth\"; *sabía la verdad* is \"I knew the truth\".\n\n:::examples\n- Cuando era pequeña, vivía en un pueblo. — When I was little, I lived in a village.\n- Todos los veranos íbamos a la playa. — Every summer we went to the beach.\n- Estaba en la ducha cuando llamaste. — I was in the shower when you called.\n:::\n\n:::cloze{sentence=\"Mi padre ___ al fútbol todos los sábados.\" blank=\"jugaba\"}\n:::\n\n:::cloze{sentence=\"Leía en el sofá cuando ___ el teléfono.\" blank=\"sonó\"}\n:::\n\n:::sort{groups=\"Imperfecto (background): hacía frío, había mucha gente, estaba cansado | Indefinido (event): sonó el teléfono, llegó el tren, se rompió el vaso\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:es-imperfect"
@@ -195,7 +195,7 @@
       "kind": "misc",
       "id": "es-reflexive-verbs",
       "title": "Me levanto: reflexive verbs",
-      "body_md": "A reflexive verb has a pronoun that points back at the subject: *levantarse* is \"to get (yourself) up\". Dictionaries list these verbs with **-se** on the end.\n\n| | levantarse |\n| --- | --- |\n| yo | me levanto |\n| tú | te levantas |\n| él, ella, usted | se levanta |\n| nosotros | nos levantamos |\n| vosotros | os levantáis |\n| ellos, ellas, ustedes | se levantan |\n\nIn the perfect the pronoun goes before *haber*: *me he levantado*.\n\n## Where the pronoun goes\n\n- Before a conjugated verb: *Me ducho.*\n- With an infinitive or a gerund, before the first verb or joined to the end: *Me voy a duchar* or *Voy a ducharme*; *Me estoy duchando* or *Estoy duchándome*.\n- Joined to a positive command: *¡Levántate!* (Get up!) *¡Siéntate!* (Sit down!)\n\n## The daily routine\n\nMost of a morning is reflexive in Spanish: *me despierto* (I wake up), *me levanto*, *me ducho*, *me visto* (I get dressed), *me lavo los dientes*, and at night *me acuesto* (I go to bed).\n\nFor parts of the body and clothes Spanish uses *el* and *la*, not \"my\": *Me lavo el pelo* (I wash my hair), *Me pongo la chaqueta* (I put my jacket on).\n\n## Same verb, new meaning\n\nThe pronoun often changes what a verb means:\n\n| Without se | With se |\n| --- | --- |\n| ir, to go | irse, to leave |\n| llamar, to call | llamarse, to be called |\n| quedar, to arrange to meet | quedarse, to stay |\n| dormir, to sleep | dormirse, to fall asleep |\n| poner, to put | ponerse, to put on (clothes) |\n\n## Each other\n\nIn the plural, *nos*, *os* and *se* can also mean \"each other\": *Nos vemos mañana* (See you tomorrow, literally \"we see each other\"), *Se quieren mucho* (They love each other very much).\n\n:::examples\n- Me levanto a las siete y desayuno en casa. — I get up at seven and have breakfast at home.\n- ¿A qué hora te acuestas? — What time do you go to bed?\n- Nos vamos de vacaciones mañana. — We're going on holiday tomorrow.\n- Mis hijos se visten solos. — My children get dressed by themselves.\n:::\n\n:::predict{prompt=\"ella (despertarse)\" answer=\"se despierta\"}\n:::\n\n:::cloze{sentence=\"Yo siempre ___ ducho por la noche.\" blank=\"me\"}\n:::",
+      "body_md": "A reflexive verb has a pronoun that points back at the subject: *levantarse* is \"to get (yourself) up\". Dictionaries list these verbs with **-se** on the end.\n\n| | levantarse |\n| --- | --- |\n| yo | me levanto |\n| tú | te levantas |\n| él, ella, usted | se levanta |\n| nosotros | nos levantamos |\n| vosotros | os levantáis |\n| ellos, ellas, ustedes | se levantan |\n\nIn the perfect the pronoun goes before *haber*: *me he levantado*.\n\n## Where the pronoun goes\n\n- Before a conjugated verb: *Me ducho.*\n- With an infinitive or a gerund, before the first verb or joined to the end: *Me voy a duchar* or *Voy a ducharme*; *Me estoy duchando* or *Estoy duchándome*.\n- Joined to a positive command: *¡Levántate!* (Get up!) *¡Siéntate!* (Sit down!)\n\n## The daily routine\n\nMost of a morning is reflexive in Spanish: *me despierto* (I wake up), *me levanto*, *me ducho*, *me visto* (I get dressed), *me lavo los dientes*, and at night *me acuesto* (I go to bed).\n\nFor parts of the body and clothes Spanish uses *el* and *la*, not \"my\": *Me lavo el pelo* (I wash my hair), *Me pongo la chaqueta* (I put my jacket on).\n\n## Same verb, new meaning\n\nThe pronoun often changes what a verb means:\n\n| Without se | With se |\n| --- | --- |\n| ir, to go | irse, to leave |\n| llamar, to call | llamarse, to be called |\n| quedar, to arrange to meet | quedarse, to stay |\n| dormir, to sleep | dormirse, to fall asleep |\n| poner, to put | ponerse, to put on (clothes) |\n\n## Each other\n\nIn the plural, *nos*, *os* and *se* can also mean \"each other\": *Nos vemos mañana* (See you tomorrow, literally \"we see each other\"), *Se quieren mucho* (They love each other very much).\n\n:::examples\n- Me levanto a las siete y desayuno en casa. — I get up at seven and have breakfast at home.\n- ¿A qué hora te acuestas? — What time do you go to bed?\n- Nos vamos de vacaciones mañana. — We're going on vacation tomorrow.\n- Mis hijos se visten solos. — My children get dressed by themselves.\n:::\n\n:::predict{prompt=\"ella (despertarse)\" answer=\"se despierta\"}\n:::\n\n:::cloze{sentence=\"Yo siempre ___ ducho por la noche.\" blank=\"me\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:es-reflexive-verbs"
@@ -246,7 +246,7 @@
       "kind": "misc",
       "id": "es-comparisons",
       "title": "Más que, tan como: comparing",
-      "body_md": "## More and less\n\n**Más** + adjective + **que** is \"more ... than\", and **menos** ... **que** is \"less ... than\":\n\n- *Madrid es más grande que Sevilla.* (Madrid is bigger than Seville.)\n- *Este piso es menos caro que el otro.* (This flat is less expensive than the other one.)\n\nBefore a number, use **de**: *Tiene más de cien años.* (It's over a hundred years old.)\n\n## As ... as\n\n**Tan** + adjective + **como**: *Pedro es tan simpático como su padre.*\n\nWith a noun it's **tanto**, which agrees: *No tengo tanto dinero como tú*, *No hay tanta gente como ayer*. After a verb it's plain *tanto como*: *Trabajo tanto como tú.*\n\n## Four irregular ones\n\n| Adjective | Comparative | English |\n| --- | --- | --- |\n| bueno, bien | mejor | better |\n| malo, mal | peor | worse |\n| grande (in age) | mayor | older |\n| pequeño (in age) | menor | younger |\n\n*Mi hermano mayor* is \"my older brother\". For size, say *más grande* and *más pequeño*.\n\n## The most\n\nPut **el**, **la**, **los** or **las** before the comparative, and use **de** where English says \"in\": *Es la ciudad más bonita de España.* (It's the most beautiful city in Spain.) *Es el mejor restaurante del barrio.*\n\n## -ísimo\n\nTo say \"really, extremely\", drop the last vowel and add **-ísimo**, which agrees like any adjective: *guapísimo*, *carísima*, *muchísimos*. The spelling keeps the sound: *rico*, *riquísimo*; *largo*, *larguísimo*.\n\n:::examples\n- Mi hermana es mayor que yo. — My sister is older than me.\n- El tren es más rápido que el autobús. — The train is faster than the bus.\n- Hoy no hace tanto frío como ayer. — It isn't as cold today as yesterday.\n- La comida está buenísima. — The food is absolutely delicious.\n:::\n\n:::cloze{sentence=\"Mi hermana es ___ alta como yo.\" blank=\"tan\"}\n:::\n\n:::cloze{sentence=\"Este hotel es el ___ caro de la ciudad.\" blank=\"más\"}\n:::",
+      "body_md": "## More and less\n\n**Más** + adjective + **que** is \"more ... than\", and **menos** ... **que** is \"less ... than\":\n\n- *Madrid es más grande que Sevilla.* (Madrid is bigger than Seville.)\n- *Este piso es menos caro que el otro.* (This apartment is less expensive than the other one.)\n\nBefore a number, use **de**: *Tiene más de cien años.* (It's over a hundred years old.)\n\n## As ... as\n\n**Tan** + adjective + **como**: *Pedro es tan simpático como su padre.*\n\nWith a noun it's **tanto**, which agrees: *No tengo tanto dinero como tú*, *No hay tanta gente como ayer*. After a verb it's plain *tanto como*: *Trabajo tanto como tú.*\n\n## Four irregular ones\n\n| Adjective | Comparative | English |\n| --- | --- | --- |\n| bueno, bien | mejor | better |\n| malo, mal | peor | worse |\n| grande (in age) | mayor | older |\n| pequeño (in age) | menor | younger |\n\n*Mi hermano mayor* is \"my older brother\". For size, say *más grande* and *más pequeño*.\n\n## The most\n\nPut **el**, **la**, **los** or **las** before the comparative, and use **de** where English says \"in\": *Es la ciudad más bonita de España.* (It's the most beautiful city in Spain.) *Es el mejor restaurante del barrio.*\n\n## -ísimo\n\nTo say \"really, extremely\", drop the last vowel and add **-ísimo**, which agrees like any adjective: *guapísimo*, *carísima*, *muchísimos*. The spelling keeps the sound: *rico*, *riquísimo*; *largo*, *larguísimo*.\n\n:::examples\n- Mi hermana es mayor que yo. — My sister is older than me.\n- El tren es más rápido que el autobús. — The train is faster than the bus.\n- Hoy no hace tanto frío como ayer. — It isn't as cold today as yesterday.\n- La comida está buenísima. — The food is absolutely delicious.\n:::\n\n:::cloze{sentence=\"Mi hermana es ___ alta como yo.\" blank=\"tan\"}\n:::\n\n:::cloze{sentence=\"Este hotel es el ___ caro de la ciudad.\" blank=\"más\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:es-comparisons"
@@ -263,7 +263,7 @@
       "kind": "misc",
       "id": "es-por-para",
       "title": "Por or para",
-      "body_md": "Both often translate as \"for\", but they don't swap. **Para** looks ahead to a goal; **por** looks back at a cause, or at the way through.\n\n## Para\n\n| Use | Example |\n| --- | --- |\n| purpose, \"in order to\" | Estudio español para viajar. |\n| who it's for | Esta carta es para usted. |\n| where you're heading | Mañana salgo para Lima. |\n| a deadline | Necesito el informe para el lunes. |\n| an opinion | Para mí, es el mejor. |\n\n## Por\n\n| Use | Example |\n| --- | --- |\n| cause, reason | No salimos por la lluvia. |\n| through, along, around | Paseamos por el parque. |\n| means | Te llamo por teléfono. |\n| exchange, price | Lo compré por veinte euros. |\n| \"per\" | Voy al gimnasio tres veces por semana. |\n| a part of the day | Trabajo por la mañana. |\n| thanks | Gracias por todo. |\n\n## One sentence, two meanings\n\n*Lo hago para ti* is \"I'm doing it for you\", so you'll get it. *Lo hago por ti* is \"I'm doing it because of you\", or in your place.\n\n## Set phrases with por\n\n*por favor* (please), *por eso* (that's why), *por fin* (at last), *por supuesto* (of course), *por ejemplo* (for example), *por cierto* (by the way).\n\n:::examples\n- Trabajo para una empresa alemana. — I work for a German company.\n- Vamos a dar un paseo por el centro. — Let's go for a walk around the centre.\n- Gracias por la invitación. — Thanks for the invitation.\n:::\n\n:::cloze{sentence=\"Voy a la farmacia ___ comprar aspirinas.\" blank=\"para\"}\n:::\n\n:::cloze{sentence=\"Te mando las fotos ___ correo.\" blank=\"por\"}\n:::\n\n:::cloze{sentence=\"El tren ___ Sevilla sale a las diez.\" blank=\"para\"}\n:::",
+      "body_md": "Both often translate as \"for\", but they don't swap. **Para** looks ahead to a goal; **por** looks back at a cause, or at the way through.\n\n## Para\n\n| Use | Example |\n| --- | --- |\n| purpose, \"in order to\" | Estudio español para viajar. |\n| who it's for | Esta carta es para usted. |\n| where you're heading | Mañana salgo para Lima. |\n| a deadline | Necesito el informe para el lunes. |\n| an opinion | Para mí, es el mejor. |\n\n## Por\n\n| Use | Example |\n| --- | --- |\n| cause, reason | No salimos por la lluvia. |\n| through, along, around | Paseamos por el parque. |\n| means | Te llamo por teléfono. |\n| exchange, price | Lo compré por veinte euros. |\n| \"per\" | Voy al gimnasio tres veces por semana. |\n| a part of the day | Trabajo por la mañana. |\n| thanks | Gracias por todo. |\n\n## One sentence, two meanings\n\n*Lo hago para ti* is \"I'm doing it for you\", so you'll get it. *Lo hago por ti* is \"I'm doing it because of you\", or in your place.\n\n## Set phrases with por\n\n*por favor* (please), *por eso* (that's why), *por fin* (at last), *por supuesto* (of course), *por ejemplo* (for example), *por cierto* (by the way).\n\n:::examples\n- Trabajo para una empresa alemana. — I work for a German company.\n- Vamos a dar un paseo por el centro. — Let's go for a walk around downtown.\n- Gracias por la invitación. — Thanks for the invitation.\n:::\n\n:::cloze{sentence=\"Voy a la farmacia ___ comprar aspirinas.\" blank=\"para\"}\n:::\n\n:::cloze{sentence=\"Te mando las fotos ___ correo.\" blank=\"por\"}\n:::\n\n:::cloze{sentence=\"El tren ___ Sevilla sale a las diez.\" blank=\"para\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:es-por-para"
@@ -299,7 +299,7 @@
       "kind": "misc",
       "id": "es-gender-patterns",
       "title": "El or la? Spotting the gender",
-      "body_md": "Every Spanish noun is masculine or feminine, and the articles and adjectives around it follow. The ending usually tells you which.\n\n## Usually masculine\n\n- **-o**: *el libro*, *el vaso*.\n- **-or**: *el color*, *el dolor*, *el ordenador*.\n- **-aje**: *el viaje*, *el garaje*.\n- **-ma**, in words that come from Greek: *el problema*, *el tema*, *el programa*, *el idioma*.\n- Days, months, languages, colours, rivers and seas: *el lunes*, *el español*, *el rojo*, *el Ebro*, *el Mediterráneo*.\n\n## Usually feminine\n\n- **-a**: *la casa*, *la maleta*.\n- **-ción** and **-sión**: *la canción*, *la televisión*.\n- **-dad**, **-tad** and **-tud**: *la ciudad*, *la libertad*, *la salud*.\n- **-umbre**: *la costumbre*.\n- Letters of the alphabet: *la a*, *la be*.\n\n## The exceptions to learn\n\n| Masculine, though it ends in -a | Feminine, though it ends in -o |\n| --- | --- |\n| el día | la mano |\n| el mapa | la foto |\n| el planeta | la moto |\n| el sofá | la radio |\n\n*Foto* and *moto* are short for *la fotografía* and *la motocicleta*.\n\n## El agua: feminine with el\n\nA feminine noun that starts with a stressed **a-** or **ha-** takes *el* and *un* in the singular, so that two a sounds don't run together: *el agua*, *un aula*, *el hambre*, *el águila*, *el alma*.\n\nThey're still feminine. Adjectives agree in the feminine (*el agua fría*), the plural takes *las* (*las aguas*), and other words in front stay feminine (*esta agua*, *mucha hambre*). If the first a isn't stressed, nothing changes: *la abuela*, *la amiga*.\n\n## People\n\nMany words for people have two forms: *el profesor*, *la profesora*; *el médico*, *la médica*. Words in **-ista** and **-nte** usually change only the article: *el artista*, *la artista*; *el estudiante*, *la estudiante*.\n\nA few nouns change their meaning with their gender: *el capital* is money, *la capital* is a capital city.\n\n:::examples\n- El problema es que no tengo tiempo. — The problem is that I don't have time.\n- Tengo mucha hambre. — I'm really hungry.\n- La foto del viaje es preciosa. — The photo from the trip is lovely.\n- El aula está vacía. — The classroom is empty.\n:::\n\n:::sort{groups=\"Masculino (el): sistema, paisaje, calor, clima | Femenino (la): estación, verdad, actitud, información\"}\n:::\n\n:::cloze{sentence=\"El agua está muy ___.\" blank=\"fría\"}\n:::",
+      "body_md": "Every Spanish noun is masculine or feminine, and the articles and adjectives around it follow. The ending usually tells you which.\n\n## Usually masculine\n\n- **-o**: *el libro*, *el vaso*.\n- **-or**: *el color*, *el dolor*, *el ordenador*.\n- **-aje**: *el viaje*, *el garaje*.\n- **-ma**, in words that come from Greek: *el problema*, *el tema*, *el programa*, *el idioma*.\n- Days, months, languages, colors, rivers and seas: *el lunes*, *el español*, *el rojo*, *el Ebro*, *el Mediterráneo*.\n\n## Usually feminine\n\n- **-a**: *la casa*, *la maleta*.\n- **-ción** and **-sión**: *la canción*, *la televisión*.\n- **-dad**, **-tad** and **-tud**: *la ciudad*, *la libertad*, *la salud*.\n- **-umbre**: *la costumbre*.\n- Letters of the alphabet: *la a*, *la be*.\n\n## The exceptions to learn\n\n| Masculine, though it ends in -a | Feminine, though it ends in -o |\n| --- | --- |\n| el día | la mano |\n| el mapa | la foto |\n| el planeta | la moto |\n| el sofá | la radio |\n\n*Foto* and *moto* are short for *la fotografía* and *la motocicleta*.\n\n## El agua: feminine with el\n\nA feminine noun that starts with a stressed **a-** or **ha-** takes *el* and *un* in the singular, so that two a sounds don't run together: *el agua*, *un aula*, *el hambre*, *el águila*, *el alma*.\n\nThey're still feminine. Adjectives agree in the feminine (*el agua fría*), the plural takes *las* (*las aguas*), and other words in front stay feminine (*esta agua*, *mucha hambre*). If the first a isn't stressed, nothing changes: *la abuela*, *la amiga*.\n\n## People\n\nMany words for people have two forms: *el profesor*, *la profesora*; *el médico*, *la médica*. Words in **-ista** and **-nte** usually change only the article: *el artista*, *la artista*; *el estudiante*, *la estudiante*.\n\nA few nouns change their meaning with their gender: *el capital* is money, *la capital* is a capital city.\n\n:::examples\n- El problema es que no tengo tiempo. — The problem is that I don't have time.\n- Tengo mucha hambre. — I'm really hungry.\n- La foto del viaje es preciosa. — The photo from the trip is lovely.\n- El aula está vacía. — The classroom is empty.\n:::\n\n:::sort{groups=\"Masculino (el): sistema, paisaje, calor, clima | Femenino (la): estación, verdad, actitud, información\"}\n:::\n\n:::cloze{sentence=\"El agua está muy ___.\" blank=\"fría\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:es-gender-patterns"
@@ -571,13 +571,13 @@
       "kind": "noun",
       "id": "pantalon",
       "primary_form": "pantalón",
-      "gloss": "trousers",
+      "gloss": "pants",
       "extras": {
         "gender": "m",
         "article": "el",
         "plural": "pantalones",
         "example": "Estos pantalones me quedan grandes.",
-        "example_en": "These trousers are too big for me.",
+        "example_en": "These pants are too big for me.",
         "note": "One pair can be el pantalón or los pantalones."
       },
       "tags": [
@@ -904,13 +904,13 @@
       "kind": "noun",
       "id": "jersey",
       "primary_form": "jersey",
-      "gloss": "jumper, sweater",
+      "gloss": "sweater",
       "extras": {
         "gender": "m",
         "article": "el",
         "plural": "jerséis",
         "example": "Mi abuela me hace un jersey cada invierno.",
-        "example_en": "My grandmother knits me a jumper every winter.",
+        "example_en": "My grandmother knits me a sweater every winter.",
         "note": "Latin America: el suéter."
       },
       "tags": [
@@ -1570,7 +1570,7 @@
           "fp": "tranquilas"
         },
         "example": "Vivo en un barrio muy tranquilo.",
-        "example_en": "I live in a very quiet neighbourhood.",
+        "example_en": "I live in a very quiet neighborhood.",
         "note": "Tranquilo on its own: don't worry, calm down."
       },
       "tags": [
@@ -1603,7 +1603,7 @@
       "extras": {
         "role": "conn-consequence",
         "example": "—No tengo coche. —Entonces vamos en metro.",
-        "example_en": "\"I haven't got a car.\" \"Then let's take the metro.\""
+        "example_en": "\"I don't have a car.\" \"Then let's take the metro.\""
       },
       "tags": [
         "conectores"
@@ -1855,7 +1855,7 @@
         "article": "el",
         "plural": "aeropuertos",
         "example": "El aeropuerto está a veinte minutos del centro.",
-        "example_en": "The airport is twenty minutes from the centre."
+        "example_en": "The airport is twenty minutes from downtown."
       },
       "tags": [
         "travel",
@@ -1977,7 +1977,7 @@
         "article": "la",
         "plural": "montañas",
         "example": "Los fines de semana vamos a la montaña.",
-        "example_en": "At weekends we go to the mountains."
+        "example_en": "On weekends we go to the mountains."
       },
       "tags": [
         "travel",
@@ -2015,7 +2015,7 @@
           "fp": "divertidas"
         },
         "example": "La película es muy divertida.",
-        "example_en": "The film is really funny."
+        "example_en": "The movie is really funny."
       },
       "tags": [
         "adjetivos",
@@ -2105,7 +2105,7 @@
         "gender": "m",
         "article": "el",
         "example": "Solo llevo equipaje de mano.",
-        "example_en": "I've only got hand luggage."
+        "example_en": "I only have a carry-on."
       },
       "tags": [
         "travel",
@@ -2288,7 +2288,7 @@
       "kind": "noun",
       "id": "metro",
       "primary_form": "metro",
-      "gloss": "underground, metro",
+      "gloss": "subway, metro",
       "extras": {
         "gender": "m",
         "article": "el",
@@ -2393,13 +2393,13 @@
       "kind": "noun",
       "id": "moto",
       "primary_form": "moto",
-      "gloss": "motorbike",
+      "gloss": "motorcycle",
       "extras": {
         "gender": "f",
         "article": "la",
         "plural": "motos",
         "example": "Mi hermano tiene una moto roja.",
-        "example_en": "My brother has a red motorbike.",
+        "example_en": "My brother has a red motorcycle.",
         "note": "Feminine: it's short for la motocicleta."
       },
       "tags": [
@@ -2417,7 +2417,7 @@
         "article": "la",
         "plural": "oficinas",
         "example": "Trabajo en una oficina en el centro.",
-        "example_en": "I work in an office in the centre."
+        "example_en": "I work in an office downtown."
       },
       "tags": [
         "work",
@@ -2714,7 +2714,7 @@
       "kind": "noun",
       "id": "correo",
       "primary_form": "correo",
-      "gloss": "email; post",
+      "gloss": "email; mail",
       "extras": {
         "gender": "m",
         "article": "el",
@@ -2843,7 +2843,7 @@
         "plural": "compañeros",
         "example": "Como con mis compañeros de trabajo.",
         "example_en": "I have lunch with my workmates.",
-        "note": "Compañero de piso: flatmate."
+        "note": "Compañero de piso: roommate."
       },
       "tags": [
         "work",
@@ -3002,7 +3002,7 @@
         "auxiliary": "haber",
         "participle": "viajado",
         "example": "Me encanta viajar en tren.",
-        "example_en": "I love travelling by train."
+        "example_en": "I love traveling by train."
       },
       "tags": [
         "presente"
@@ -3141,7 +3141,7 @@
         "auxiliary": "haber",
         "participle": "esperado",
         "example": "Te espero en la puerta del cine.",
-        "example_en": "I'll wait for you outside the cinema."
+        "example_en": "I'll wait for you outside the movie theater."
       },
       "tags": [
         "presente"
@@ -3614,13 +3614,13 @@
       "kind": "noun",
       "id": "pelicula",
       "primary_form": "película",
-      "gloss": "film",
+      "gloss": "movie",
       "extras": {
         "gender": "f",
         "article": "la",
         "plural": "películas",
         "example": "¿Vemos una película esta noche?",
-        "example_en": "Shall we watch a film tonight?"
+        "example_en": "Shall we watch a movie tonight?"
       },
       "tags": [
         "leisure",
@@ -3651,13 +3651,13 @@
       "kind": "noun",
       "id": "cine",
       "primary_form": "cine",
-      "gloss": "cinema",
+      "gloss": "movie theater",
       "extras": {
         "gender": "m",
         "article": "el",
         "plural": "cines",
         "example": "Vamos al cine el viernes.",
-        "example_en": "We're going to the cinema on Friday."
+        "example_en": "We're going to the movies on Friday."
       },
       "tags": [
         "leisure",
@@ -3771,12 +3771,12 @@
       "kind": "noun",
       "id": "futbol",
       "primary_form": "fútbol",
-      "gloss": "football",
+      "gloss": "soccer",
       "extras": {
         "gender": "m",
         "article": "el",
         "example": "El fútbol es el deporte más popular de España.",
-        "example_en": "Football is Spain's most popular sport."
+        "example_en": "Soccer is Spain's most popular sport."
       },
       "tags": [
         "leisure",
@@ -3806,7 +3806,7 @@
         "article": "el",
         "plural": "deportes",
         "example": "Hago deporte tres veces por semana.",
-        "example_en": "I do sport three times a week."
+        "example_en": "I play sports three times a week."
       },
       "tags": [
         "leisure",
@@ -3950,7 +3950,7 @@
         "auxiliary": "haber",
         "participle": "cerrado",
         "example": "Las tiendas cierran a las nueve.",
-        "example_en": "The shops close at nine."
+        "example_en": "The stores close at nine."
       },
       "tags": [
         "presente"
@@ -4217,7 +4217,7 @@
         "literal": "going and coming back",
         "note": "One way is solo ida.",
         "example": "Un billete de ida y vuelta a Bilbao, por favor.",
-        "example_en": "A return ticket to Bilbao, please."
+        "example_en": "A round-trip ticket to Bilbao, please."
       },
       "tags": [
         "expressions"
@@ -4871,7 +4871,7 @@
       "gloss": "I'll take it",
       "extras": {
         "example": "Este jersey me gusta. Me lo llevo.",
-        "example_en": "I like this jumper. I'll take it."
+        "example_en": "I like this sweater. I'll take it."
       },
       "tags": [
         "expressions"
@@ -5014,7 +5014,7 @@
         "article": "el",
         "plural": "dormitorios",
         "example": "El piso tiene tres dormitorios.",
-        "example_en": "The flat has three bedrooms."
+        "example_en": "The apartment has three bedrooms."
       },
       "tags": [
         "home",
@@ -5202,13 +5202,13 @@
       "kind": "noun",
       "id": "armario",
       "primary_form": "armario",
-      "gloss": "wardrobe; cupboard",
+      "gloss": "closet; cabinet",
       "extras": {
         "gender": "m",
         "article": "el",
         "plural": "armarios",
         "example": "La ropa está en el armario.",
-        "example_en": "The clothes are in the wardrobe."
+        "example_en": "The clothes are in the closet."
       },
       "tags": [
         "home",
@@ -6188,7 +6188,7 @@
         "chaqueta",
         "jersey"
       ],
-      "subtitle": "Clothes, shirt, trousers, skirt, dress, coat"
+      "subtitle": "Clothes, shirt, pants, skirt, dress, coat"
     },
     {
       "title": "¡Qué bien!",
@@ -6274,7 +6274,7 @@
         "concierto",
         "cancion"
       ],
-      "subtitle": "Film, cinema, music, football, party, song"
+      "subtitle": "Movie, movie theater, music, soccer, party, song"
     },
     {
       "title": "De compras",

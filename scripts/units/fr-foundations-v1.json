@@ -65,11 +65,11 @@
  },
  "ca-va-bien-merci": {
   "title": "Bon appétit et santé",
-  "subtitle": "I'm fine, the bill, enjoy your meal, cheers"
+  "subtitle": "I'm fine, the check, enjoy your meal, cheers"
  },
  "homme": {
   "title": "Les gens et les noms",
-  "subtitle": "Man, boy, baby, neighbour and names"
+  "subtitle": "Man, boy, baby, neighbor and names"
  },
  "tete": {
   "title": "La tête et les bras",
@@ -101,7 +101,7 @@
  },
  "ville": {
   "title": "En ville",
-  "subtitle": "Town, street, shop, bakery and church"
+  "subtitle": "Town, street, store, bakery and church"
  },
  "d-abord": {
   "title": "Adjectifs et petits mots",

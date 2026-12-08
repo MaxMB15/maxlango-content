@@ -1,7 +1,7 @@
 {
   "$schema": "https://maxmb15.github.io/maxlango-content/schema/pack-v1.json",
   "id": "es-core-v1",
-  "version": 2,
+  "version": 3,
   "language": "es",
   "name": "Español · Lo esencial",
   "author": "Max Boksem",
@@ -182,7 +182,7 @@
       "kind": "misc",
       "id": "es-contrast-connectives",
       "title": "Sin embargo and en cambio",
-      "body_md": "A contrast connective says that what comes next goes against what came before, or against what you'd expect.\n\n| Spanish | English |\n| --- | --- |\n| sin embargo | however |\n| en cambio | on the other hand, whereas |\n| no obstante | nevertheless (formal) |\n| aun así | even so |\n| de todas formas | anyway, in any case |\n| al contrario | on the contrary |\n\nAt the start of a clause they take a comma, and nothing else changes: *Sin embargo, no es feliz.* Most can also sit later in the sentence, between commas: *No es, sin embargo, feliz.*\n\n## Which one?\n\n- **Sin embargo** is the all-purpose \"however\", in speech and in writing.\n- **En cambio** sets two different facts side by side: *Mi hermano es muy alto; yo, en cambio, soy bajito.*\n- **Aun así** means \"even so\": *Estaba cansado y, aun así, fue a trabajar.*\n- **Al contrario** follows a negative and says the opposite is true: *No es tímido; al contrario, habla con todo el mundo.*\n\n## Pero and aunque\n\n**Pero** (but) is the everyday way to set up a contrast: *Quiero ir, pero no puedo.* **Aunque** (although) starts a subordinate clause: *Aunque es rico, no es feliz.*\n\n:::examples\n- Llueve; sin embargo, salimos a pasear. — It's raining; however, we're going out for a walk.\n- El piso es pequeño; en cambio, el barrio es precioso. — The flat is small; the neighbourhood, on the other hand, is lovely.\n- Es difícil; aun así, es posible. — It's difficult; even so, it's possible.\n:::",
+      "body_md": "A contrast connective says that what comes next goes against what came before, or against what you'd expect.\n\n| Spanish | English |\n| --- | --- |\n| sin embargo | however |\n| en cambio | on the other hand, whereas |\n| no obstante | nevertheless (formal) |\n| aun así | even so |\n| de todas formas | anyway, in any case |\n| al contrario | on the contrary |\n\nAt the start of a clause they take a comma, and nothing else changes: *Sin embargo, no es feliz.* Most can also sit later in the sentence, between commas: *No es, sin embargo, feliz.*\n\n## Which one?\n\n- **Sin embargo** is the all-purpose \"however\", in speech and in writing.\n- **En cambio** sets two different facts side by side: *Mi hermano es muy alto; yo, en cambio, soy bajito.*\n- **Aun así** means \"even so\": *Estaba cansado y, aun así, fue a trabajar.*\n- **Al contrario** follows a negative and says the opposite is true: *No es tímido; al contrario, habla con todo el mundo.*\n\n## Pero and aunque\n\n**Pero** (but) is the everyday way to set up a contrast: *Quiero ir, pero no puedo.* **Aunque** (although) starts a subordinate clause: *Aunque es rico, no es feliz.*\n\n:::examples\n- Llueve; sin embargo, salimos a pasear. — It's raining; however, we're going out for a walk.\n- El piso es pequeño; en cambio, el barrio es precioso. — The apartment is small; the neighborhood, on the other hand, is lovely.\n- Es difícil; aun así, es posible. — It's difficult; even so, it's possible.\n:::",
       "extras": {
         "explains": [
           "conn-contrast"
@@ -210,7 +210,7 @@
       "kind": "misc",
       "id": "es-addition-connectives",
       "title": "Además and también",
-      "body_md": "An addition connective adds one more point to what was said.\n\n| Spanish | English |\n| --- | --- |\n| también | also, too |\n| además | besides, on top of that |\n| incluso | even |\n| encima | on top of that (spoken, annoyed) |\n| es más | what's more |\n| asimismo | likewise (formal) |\n\n**Además** is the everyday one, in speech and in writing: *El piso es bonito y, además, es barato.* At the start of a sentence it takes a comma.\n\n**También** goes next to the verb, before or after it: *También hablo francés* or *Hablo también francés.* Its negative partner is **tampoco** (not ... either): *Yo tampoco hablo alemán.* In a reply, they agree with what was said: *—Me gusta el jazz. —A mí también.* *—No me gusta el jazz. —A mí tampoco.*\n\n**Encima** piles a complaint on a complaint: *Llegó tarde y, encima, sin las llaves.*\n\n**Incluso** means \"even\": *Trabaja todos los días, incluso los domingos.*\n\n:::examples\n- Me gusta el té. También me gusta el café. — I like tea. I like coffee too.\n- La película es larga y, además, es aburrida. — The film is long, and on top of that it's boring.\n- Llegó tarde y, encima, sin las llaves. — He turned up late, and without the keys on top of that.\n:::",
+      "body_md": "An addition connective adds one more point to what was said.\n\n| Spanish | English |\n| --- | --- |\n| también | also, too |\n| además | besides, on top of that |\n| incluso | even |\n| encima | on top of that (spoken, annoyed) |\n| es más | what's more |\n| asimismo | likewise (formal) |\n\n**Además** is the everyday one, in speech and in writing: *El piso es bonito y, además, es barato.* At the start of a sentence it takes a comma.\n\n**También** goes next to the verb, before or after it: *También hablo francés* or *Hablo también francés.* Its negative partner is **tampoco** (not ... either): *Yo tampoco hablo alemán.* In a reply, they agree with what was said: *—Me gusta el jazz. —A mí también.* *—No me gusta el jazz. —A mí tampoco.*\n\n**Encima** piles a complaint on a complaint: *Llegó tarde y, encima, sin las llaves.*\n\n**Incluso** means \"even\": *Trabaja todos los días, incluso los domingos.*\n\n:::examples\n- Me gusta el té. También me gusta el café. — I like tea. I like coffee too.\n- La película es larga y, además, es aburrida. — The movie is long, and on top of that it's boring.\n- Llegó tarde y, encima, sin las llaves. — He turned up late, and without the keys on top of that.\n:::",
       "extras": {
         "explains": [
           "conn-addition"
@@ -224,7 +224,7 @@
       "kind": "misc",
       "id": "es-sequence-connectives",
       "title": "Primero, luego and al final",
-      "body_md": "Sequence connectives put events in order: first this, then that, and in the end the last thing.\n\n| Spanish | English |\n| --- | --- |\n| primero | first |\n| luego | then, later |\n| después | afterwards, then |\n| entonces | then, at that moment; so |\n| por último | lastly |\n| al final | in the end |\n| por fin | at last |\n\nA story often runs *primero*, then *luego* or *después*, then *al final*: *Primero cenamos, luego fuimos al cine y al final tomamos algo en un bar.*\n\n## Después or luego?\n\nIn a sequence they mean the same and swap freely. **Después de** with an infinitive or a noun means \"after\": *después de comer*, *después de la clase*. **Luego** on its own also means \"later\": *¡Hasta luego!* (See you later!)\n\n## Por último, al final and por fin\n\n- **Por último** brings in the last item of a list: *Por último, quiero dar las gracias a todos.*\n- **Al final** says how things turned out, often not as planned: *Al final no fuimos.*\n- **Por fin** says \"at last\" after a wait: *¡Por fin es viernes!*\n\n:::examples\n- Primero desayuno y después me ducho. — First I have breakfast and then I have a shower.\n- Comemos y luego vamos al cine. — We'll eat and then go to the cinema.\n- Al final no fuimos a la playa. — In the end we didn't go to the beach.\n- ¡Por fin has llegado! — You're here at last!\n:::",
+      "body_md": "Sequence connectives put events in order: first this, then that, and in the end the last thing.\n\n| Spanish | English |\n| --- | --- |\n| primero | first |\n| luego | then, later |\n| después | afterwards, then |\n| entonces | then, at that moment; so |\n| por último | lastly |\n| al final | in the end |\n| por fin | at last |\n\nA story often runs *primero*, then *luego* or *después*, then *al final*: *Primero cenamos, luego fuimos al cine y al final tomamos algo en un bar.*\n\n## Después or luego?\n\nIn a sequence they mean the same and swap freely. **Después de** with an infinitive or a noun means \"after\": *después de comer*, *después de la clase*. **Luego** on its own also means \"later\": *¡Hasta luego!* (See you later!)\n\n## Por último, al final and por fin\n\n- **Por último** brings in the last item of a list: *Por último, quiero dar las gracias a todos.*\n- **Al final** says how things turned out, often not as planned: *Al final no fuimos.*\n- **Por fin** says \"at last\" after a wait: *¡Por fin es viernes!*\n\n:::examples\n- Primero desayuno y después me ducho. — First I have breakfast and then I have a shower.\n- Comemos y luego vamos al cine. — We'll eat and then go to the movies.\n- Al final no fuimos a la playa. — In the end we didn't go to the beach.\n- ¡Por fin has llegado! — You're here at last!\n:::",
       "extras": {
         "explains": [
           "conn-sequence"
@@ -431,7 +431,7 @@
       "extras": {
         "role": "conn-addition",
         "example": "La película es larga y, además, es aburrida.",
-        "example_en": "The film is long, and on top of that it's boring."
+        "example_en": "The movie is long, and on top of that it's boring."
       },
       "tags": [
         "conectores"
@@ -555,7 +555,7 @@
       "extras": {
         "role": "conn-sequence",
         "example": "Comemos y luego vamos al cine.",
-        "example_en": "We'll eat and then go to the cinema."
+        "example_en": "We'll eat and then go to the movies."
       },
       "tags": [
         "conectores"
@@ -709,7 +709,7 @@
         "article": "el",
         "plural": "coches",
         "example": "Mi coche está en el taller.",
-        "example_en": "My car is at the garage.",
+        "example_en": "My car is at the mechanic's.",
         "note": "Latin America: el carro or el auto."
       },
       "tags": [

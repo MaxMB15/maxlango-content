@@ -126,7 +126,7 @@ toute | phrase | all, the whole (feminine)
 monde | noun | world; people
 juste, juste, justes, justes | adjective | fair; right, exact; (adverb) just
 donner | verb | to give
-chez | phrase | at (someone's home or shop)
+chez | phrase | at (someone's home or store)
 les gens | phrase | people
 oui | phrase | yes
 vraiment | phrase | really
@@ -181,11 +181,11 @@ lieu | noun | place
 histoire | noun | history; story
 nom | noun | name; surname
 mois | noun | month
-vers | phrase | towards; around (a time)
+vers | phrase | toward; around (a time)
 rendre | verb | to give back; to make (rendre heureux)
 celle | phrase | the one (feminine)
-service | noun | service; favour
-point | noun | point; dot, full stop
+service | noun | service; favor
+point | noun | point; dot, period
 coup | noun | blow, hit; (un coup de) a go, a bit of
 demander | verb | to ask
 aujourd'hui | phrase | today
@@ -244,7 +244,7 @@ porter | verb | to wear; to carry
 soir | noun | evening
 meilleur, meilleure, meilleurs, meilleures | adjective | better; best
 part | noun | share, part (de la part de: from)
-film | noun | film
+film | noun | movie
 rapport | noun | report; link, relationship
 mot | noun | word
 ailleurs | phrase | elsewhere
@@ -394,7 +394,7 @@ international, internationale, internationaux, internationales | adjective | int
 affaire | noun | matter, affair; (les affaires) business; things
 nuit | noun | night
 social, sociale, sociaux, sociales | adjective | social
-centre | noun | centre
+centre | noun | center
 cause | noun | cause (à cause de: because of)
 action | noun | action
 acheter | verb | to buy
@@ -542,7 +542,7 @@ ajouter | verb | to add
 rentrer | verb | to go home, to come back
 appel | noun | call
 envoyer | verb | to send
-réaliser | verb | to carry out; to realise
+réaliser | verb | to carry out; to realize
 représenter | verb | to represent
 intérieur | noun | inside, interior
 confiance | noun | trust, confidence
@@ -554,8 +554,8 @@ assurer | verb | to ensure; to insure
 prêt | adjective | ready
 nécessaire | adjective | necessary
 découvrir | verb | to discover
-organisation | noun | organisation
-couleur | noun | colour
+organisation | noun | organization
+couleur | noun | color
 offrir | verb | to offer; to give (a present)
 août | noun | August | note=No capital letter, and usually no article: en août.
 demain | phrase | tomorrow
@@ -609,11 +609,11 @@ image | noun | picture, image
 manquer | verb | to miss; to be lacking
 atteindre | verb | to reach
 souhaiter | verb | to wish
-entrée | noun | entrance; starter (of a meal)
+entrée | noun | entrance; appetizer
 numéro | noun | number (phone, house)
 valoir | verb | to be worth
 doute | noun | doubt
-programme | noun | programme
+programme | noun | program
 reprendre | verb | to take back; to resume
 durant | phrase | during
 partout | phrase | everywhere
@@ -642,7 +642,7 @@ endroit | noun | place, spot
 changement | noun | change
 anglais, anglaise, anglais, anglaises | adjective | English
 commission | noun | commission, committee
-quartier | noun | neighbourhood
+quartier | noun | neighborhood
 objectif | noun | objective, goal
 éviter | verb | to avoid
 réalité | noun | reality
@@ -653,7 +653,7 @@ grave, grave, graves, graves | adjective | serious, grave
 client | noun | customer
 contrat | noun | contract
 vente | noun | sale
-terrain | noun | ground, land; pitch
+terrain | noun | ground, land; field
 république | noun | republic
 succès | noun | success
 classe | noun | class; classroom
@@ -701,11 +701,11 @@ physique, physique, physiques, physiques | adjective | physical
 bord | noun | edge; side (à bord: on board)
 administration | noun | administration
 vol | noun | flight; theft
-maître | noun | master; primary school teacher
+maître | noun | master; elementary school teacher
 version | noun | version
 marche | noun | walk; step; march
 personnage | noun | character
-honneur | noun | honour
+honneur | noun | honor
 officiel, officielle, officiels, officielles | adjective | official
 mesurer | verb | to measure
 soutenir | verb | to support
@@ -766,7 +766,7 @@ ouest | noun | west
 est | noun | east
 rapidement | phrase | quickly
 sept | phrase | seven
-avion | noun | aeroplane
+avion | noun | airplane
 autorité | noun | authority
 média | noun | medium; (les médias) the media
 dur, dure, durs, dures | adjective | hard
@@ -776,9 +776,9 @@ produire | verb | to produce
 bois | noun | wood
 conseiller | verb | to advise
 scientifique, scientifique, scientifiques, scientifiques | adjective | scientific; (noun) scientist
-défense | noun | defence
+défense | noun | defense
 œuvre | noun | work (of art, of a writer)
-émission | noun | programme (TV, radio); emission
+émission | noun | program (TV, radio); emission
 fermer | verb | to close
 midi | noun | noon, midday
 moitié | noun | half
@@ -815,7 +815,7 @@ augmenter | verb | to increase
 acteur | noun | actor
 prévoir | verb | to plan; to foresee
 terminer | verb | to finish
-organiser | verb | to organise
+organiser | verb | to organize
 secret | noun | secret
 attaquer | verb | to attack
 prison | noun | prison
@@ -868,7 +868,7 @@ sentiment | noun | feeling
 épisode | noun | episode
 ministère | noun | ministry
 camp | noun | camp
-note | noun | note; mark, grade
+note | noun | note; grade
 entrer | verb | to go in, to enter
 défendre | verb | to defend
 marque | noun | brand; mark
@@ -913,7 +913,7 @@ ouverture | noun | opening
 mener | verb | to lead
 communication | noun | communication
 retourner | verb | to go back; to turn over
-clair, claire, clairs, claires | adjective | clear; light (colour)
+clair, claire, clairs, claires | adjective | clear; light (color)
 construire | verb | to build
 tendance | noun | trend, tendency
 seigneur | noun | lord
@@ -929,8 +929,8 @@ critique | noun | criticism; review
 ciel | noun | sky
 concernant | phrase | concerning, about
 limiter | verb | to limit
-reconnaître | verb | to recognise; to admit
-port | noun | port, harbour
+reconnaître | verb | to recognize; to admit
+port | noun | port, harbor
 citoyen | noun | citizen
 contact | noun | contact
 réunion | noun | meeting
@@ -946,7 +946,7 @@ durée | noun | length (of time), duration
 lundi | noun | Monday
 probablement | phrase | probably
 respect | noun | respect
-les vacances | phrase | holidays
+les vacances | phrase | vacation
 dollar | noun | dollar
 perte | noun | loss
 pensée | noun | thought
@@ -967,7 +967,7 @@ gestion | noun | management
 normal, normale, normaux, normales | adjective | normal
 poids | noun | weight
 catégorie | noun | category
-pratiquer | verb | to practise (a sport, a job)
+pratiquer | verb | to practice (a sport, a job)
 sœur | noun | sister
 posséder | verb | to own
 évolution | noun | development, change

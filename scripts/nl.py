@@ -284,7 +284,7 @@ The conjunction **en** (and) adds too, but it joins two clauses without taking a
 
 :::examples
 - Ik spreek Engels, en ik spreek ook Frans. — I speak English, and I also speak French.
-- De film is lang, bovendien is hij saai. — The film is long; besides, it's boring.
+- De film is lang, bovendien is hij saai. — The movie is long; besides, it's boring.
 - Verder heb ik niets nodig. — Apart from that, I don't need anything.
 - Trouwens, heb je mijn sleutels gezien? — By the way, have you seen my keys?
 :::
@@ -333,7 +333,7 @@ When you tell what happened in the past, "then" is usually **toen** or **daarna*
 
 CORE = patch_core(
     "nl",
-    9,
+    10,
     {
         "eten": _core_verb("eten", "eet", past="at aten", pp="gegeten"),
         "drinken": _core_verb("drinken", "drink", past="dronk dronken", pp="gedronken"),

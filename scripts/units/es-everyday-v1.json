@@ -53,7 +53,7 @@
  },
  "ropa": {
   "title": "La ropa",
-  "subtitle": "Clothes, shirt, trousers, skirt, dress, coat"
+  "subtitle": "Clothes, shirt, pants, skirt, dress, coat"
  },
  "que-bien": {
   "title": "¡Qué bien!",
@@ -77,7 +77,7 @@
  },
  "pelicula": {
   "title": "El ocio",
-  "subtitle": "Film, cinema, music, football, party, song"
+  "subtitle": "Movie, movie theater, music, soccer, party, song"
  },
  "precio": {
   "title": "De compras",

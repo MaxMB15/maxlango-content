@@ -121,7 +121,7 @@ The **congiuntivo imperfetto** is easy to form: the imperfetto stem plus **-ssi,
 
 ## Reported news
 
-Newspapers use the condizionale for facts they can't confirm: *Secondo i giornali, il ministro sarebbe in ospedale* (According to the papers, the minister is reportedly in hospital).
+Newspapers use the condizionale for facts they can't confirm: *Secondo i giornali, il ministro sarebbe in ospedale* (According to the papers, the minister is reportedly in the hospital).
 
 :::cloze{sentence="Se ___ in te, starei più attento." blank="fossi"}
 :::
@@ -181,7 +181,7 @@ Italian marks politeness in its grammar, and spoken Italian takes shortcuts the 
 
 ## Tu or Lei?
 
-**Tu** is for friends, family, children, and anyone young enough to be a classmate. **Lei** (she, but here *you*, with a third-person verb) is for strangers, shop staff, older people and colleagues until they suggest otherwise: *Lei è di qui?* (Are you from here?). Written in a letter, it often takes a capital L.
+**Tu** is for friends, family, children, and anyone young enough to be a classmate. **Lei** (she, but here *you*, with a third-person verb) is for strangers, store staff, older people and colleagues until they suggest otherwise: *Lei è di qui?* (Are you from here?). Written in a letter, it often takes a capital L.
 
 Switching is a small ritual: *Diamoci del tu!* (Let's say tu to each other). In the plural, **voi** covers both.
 
@@ -229,7 +229,7 @@ Italian and English share thousands of Latin words, and most mean the same thing
 | attualmente | currently | actually (*in realtà*) |
 | eventualmente | if need be, possibly | eventually (*alla fine*) |
 | finalmente | at last | finally, in a list (*infine*) |
-| la libreria | bookshop; bookcase | library (*la biblioteca*) |
+| la libreria | bookstore; bookcase | library (*la biblioteca*) |
 | la camera | room, bedroom | camera (*la macchina fotografica*) |
 | il parente | relative | parent (*il genitore*) |
 | la fattoria | farm | factory (*la fabbrica*) |
@@ -241,7 +241,7 @@ Italian and English share thousands of Latin words, and most mean the same thing
 | annoiato | bored | annoyed (*seccato*) |
 | fastidioso | annoying | fastidious (*pignolo*) |
 | pretendere | to demand, to expect | to pretend (*fingere*) |
-| il rumore | noise | rumour (*la voce*) |
+| il rumore | noise | rumor (*la voce*) |
 | l'argomento | topic | argument (*la lite*) |
 | i confetti | sugared almonds | confetti (*i coriandoli*) |
 | il preservativo | condom | preservative (*il conservante*) |
@@ -295,7 +295,7 @@ The past before the past. Use the **imperfetto** of avere or essere with the par
 
 The same verbs take essere as in the passato prossimo, with the same agreement: *Anna era già uscita*.
 
-## Passato remoto: recognise it
+## Passato remoto: recognize it
 
 The **passato remoto** is the past of history books, novels and fairy tales. In much of the south people also use it in speech, for events that feel closed and distant. You'll meet it mostly in the third person.
 
@@ -439,12 +439,12 @@ nostalgia | f | nostalgia; homesickness | feelings | | Ho nostalgia di casa. | I
 # untranslatables and false friends
 campanilismo | m | loyalty to your own town above all (from campanile, bell tower) | idioms | | Il campanilismo in Italia è fortissimo. | Local pride is very strong in Italy.
 menefreghismo | m | a couldn't-care-less attitude | idioms | | Il suo menefreghismo mi fa arrabbiare. | His couldn't-care-less attitude makes me angry.
-passeggiata | f | stroll; the evening walk through town | idioms | passeggiate | Dopo cena facciamo una passeggiata in centro. | After dinner we go for a stroll in the centre.
+passeggiata | f | stroll; the evening walk through town | idioms | passeggiate | Dopo cena facciamo una passeggiata in centro. | After dinner we go for a stroll downtown.
 aperitivo | m | early-evening drink with snacks | idioms | aperitivi | Ci vediamo per un aperitivo alle sette? | Shall we meet for an aperitivo at seven?
 camera | f | room, bedroom | falsi-amici | camere | La mia camera è al primo piano. | My bedroom is on the first floor.
 parente | m | relative | falsi-amici | parenti | A Natale vengono tutti i parenti. | All the relatives come at Christmas.
 fattoria | f | farm | falsi-amici | fattorie | I bambini hanno visitato una fattoria. | The children visited a farm.
-libreria | f | bookshop; bookcase | falsi-amici | librerie | Ho comprato questo libro in libreria. | I bought this book at the bookshop.
+libreria | f | bookstore; bookcase | falsi-amici | librerie | Ho comprato questo libro in libreria. | I bought this book at the bookstore.
 magazzino | m | warehouse, storeroom | falsi-amici | magazzini | La merce è ancora in magazzino. | The goods are still in the warehouse.
 biblioteca | f | library | falsi-amici | biblioteche | Studio in biblioteca tutti i pomeriggi. | I study in the library every afternoon.
 """
@@ -453,9 +453,9 @@ biblioteca | f | library | falsi-amici | biblioteche | Studio in biblioteca tutt
 ADJECTIVES = adjectives(
     """
 attuale, attuale, attuali, attuali | current, present-day | La situazione attuale è difficile. | The current situation is difficult.
-eventuale, eventuale, eventuali, eventuali | possible (should it happen) | Ci scusiamo per eventuali ritardi. | We apologise for any delays.
+eventuale, eventuale, eventuali, eventuali | possible (should it happen) | Ci scusiamo per eventuali ritardi. | We apologize for any delays.
 sensibile, sensibile, sensibili, sensibili | sensitive | È una ragazza molto sensibile. | She's a very sensitive girl.
-largo, larga, larghi, larghe | wide; loose | Questi pantaloni sono troppo larghi. | These trousers are too loose.
+largo, larga, larghi, larghe | wide; loose | Questi pantaloni sono troppo larghi. | These pants are too loose.
 educato, educata, educati, educate | polite, well-mannered | Tuo figlio è molto educato. | Your son is very polite.
 morbido, morbida, morbidi, morbide | soft | Questo cuscino è morbidissimo. | This pillow is really soft.
 """,
@@ -521,7 +521,7 @@ VERBS = [
     verb("servire", "to serve; (mi serve) to need", [], pp="servito",
          example="Mi serve una mano.", example_en="I need a hand."),
     verb("sparire", "to disappear", [], aux="essere", pp="sparito", isc=True,
-         example="Dove sono sparite le mie chiavi?", example_en="Where have my keys got to?"),
+         example="Dove sono sparite le mie chiavi?", example_en="Where did my keys go?"),
     verb("buttare", "to throw; to throw away", [], pp="buttato",
          example="Non buttare la carta per terra!", example_en="Don't throw paper on the ground!"),
     verb("sperare", "to hope", [], pp="sperato",
@@ -583,7 +583,7 @@ EXPRESSIONS = phrases(
 boh | dunno (with a shrug) | Dov'è Marco? Boh, non l'ho visto. | Where's Marco? Dunno, I haven't seen him.
 mica | not at all, hardly (with non) | Non è mica facile! | It's not that easy, you know! | crumb | Mica male! means "not bad at all".
 magari | maybe; if only! | Ti piacerebbe vivere a Roma? Magari! | Would you like to live in Rome? If only!
-insomma | in short; well; so-so | Il film? Insomma, non mi è piaciuto molto. | The film? Well, I didn't like it much. | in sum
+insomma | in short; well; so-so | Il film? Insomma, non mi è piaciuto molto. | The movie? Well, I didn't like it much. | in sum
 tipo | like, sort of (filler) | C'erano tipo cento persone. | There were like a hundred people. | type
 un sacco | loads, a lot | Mi piace un sacco questa città. | I love this city. | a sack | With a noun: un sacco di soldi (loads of money).
 ci mancherebbe | of course; don't mention it | Grazie dell'aiuto! — Ci mancherebbe! | Thanks for the help! — Don't mention it! | that would be missing
@@ -737,7 +737,7 @@ LABELS = {
 
 PACK = pack(
     "it-fluency-v1",
-    2,
+    3,
     "it",
     "Italiano · Scioltezza (B1)",
     ITEMS,

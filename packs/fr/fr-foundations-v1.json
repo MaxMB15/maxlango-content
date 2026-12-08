@@ -1,7 +1,7 @@
 {
   "$schema": "https://maxmb15.github.io/maxlango-content/schema/pack-v1.json",
   "id": "fr-foundations-v1",
-  "version": 8,
+  "version": 9,
   "language": "fr",
   "name": "Français · Fondations (A1)",
   "author": "Max Boksem",
@@ -86,7 +86,7 @@
       "id": "colors",
       "kind": "topic",
       "label": "Couleurs",
-      "labelGloss": "colours",
+      "labelGloss": "colors",
       "dependsOn": [
         "adjectifs"
       ]
@@ -114,7 +114,7 @@
       "kind": "misc",
       "id": "fr-subject-pronouns",
       "title": "Je, tu, vous and on",
-      "body_md": "French has two words for \"you\", and choosing one is a social decision you make in every sentence.\n\n| Person | Pronoun | English |\n| --- | --- | --- |\n| 1st singular | je (j') | I |\n| 2nd singular | tu | you (one person, familiar) |\n| 3rd singular | il / elle / on | he / she / one, we |\n| 1st plural | nous | we |\n| 2nd plural | vous | you (plural, or polite) |\n| 3rd plural | ils / elles | they |\n\n## Tu or vous?\n\nUse **tu** with friends, family, children, animals and people your own age in casual settings. Use **vous** with strangers, shop staff, colleagues you don't know well, and anyone older or senior. When in doubt, say *vous*. Switching to tu is usually offered: *On peut se tutoyer ?* (Shall we say tu?)\n\n**Vous** is also the only plural \"you\", so a group of friends is *vous* too.\n\n## Ils or elles?\n\n*Elles* is only for groups that are entirely feminine. One masculine member makes the group *ils*.\n\n## On\n\n*On* is grammatically \"one\", like \"one never knows\". In speech it almost always means **we**: *On va au cinéma ?* (Shall we go to the cinema?) It takes the il/elle form of the verb.\n\n:::examples\n- Tu parles français ? — Do you speak French? (to a friend)\n- Vous parlez français ? — Do you speak French? (polite, or to several people)\n- On mange à huit heures. — We eat at eight.\n:::",
+      "body_md": "French has two words for \"you\", and choosing one is a social decision you make in every sentence.\n\n| Person | Pronoun | English |\n| --- | --- | --- |\n| 1st singular | je (j') | I |\n| 2nd singular | tu | you (one person, familiar) |\n| 3rd singular | il / elle / on | he / she / one, we |\n| 1st plural | nous | we |\n| 2nd plural | vous | you (plural, or polite) |\n| 3rd plural | ils / elles | they |\n\n## Tu or vous?\n\nUse **tu** with friends, family, children, animals and people your own age in casual settings. Use **vous** with strangers, store staff, colleagues you don't know well, and anyone older or senior. When in doubt, say *vous*. Switching to tu is usually offered: *On peut se tutoyer ?* (Shall we say tu?)\n\n**Vous** is also the only plural \"you\", so a group of friends is *vous* too.\n\n## Ils or elles?\n\n*Elles* is only for groups that are entirely feminine. One masculine member makes the group *ils*.\n\n## On\n\n*On* is grammatically \"one\", like \"one never knows\". In speech it almost always means **we**: *On va au cinéma ?* (Shall we go to the movies?) It takes the il/elle form of the verb.\n\n:::examples\n- Tu parles français ? — Do you speak French? (to a friend)\n- Vous parlez français ? — Do you speak French? (polite, or to several people)\n- On mange à huit heures. — We eat at eight.\n:::",
       "extras": {
         "unlocks": [
           "concept:fr-subject-pronouns"
@@ -213,7 +213,7 @@
       "kind": "misc",
       "id": "fr-contractions",
       "title": "Au, aux, du, des",
-      "body_md": "The prepositions **à** (to, at) and **de** (of, from) merge with *le* and *les*. They never merge with *la* or *l'*.\n\n| | + le | + la | + l' | + les |\n| --- | --- | --- | --- | --- |\n| à | **au** | à la | à l' | **aux** |\n| de | **du** | de la | de l' | **des** |\n\n:::examples\n- Je vais au cinéma. — I'm going to the cinema.\n- Elle est à la plage. — She's at the beach.\n- Il parle aux enfants. — He talks to the children.\n- Je viens du Canada. — I come from Canada.\n- C'est la voiture des voisins. — It's the neighbours' car.\n:::\n\n## Countries and cities\n\nCities take **à**: *à Paris*. Feminine countries (most end in -e) take **en**: *en France*, *en Belgique*. Masculine countries take **au**: *au Canada*, *au Japon*, but **en** before a vowel: *en Iran*. Plural ones take **aux**: *aux États-Unis*.",
+      "body_md": "The prepositions **à** (to, at) and **de** (of, from) merge with *le* and *les*. They never merge with *la* or *l'*.\n\n| | + le | + la | + l' | + les |\n| --- | --- | --- | --- | --- |\n| à | **au** | à la | à l' | **aux** |\n| de | **du** | de la | de l' | **des** |\n\n:::examples\n- Je vais au cinéma. — I'm going to the movies.\n- Elle est à la plage. — She's at the beach.\n- Il parle aux enfants. — He talks to the children.\n- Je viens du Canada. — I come from Canada.\n- C'est la voiture des voisins. — It's the neighbors' car.\n:::\n\n## Countries and cities\n\nCities take **à**: *à Paris*. Feminine countries (most end in -e) take **en**: *en France*, *en Belgique*. Masculine countries take **au**: *au Canada*, *au Japon*, but **en** before a vowel: *en Iran*. Plural ones take **aux**: *aux États-Unis*.",
       "extras": {
         "unlocks": [
           "concept:fr-contractions"
@@ -243,8 +243,8 @@
     {
       "kind": "misc",
       "id": "fr-colors",
-      "title": "Colours: which ones agree",
-      "body_md": "Colours are adjectives, so they follow the adjectives page: they go after the noun and agree with it. *Un pull vert*, *une robe verte*, *des chaussures vertes*.\n\n## Most colours add -e and -s\n\n| masculine | feminine | plural |\n| --- | --- | --- |\n| vert | verte | verts, vertes |\n| noir | noire | noirs, noires |\n| bleu | bleue | bleus, bleues |\n| gris | grise | gris, grises |\n| blanc | blanche | blancs, blanches |\n\n*Blanc* has its own feminine, *blanche*. *Gris* already ends in **s**, so its masculine plural looks the same as its singular.\n\n## Colours ending in -e\n\n*Rouge* and *jaune* already end in **-e**, so the feminine is the same and only the plural changes: *un sac rouge*, *une robe rouge*, *des fleurs jaunes*.\n\n## Colours that never change\n\nA colour named after a thing stays as it is. *Marron* is a chestnut and *orange* is the fruit, so they never take -e or -s: *des yeux marron*, *des chaussures orange*. *Rose* is the main exception and agrees like any adjective: *des fleurs roses*. *Mauve* does the same.\n\nA colour of two words never changes either: *une robe bleu clair*, *des yeux bleu foncé*.\n\n:::examples\n- J'ai une voiture verte. — I have a green car.\n- Elle porte des chaussures noires. — She's wearing black shoes.\n- Il a les yeux marron. — He has brown eyes.\n- Les tomates sont rouges. — The tomatoes are red.\n:::",
+      "title": "Colors: which ones agree",
+      "body_md": "Colors are adjectives, so they follow the adjectives page: they go after the noun and agree with it. *Un pull vert*, *une robe verte*, *des chaussures vertes*.\n\n## Most colors add -e and -s\n\n| masculine | feminine | plural |\n| --- | --- | --- |\n| vert | verte | verts, vertes |\n| noir | noire | noirs, noires |\n| bleu | bleue | bleus, bleues |\n| gris | grise | gris, grises |\n| blanc | blanche | blancs, blanches |\n\n*Blanc* has its own feminine, *blanche*. *Gris* already ends in **s**, so its masculine plural looks the same as its singular.\n\n## Colors ending in -e\n\n*Rouge* and *jaune* already end in **-e**, so the feminine is the same and only the plural changes: *un sac rouge*, *une robe rouge*, *des fleurs jaunes*.\n\n## Colors that never change\n\nA color named after a thing stays as it is. *Marron* is a chestnut and *orange* is the fruit, so they never take -e or -s: *des yeux marron*, *des chaussures orange*. *Rose* is the main exception and agrees like any adjective: *des fleurs roses*. *Mauve* does the same.\n\nA color of two words never changes either: *une robe bleu clair*, *des yeux bleu foncé*.\n\n:::examples\n- J'ai une voiture verte. — I have a green car.\n- Elle porte des chaussures noires. — She's wearing black shoes.\n- Il a les yeux marron. — He has brown eyes.\n- Les tomates sont rouges. — The tomatoes are red.\n:::",
       "extras": {
         "unlocks": [
           "concept:fr-colors"
@@ -278,7 +278,7 @@
       "kind": "misc",
       "id": "fr-near-future",
       "title": "Going to, and just did",
-      "body_md": "Two everyday constructions let you talk about the near future and the recent past with only the present tense.\n\n## Aller + infinitive: the near future\n\nJust like English \"going to\": conjugate *aller* and add the infinitive.\n\n:::examples\n- Je vais manger. — I'm going to eat.\n- On va voir un film ce soir. — We're going to see a film tonight.\n- Il va pleuvoir. — It's going to rain.\n:::\n\nThis is how most people talk about the future in everyday French. The *futur simple* comes later, and sounds more planned or formal.\n\n## Venir de + infinitive: the recent past\n\nConjugate *venir*, add **de**, then the infinitive. It means \"to have just done\".\n\n:::examples\n- Je viens de manger. — I've just eaten.\n- Elle vient d'arriver. — She's just arrived.\n:::\n\nCareful: *je viens manger* without *de* means \"I'm coming to eat\".",
+      "body_md": "Two everyday constructions let you talk about the near future and the recent past with only the present tense.\n\n## Aller + infinitive: the near future\n\nJust like English \"going to\": conjugate *aller* and add the infinitive.\n\n:::examples\n- Je vais manger. — I'm going to eat.\n- On va voir un film ce soir. — We're going to see a movie tonight.\n- Il va pleuvoir. — It's going to rain.\n:::\n\nThis is how most people talk about the future in everyday French. The *futur simple* comes later, and sounds more planned or formal.\n\n## Venir de + infinitive: the recent past\n\nConjugate *venir*, add **de**, then the infinitive. It means \"to have just done\".\n\n:::examples\n- Je viens de manger. — I've just eaten.\n- Elle vient d'arriver. — She's just arrived.\n:::\n\nCareful: *je viens manger* without *de* means \"I'm coming to eat\".",
       "extras": {
         "unlocks": [
           "concept:fr-near-future"
@@ -1072,7 +1072,7 @@
         },
         "position": "before the noun",
         "example": "Ce film est vraiment mauvais.",
-        "example_en": "This film is really bad."
+        "example_en": "This movie is really bad."
       },
       "tags": [
         "adjectifs"
@@ -1087,7 +1087,7 @@
         "gender": "m",
         "article": "le",
         "example": "Mon cousin joue au foot.",
-        "example_en": "My cousin plays football."
+        "example_en": "My cousin plays soccer."
       },
       "tags": [
         "family",
@@ -1352,12 +1352,12 @@
       "kind": "noun",
       "id": "voisin",
       "primary_form": "voisin",
-      "gloss": "neighbour",
+      "gloss": "neighbor",
       "extras": {
         "gender": "m",
         "article": "le",
         "example": "Notre voisin est très sympa.",
-        "example_en": "Our neighbour is very nice."
+        "example_en": "Our neighbor is very nice."
       },
       "tags": [
         "people",
@@ -2076,7 +2076,7 @@
       ],
       "extras": {
         "example": "Elles sont au cinéma.",
-        "example_en": "They're at the cinema."
+        "example_en": "They're at the movies."
       }
     },
     {
@@ -2567,7 +2567,7 @@
         "auxiliary": "avoir",
         "participle": "regardé",
         "example": "On regarde un film ?",
-        "example_en": "Shall we watch a film?"
+        "example_en": "Shall we watch a movie?"
       },
       "tags": [
         "présent"
@@ -3692,7 +3692,7 @@
       "extras": {
         "literal": "enchanted",
         "example": "Enchanté, je suis le nouveau voisin.",
-        "example_en": "Nice to meet you, I'm the new neighbour."
+        "example_en": "Nice to meet you, I'm the new neighbor."
       },
       "tags": [
         "greetings"
@@ -3773,7 +3773,7 @@
         "auxiliary": "avoir",
         "participle": "commencé",
         "example": "Le film commence à huit heures.",
-        "example_en": "The film starts at eight."
+        "example_en": "The movie starts at eight."
       },
       "tags": [
         "présent"
@@ -3958,12 +3958,12 @@
       "kind": "noun",
       "id": "appartement",
       "primary_form": "appartement",
-      "gloss": "flat, apartment",
+      "gloss": "apartment",
       "extras": {
         "gender": "m",
         "article": "l'",
         "example": "Nous cherchons un appartement en ville.",
-        "example_en": "We're looking for a flat in town."
+        "example_en": "We're looking for an apartment in town."
       },
       "tags": [
         "home",
@@ -4152,7 +4152,7 @@
         "article": "le",
         "plural": "mois",
         "example": "Elle part en vacances le mois prochain.",
-        "example_en": "She's going on holiday next month."
+        "example_en": "She's going on vacation next month."
       },
       "tags": [
         "time",
@@ -4438,7 +4438,7 @@
           "fp": "vertes"
         },
         "example": "Il porte un pull vert.",
-        "example_en": "He's wearing a green jumper."
+        "example_en": "He's wearing a green sweater."
       },
       "tags": [
         "adjectifs",
@@ -4546,13 +4546,13 @@
       "kind": "phrase",
       "id": "l-addition-s-il-vous-plait",
       "primary_form": "l'addition, s'il vous plaît",
-      "gloss": "the bill, please",
+      "gloss": "the check, please",
       "tags": [
         "greetings"
       ],
       "extras": {
         "example": "Monsieur, l'addition, s'il vous plaît.",
-        "example_en": "Excuse me, the bill, please."
+        "example_en": "Excuse me, the check, please."
       }
     },
     {
@@ -4703,13 +4703,13 @@
       "kind": "phrase",
       "id": "ou-sont-les-toilettes",
       "primary_form": "où sont les toilettes ?",
-      "gloss": "where is the toilet?",
+      "gloss": "where is the bathroom?",
       "tags": [
         "greetings"
       ],
       "extras": {
         "example": "Excusez-moi, où sont les toilettes ?",
-        "example_en": "Excuse me, where is the toilet?"
+        "example_en": "Excuse me, where is the bathroom?"
       }
     },
     {
@@ -4835,7 +4835,7 @@
       ],
       "extras": {
         "example": "Le magasin ferme à six heures.",
-        "example_en": "The shop closes at six."
+        "example_en": "The store closes at six."
       }
     },
     {
@@ -5078,12 +5078,12 @@
       "kind": "noun",
       "id": "magasin",
       "primary_form": "magasin",
-      "gloss": "shop",
+      "gloss": "store",
       "extras": {
         "gender": "m",
         "article": "le",
         "example": "Le magasin ouvre à neuf heures.",
-        "example_en": "The shop opens at nine."
+        "example_en": "The store opens at nine."
       },
       "tags": [
         "city",
@@ -5243,7 +5243,7 @@
       "kind": "adjective",
       "id": "gris",
       "primary_form": "gris",
-      "gloss": "grey",
+      "gloss": "gray",
       "extras": {
         "forms": {
           "ms": "gris",
@@ -5252,7 +5252,7 @@
           "fp": "grises"
         },
         "example": "Mon chat est gris et blanc.",
-        "example_en": "My cat is grey and white."
+        "example_en": "My cat is gray and white."
       },
       "tags": [
         "adjectifs",
@@ -5393,7 +5393,7 @@
         "gender": "f",
         "article": "l'",
         "example": "L'église est au centre du village.",
-        "example_en": "The church is in the centre of the village."
+        "example_en": "The church is in the center of the village."
       },
       "tags": [
         "city",
@@ -5539,7 +5539,7 @@
         "article": "l'",
         "plural": "hôpitaux",
         "example": "Mon oncle est à l'hôpital.",
-        "example_en": "My uncle is in hospital."
+        "example_en": "My uncle is in the hospital."
       },
       "tags": [
         "city",
@@ -6069,7 +6069,7 @@
         "bonne-journee",
         "bon-week-end"
       ],
-      "subtitle": "I'm fine, the bill, enjoy your meal, cheers"
+      "subtitle": "I'm fine, the check, enjoy your meal, cheers"
     },
     {
       "title": "Les gens et les noms",
@@ -6081,7 +6081,7 @@
         "nom",
         "prenom"
       ],
-      "subtitle": "Man, boy, baby, neighbour and names"
+      "subtitle": "Man, boy, baby, neighbor and names"
     },
     {
       "title": "La tête et les bras",
@@ -6188,7 +6188,7 @@
         "eglise",
         "travail"
       ],
-      "subtitle": "Town, street, shop, bakery and church"
+      "subtitle": "Town, street, store, bakery and church"
     },
     {
       "title": "Adjectifs et petits mots",

@@ -17,7 +17,7 @@
  },
  "ti-va": {
   "title": "Ti va?",
-  "subtitle": "Fancy it, I love you, I'll take it, tell me"
+  "subtitle": "Up for it, I love you, I'll take it, tell me"
  },
  "ci-vuole": {
   "title": "Ci penso io",
@@ -37,7 +37,7 @@
  },
  "cinema": {
   "title": "Il cinema e la foto",
-  "subtitle": "Cinema, photo, sport, bus, computer, student, teacher"
+  "subtitle": "Movie theater, photo, sport, bus, computer, student, teacher"
  },
  "sto-per": {
   "title": "Guidare e viaggiare",
@@ -57,7 +57,7 @@
  },
  "vestito": {
   "title": "I vestiti",
-  "subtitle": "Dress, shirt, skirt, coat, jacket and jumper"
+  "subtitle": "Dress, shirt, skirt, coat, jacket and sweater"
  },
  "maglietta": {
   "title": "Gli accessori",
@@ -85,7 +85,7 @@
  },
  "salute": {
   "title": "Dal medico",
-  "subtitle": "Health, doctor, chemist's, medicine, cold, fever, pain"
+  "subtitle": "Health, doctor, pharmacy, medicine, cold, fever, pain"
  },
  "vorrei": {
   "title": "Vorrei...",
@@ -93,15 +93,15 @@
  },
  "meno-male": {
   "title": "Meno male",
-  "subtitle": "Thank goodness, to need, feel like, queue, come on"
+  "subtitle": "Thank goodness, to need, feel like, wait in line, come on"
  },
  "film": {
   "title": "Tempo libero",
-  "subtitle": "Films, music, songs, matches, parties and gifts"
+  "subtitle": "Movies, music, songs, matches, parties and gifts"
  },
  "prezzo": {
   "title": "Al supermercato",
-  "subtitle": "Price, change, credit card, till, receipt"
+  "subtitle": "Price, change, credit card, register, receipt"
  },
  "forchetta": {
   "title": "A tavola",

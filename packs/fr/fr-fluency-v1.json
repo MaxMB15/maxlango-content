@@ -1,7 +1,7 @@
 {
   "$schema": "https://maxmb15.github.io/maxlango-content/schema/pack-v1.json",
   "id": "fr-fluency-v1",
-  "version": 7,
+  "version": 8,
   "language": "fr",
   "name": "Français · Aisance (B1)",
   "author": "Max Boksem",
@@ -78,7 +78,7 @@
       "kind": "misc",
       "id": "fr-conditional",
       "title": "The conditional and si clauses",
-      "body_md": "The **conditionnel** is *would*. It uses the future stem with the imparfait endings: *je parlerais, tu pourrais, il serait*.\n\n## Politeness\n\nThe conditional makes requests softer, the way *could* and *would* do in English:\n\n:::examples\n- Je voudrais un café. — I'd like a coffee.\n- Pourriez-vous m'aider ? — Could you help me?\n- Tu devrais te reposer. — You should rest.\n- Ça serait génial. — That would be great.\n:::\n\n## Si clauses\n\nFrench pairs tenses strictly in *if* sentences. The rule English speakers break: **never put the conditional after si**.\n\n| Situation | si + | main clause | Example |\n| --- | --- | --- | --- |\n| Likely | présent | futur (ou présent) | Si tu viens, je serai content. |\n| Hypothetical | imparfait | conditionnel | Si j'avais le temps, je voyagerais. |\n| Missed chance | plus-que-parfait | conditionnel passé | Si j'avais su, je serais venu. |\n\n*Si je serais riche* is wrong. It's *si j'étais riche*.\n\n*Si* becomes *s'* only before *il* and *ils*: *s'il pleut*, but *si elle pleure*.\n\n## Reported speech and rumours\n\nJournalists use the conditional for unconfirmed facts: *Le président serait malade* means \"the president is reportedly ill\".",
+      "body_md": "The **conditionnel** is *would*. It uses the future stem with the imparfait endings: *je parlerais, tu pourrais, il serait*.\n\n## Politeness\n\nThe conditional makes requests softer, the way *could* and *would* do in English:\n\n:::examples\n- Je voudrais un café. — I'd like a coffee.\n- Pourriez-vous m'aider ? — Could you help me?\n- Tu devrais te reposer. — You should rest.\n- Ça serait génial. — That would be great.\n:::\n\n## Si clauses\n\nFrench pairs tenses strictly in *if* sentences. The rule English speakers break: **never put the conditional after si**.\n\n| Situation | si + | main clause | Example |\n| --- | --- | --- | --- |\n| Likely | présent | futur (ou présent) | Si tu viens, je serai content. |\n| Hypothetical | imparfait | conditionnel | Si j'avais le temps, je voyagerais. |\n| Missed chance | plus-que-parfait | conditionnel passé | Si j'avais su, je serais venu. |\n\n*Si je serais riche* is wrong. It's *si j'étais riche*.\n\n*Si* becomes *s'* only before *il* and *ils*: *s'il pleut*, but *si elle pleure*.\n\n## Reported speech and rumors\n\nJournalists use the conditional for unconfirmed facts: *Le président serait malade* means \"the president is reportedly ill\".",
       "extras": {
         "unlocks": [
           "concept:fr-conditional"
@@ -112,7 +112,7 @@
       "kind": "misc",
       "id": "fr-register",
       "title": "Spoken French, slang and verlan",
-      "body_md": "Written French and spoken French are further apart than written and spoken English. A learner who only knows the textbook will understand a news bulletin and miss half of a dinner conversation.\n\n## What speech drops or shortens\n\n| Written | Spoken | |\n| --- | --- | --- |\n| Je ne sais pas | Je sais pas, chais pas | *ne* disappears |\n| Tu es | T'es | *tu* elides |\n| Il y a | Y a | |\n| Nous allons | On va | *on* replaces *nous* |\n| Est-ce que tu viens ? | Tu viens ? | intonation replaces est-ce que |\n| Cela | Ça | |\n\n## Everyday informal words\n\n| Informal | Standard | English |\n| --- | --- | --- |\n| le boulot | le travail | job |\n| le fric, le pognon | l'argent | money |\n| la bagnole | la voiture | car |\n| un mec | un homme | a guy |\n| une nana | une femme | a girl, woman |\n| un truc | une chose | a thing |\n| bouffer | manger | to eat |\n| bosser | travailler | to work |\n| crevé | très fatigué | knackered |\n| sympa | sympathique | nice |\n\n## Verlan\n\n**Verlan** swaps the syllables of a word; *verlan* itself is *l'envers* (the reverse) reversed. Some verlan words are now plain everyday French:\n\n| Verlan | From | Meaning |\n| --- | --- | --- |\n| une meuf | femme | a woman |\n| relou | lourd | annoying |\n| chelou | louche | shady, weird |\n| ouf | fou | crazy |\n| vénère | énervé | angry |\n| laisse béton | laisse tomber | forget it |\n\nUse these with friends, not in a job interview.",
+      "body_md": "Written French and spoken French are further apart than written and spoken English. A learner who only knows the textbook will understand a news bulletin and miss half of a dinner conversation.\n\n## What speech drops or shortens\n\n| Written | Spoken | |\n| --- | --- | --- |\n| Je ne sais pas | Je sais pas, chais pas | *ne* disappears |\n| Tu es | T'es | *tu* elides |\n| Il y a | Y a | |\n| Nous allons | On va | *on* replaces *nous* |\n| Est-ce que tu viens ? | Tu viens ? | intonation replaces est-ce que |\n| Cela | Ça | |\n\n## Everyday informal words\n\n| Informal | Standard | English |\n| --- | --- | --- |\n| le boulot | le travail | job |\n| le fric, le pognon | l'argent | money |\n| la bagnole | la voiture | car |\n| un mec | un homme | a guy |\n| une nana | une femme | a girl, woman |\n| un truc | une chose | a thing |\n| bouffer | manger | to eat |\n| bosser | travailler | to work |\n| crevé | très fatigué | wiped out |\n| sympa | sympathique | nice |\n\n## Verlan\n\n**Verlan** swaps the syllables of a word; *verlan* itself is *l'envers* (the reverse) reversed. Some verlan words are now plain everyday French:\n\n| Verlan | From | Meaning |\n| --- | --- | --- |\n| une meuf | femme | a woman |\n| relou | lourd | annoying |\n| chelou | louche | shady, weird |\n| ouf | fou | crazy |\n| vénère | énervé | angry |\n| laisse béton | laisse tomber | forget it |\n\nUse these with friends, not in a job interview.",
       "extras": {
         "unlocks": [
           "concept:fr-register"
@@ -129,7 +129,7 @@
       "kind": "misc",
       "id": "fr-false-friends",
       "title": "False friends",
-      "body_md": "French and English share thousands of words, and most mean the same thing. These don't. Each one has caught out generations of learners.\n\n| French | Means | Not |\n| --- | --- | --- |\n| actuellement | currently | actually (*en fait*) |\n| éventuellement | possibly | eventually (*finalement*) |\n| une librairie | a bookshop | a library (*une bibliothèque*) |\n| sensible | sensitive | sensible (*raisonnable*) |\n| attendre | to wait | to attend (*assister à*) |\n| rester | to stay | to rest (*se reposer*) |\n| une location | a rental | a location (*un endroit*) |\n| blesser | to injure | to bless (*bénir*) |\n| une déception | a disappointment | a deception (*une tromperie*) |\n| un coin | a corner | a coin (*une pièce*) |\n| la monnaie | change, coins | money (*l'argent*) |\n| un préservatif | a condom | a preservative (*un conservateur*) |\n| supporter | to put up with | to support (*soutenir*) |\n| large | wide | large (*grand*) |\n| le raisin | grapes | raisins (*les raisins secs*) |\n| une journée | a day | a journey (*un voyage*) |\n| excité | excited, but can mean aroused | say *j'ai hâte* for \"I'm excited\" |\n\n*J'ai hâte !* (I can't wait!) is the safe way to say you're excited about something.",
+      "body_md": "French and English share thousands of words, and most mean the same thing. These don't. Each one has caught out generations of learners.\n\n| French | Means | Not |\n| --- | --- | --- |\n| actuellement | currently | actually (*en fait*) |\n| éventuellement | possibly | eventually (*finalement*) |\n| une librairie | a bookstore | a library (*une bibliothèque*) |\n| sensible | sensitive | sensible (*raisonnable*) |\n| attendre | to wait | to attend (*assister à*) |\n| rester | to stay | to rest (*se reposer*) |\n| une location | a rental | a location (*un endroit*) |\n| blesser | to injure | to bless (*bénir*) |\n| une déception | a disappointment | a deception (*une tromperie*) |\n| un coin | a corner | a coin (*une pièce*) |\n| la monnaie | change, coins | money (*l'argent*) |\n| un préservatif | a condom | a preservative (*un conservateur*) |\n| supporter | to put up with | to support (*soutenir*) |\n| large | wide | large (*grand*) |\n| le raisin | grapes | raisins (*les raisins secs*) |\n| une journée | a day | a journey (*un voyage*) |\n| excité | excited, but can mean aroused | say *j'ai hâte* for \"I'm excited\" |\n\n*J'ai hâte !* (I can't wait!) is the safe way to say you're excited about something.",
       "extras": {
         "unlocks": [
           "concept:fr-false-friends"
@@ -163,7 +163,7 @@
       "kind": "misc",
       "id": "fr-past-perfect-and-literary",
       "title": "Plus-que-parfait and passé simple",
-      "body_md": "Two more past tenses complete the picture.\n\n## Plus-que-parfait: had done\n\nThe past before the past. Use the **imparfait** of avoir or être plus the participle, exactly like English *had + participle*.\n\n:::examples\n- J'avais déjà mangé quand il est arrivé. — I had already eaten when he arrived.\n- Elle était partie. — She had left.\n:::\n\nThe same verbs take être as in the passé composé.\n\n## Passé simple: recognise it, don't produce it\n\nThe **passé simple** is the literary past. Novels, fairy tales and history books use it where speech uses the passé composé. You'll meet it in the third person almost exclusively.\n\n| Infinitive | il / elle | ils / elles |\n| --- | --- | --- |\n| parler | parla | parlèrent |\n| finir | finit | finirent |\n| être | fut | furent |\n| avoir | eut | eurent |\n| faire | fit | firent |\n| aller | alla | allèrent |\n| venir | vint | vinrent |\n| prendre | prit | prirent |\n\n*Il était une fois un roi qui avait trois filles. Un jour, il tomba malade.* (Once upon a time there was a king who had three daughters. One day, he fell ill.) The imparfait sets the scene; the passé simple tells the story.",
+      "body_md": "Two more past tenses complete the picture.\n\n## Plus-que-parfait: had done\n\nThe past before the past. Use the **imparfait** of avoir or être plus the participle, exactly like English *had + participle*.\n\n:::examples\n- J'avais déjà mangé quand il est arrivé. — I had already eaten when he arrived.\n- Elle était partie. — She had left.\n:::\n\nThe same verbs take être as in the passé composé.\n\n## Passé simple: recognize it, don't produce it\n\nThe **passé simple** is the literary past. Novels, fairy tales and history books use it where speech uses the passé composé. You'll meet it in the third person almost exclusively.\n\n| Infinitive | il / elle | ils / elles |\n| --- | --- | --- |\n| parler | parla | parlèrent |\n| finir | finit | finirent |\n| être | fut | furent |\n| avoir | eut | eurent |\n| faire | fit | firent |\n| aller | alla | allèrent |\n| venir | vint | vinrent |\n| prendre | prit | prirent |\n\n*Il était une fois un roi qui avait trois filles. Un jour, il tomba malade.* (Once upon a time there was a king who had three daughters. One day, he fell ill.) The imparfait sets the scene; the passé simple tells the story.",
       "extras": {
         "unlocks": [
           "concept:fr-past-literary"
@@ -233,7 +233,7 @@
       "extras": {
         "literal": "to have the cockroach",
         "example": "J'ai le cafard depuis la fin des vacances.",
-        "example_en": "I've been feeling down since the holidays ended."
+        "example_en": "I've been feeling down since vacation ended."
       },
       "tags": [
         "idioms"
@@ -643,7 +643,7 @@
         "auxiliary": "être",
         "participle": "trompé",
         "example": "Je me suis trompé de numéro.",
-        "example_en": "I dialled the wrong number.",
+        "example_en": "I dialed the wrong number.",
         "agreement": {
           "passé-composé.1s": [
             "trompé",
@@ -1197,7 +1197,7 @@
           "fp": "anciennes"
         },
         "example": "C'est mon ancien professeur de maths.",
-        "example_en": "That's my former maths teacher."
+        "example_en": "That's my former math teacher."
       },
       "tags": [
         "adjectifs"
@@ -1761,7 +1761,7 @@
       ],
       "extras": {
         "example": "Bof, ce film ne m'a pas vraiment plu.",
-        "example_en": "Meh, I didn't really like that film."
+        "example_en": "Meh, I didn't really like that movie."
       }
     },
     {
@@ -1947,7 +1947,7 @@
       "extras": {
         "literal": "that walks",
         "example": "Ça marche, je t'attends devant le cinéma.",
-        "example_en": "Sounds good, I'll wait for you outside the cinema."
+        "example_en": "Sounds good, I'll wait for you outside the movie theater."
       },
       "tags": [
         "expressions",
@@ -2274,7 +2274,7 @@
       "extras": {
         "literal": "I have haste",
         "example": "J'ai hâte de partir en vacances !",
-        "example_en": "I can't wait to go on holiday!"
+        "example_en": "I can't wait to go on vacation!"
       },
       "tags": [
         "expressions",
@@ -2499,7 +2499,7 @@
       "extras": {
         "literal": "to call a cat a cat",
         "example": "Appelons un chat un chat, ce plan est nul.",
-        "example_en": "Let's call a spade a spade, this plan is rubbish."
+        "example_en": "Let's call a spade a spade, this plan is garbage."
       },
       "tags": [
         "idioms"
@@ -2580,7 +2580,7 @@
         "gender": "f",
         "article": "la",
         "example": "Elle était en colère contre son voisin.",
-        "example_en": "She was angry with her neighbour."
+        "example_en": "She was angry with her neighbor."
       },
       "tags": [
         "feelings",
@@ -2614,7 +2614,7 @@
       "extras": {
         "literal": "to come back to our sheep",
         "example": "Pour revenir à nos moutons, qui paie l'addition ?",
-        "example_en": "To get back to the subject, who's paying the bill?"
+        "example_en": "To get back to the subject, who's paying the check?"
       },
       "tags": [
         "idioms"
@@ -2629,7 +2629,7 @@
         "gender": "f",
         "article": "la",
         "example": "J'ai eu honte de mon comportement.",
-        "example_en": "I was ashamed of my behaviour."
+        "example_en": "I was ashamed of my behavior."
       },
       "tags": [
         "feelings",
@@ -3386,7 +3386,7 @@
         "gender": "m",
         "article": "le",
         "example": "Elle adore voyager pour le dépaysement.",
-        "example_en": "She loves travelling for the feeling of being somewhere new."
+        "example_en": "She loves traveling for the feeling of being somewhere new."
       },
       "tags": [
         "idioms",
@@ -3406,7 +3406,7 @@
           "fp": "douces"
         },
         "example": "Ce pull en laine est vraiment doux.",
-        "example_en": "This wool jumper is really soft."
+        "example_en": "This wool sweater is really soft."
       },
       "tags": [
         "adjectifs"
@@ -3617,7 +3617,7 @@
         "gender": "f",
         "article": "la",
         "example": "Je vais à la bibliothèque pour réviser.",
-        "example_en": "I'm going to the library to revise."
+        "example_en": "I'm going to the library to study."
       },
       "tags": [
         "faux-amis",
@@ -3708,12 +3708,12 @@
       "kind": "noun",
       "id": "librairie",
       "primary_form": "librairie",
-      "gloss": "bookshop",
+      "gloss": "bookstore",
       "extras": {
         "gender": "f",
         "article": "la",
         "example": "J'ai acheté ce roman dans une petite librairie.",
-        "example_en": "I bought this novel in a small bookshop."
+        "example_en": "I bought this novel in a small bookstore."
       },
       "tags": [
         "faux-amis",
@@ -3892,7 +3892,7 @@
       "extras": {
         "literal": "to have a hair in your hand",
         "example": "Mon colocataire a un poil dans la main.",
-        "example_en": "My flatmate is bone idle."
+        "example_en": "My roommate is incredibly lazy."
       },
       "tags": [
         "idioms"
@@ -3932,7 +3932,7 @@
       "kind": "adjective",
       "id": "creve",
       "primary_form": "crevé",
-      "gloss": "knackered (informal)",
+      "gloss": "wiped out (informal)",
       "extras": {
         "forms": {
           "ms": "crevé",
@@ -3941,7 +3941,7 @@
           "fp": "crevées"
         },
         "example": "Je suis crevé, je vais me coucher.",
-        "example_en": "I'm knackered, I'm going to bed."
+        "example_en": "I'm wiped out, I'm going to bed."
       },
       "tags": [
         "adjectifs"
@@ -4127,7 +4127,7 @@
         "journee"
       ],
       "page_id": "fr-false-friends",
-      "subtitle": "Library, bookshop, rental, corner, day"
+      "subtitle": "Library, bookstore, rental, corner, day"
     },
     {
       "title": "Expressions animales",

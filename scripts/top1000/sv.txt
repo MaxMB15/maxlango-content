@@ -83,7 +83,7 @@ andra | phrase | other, others; second
 någon | phrase | someone, anyone; some (en-word)
 något | phrase | something, anything; some (ett-word)
 ja | phrase | yes
-mot | phrase | towards; against
+mot | phrase | toward; against
 äta | verb | to eat
 vid | phrase | at, by, beside
 kanske | phrase | maybe, perhaps
@@ -274,7 +274,7 @@ sist | phrase | last
 lag | noun | law
 lämna | verb | to leave
 istället | phrase | instead
-film | noun | film
+film | noun | movie
 handla | verb | to shop; to be about (handla om)
 vänta | verb | to wait
 låt | noun | song
@@ -311,7 +311,7 @@ kommun | noun | municipality, local council
 direkt, direkt, direkta | adjective | direct; directly, right away
 tala | verb | to speak
 sådan, sådant, sådana | adjective | such, like that
-emot | phrase | against; towards
+emot | phrase | against; toward
 ihop | phrase | together
 fin | adjective | nice, fine, pretty
 all | phrase | all (en-word)
@@ -325,7 +325,7 @@ kväll | noun | evening
 familj | noun | family
 söka | verb | to look for; to apply (for)
 berätta | verb | to tell
-mamma | noun | mum, mother
+mamma | noun | mom, mother
 enkel, enkelt, enkla | adjective | simple, easy
 mat | noun | food; a meal
 förr | phrase | before, in the past
@@ -479,7 +479,7 @@ förlora | verb | to lose
 kropp | noun | body
 skillnad | noun | difference
 spelare | noun | player
-inse | verb | to realise
+inse | verb | to realize
 text | noun | text
 släppa | verb | to let go; to release
 underbar, underbart, underbara | adjective | wonderful
@@ -495,7 +495,7 @@ roll | noun | role, part
 starta | verb | to start
 exakt | phrase | exact, exactly
 framföra | verb | to present, to express
-kompis | noun | friend, mate
+kompis | noun | friend, buddy
 idé | noun | idea
 krig | noun | war
 möjlighet | noun | opportunity, possibility
@@ -571,13 +571,13 @@ fylla | verb | to fill
 helg | noun | weekend; holiday
 försvinna | verb | to disappear
 döda | verb | to kill
-program | noun | programme
+program | noun | program
 krona | noun | krona (Swedish money)
 lärare | noun | teacher
 tydlig, tydligt, tydliga | adjective | clear, obvious
 kärlek | noun | love | pl=-
 tidig, tidigt, tidiga | adjective | early
-lägenhet | noun | flat, apartment
+lägenhet | noun | apartment
 skaffa | verb | to get, to acquire
 hård, hårt, hårda | adjective | hard
 igång | phrase | going, started (sätta igång)
@@ -664,7 +664,7 @@ påverka | verb | to affect, to influence
 hår | noun | hair
 lycka | noun | happiness; luck (lycka till!) | pl=-
 läkare | noun | doctor
-tjänst | noun | service; favour; job
+tjänst | noun | service; favor; job
 chans | noun | chance | g=en | pl=chanser | def=chansen
 knappt | phrase | barely, hardly
 tillräckligt | phrase | enough, sufficiently
@@ -699,12 +699,12 @@ privat, privat, privata | adjective | private
 sanning | noun | truth
 tappa | verb | to drop; to lose
 personlig, personligt, personliga | adjective | personal
-elev | noun | pupil, student
+elev | noun | student
 mängd | noun | amount, quantity
 däremot | connective | on the other hand, however
 oftast | phrase | usually, most often
 övriga | phrase | other, remaining
-organisation | noun | organisation
+organisation | noun | organization
 orka | verb | to have the energy to
 stat | noun | state
 träna | verb | to train, to exercise
@@ -744,8 +744,8 @@ allvarlig, allvarligt, allvarliga | adjective | serious, grave
 sol | noun | sun
 länk | noun | link
 liknande | phrase | similar
-meter | noun | metre
-mobil | noun | mobile phone
+meter | noun | meter
+mobil | noun | cell phone
 ljuga | verb | to lie (tell lies)
 debatt | noun | debate
 makt | noun | power
@@ -765,7 +765,7 @@ häst | noun | horse
 dam | noun | lady
 tillhöra | verb | to belong to
 jord | noun | earth, soil
-post | noun | post, mail
+post | noun | mail
 hot | noun | threat
 spara | verb | to save (money, time)
 verklighet | noun | reality
@@ -778,7 +778,7 @@ avsnitt | noun | episode; section
 född, fött, födda | adjective | born
 vapen | noun | weapon
 ben | noun | leg; bone
-fotboll | noun | football
+fotboll | noun | soccer
 annorlunda | phrase | different(ly)
 el | noun | electricity
 exempelvis | phrase | for example
@@ -787,7 +787,7 @@ vuxen, vuxet, vuxna | adjective | adult, grown-up
 närhet | noun | vicinity, nearness (i närheten)
 plocka | verb | to pick
 bit | noun | piece, bit
-punkt | noun | point; full stop
+punkt | noun | point; period
 köp | noun | purchase
 behov | noun | need
 bidra | verb | to contribute
@@ -864,10 +864,10 @@ ursäkt | noun | excuse; apology
 kunskap | noun | knowledge
 hantera | verb | to handle
 version | noun | version
-affär | noun | shop
+affär | noun | store
 satsa | verb | to invest (in), to go for
 sjunga | verb | to sing
-butik | noun | shop
+butik | noun | store
 drog | noun | drug
 ladda | verb | to load; to charge
 besöka | verb | to visit
@@ -880,7 +880,7 @@ trycka | verb | to press, to push; to print
 ledig | adjective | free; off work
 förhållande | noun | relationship; conditions
 augusti | phrase | August
-färg | noun | colour; paint
+färg | noun | color; paint
 låna | verb | to borrow (låna ut: to lend)
 bevis | noun | proof, evidence
 miljö | noun | environment

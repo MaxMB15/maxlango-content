@@ -42,7 +42,7 @@ It's **hebben** or **zijn** plus the **past participle**, and the participle goe
 :::examples
 - Ik heb gisteren pizza gegeten. — I ate pizza yesterday.
 - We zijn naar Gent gegaan. — We went to Ghent.
-- Heb je de film al gezien? — Have you seen the film yet?
+- Heb je de film al gezien? — Have you seen the movie yet?
 :::
 
 ## Weak verbs: ge- + stem + t or d
@@ -184,7 +184,7 @@ Everything else that says **when, where, how or why**: *gisteren*, *in Delft*, *
 
 Find every part. A part the sentence doesn't have stays empty.
 
-:::parse{sentence="Mijn buurman heeft gisteravond zijn auto in de garage gezet." en="My neighbour put his car in the garage last night."}
+:::parse{sentence="Mijn buurman heeft gisteravond zijn auto in de garage gezet." en="My neighbor put his car in the garage last night."}
 Persoonsvorm: heeft
 Onderwerp: Mijn buurman
 Werkwoordelijk gezegde: heeft gezet
@@ -489,7 +489,7 @@ Dutch doesn't say *op het* or *met het* for things. It says **erop**, **ermee**,
         "nl-modal-particles",
         "Even, toch, maar, eens, hoor",
         r"""
-Dutch speakers soften, stress and colour almost every request with small words that don't translate. Get them right and you sound friendly. Leave them out and a correct sentence can sound curt.
+Dutch speakers soften, stress and color almost every request with small words that don't translate. Get them right and you sound friendly. Leave them out and a correct sentence can sound curt.
 
 | Particle | Effect | Example |
 | --- | --- | --- |
@@ -557,11 +557,11 @@ NOUNS = nouns(
 # clothing
 kleding | de | - | clothing | clothing
 overhemd | het | overhemden | (dress) shirt | clothing
-broek | de | broeken | trousers | clothing
+broek | de | broeken | pants | clothing
 rok | de | rokken | skirt | clothing
 jurk | de | jurken | dress | clothing
 jas | de | jassen | coat | clothing
-trui | de | truien | jumper, sweater | clothing
+trui | de | truien | sweater | clothing
 schoen | de | schoenen | shoe | clothing
 sok | de | sokken | sock | clothing
 hoed | de | hoeden | hat | clothing
@@ -582,7 +582,7 @@ herfst | de | herfsten | autumn | weather
 seizoen | het | seizoenen | season | weather
 # travel and transport
 reis | de | reizen | trip, journey | travel
-vakantie | de | vakanties | holiday | travel
+vakantie | de | vakanties | vacation | travel
 kaartje | het | kaartjes | ticket | travel
 koffer | de | koffers | suitcase | travel
 paspoort | het | paspoorten | passport | travel
@@ -591,7 +591,7 @@ strand | het | stranden | beach | travel
 zee | de | zeeën | sea | travel
 berg | de | bergen | mountain | travel
 land | het | landen | country; land | travel
-vliegtuig | het | vliegtuigen | aeroplane | transport
+vliegtuig | het | vliegtuigen | airplane | transport
 trein | de | treinen | train | transport
 bus | de | bussen | bus | transport
 tram | de | trams | tram | transport
@@ -614,7 +614,7 @@ computer | de | computers | computer | work
 # health
 gezondheid | de | - | health | health
 dokter | de | dokters | doctor | health
-huisarts | de | huisartsen | GP, family doctor | health
+huisarts | de | huisartsen | family doctor | health
 apotheek | de | apotheken | pharmacy | health
 medicijn | het | medicijnen | medicine | health
 verkoudheid | de | verkoudheden | cold (illness) | health
@@ -622,7 +622,7 @@ koorts | de | - | fever | health
 pijn | de | pijnen | pain | health
 afspraak | de | afspraken | appointment | health
 # leisure
-film | de | films | film | leisure
+film | de | films | movie | leisure
 muziek | de | - | music | leisure
 liedje | het | liedjes | song | leisure
 sport | de | sporten | sport | leisure
@@ -637,7 +637,7 @@ prijs | de | prijzen | price; prize | shopping
 euro | de | euro's | euro | shopping
 bonnetje | het | bonnetjes | receipt | shopping
 pinpas | de | pinpassen | debit card | shopping
-kassa | de | kassa's | till, checkout | shopping
+kassa | de | kassa's | register, checkout | shopping
 supermarkt | de | supermarkten | supermarket | shopping
 boodschappen | de | boodschappen | groceries | shopping
 # home and objects
@@ -745,7 +745,7 @@ VERBS = [
          past="vertrok vertrokken", pp="vertrokken",
          example="De bus vertrekt om negen uur.", example_en="The bus leaves at nine."),
     verb("reizen", "reis", "to travel", ["travel"],
-         example="Ik reis graag.", example_en="I like travelling."),
+         example="Ik reis graag.", example_en="I like traveling."),
     verb("rijden", "rijd", "to drive; to ride", ["transport"], past="reed reden", pp="gereden",
          example="Kun jij rijden?", example_en="Can you drive?"),
     verb("vliegen", "vlieg", "to fly", ["travel"], past="vloog vlogen", pp="gevlogen",
@@ -769,7 +769,7 @@ VERBS = [
     verb("horen", "hoor", "to hear", [],
          example="Hoor je dat?", example_en="Can you hear that?"),
     verb("openen", "open", "to open", [],
-         example="De winkel opent om negen uur.", example_en="The shop opens at nine."),
+         example="De winkel opent om negen uur.", example_en="The store opens at nine."),
     verb("sluiten", "sluit", "to close", [], past="sloot sloten", pp="gesloten",
          example="Sluit de deur, alsjeblieft.", example_en="Close the door, please."),
     verb("proberen", "probeer", "to try", [],
@@ -809,7 +809,7 @@ ik kan niet meer | I can't take any more; I'm full
 zin hebben in | to feel like, to look forward to | to have mind in
 nodig hebben | to need | to have necessary
 aan de beurt zijn | to be someone's turn | to be at the turn
-in de rij staan | to queue | to stand in the row
+in de rij staan | to wait in line | to stand in the row
 boodschappen doen | to do the grocery shopping | to do errands
 op tijd | on time
 te laat | too late; late
@@ -839,7 +839,7 @@ toen | when (one time in the past) | conj-subordinating | Toen ik thuiskwam, sli
 terwijl | while | conj-subordinating | Hij kookt terwijl ik werk. | He cooks while I work.
 voordat | before | conj-subordinating | Bel me voordat je komt. | Call me before you come.
 nadat | after | conj-subordinating | Nadat we gegeten hadden, gingen we wandelen. | After we had eaten, we went for a walk. | Nadat we hadden gegeten, gingen we wandelen.
-wanneer | when (whenever, or in future) | conj-subordinating | Wanneer het mooi weer is, fietsen we. | When the weather's nice, we cycle. | Wanneer het weer mooi is, fietsen we.
+wanneer | when (whenever, or in the future) | conj-subordinating | Wanneer het mooi weer is, fietsen we. | When the weather's nice, we cycle. | Wanneer het weer mooi is, fietsen we.
 """,
     ["voegwoorden"],
 )
@@ -922,7 +922,7 @@ LABELS = {
 
 PACK = pack(
     "nl-everyday-v1",
-    10,
+    11,
     "nl",
     "Nederlands · Dagelijks (A2)",
     ITEMS,

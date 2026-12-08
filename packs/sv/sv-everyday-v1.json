@@ -1,7 +1,7 @@
 {
   "$schema": "https://maxmb15.github.io/maxlango-content/schema/pack-v1.json",
   "id": "sv-everyday-v1",
-  "version": 2,
+  "version": 3,
   "language": "sv",
   "name": "Svenska · Vardag (A2)",
   "author": "Max Boksem",
@@ -147,7 +147,7 @@
       "kind": "misc",
       "id": "sv-preteritum",
       "title": "The past tense",
-      "body_md": "The **preteritum** is the simple past: *I worked, I bought, I lived*. Like every Swedish tense, it has one form for all persons.\n\n| Group | Infinitive | Present | Past | Rule |\n| --- | --- | --- | --- | --- |\n| 1 | arbeta | arbetar | arbetade | add -de |\n| 2 | stänga, höra | stänger, hör | stängde, hörde | drop -a, add -de |\n| 2 | köpa, läsa | köper, läser | köpte, läste | after k, p, s, t, x: -te |\n| 3 | bo, tro | bor, tror | bodde, trodde | add -dde |\n| 4 | skriva, gå | skriver, går | skrev, gick | learn them one by one (next page) |\n\nFor group 2, say the stem aloud. If it ends in a voiceless sound (k, p, s, t, x), the past ends in **-te**: *köpte, läste, tyckte*. Otherwise it's **-de**: *stängde, ringde, hörde*.\n\n## Past or perfect?\n\nUse the past tense when you say, or mean, *when*: a finished time in the past.\n\n| Past tense | Perfect |\n| --- | --- |\n| I går ringde jag mamma. | Jag har ringt mamma. |\n| Förra året bodde vi i Malmö. | Vi har bott i Malmö. |\n| Filmen började klockan åtta. | Filmen har börjat. |\n\nA question with **när** about the past always takes the past tense: *När kom du hem?*, never *När har du kommit hem?*\n\n## Where Swedish uses the past and English doesn't\n\nSwedes react to something happening right now in the past tense:\n\n- *Det var gott!* (said while eating: This is good!)\n- *Vad hette du nu igen?* (What's your name again?)\n- *Det var snällt av dig.* (That's kind of you.)\n\n## Hade and the supine\n\n*Hade* plus the supine is the past perfect, *had done*, used as in English: *När vi kom fram hade filmen redan börjat.* (When we got there, the film had already started.)\n\n:::examples\n- I går lagade jag middag. — Yesterday I made dinner.\n- Vi tittade på en film i lördags. — We watched a film last Saturday.\n- Hon köpte en ny cykel förra veckan. — She bought a new bike last week.\n:::\n\n:::predict{prompt=\"de (prata)\" answer=\"pratade\"}\n:::\n\n:::predict{prompt=\"jag (läsa)\" answer=\"läste\"}\n:::\n\n:::cloze{sentence=\"Vi ___ till Uppsala för två år sedan.\" blank=\"flyttade\"}\n:::",
+      "body_md": "The **preteritum** is the simple past: *I worked, I bought, I lived*. Like every Swedish tense, it has one form for all persons.\n\n| Group | Infinitive | Present | Past | Rule |\n| --- | --- | --- | --- | --- |\n| 1 | arbeta | arbetar | arbetade | add -de |\n| 2 | stänga, höra | stänger, hör | stängde, hörde | drop -a, add -de |\n| 2 | köpa, läsa | köper, läser | köpte, läste | after k, p, s, t, x: -te |\n| 3 | bo, tro | bor, tror | bodde, trodde | add -dde |\n| 4 | skriva, gå | skriver, går | skrev, gick | learn them one by one (next page) |\n\nFor group 2, say the stem aloud. If it ends in a voiceless sound (k, p, s, t, x), the past ends in **-te**: *köpte, läste, tyckte*. Otherwise it's **-de**: *stängde, ringde, hörde*.\n\n## Past or perfect?\n\nUse the past tense when you say, or mean, *when*: a finished time in the past.\n\n| Past tense | Perfect |\n| --- | --- |\n| I går ringde jag mamma. | Jag har ringt mamma. |\n| Förra året bodde vi i Malmö. | Vi har bott i Malmö. |\n| Filmen började klockan åtta. | Filmen har börjat. |\n\nA question with **när** about the past always takes the past tense: *När kom du hem?*, never *När har du kommit hem?*\n\n## Where Swedish uses the past and English doesn't\n\nSwedes react to something happening right now in the past tense:\n\n- *Det var gott!* (said while eating: This is good!)\n- *Vad hette du nu igen?* (What's your name again?)\n- *Det var snällt av dig.* (That's kind of you.)\n\n## Hade and the supine\n\n*Hade* plus the supine is the past perfect, *had done*, used as in English: *När vi kom fram hade filmen redan börjat.* (When we got there, the movie had already started.)\n\n:::examples\n- I går lagade jag middag. — Yesterday I made dinner.\n- Vi tittade på en film i lördags. — We watched a movie last Saturday.\n- Hon köpte en ny cykel förra veckan. — She bought a new bike last week.\n:::\n\n:::predict{prompt=\"de (prata)\" answer=\"pratade\"}\n:::\n\n:::predict{prompt=\"jag (läsa)\" answer=\"läste\"}\n:::\n\n:::cloze{sentence=\"Vi ___ till Uppsala för två år sedan.\" blank=\"flyttade\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:sv-preteritum"
@@ -178,7 +178,7 @@
       "kind": "misc",
       "id": "sv-future",
       "title": "Talking about the future",
-      "body_md": "Swedish has no single future tense. It has three ways to talk about what's coming, and the one you pick says why you think it will happen.\n\n| Form | Use | Example |\n| --- | --- | --- |\n| present + time word | plans and timetables; the everyday choice | Jag åker till Göteborg i morgon. |\n| ska + infinitive | a plan, a decision, a promise | Vi ska flytta i vår. |\n| kommer att + infinitive | a prediction that is nobody's plan | Det kommer att bli kallt i natt. |\n\nThe difference is real. *Jag ska bli läkare* is a plan: I'm going to be a doctor. *Du kommer att bli en bra läkare* is a prediction: you'll make a good doctor.\n\n## More jobs for ska\n\n- A suggestion: *Ska vi gå?* (Shall we go?)\n- What someone is supposed to do: *Du ska ta medicinen två gånger om dagen.*\n- What you've heard: *Det ska regna i morgon* (It's supposed to rain tomorrow, says the forecast).\n\nIn speech the *att* in *kommer att* often disappears: *Det kommer bli bra.* Writing it with *att* is the safe choice.\n\n## Classic mistakes\n\n- **Vill is not *will*.** *Jag vill komma* means \"I want to come\". For the future, use *ska* or *kommer att*.\n- **Kommer att for your own plans.** *Jag kommer att gå på bio i kväll* sounds like a forecast about yourself. Say *Jag ska gå på bio i kväll*, or just *Jag går på bio i kväll*.\n\nOne more: **tänker** + infinitive is a firm intention, often a defiant one: *Jag tänker inte betala!* (I'm not paying!)\n\n:::examples\n- Vi ska äta middag hos Lisa på lördag. — We're having dinner at Lisa's on Saturday.\n- Det kommer att gå bra, ska du se. — It'll be fine, you'll see.\n- Tåget går klockan sju i morgon. — The train leaves at seven tomorrow.\n:::\n\n:::cloze{sentence=\"Det ___ att snöa i helgen.\" blank=\"kommer\"}\n:::",
+      "body_md": "Swedish has no single future tense. It has three ways to talk about what's coming, and the one you pick says why you think it will happen.\n\n| Form | Use | Example |\n| --- | --- | --- |\n| present + time word | plans and schedules; the everyday choice | Jag åker till Göteborg i morgon. |\n| ska + infinitive | a plan, a decision, a promise | Vi ska flytta i vår. |\n| kommer att + infinitive | a prediction that is nobody's plan | Det kommer att bli kallt i natt. |\n\nThe difference is real. *Jag ska bli läkare* is a plan: I'm going to be a doctor. *Du kommer att bli en bra läkare* is a prediction: you'll make a good doctor.\n\n## More jobs for ska\n\n- A suggestion: *Ska vi gå?* (Shall we go?)\n- What someone is supposed to do: *Du ska ta medicinen två gånger om dagen.*\n- What you've heard: *Det ska regna i morgon* (It's supposed to rain tomorrow, says the forecast).\n\nIn speech the *att* in *kommer att* often disappears: *Det kommer bli bra.* Writing it with *att* is the safe choice.\n\n## Classic mistakes\n\n- **Vill is not *will*.** *Jag vill komma* means \"I want to come\". For the future, use *ska* or *kommer att*.\n- **Kommer att for your own plans.** *Jag kommer att gå på bio i kväll* sounds like a forecast about yourself. Say *Jag ska gå på bio i kväll*, or just *Jag går på bio i kväll*.\n\nOne more: **tänker** + infinitive is a firm intention, often a defiant one: *Jag tänker inte betala!* (I'm not paying!)\n\n:::examples\n- Vi ska äta middag hos Lisa på lördag. — We're having dinner at Lisa's on Saturday.\n- Det kommer att gå bra, ska du se. — It'll be fine, you'll see.\n- Tåget går klockan sju i morgon. — The train leaves at seven tomorrow.\n:::\n\n:::cloze{sentence=\"Det ___ att snöa i helgen.\" blank=\"kommer\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:sv-future"
@@ -212,7 +212,7 @@
       "kind": "misc",
       "id": "sv-particle-verbs",
       "title": "Particle verbs: tycka om",
-      "body_md": "Like English, Swedish has verbs that need a small extra word to make their meaning: *ta med* (bring), *stänga av* (switch off), *tycka om* (like). Swedes call the small word a **particle**, and the thing to know is that **the particle takes the stress**, not the verb.\n\n| Verb | On its own | With the particle |\n| --- | --- | --- |\n| tycka | think (have an opinion) | tycka om: like |\n| hälsa | greet | hälsa på: visit |\n| ta | take | ta med: bring |\n| stänga | close | stänga av: switch off |\n| sätta | put | sätta på: switch on; put on |\n| komma | come | komma ihåg: remember |\n| känna | know, feel | känna igen: recognise |\n| hålla | hold | hålla med: agree |\n\n## Stress changes the meaning\n\nStress the small word and it's a particle verb. Stress the verb and the small word is an ordinary preposition:\n\n- *Jag tycker **om** dig.* (I like you.)\n- *Vad **tycker** du om filmen?* (What do you think of the film?)\n- *Vi ska hälsa **på** mormor.* (We're going to visit Grandma.)\n- *Hon **hälsade** på mig.* (She said hello to me.)\n\n## Where the particle goes\n\nUnlike Dutch and German, Swedish doesn't send the particle to the end of the sentence or glue it to the front of a finite verb. It follows the verb. In a main clause, *inte* and other short adverbs come in between (in a bisats they go before the verb: *om du inte kommer ihåg*):\n\n- *Jag kommer inte ihåg hans namn.* (I can't remember his name.)\n\nAnd unlike English, a pronoun object comes after the particle: *Stäng av den!* (Switch it off!) *Sätt på den!* (Turn it on!)\n\n:::examples\n- Jag tycker om att laga mat. — I like cooking.\n- Kommer du ihåg mig? — Do you remember me?\n- Jag håller med dig. — I agree with you.\n:::\n\n:::cloze{sentence=\"Kan du stänga ___ tv:n? Jag ska sova.\" blank=\"av\"}\n:::",
+      "body_md": "Like English, Swedish has verbs that need a small extra word to make their meaning: *ta med* (bring), *stänga av* (switch off), *tycka om* (like). Swedes call the small word a **particle**, and the thing to know is that **the particle takes the stress**, not the verb.\n\n| Verb | On its own | With the particle |\n| --- | --- | --- |\n| tycka | think (have an opinion) | tycka om: like |\n| hälsa | greet | hälsa på: visit |\n| ta | take | ta med: bring |\n| stänga | close | stänga av: switch off |\n| sätta | put | sätta på: switch on; put on |\n| komma | come | komma ihåg: remember |\n| känna | know, feel | känna igen: recognize |\n| hålla | hold | hålla med: agree |\n\n## Stress changes the meaning\n\nStress the small word and it's a particle verb. Stress the verb and the small word is an ordinary preposition:\n\n- *Jag tycker **om** dig.* (I like you.)\n- *Vad **tycker** du om filmen?* (What do you think of the movie?)\n- *Vi ska hälsa **på** mormor.* (We're going to visit Grandma.)\n- *Hon **hälsade** på mig.* (She said hello to me.)\n\n## Where the particle goes\n\nUnlike Dutch and German, Swedish doesn't send the particle to the end of the sentence or glue it to the front of a finite verb. It follows the verb. In a main clause, *inte* and other short adverbs come in between (in a bisats they go before the verb: *om du inte kommer ihåg*):\n\n- *Jag kommer inte ihåg hans namn.* (I can't remember his name.)\n\nAnd unlike English, a pronoun object comes after the particle: *Stäng av den!* (Switch it off!) *Sätt på den!* (Turn it on!)\n\n:::examples\n- Jag tycker om att laga mat. — I like cooking.\n- Kommer du ihåg mig? — Do you remember me?\n- Jag håller med dig. — I agree with you.\n:::\n\n:::cloze{sentence=\"Kan du stänga ___ tv:n? Jag ska sova.\" blank=\"av\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:sv-particle-verbs"
@@ -229,7 +229,7 @@
       "kind": "misc",
       "id": "sv-modal-verbs",
       "title": "Kan, vill, måste, får",
-      "body_md": "Modal verbs add a shade of meaning to another verb: ability, wish, need, permission. The second verb is a plain infinitive, with **no att**: *Jag kan simma*, never *Jag kan att simma*.\n\n| Infinitive | Present | Past | English |\n| --- | --- | --- | --- |\n| kunna | kan | kunde | can, be able to |\n| vilja | vill | ville | want |\n| måste | måste | måste | must, have to |\n| skola | ska | skulle | shall, will |\n| få | får | fick | may; get to |\n| böra | bör | borde | should, ought to |\n\n## Får: allowed, or have to\n\n*Får jag låna din cykel?* asks for permission: May I borrow your bike? But *Du får vänta lite* means \"You'll have to wait a bit\". The context tells you which.\n\n## The måste trap\n\n*Du måste komma* is \"you must come\". The negative doesn't work the way English speakers expect:\n\n| English | Swedish |\n| --- | --- |\n| You don't have to come. | Du behöver inte komma. |\n| You mustn't come. | Du får inte komma. |\n\n## Six more verbs that work the same way\n\n| Verb | Meaning |\n| --- | --- |\n| behöva | need |\n| bruka | usually do |\n| hinna | have time to, make it |\n| orka | have the energy to |\n| våga | dare |\n| slippa | not have to, get out of |\n\n*Brukar* is how Swedes say \"usually\": *Jag brukar dricka te* is literally \"I use to drink tea\". *Vanligtvis* is correct too, but it sounds stiff in conversation.\n\n*Orka* and *slippa* have no English match. *Jag orkar inte* is \"I can't face it, I'm too tired\". *Vi slipper diska* is \"We get out of doing the washing-up\".\n\n:::examples\n- Kan du hjälpa mig? — Can you help me?\n- Vi hann inte äta frukost. — We didn't have time for breakfast.\n- Jag orkar inte gå ut i kväll. — I can't face going out tonight.\n:::\n\n:::sort{groups=\"Utan att: kan, vill, måste, brukar | Med att: älskar, glömmer, lovar, planerar\"}\n:::",
+      "body_md": "Modal verbs add a shade of meaning to another verb: ability, wish, need, permission. The second verb is a plain infinitive, with **no att**: *Jag kan simma*, never *Jag kan att simma*.\n\n| Infinitive | Present | Past | English |\n| --- | --- | --- | --- |\n| kunna | kan | kunde | can, be able to |\n| vilja | vill | ville | want |\n| måste | måste | måste | must, have to |\n| skola | ska | skulle | shall, will |\n| få | får | fick | may; get to |\n| böra | bör | borde | should, ought to |\n\n## Får: allowed, or have to\n\n*Får jag låna din cykel?* asks for permission: May I borrow your bike? But *Du får vänta lite* means \"You'll have to wait a bit\". The context tells you which.\n\n## The måste trap\n\n*Du måste komma* is \"you must come\". The negative doesn't work the way English speakers expect:\n\n| English | Swedish |\n| --- | --- |\n| You don't have to come. | Du behöver inte komma. |\n| You mustn't come. | Du får inte komma. |\n\n## Six more verbs that work the same way\n\n| Verb | Meaning |\n| --- | --- |\n| behöva | need |\n| bruka | usually do |\n| hinna | have time to, make it |\n| orka | have the energy to |\n| våga | dare |\n| slippa | not have to, get out of |\n\n*Brukar* is how Swedes say \"usually\": *Jag brukar dricka te* is literally \"I use to drink tea\". *Vanligtvis* is correct too, but it sounds stiff in conversation.\n\n*Orka* and *slippa* have no English match. *Jag orkar inte* is \"I can't face it, I'm too tired\". *Vi slipper diska* is \"We get out of doing the dishes\".\n\n:::examples\n- Kan du hjälpa mig? — Can you help me?\n- Vi hann inte äta frukost. — We didn't have time for breakfast.\n- Jag orkar inte gå ut i kväll. — I can't face going out tonight.\n:::\n\n:::sort{groups=\"Utan att: kan, vill, måste, brukar | Med att: älskar, glömmer, lovar, planerar\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:sv-modal-verbs"
@@ -274,7 +274,7 @@
       "kind": "misc",
       "id": "sv-s-verbs",
       "title": "Verbs that end in -s",
-      "body_md": "Some Swedish verbs end in **-s** in every form. You've already met two: *vi ses* (see you) and *det finns* (there is). They come in three kinds.\n\n## Verbs that only exist with -s\n\nThey look passive, but they mean something active:\n\n| Infinitive | Present | Past | Supine | English |\n| --- | --- | --- | --- | --- |\n| hoppas | hoppas | hoppades | hoppats | hope |\n| lyckas | lyckas | lyckades | lyckats | succeed, manage |\n| andas | andas | andades | andats | breathe |\n| minnas | minns | mindes | mints | remember |\n| trivas | trivs | trivdes | trivts | like it (somewhere), feel at home |\n| finnas | finns | fanns | funnits | exist; there is |\n\nThere's no **-r** in the present: *jag hoppas*, never *jag hoppars*. Verbs like *minnas* and *trivas* also drop the **a**: *minns, trivs*.\n\n*Trivas* has no English match. *Jag trivs i Sverige* means \"I like living in Sweden, I feel at home here\". *Hon trivs bra med sina kollegor* means she gets on well at work.\n\n## Doing something to each other\n\nThe -s can also mean *each other*:\n\n| Verb | English |\n| --- | --- |\n| ses | see each other |\n| träffas | meet |\n| höras | talk (on the phone) |\n| kramas | hug |\n| slåss | fight |\n\nThat's why Swedes say goodbye with *Vi ses!* and *Vi hörs!*\n\n## The passive\n\nAdded to almost any verb, -s also makes a passive: *Huset byggdes 1890* (The house was built in 1890). The B1 pack covers it.\n\n:::examples\n- Jag hoppas att du kommer. — I hope you'll come.\n- Minns du vår första semester? — Do you remember our first holiday?\n- Det finns ingen mjölk kvar. — There's no milk left.\n:::\n\n:::cloze{sentence=\"Hur ___ du på nya jobbet?\" blank=\"trivs\"}\n:::",
+      "body_md": "Some Swedish verbs end in **-s** in every form. You've already met two: *vi ses* (see you) and *det finns* (there is). They come in three kinds.\n\n## Verbs that only exist with -s\n\nThey look passive, but they mean something active:\n\n| Infinitive | Present | Past | Supine | English |\n| --- | --- | --- | --- | --- |\n| hoppas | hoppas | hoppades | hoppats | hope |\n| lyckas | lyckas | lyckades | lyckats | succeed, manage |\n| andas | andas | andades | andats | breathe |\n| minnas | minns | mindes | mints | remember |\n| trivas | trivs | trivdes | trivts | like it (somewhere), feel at home |\n| finnas | finns | fanns | funnits | exist; there is |\n\nThere's no **-r** in the present: *jag hoppas*, never *jag hoppars*. Verbs like *minnas* and *trivas* also drop the **a**: *minns, trivs*.\n\n*Trivas* has no English match. *Jag trivs i Sverige* means \"I like living in Sweden, I feel at home here\". *Hon trivs bra med sina kollegor* means she gets on well at work.\n\n## Doing something to each other\n\nThe -s can also mean *each other*:\n\n| Verb | English |\n| --- | --- |\n| ses | see each other |\n| träffas | meet |\n| höras | talk (on the phone) |\n| kramas | hug |\n| slåss | fight |\n\nThat's why Swedes say goodbye with *Vi ses!* and *Vi hörs!*\n\n## The passive\n\nAdded to almost any verb, -s also makes a passive: *Huset byggdes 1890* (The house was built in 1890). The B1 pack covers it.\n\n:::examples\n- Jag hoppas att du kommer. — I hope you'll come.\n- Minns du vår första semester? — Do you remember our first vacation?\n- Det finns ingen mjölk kvar. — There's no milk left.\n:::\n\n:::cloze{sentence=\"Hur ___ du på nya jobbet?\" blank=\"trivs\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:sv-s-verbs"
@@ -291,7 +291,7 @@
       "kind": "misc",
       "id": "sv-time-expressions",
       "title": "I, på, om: time words",
-      "body_md": "Swedish uses its small prepositions for time in ways that don't map onto English. A few patterns cover most of it.\n\n## Ago, for, in\n\n| English | Swedish |\n| --- | --- |\n| two years ago | för två år sedan |\n| for two years | i två år |\n| in two hours (from now) | om två timmar |\n| in two hours (it took that long) | på två timmar |\n| since Monday | sedan i måndags |\n\n- *Jag bodde i London i två år.* (I lived in London for two years.)\n- *Vi går om en kvart.* (We're leaving in a quarter of an hour.)\n- *Jag läste boken på två dagar.* (I read the book in two days.)\n\n*Sedan* is written in full and said **sen**.\n\n## Last, this coming, in general\n\nThis is the most Swedish part. For days and seasons, **i** with an old **-s** form means *last*, and plain **på** or **i** means *this coming*:\n\n| Last ... | This coming ... | In general |\n| --- | --- | --- |\n| i måndags | på måndag | på måndagar |\n| i lördags | på lördag | på lördagar |\n| i somras | i sommar | på sommaren |\n| i vintras | i vinter | på vintern |\n| i höstas | i höst | på hösten |\n| i våras | i vår | på våren |\n\n## Parts of the day\n\n| Swedish | English |\n| --- | --- |\n| i morse | this morning (it's over) |\n| i eftermiddag | this afternoon |\n| i kväll | this evening, tonight |\n| i natt | tonight; last night |\n| i går kväll | last night, yesterday evening |\n| på morgonen | in the morning (in general) |\n\n*I natt* takes its meaning from the verb: *I natt sov jag dåligt* (I slept badly last night), *I natt ska vi sova i tält* (Tonight we're sleeping in a tent).\n\n## Nästa and förra\n\n*Nästa vecka* is next week and *förra veckan* is last week. The noun after *förra* takes the definite ending; after *nästa*, it doesn't.\n\n:::examples\n- Vi var i Italien i somras. — We were in Italy last summer.\n- Jag ringer dig om en stund. — I'll call you in a bit.\n- Affären har varit stängd sedan i fredags. — The shop has been shut since last Friday.\n:::\n\n:::cloze{sentence=\"Vi flyttade hit för tre år ___.\" blank=\"sedan\"}\n:::\n\n:::cloze{sentence=\"Tåget går ___ tio minuter.\" blank=\"om\"}\n:::",
+      "body_md": "Swedish uses its small prepositions for time in ways that don't map onto English. A few patterns cover most of it.\n\n## Ago, for, in\n\n| English | Swedish |\n| --- | --- |\n| two years ago | för två år sedan |\n| for two years | i två år |\n| in two hours (from now) | om två timmar |\n| in two hours (it took that long) | på två timmar |\n| since Monday | sedan i måndags |\n\n- *Jag bodde i London i två år.* (I lived in London for two years.)\n- *Vi går om en kvart.* (We're leaving in a quarter of an hour.)\n- *Jag läste boken på två dagar.* (I read the book in two days.)\n\n*Sedan* is written in full and said **sen**.\n\n## Last, this coming, in general\n\nThis is the most Swedish part. For days and seasons, **i** with an old **-s** form means *last*, and plain **på** or **i** means *this coming*:\n\n| Last ... | This coming ... | In general |\n| --- | --- | --- |\n| i måndags | på måndag | på måndagar |\n| i lördags | på lördag | på lördagar |\n| i somras | i sommar | på sommaren |\n| i vintras | i vinter | på vintern |\n| i höstas | i höst | på hösten |\n| i våras | i vår | på våren |\n\n## Parts of the day\n\n| Swedish | English |\n| --- | --- |\n| i morse | this morning (it's over) |\n| i eftermiddag | this afternoon |\n| i kväll | this evening, tonight |\n| i natt | tonight; last night |\n| i går kväll | last night, yesterday evening |\n| på morgonen | in the morning (in general) |\n\n*I natt* takes its meaning from the verb: *I natt sov jag dåligt* (I slept badly last night), *I natt ska vi sova i tält* (Tonight we're sleeping in a tent).\n\n## Nästa and förra\n\n*Nästa vecka* is next week and *förra veckan* is last week. The noun after *förra* takes the definite ending; after *nästa*, it doesn't.\n\n:::examples\n- Vi var i Italien i somras. — We were in Italy last summer.\n- Jag ringer dig om en stund. — I'll call you in a bit.\n- Affären har varit stängd sedan i fredags. — The store has been shut since last Friday.\n:::\n\n:::cloze{sentence=\"Vi flyttade hit för tre år ___.\" blank=\"sedan\"}\n:::\n\n:::cloze{sentence=\"Tåget går ___ tio minuter.\" blank=\"om\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:sv-time-expressions"
@@ -308,13 +308,13 @@
       "kind": "noun",
       "id": "troja",
       "primary_form": "tröja",
-      "gloss": "jumper, sweater",
+      "gloss": "sweater",
       "extras": {
         "article": "en",
         "definite": "tröjan",
         "plural": "tröjor",
         "example": "Ta på dig en varm tröja.",
-        "example_en": "Put on a warm jumper."
+        "example_en": "Put on a warm sweater."
       },
       "tags": [
         "clothing",
@@ -543,7 +543,7 @@
       "gloss": "the day after tomorrow",
       "extras": {
         "example": "Paketet kommer i övermorgon.",
-        "example_en": "The parcel arrives the day after tomorrow."
+        "example_en": "The package arrives the day after tomorrow."
       },
       "tags": [
         "time"
@@ -560,7 +560,7 @@
         "past": "städade",
         "group": "1",
         "example": "Vi städar lägenheten på lördagar.",
-        "example_en": "We clean the flat on Saturdays."
+        "example_en": "We clean the apartment on Saturdays."
       },
       "tags": [
         "presens",
@@ -728,7 +728,7 @@
       "gloss": "next week",
       "extras": {
         "example": "Nästa vecka har jag semester.",
-        "example_en": "I'm on holiday next week."
+        "example_en": "I'm on vacation next week."
       },
       "tags": [
         "time"
@@ -773,14 +773,14 @@
       "kind": "verb",
       "id": "diska",
       "primary_form": "diska",
-      "gloss": "to do the washing-up",
+      "gloss": "to do the dishes",
       "extras": {
         "auxiliary": "ha",
         "supine": "diskat",
         "past": "diskade",
         "group": "1",
         "example": "Jag lagar mat och du diskar.",
-        "example_en": "I cook and you do the washing-up."
+        "example_en": "I cook and you do the dishes."
       },
       "tags": [
         "presens",
@@ -1144,7 +1144,7 @@
           "pl": "öppna"
         },
         "example": "Är affären öppen på söndag?",
-        "example_en": "Is the shop open on Sunday?"
+        "example_en": "Is the store open on Sunday?"
       },
       "tags": [
         "adjektiv"
@@ -1195,7 +1195,7 @@
         "past": "träffade",
         "group": "1",
         "example": "Jag träffade min fru på universitetet.",
-        "example_en": "I met my wife at university."
+        "example_en": "I met my wife in college."
       },
       "tags": [
         "presens"
@@ -1624,7 +1624,7 @@
         "past": "sprang",
         "group": "4",
         "example": "Han springer fem kilometer varje morgon.",
-        "example_en": "He runs five kilometres every morning."
+        "example_en": "He runs five kilometers every morning."
       },
       "tags": [
         "presens"
@@ -1693,7 +1693,7 @@
           "pl": "korta"
         },
         "example": "Filmen var ganska kort.",
-        "example_en": "The film was quite short."
+        "example_en": "The movie was quite short."
       },
       "tags": [
         "adjektiv"
@@ -1888,13 +1888,13 @@
       "kind": "noun",
       "id": "semester",
       "primary_form": "semester",
-      "gloss": "holiday, vacation",
+      "gloss": "vacation",
       "extras": {
         "article": "en",
         "definite": "semestern",
         "plural": "semestrar",
         "example": "Vi har semester hela juli.",
-        "example_en": "We're on holiday all of July."
+        "example_en": "We're on vacation all of July."
       },
       "tags": [
         "travel",
@@ -2006,7 +2006,7 @@
         "definite": "chefen",
         "plural": "chefer",
         "example": "Min chef är på semester.",
-        "example_en": "My boss is on holiday."
+        "example_en": "My boss is on vacation."
       },
       "tags": [
         "work",
@@ -2122,7 +2122,7 @@
         "definite": "kontoret",
         "plural": "kontor",
         "example": "Kontoret ligger i centrum.",
-        "example_en": "The office is in the centre."
+        "example_en": "The office is downtown."
       },
       "tags": [
         "work",
@@ -2557,13 +2557,13 @@
       "kind": "noun",
       "id": "vardcentral",
       "primary_form": "vårdcentral",
-      "gloss": "health centre, GP surgery",
+      "gloss": "health center, clinic",
       "extras": {
         "article": "en",
         "definite": "vårdcentralen",
         "plural": "vårdcentraler",
         "example": "Jag har en tid på vårdcentralen.",
-        "example_en": "I have an appointment at the health centre."
+        "example_en": "I have an appointment at the health center."
       },
       "tags": [
         "health",
@@ -2658,13 +2658,13 @@
       "kind": "noun",
       "id": "apotek",
       "primary_form": "apotek",
-      "gloss": "pharmacy, chemist's",
+      "gloss": "pharmacy",
       "extras": {
         "article": "ett",
         "definite": "apoteket",
         "plural": "apotek",
         "example": "Apoteket stänger klockan sju.",
-        "example_en": "The chemist's closes at seven."
+        "example_en": "The pharmacy closes at seven."
       },
       "tags": [
         "health",
@@ -2900,7 +2900,7 @@
       "extras": {
         "role": "conn-sequence",
         "example": "Vi åt middag och efteråt gick vi på bio.",
-        "example_en": "We had dinner and afterwards we went to the cinema."
+        "example_en": "We had dinner and afterwards we went to the movies."
       },
       "tags": [
         "sambandsord"
@@ -3027,13 +3027,13 @@
       "kind": "noun",
       "id": "film",
       "primary_form": "film",
-      "gloss": "film",
+      "gloss": "movie",
       "extras": {
         "article": "en",
         "definite": "filmen",
         "plural": "filmer",
         "example": "Har du sett den nya filmen?",
-        "example_en": "Have you seen the new film?"
+        "example_en": "Have you seen the new movie?"
       },
       "tags": [
         "leisure",
@@ -3171,7 +3171,7 @@
         "group": "1",
         "particle": "på",
         "example": "Vi hälsar på mormor i helgen.",
-        "example_en": "We're visiting Grandma at the weekend."
+        "example_en": "We're visiting Grandma on the weekend."
       },
       "tags": [
         "presens",
@@ -3216,13 +3216,13 @@
       "kind": "noun",
       "id": "fotboll",
       "primary_form": "fotboll",
-      "gloss": "football",
+      "gloss": "soccer",
       "extras": {
         "article": "en",
         "definite": "fotbollen",
         "plural": "fotbollar",
         "example": "Han spelar fotboll två gånger i veckan.",
-        "example_en": "He plays football twice a week."
+        "example_en": "He plays soccer twice a week."
       },
       "tags": [
         "leisure",
@@ -3254,7 +3254,7 @@
       "extras": {
         "literal": "can I get",
         "example": "Kan jag få notan, tack?",
-        "example_en": "Could I have the bill, please?"
+        "example_en": "Could I have the check, please?"
       },
       "tags": [
         "expressions"
@@ -3272,7 +3272,7 @@
         "group": "4",
         "particle": "med",
         "example": "Ta med en tröja, det blir kallt.",
-        "example_en": "Bring a jumper, it'll get cold."
+        "example_en": "Bring a sweater, it'll get cold."
       },
       "tags": [
         "presens",
@@ -3377,7 +3377,7 @@
         "group": "2a",
         "particle": "av",
         "example": "Stäng av telefonen under filmen.",
-        "example_en": "Switch your phone off during the film."
+        "example_en": "Switch your phone off during the movie."
       },
       "tags": [
         "presens",
@@ -3426,7 +3426,7 @@
       "extras": {
         "role": "conj-subordinating",
         "example": "Han lagar mat medan jag dukar bordet.",
-        "example_en": "He cooks while I lay the table.",
+        "example_en": "He cooks while I set the table.",
         "example_alternatives": [
           "Medan jag dukar bordet lagar han mat."
         ]
@@ -3540,7 +3540,7 @@
       "kind": "adjective",
       "id": "mysig",
       "primary_form": "mysig",
-      "gloss": "cosy",
+      "gloss": "cozy",
       "extras": {
         "forms": {
           "en": "mysig",
@@ -3548,7 +3548,7 @@
           "pl": "mysiga"
         },
         "example": "Vilket mysigt kafé!",
-        "example_en": "What a cosy café!"
+        "example_en": "What a cozy café!"
       },
       "tags": [
         "adjektiv"
@@ -3764,13 +3764,13 @@
       "kind": "noun",
       "id": "kassa",
       "primary_form": "kassa",
-      "gloss": "till, checkout",
+      "gloss": "register, checkout",
       "extras": {
         "article": "en",
         "definite": "kassan",
         "plural": "kassor",
         "example": "Betala i kassan, tack.",
-        "example_en": "Please pay at the till."
+        "example_en": "Please pay at the register."
       },
       "tags": [
         "shopping",
@@ -3795,13 +3795,13 @@
       "kind": "noun",
       "id": "ko",
       "primary_form": "kö",
-      "gloss": "queue",
+      "gloss": "line (of people)",
       "extras": {
         "article": "en",
         "definite": "kön",
         "plural": "köer",
         "example": "Det är lång kö till kassan.",
-        "example_en": "There's a long queue for the till."
+        "example_en": "There's a long line at the register."
       },
       "tags": [
         "shopping",
@@ -4012,7 +4012,7 @@
       "kind": "noun",
       "id": "mataffar",
       "primary_form": "mataffär",
-      "gloss": "supermarket, grocery shop",
+      "gloss": "supermarket, grocery store",
       "extras": {
         "article": "en",
         "definite": "mataffären",
@@ -4036,7 +4036,7 @@
         "past": "hann",
         "group": "4",
         "example": "Hinner vi äta innan filmen?",
-        "example_en": "Do we have time to eat before the film?"
+        "example_en": "Do we have time to eat before the movie?"
       },
       "tags": [
         "presens"
@@ -4240,7 +4240,7 @@
           "pl": "oroliga"
         },
         "example": "Mamma blir orolig när jag kommer hem sent.",
-        "example_en": "Mum gets worried when I come home late."
+        "example_en": "Mom gets worried when I come home late."
       },
       "tags": [
         "adjektiv",
@@ -4333,7 +4333,7 @@
       "kind": "noun",
       "id": "spis",
       "primary_form": "spis",
-      "gloss": "cooker, stove",
+      "gloss": "stove",
       "extras": {
         "article": "en",
         "definite": "spisen",
@@ -4537,7 +4537,7 @@
       "kind": "noun",
       "id": "kompis",
       "primary_form": "kompis",
-      "gloss": "friend, mate",
+      "gloss": "friend, buddy",
       "extras": {
         "article": "en",
         "definite": "kompisen",
@@ -4961,12 +4961,12 @@
       "kind": "noun",
       "id": "godis",
       "primary_form": "godis",
-      "gloss": "sweets, candy",
+      "gloss": "candy",
       "extras": {
         "article": "ett",
         "definite": "godiset",
         "example": "Hur mycket godis har du ätit?",
-        "example_en": "How many sweets have you eaten?"
+        "example_en": "How much candy have you eaten?"
       },
       "tags": [
         "food",
@@ -4996,11 +4996,11 @@
       "kind": "phrase",
       "id": "ga-pa-bio",
       "primary_form": "gå på bio",
-      "gloss": "to go to the cinema",
+      "gloss": "to go to the movies",
       "extras": {
         "literal": "go on cinema",
         "example": "Ska vi gå på bio i helgen?",
-        "example_en": "Shall we go to the cinema at the weekend?"
+        "example_en": "Shall we go to the movies on the weekend?"
       },
       "tags": [
         "expressions"
@@ -5034,7 +5034,7 @@
         "past": "fanns",
         "group": "4",
         "example": "Finns det en bankomat här i närheten?",
-        "example_en": "Is there a cash machine near here?"
+        "example_en": "Is there an ATM near here?"
       },
       "tags": [
         "presens",
@@ -5105,7 +5105,7 @@
         "handla"
       ],
       "page_id": "sv-perfekt",
-      "subtitle": "To forget, use, clean, wash, wash up and shop"
+      "subtitle": "To forget, use, clean, wash, do the dishes and shop"
     },
     {
       "title": "Ringde du?",
@@ -5283,7 +5283,7 @@
         "vaska",
         "paraply"
       ],
-      "subtitle": "Jumper, shirt, dress, jacket, shoes, umbrella"
+      "subtitle": "Sweater, shirt, dress, jacket, shoes, umbrella"
     },
     {
       "title": "Vädret",
@@ -5387,7 +5387,7 @@
         "trakig",
         "mysig"
       ],
-      "subtitle": "Ill, healthy, free, busy, boring and cosy"
+      "subtitle": "Ill, healthy, free, busy, boring and cozy"
     },
     {
       "title": "Fritid",
@@ -5403,7 +5403,7 @@
         "stuga",
         "bibliotek"
       ],
-      "subtitle": "Films, concerts, football, museums, parties"
+      "subtitle": "Movies, concerts, soccer, museums, parties"
     },
     {
       "title": "Handla",
@@ -5419,7 +5419,7 @@
         "present",
         "mataffar"
       ],
-      "subtitle": "Price, wallet, receipt, checkout, queue, sale"
+      "subtitle": "Price, wallet, receipt, checkout, line, sale"
     },
     {
       "title": "Hemma",
@@ -5432,7 +5432,7 @@
         "spis",
         "tvattmaskin"
       ],
-      "subtitle": "Floor, wall, ceiling, fridge, lamp, cooker"
+      "subtitle": "Floor, wall, ceiling, fridge, lamp, stove"
     },
     {
       "title": "Familj och vänner",
@@ -5456,7 +5456,7 @@
         "kottbulle",
         "lax"
       ],
-      "subtitle": "Chicken, soup, sausage, sweets and meatballs"
+      "subtitle": "Chicken, soup, sausage, candy and meatballs"
     }
   ]
 }

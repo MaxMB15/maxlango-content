@@ -1,7 +1,7 @@
 {
   "$schema": "https://maxmb15.github.io/maxlango-content/schema/pack-v1.json",
   "id": "sv-core-v1",
-  "version": 1,
+  "version": 2,
   "language": "sv",
   "name": "Svenska · Kärnord",
   "author": "Max Boksem",
@@ -648,7 +648,7 @@
       "extras": {
         "role": "conn-addition",
         "example": "Filmen är lång. Dessutom är den tråkig.",
-        "example_en": "The film is long. What's more, it's boring.",
+        "example_en": "The movie is long. What's more, it's boring.",
         "example_alternatives": [
           "Filmen är lång. Den är dessutom tråkig."
         ]

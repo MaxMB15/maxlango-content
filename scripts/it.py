@@ -297,7 +297,7 @@ At the start of a clause they change nothing else: *Inoltre, è troppo caro.*
 
 :::examples
 - Mi piace il tè, ma mi piace anche il caffè. — I like tea, but I like coffee too.
-- Il film è lungo, inoltre è noioso. — The film is long; besides, it's boring.
+- Il film è lungo, inoltre è noioso. — The movie is long; besides, it's boring.
 - È in ritardo, e in più ha dimenticato le chiavi. — He's late, and on top of that he forgot the keys.
 :::
 """,
@@ -384,7 +384,7 @@ CONNECTIVES = connectors(
     """
 però | but, however | conn-contrast | Piove, però usciamo lo stesso. | It's raining, but we're going out anyway.
 infatti | indeed, and in fact | conn-cause | Sono stanco; infatti stanotte non ho dormito. | I'm tired; in fact, I didn't sleep last night.
-inoltre | moreover, besides | conn-addition | Il film è lungo, inoltre è noioso. | The film is long; besides, it's boring.
+inoltre | moreover, besides | conn-addition | Il film è lungo, inoltre è noioso. | The movie is long; besides, it's boring.
 poi | then | conn-sequence | Prima mangiamo, poi usciamo. | First we eat, then we go out.
 """,
     ["connettivi"],
@@ -402,7 +402,7 @@ benché | although | conj-subordinating | Benché sia tardi, resto ancora un po'
 
 ITEMS = [ARTICLES] + NOUNS + VERBS + CONNECTIVES + CONJUNCTIONS + CORE_PAGES
 
-CORE = pack("it-core-v1", 2, "it", "Italiano · L'essenziale", ITEMS, DELTA)
+CORE = pack("it-core-v1", 3, "it", "Italiano · L'essenziale", ITEMS, DELTA)
 
 PACKS = [CORE, it_foundations.PACK, it_everyday.PACK, it_fluency.PACK]
 top1000.extend(PACKS, "it")

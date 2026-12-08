@@ -422,7 +422,7 @@ CONNECTIVES = connectors(
     """
 dock | however | conn-contrast | Det regnar. Vi går dock ut på en promenad. | It's raining. However, we're going out for a walk.
 nämligen | you see, because | conn-cause | Jag kan inte komma i kväll. Jag är nämligen sjuk. | I can't come tonight. I'm ill, you see.
-dessutom | besides, what's more | conn-addition | Filmen är lång. Dessutom är den tråkig. | The film is long. What's more, it's boring. | Filmen är lång. Den är dessutom tråkig.
+dessutom | besides, what's more | conn-addition | Filmen är lång. Dessutom är den tråkig. | The movie is long. What's more, it's boring. | Filmen är lång. Den är dessutom tråkig.
 sedan | then, after that | conn-sequence | Vi äter först och sedan går vi hem. | We'll eat first and then we'll go home. | Först äter vi och sedan går vi hem.
 """,
     ["sambandsord"],
@@ -441,7 +441,7 @@ fastän | although | conj-subordinating | Fastän hon är ung kan hon mycket. | 
 
 CORE = pack(
     "sv-core-v1",
-    1,
+    2,
     "sv",
     "Svenska · Kärnord",
     [ARTICLES] + NOUNS + VERBS + CONNECTIVES + CONJUNCTIONS + [PLURAL] + CORE_PAGES,

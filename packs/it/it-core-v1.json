@@ -1,7 +1,7 @@
 {
   "$schema": "https://maxmb15.github.io/maxlango-content/schema/pack-v1.json",
   "id": "it-core-v1",
-  "version": 2,
+  "version": 3,
   "language": "it",
   "name": "Italiano · L'essenziale",
   "author": "Max Boksem",
@@ -729,7 +729,7 @@
       "extras": {
         "role": "conn-addition",
         "example": "Il film è lungo, inoltre è noioso.",
-        "example_en": "The film is long; besides, it's boring."
+        "example_en": "The movie is long; besides, it's boring."
       },
       "tags": [
         "connettivi"
@@ -879,7 +879,7 @@
       "kind": "misc",
       "id": "it-addition-connectives",
       "title": "Anche, inoltre and in più",
-      "body_md": "An addition connective adds one more point to what was said.\n\n| Italian | English |\n| --- | --- |\n| anche | also, too |\n| inoltre | moreover, besides |\n| in più | on top of that |\n| per di più | what's more |\n| oltretutto | on top of everything |\n| del resto | besides, after all |\n\n*In più* is the everyday one, *inoltre* suits writing, and *per di più* usually adds something worse.\n\nAt the start of a clause they change nothing else: *Inoltre, è troppo caro.*\n\n## Anche\n\n**Anche** goes right before the word it adds to, and moving it changes the meaning:\n\n- *Anche Marco parla francese.* (Marco speaks French too, as well as someone else.)\n- *Marco parla anche francese.* (Marco speaks French too, as well as other languages.)\n\n\"Me too\" is *anch'io*. The negative is **neanche** or **nemmeno**: *Non lo so neanch'io* (I don't know either).\n\n:::examples\n- Mi piace il tè, ma mi piace anche il caffè. — I like tea, but I like coffee too.\n- Il film è lungo, inoltre è noioso. — The film is long; besides, it's boring.\n- È in ritardo, e in più ha dimenticato le chiavi. — He's late, and on top of that he forgot the keys.\n:::",
+      "body_md": "An addition connective adds one more point to what was said.\n\n| Italian | English |\n| --- | --- |\n| anche | also, too |\n| inoltre | moreover, besides |\n| in più | on top of that |\n| per di più | what's more |\n| oltretutto | on top of everything |\n| del resto | besides, after all |\n\n*In più* is the everyday one, *inoltre* suits writing, and *per di più* usually adds something worse.\n\nAt the start of a clause they change nothing else: *Inoltre, è troppo caro.*\n\n## Anche\n\n**Anche** goes right before the word it adds to, and moving it changes the meaning:\n\n- *Anche Marco parla francese.* (Marco speaks French too, as well as someone else.)\n- *Marco parla anche francese.* (Marco speaks French too, as well as other languages.)\n\n\"Me too\" is *anch'io*. The negative is **neanche** or **nemmeno**: *Non lo so neanch'io* (I don't know either).\n\n:::examples\n- Mi piace il tè, ma mi piace anche il caffè. — I like tea, but I like coffee too.\n- Il film è lungo, inoltre è noioso. — The movie is long; besides, it's boring.\n- È in ritardo, e in più ha dimenticato le chiavi. — He's late, and on top of that he forgot the keys.\n:::",
       "extras": {
         "explains": [
           "conn-addition"

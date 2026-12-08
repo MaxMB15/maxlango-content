@@ -129,11 +129,11 @@ Swedes react to something happening right now in the past tense:
 
 ## Hade and the supine
 
-*Hade* plus the supine is the past perfect, *had done*, used as in English: *När vi kom fram hade filmen redan börjat.* (When we got there, the film had already started.)
+*Hade* plus the supine is the past perfect, *had done*, used as in English: *När vi kom fram hade filmen redan börjat.* (When we got there, the movie had already started.)
 
 :::examples
 - I går lagade jag middag. — Yesterday I made dinner.
-- Vi tittade på en film i lördags. — We watched a film last Saturday.
+- Vi tittade på en film i lördags. — We watched a movie last Saturday.
 - Hon köpte en ny cykel förra veckan. — She bought a new bike last week.
 :::
 
@@ -211,7 +211,7 @@ Swedish has no single future tense. It has three ways to talk about what's comin
 
 | Form | Use | Example |
 | --- | --- | --- |
-| present + time word | plans and timetables; the everyday choice | Jag åker till Göteborg i morgon. |
+| present + time word | plans and schedules; the everyday choice | Jag åker till Göteborg i morgon. |
 | ska + infinitive | a plan, a decision, a promise | Vi ska flytta i vår. |
 | kommer att + infinitive | a prediction that is nobody's plan | Det kommer att bli kallt i natt. |
 
@@ -316,7 +316,7 @@ Like English, Swedish has verbs that need a small extra word to make their meani
 | stänga | close | stänga av: switch off |
 | sätta | put | sätta på: switch on; put on |
 | komma | come | komma ihåg: remember |
-| känna | know, feel | känna igen: recognise |
+| känna | know, feel | känna igen: recognize |
 | hålla | hold | hålla med: agree |
 
 ## Stress changes the meaning
@@ -324,7 +324,7 @@ Like English, Swedish has verbs that need a small extra word to make their meani
 Stress the small word and it's a particle verb. Stress the verb and the small word is an ordinary preposition:
 
 - *Jag tycker **om** dig.* (I like you.)
-- *Vad **tycker** du om filmen?* (What do you think of the film?)
+- *Vad **tycker** du om filmen?* (What do you think of the movie?)
 - *Vi ska hälsa **på** mormor.* (We're going to visit Grandma.)
 - *Hon **hälsade** på mig.* (She said hello to me.)
 
@@ -390,7 +390,7 @@ Modal verbs add a shade of meaning to another verb: ability, wish, need, permiss
 
 *Brukar* is how Swedes say "usually": *Jag brukar dricka te* is literally "I use to drink tea". *Vanligtvis* is correct too, but it sounds stiff in conversation.
 
-*Orka* and *slippa* have no English match. *Jag orkar inte* is "I can't face it, I'm too tired". *Vi slipper diska* is "We get out of doing the washing-up".
+*Orka* and *slippa* have no English match. *Jag orkar inte* is "I can't face it, I'm too tired". *Vi slipper diska* is "We get out of doing the dishes".
 
 :::examples
 - Kan du hjälpa mig? — Can you help me?
@@ -560,7 +560,7 @@ Added to almost any verb, -s also makes a passive: *Huset byggdes 1890* (The hou
 
 :::examples
 - Jag hoppas att du kommer. — I hope you'll come.
-- Minns du vår första semester? — Do you remember our first holiday?
+- Minns du vår första semester? — Do you remember our first vacation?
 - Det finns ingen mjölk kvar. — There's no milk left.
 :::
 
@@ -626,7 +626,7 @@ This is the most Swedish part. For days and seasons, **i** with an old **-s** fo
 :::examples
 - Vi var i Italien i somras. — We were in Italy last summer.
 - Jag ringer dig om en stund. — I'll call you in a bit.
-- Affären har varit stängd sedan i fredags. — The shop has been shut since last Friday.
+- Affären har varit stängd sedan i fredags. — The store has been shut since last Friday.
 :::
 
 :::cloze{sentence="Vi flyttade hit för tre år ___." blank="sedan"}
@@ -644,7 +644,7 @@ This is the most Swedish part. For days and seasons, **i** with an old **-s** fo
 NOUNS = nouns(
     """
 # clothing
-tröja | en | tröjan | tröjor | jumper, sweater | clothing | Ta på dig en varm tröja. | Put on a warm jumper.
+tröja | en | tröjan | tröjor | sweater | clothing | Ta på dig en varm tröja. | Put on a warm sweater.
 skjorta | en | skjortan | skjortor | shirt | clothing | Han stryker sin skjorta varje morgon. | He irons his shirt every morning.
 klänning | en | klänningen | klänningar | dress | clothing | Hon köpte en ny klänning till bröllopet. | She bought a new dress for the wedding.
 kjol | en | kjolen | kjolar | skirt | clothing | Kjolen är för kort för mig. | The skirt is too short for me.
@@ -675,12 +675,12 @@ pass | ett | passet | pass | passport | travel | Glöm inte passet! | Don't forg
 hotell | ett | hotellet | hotell | hotel | travel | Hotellet ligger nära stationen. | The hotel is near the station.
 resväska | en | resväskan | resväskor | suitcase | travel | Min resväska är för tung. | My suitcase is too heavy.
 karta | en | kartan | kartor | map | travel | Kan du visa mig på kartan? | Can you show me on the map?
-semester | en | semestern | semestrar | holiday, vacation | travel | Vi har semester hela juli. | We're on holiday all of July.
+semester | en | semestern | semestrar | vacation | travel | Vi har semester hela juli. | We're on vacation all of July.
 # work
 arbete | ett | arbetet | arbeten | work, job | work | Hon söker ett nytt arbete. | She's looking for a new job.
-chef | en | chefen | chefer | boss, manager | work | Min chef är på semester. | My boss is on holiday.
+chef | en | chefen | chefer | boss, manager | work | Min chef är på semester. | My boss is on vacation.
 kollega | en | kollegan | kollegor | colleague | work | Jag äter lunch med mina kollegor. | I have lunch with my colleagues.
-kontor | ett | kontoret | kontor | office | work | Kontoret ligger i centrum. | The office is in the centre.
+kontor | ett | kontoret | kontor | office | work | Kontoret ligger i centrum. | The office is downtown.
 möte | ett | mötet | möten | meeting | work | Jag har möte hela förmiddagen. | I'm in a meeting all morning.
 lön | en | lönen | löner | pay, salary | work | Lönen kommer den 25:e varje månad. | Pay day is the 25th of every month.
 lärare | en | läraren | lärare | teacher | work | Min lärare är från Finland. | My teacher is from Finland.
@@ -690,8 +690,8 @@ utbildning | en | utbildningen | utbildningar | education, training, course | wo
 # health
 läkare | en | läkaren | läkare | doctor | health | Du borde gå till läkaren. | You should go to the doctor.
 sjuksköterska | en | sjuksköterskan | sjuksköterskor | nurse | health | Sjuksköterskan ringer dig i eftermiddag. | The nurse will call you this afternoon.
-vårdcentral | en | vårdcentralen | vårdcentraler | health centre, GP surgery | health | Jag har en tid på vårdcentralen. | I have an appointment at the health centre.
-apotek | ett | apoteket | apotek | pharmacy, chemist's | health | Apoteket stänger klockan sju. | The chemist's closes at seven.
+vårdcentral | en | vårdcentralen | vårdcentraler | health center, clinic | health | Jag har en tid på vårdcentralen. | I have an appointment at the health center.
+apotek | ett | apoteket | apotek | pharmacy | health | Apoteket stänger klockan sju. | The pharmacy closes at seven.
 medicin | en | medicinen | mediciner | medicine | health | Ta medicinen efter maten. | Take the medicine after eating.
 feber | en | febern | - | fever, temperature | health | Hon har hög feber. | She has a high temperature.
 förkylning | en | förkylningen | förkylningar | cold | health | Jag har fått en förkylning. | I've caught a cold.
@@ -700,10 +700,10 @@ hals | en | halsen | halsar | throat; neck | health | Jag har ont i halsen och h
 tandläkare | en | tandläkaren | tandläkare | dentist | health | Jag ska till tandläkaren i morgon. | I'm going to the dentist tomorrow.
 # leisure
 fritid | en | fritiden | - | free time | leisure | Vad gör du på fritiden? | What do you do in your free time?
-film | en | filmen | filmer | film | leisure | Har du sett den nya filmen? | Have you seen the new film?
+film | en | filmen | filmer | movie | leisure | Har du sett den nya filmen? | Have you seen the new movie?
 konsert | en | konserten | konserter | concert | leisure | Vi ska på konsert i kväll. | We're going to a concert tonight.
 musik | en | musiken | - | music | leisure | Vilken musik lyssnar du på? | What music do you listen to?
-fotboll | en | fotbollen | fotbollar | football | leisure | Han spelar fotboll två gånger i veckan. | He plays football twice a week.
+fotboll | en | fotbollen | fotbollar | soccer | leisure | Han spelar fotboll två gånger i veckan. | He plays soccer twice a week.
 tidning | en | tidningen | tidningar | newspaper | leisure | Jag läser tidningen på mobilen. | I read the paper on my phone.
 museum | ett | museet | museer | museum | leisure | Vasamuseet är Stockholms mest kända museum. | The Vasa Museum is Stockholm's best-known museum.
 fest | en | festen | fester | party | leisure | Festen börjar klockan åtta. | The party starts at eight.
@@ -714,23 +714,23 @@ krona | en | kronan | kronor | krona (Swedish money) | shopping | Det kostar fyr
 pris | ett | priset | priser | price | shopping | Priserna har gått upp i år. | Prices have gone up this year.
 plånbok | en | plånboken | plånböcker | wallet | shopping | Jag har tappat min plånbok. | I've lost my wallet.
 kvitto | ett | kvittot | kvitton | receipt | shopping | Vill du ha kvittot? | Would you like the receipt?
-kassa | en | kassan | kassor | till, checkout | shopping | Betala i kassan, tack. | Please pay at the till.
-kö | en | kön | köer | queue | shopping | Det är lång kö till kassan. | There's a long queue for the till.
+kassa | en | kassan | kassor | register, checkout | shopping | Betala i kassan, tack. | Please pay at the register.
+kö | en | kön | köer | line (of people) | shopping | Det är lång kö till kassan. | There's a long line at the register.
 rea | en | rean | reor | sale | shopping | Jag köpte jackan på rea. | I bought the jacket in a sale.
 påse | en | påsen | påsar | carrier bag | shopping | Vill du ha en påse? | Would you like a bag?
 present | en | presenten | presenter | present, gift | shopping | Vi köper en present till mormor. | We're buying a present for Grandma.
-mataffär | en | mataffären | mataffärer | supermarket, grocery shop | shopping | Mataffären är öppen till tio. | The supermarket is open until ten.
+mataffär | en | mataffären | mataffärer | supermarket, grocery store | shopping | Mataffären är öppen till tio. | The supermarket is open until ten.
 # home
 golv | ett | golvet | golv | floor | home | Barnen sitter på golvet och leker. | The children are sitting on the floor, playing.
 vägg | en | väggen | väggar | wall | home | Vi målar väggarna vita. | We're painting the walls white.
 tak | ett | taket | tak | roof; ceiling | home | Taket är väldigt högt i gamla hus. | Old houses have very high ceilings.
 kylskåp | ett | kylskåpet | kylskåp | fridge | home | Ställ in smöret i kylskåpet. | Put the butter in the fridge.
 lampa | en | lampan | lampor | lamp, light | home | Kan du tända lampan? | Can you turn on the light?
-spis | en | spisen | spisar | cooker, stove | home | Soppan står på spisen. | The soup is on the stove.
+spis | en | spisen | spisar | stove | home | Soppan står på spisen. | The soup is on the stove.
 tvättmaskin | en | tvättmaskinen | tvättmaskiner | washing machine | home | Tvättmaskinen är trasig igen. | The washing machine is broken again.
 # family and friends
 bebis | en | bebisen | bebisar | baby | family | De har fått en bebis! | They've had a baby!
-kompis | en | kompisen | kompisar | friend, mate | family | Jag ska träffa en kompis i kväll. | I'm meeting a friend tonight.
+kompis | en | kompisen | kompisar | friend, buddy | family | Jag ska träffa en kompis i kväll. | I'm meeting a friend tonight.
 pojkvän | en | pojkvännen | pojkvänner | boyfriend | family | Hennes pojkvän kommer från Norge. | Her boyfriend is from Norway.
 flickvän | en | flickvännen | flickvänner | girlfriend | family | Han bor med sin flickvän i Malmö. | He lives with his girlfriend in Malmö.
 sambo | en | sambon | sambor | partner (you live with) | family | Det här är Anna, min sambo. | This is Anna, my partner.
@@ -739,7 +739,7 @@ barnbarn | ett | barnbarnet | barnbarn | grandchild | family | Mormor har sex ba
 kyckling | en | kycklingen | kycklingar | chicken | food | Vi äter kyckling med ris i kväll. | We're having chicken and rice tonight.
 soppa | en | soppan | soppor | soup | food | Jag gör en soppa på grönsakerna. | I'm making a soup with the vegetables.
 korv | en | korven | korvar | sausage | food | En korv med bröd, tack. | A hot dog, please.
-godis | ett | godiset | - | sweets, candy | food | Hur mycket godis har du ätit? | How many sweets have you eaten?
+godis | ett | godiset | - | candy | food | Hur mycket godis har du ätit? | How much candy have you eaten?
 köttbulle | en | köttbullen | köttbullar | meatball | food | Vi äter köttbullar med potatis. | We're having meatballs and potatoes.
 lax | en | laxen | laxar | salmon | food | Laxen är färsk i dag. | The salmon is fresh today.
 """
@@ -752,10 +752,10 @@ ren, rent, rena | clean | Är handduken ren? | Is the towel clean?
 smutsig, smutsigt, smutsiga | dirty | Dina skor är smutsiga. | Your shoes are dirty.
 tom, tomt, tomma | empty | Kylskåpet är helt tomt. | The fridge is completely empty.
 full, fullt, fulla | full; drunk | Tåget är fullt i dag. | The train is full today.
-öppen, öppet, öppna | open | Är affären öppen på söndag? | Is the shop open on Sunday?
+öppen, öppet, öppna | open | Är affären öppen på söndag? | Is the store open on Sunday?
 stängd, stängt, stängda | closed, shut | Banken är stängd i dag. | The bank is closed today.
 lång, långt, långa | long; tall | Min bror är väldigt lång. | My brother is very tall.
-kort, kort, korta | short | Filmen var ganska kort. | The film was quite short.
+kort, kort, korta | short | Filmen var ganska kort. | The movie was quite short.
 tung, tungt, tunga | heavy | Din väska är så tung! | Your bag is so heavy!
 hög, högt, höga | high, tall; loud | Musiken är för hög. | The music is too loud.
 låg, lågt, låga | low | Priserna är låga på rean. | Prices are low in the sale.
@@ -765,7 +765,7 @@ frisk, friskt, friska | healthy, well | Är du frisk igen? | Are you well again?
 ledig, ledigt, lediga | free; off work | Är den här platsen ledig? | Is this seat free?
 upptagen, upptaget, upptagna | busy, taken | Tyvärr är jag upptagen i kväll. | Unfortunately I'm busy tonight.
 tråkig, tråkigt, tråkiga | boring; sad (news) | Mötet var långt och tråkigt. | The meeting was long and boring.
-mysig, mysigt, mysiga | cosy | Vilket mysigt kafé! | What a cosy café!
+mysig, mysigt, mysiga | cozy | Vilket mysigt kafé! | What a cozy café!
 """
     )
     + adjectives(
@@ -773,7 +773,7 @@ mysig, mysigt, mysiga | cosy | Vilket mysigt kafé! | What a cosy café!
 arg, argt, arga | angry | Varför är du arg på mig? | Why are you angry with me?
 nervös, nervöst, nervösa | nervous | Jag är nervös inför intervjun. | I'm nervous about the interview.
 lugn, lugnt, lugna | calm, quiet | Hon är lugn även när det är stressigt. | She stays calm even when it's stressful.
-orolig, oroligt, oroliga | worried | Mamma blir orolig när jag kommer hem sent. | Mum gets worried when I come home late.
+orolig, oroligt, oroliga | worried | Mamma blir orolig när jag kommer hem sent. | Mom gets worried when I come home late.
 stolt, stolt, stolta | proud | Vi är så stolta över dig! | We're so proud of you!
 lycklig, lyckligt, lyckliga | happy (deeply, lastingly) | De ser så lyckliga ut tillsammans. | They look so happy together.
 besviken, besviket, besvikna | disappointed | Jag är lite besviken på resultatet. | I'm a bit disappointed with the result.
@@ -792,11 +792,11 @@ VERBS = [
     verb("använda", "to use", [], group="2a",
          example="Får jag använda din dator?", example_en="Can I use your computer?"),
     verb("städa", "to clean, to tidy", ["home"], group="1",
-         example="Vi städar lägenheten på lördagar.", example_en="We clean the flat on Saturdays."),
+         example="Vi städar lägenheten på lördagar.", example_en="We clean the apartment on Saturdays."),
     verb("tvätta", "to wash", [], group="1",
          example="Jag måste tvätta mina kläder.", example_en="I need to wash my clothes."),
-    verb("diska", "to do the washing-up", ["home"], group="1",
-         example="Jag lagar mat och du diskar.", example_en="I cook and you do the washing-up."),
+    verb("diska", "to do the dishes", ["home"], group="1",
+         example="Jag lagar mat och du diskar.", example_en="I cook and you do the dishes."),
     verb("handla", "to shop, to buy food", ["shopping"], group="1",
          example="Jag handlar på vägen hem.", example_en="I'll do the shopping on the way home."),
     # preteritum
@@ -805,7 +805,7 @@ VERBS = [
     verb("höra", "to hear", [], group="2a", fut=KA,
          example="Hör du vad hon säger?", example_en="Can you hear what she's saying?"),
     verb("träffa", "to meet", [], group="1",
-         example="Jag träffade min fru på universitetet.", example_en="I met my wife at university."),
+         example="Jag träffade min fru på universitetet.", example_en="I met my wife in college."),
     verb("byta", "to change, to swap", [], group="2b",
          example="Vi måste byta tåg i Hallsberg.", example_en="We have to change trains in Hallsberg."),
     verb("låna", "to borrow (låna ut: to lend)", [], group="1",
@@ -814,7 +814,7 @@ VERBS = [
          example="Kan du visa mig vägen?", example_en="Can you show me the way?"),
     # strong verbs
     verb("springa", "to run", [], group="4", pres="springer", pret="sprang", sup="sprungit",
-         example="Han springer fem kilometer varje morgon.", example_en="He runs five kilometres every morning."),
+         example="Han springer fem kilometer varje morgon.", example_en="He runs five kilometers every morning."),
     verb("sjunga", "to sing", [], group="4", pres="sjunger", pret="sjöng", sup="sjungit",
          example="Alla sjunger på midsommar.", example_en="Everyone sings at midsummer."),
     verb("flyga", "to fly", ["travel"], group="4", pres="flyger", pret="flög", sup="flugit",
@@ -845,11 +845,11 @@ VERBS = [
     verb("tycka om", "to like", ["partikelverb"], group="2b", fut=KA,
          example="Jag tycker om att läsa.", example_en="I like reading."),
     verb("hälsa på", "to visit (someone)", ["partikelverb"], group="1",
-         example="Vi hälsar på mormor i helgen.", example_en="We're visiting Grandma at the weekend."),
+         example="Vi hälsar på mormor i helgen.", example_en="We're visiting Grandma on the weekend."),
     verb("ta med", "to bring, to take along", ["partikelverb"], group="4", pres="tar", pret="tog", sup="tagit",
-         example="Ta med en tröja, det blir kallt.", example_en="Bring a jumper, it'll get cold."),
+         example="Ta med en tröja, det blir kallt.", example_en="Bring a sweater, it'll get cold."),
     verb("stänga av", "to switch off", ["partikelverb"], group="2a",
-         example="Stäng av telefonen under filmen.", example_en="Switch your phone off during the film."),
+         example="Stäng av telefonen under filmen.", example_en="Switch your phone off during the movie."),
     verb("sätta på", "to switch on; to put on", ["partikelverb"], group="4",
          pres="sätter", pret="satte", sup="satt",
          example="Kan du sätta på kaffet?", example_en="Can you put the coffee on?"),
@@ -865,7 +865,7 @@ VERBS = [
          example="Vi brukar äta middag klockan sex.", example_en="We usually have dinner at six."),
     verb("hinna", "to have time to, to make it", [], group="4", pres="hinner", pret="hann", sup="hunnit",
          fut=KA,
-         example="Hinner vi äta innan filmen?", example_en="Do we have time to eat before the film?"),
+         example="Hinner vi äta innan filmen?", example_en="Do we have time to eat before the movie?"),
     verb("orka", "to have the energy to", [], group="1", fut=KA,
          example="Jag orkar inte städa i dag.", example_en="I can't face cleaning today."),
     verb("våga", "to dare", [], group="1", fut=KA,
@@ -888,14 +888,14 @@ VERBS = [
          example="Andas lugnt och djupt.", example_en="Breathe slowly and deeply."),
     verb("finnas", "to exist; there is", ["s-verb"], group="4", pres="finns", pret="fanns", sup="funnits",
          fut=KA,
-         example="Finns det en bankomat här i närheten?", example_en="Is there a cash machine near here?"),
+         example="Finns det en bankomat här i närheten?", example_en="Is there an ATM near here?"),
 ]
 
 PHRASES = phrases(
     """
 i morgon | tomorrow | Jag börjar mitt nya jobb i morgon. | I start my new job tomorrow.
-i övermorgon | the day after tomorrow | Paketet kommer i övermorgon. | The parcel arrives the day after tomorrow.
-nästa vecka | next week | Nästa vecka har jag semester. | I'm on holiday next week.
+i övermorgon | the day after tomorrow | Paketet kommer i övermorgon. | The package arrives the day after tomorrow.
+nästa vecka | next week | Nästa vecka har jag semester. | I'm on vacation next week.
 nästa år | next year | Nästa år vill vi resa till Japan. | Next year we want to go to Japan.
 om en stund | in a while, in a bit | Maten är klar om en stund. | The food will be ready in a bit.
 i framtiden | in the future | I framtiden vill jag bo på landet. | In the future I'd like to live in the country.
@@ -914,7 +914,7 @@ vad synd | what a pity | Kan du inte komma? Vad synd! | You can't come? What a p
 det beror på | it depends | Kommer du? Det beror på vädret. | Are you coming? It depends on the weather.
 ingen aning | no idea | Var är Erik? Ingen aning. | Where's Erik? No idea.
 jag skulle vilja ha | I'd like | Jag skulle vilja ha en kaffe, tack. | I'd like a coffee, please. | I should want to have | The polite way to order. *Jag vill ha* sounds blunt.
-kan jag få | could I have | Kan jag få notan, tack? | Could I have the bill, please? | can I get
+kan jag få | could I have | Kan jag få notan, tack? | Could I have the check, please? | can I get
 jag har ont i | my ... hurts | Jag har ont i knät efter löpningen. | My knee hurts after the run. | I have pain in
 krya på dig | get well soon | Krya på dig! Vi saknar dig på jobbet. | Get well soon! We miss you at work.
 jag mår illa | I feel sick | Stanna bilen, jag mår illa! | Stop the car, I feel sick! | I feel badly
@@ -924,7 +924,7 @@ ta det lugnt | take it easy | Ta det lugnt, vi hinner. | Take it easy, we've got
 hur gick det? | how did it go? | Du hade en intervju i dag. Hur gick det? | You had an interview today. How did it go? | how went it
 det låter bra | sounds good | Pizza i kväll? Det låter bra! | Pizza tonight? Sounds good!
 tack för senast | thanks for last time | Hej Lisa, tack för senast! | Hi Lisa, thanks for last time! | thanks for latest | Said the next time you see someone who invited you round or spent an evening with you. Leaving it out can seem ungrateful.
-gå på bio | to go to the cinema | Ska vi gå på bio i helgen? | Shall we go to the cinema at the weekend? | go on cinema
+gå på bio | to go to the movies | Ska vi gå på bio i helgen? | Shall we go to the movies on the weekend? | go on cinema
 """,
     ["expressions"],
 )
@@ -937,7 +937,7 @@ därför | so, that's why | conn-consequence | Jag var sjuk och därför stannad
 i stället | instead | conn-contrast | Vi tog inte bilen utan cyklade i stället. | We didn't take the car; we cycled instead.
 förresten | by the way | conn-addition | Förresten, har du sett min telefon? | By the way, have you seen my phone?
 till sist | in the end, finally | conn-sequence | Till sist hittade vi hotellet. | In the end we found the hotel.
-efteråt | afterwards | conn-sequence | Vi åt middag och efteråt gick vi på bio. | We had dinner and afterwards we went to the cinema.
+efteråt | afterwards | conn-sequence | Vi åt middag och efteråt gick vi på bio. | We had dinner and afterwards we went to the movies.
 """,
     ["sambandsord"],
 )
@@ -945,7 +945,7 @@ efteråt | afterwards | conn-sequence | Vi åt middag och efteråt gick vi på b
 CONJUNCTIONS = connectors(
     "conjunction",
     """
-medan | while | conj-subordinating | Han lagar mat medan jag dukar bordet. | He cooks while I lay the table. | Medan jag dukar bordet lagar han mat.
+medan | while | conj-subordinating | Han lagar mat medan jag dukar bordet. | He cooks while I set the table. | Medan jag dukar bordet lagar han mat.
 innan | before | conj-subordinating | Tvätta händerna innan ni äter. | Wash your hands before you eat.
 om | if | conj-subordinating | Om det regnar stannar vi hemma. | If it rains, we'll stay at home. | Vi stannar hemma om det regnar.
 tills | until | conj-subordinating | Vänta här tills jag kommer tillbaka. | Wait here until I come back.
@@ -1031,7 +1031,7 @@ LABELS = {
 
 PACK = pack(
     "sv-everyday-v1",
-    2,
+    3,
     "sv",
     "Svenska · Vardag (A2)",
     ITEMS,

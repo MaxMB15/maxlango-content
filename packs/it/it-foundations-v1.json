@@ -1,7 +1,7 @@
 {
   "$schema": "https://maxmb15.github.io/maxlango-content/schema/pack-v1.json",
   "id": "it-foundations-v1",
-  "version": 2,
+  "version": 3,
   "language": "it",
   "name": "Italiano · Fondamenta (A1)",
   "author": "Max Boksem",
@@ -86,7 +86,7 @@
       "id": "colors",
       "kind": "topic",
       "label": "Colori",
-      "labelGloss": "colours",
+      "labelGloss": "colors",
       "dependsOn": [
         "aggettivi"
       ]
@@ -114,7 +114,7 @@
       "kind": "misc",
       "id": "it-subject-pronouns",
       "title": "Io, tu and Lei",
-      "body_md": "An Italian verb ending already says who is doing the action, so the subject pronoun is usually left out: *Parlo italiano* (I speak Italian), *Siamo stanchi* (We're tired).\n\n| Person | Pronoun | English |\n| --- | --- | --- |\n| 1st singular | io | I |\n| 2nd singular | tu | you (one person, familiar) |\n| 3rd singular | lui / lei | he / she |\n| polite | Lei | you (one person, formal) |\n| 1st plural | noi | we |\n| 2nd plural | voi | you (several people) |\n| 3rd plural | loro | they |\n\n## When to say it\n\nAdd the pronoun only for emphasis or contrast: *Io lavoro e tu dormi!* (I'm working and you're asleep!), *Paga lui* (He's paying). Saying *io* in every sentence sounds pushy, and it's one of the surest signs of a beginner.\n\n## Tu or Lei?\n\nUse **tu** with friends, family, children and people your own age in relaxed settings. Use **Lei** with strangers, shop staff, colleagues you don't know well, and anyone older or senior. When in doubt, say *Lei*.\n\n**Lei** is the word for \"she\", used as a polite \"you\", and it takes the same verb form: *Come sta?* (How are you? to someone you call Lei) against *Come stai?* (to a friend). Moving to *tu* is usually offered: *Possiamo darci del tu?* (Shall we say tu?)\n\nTo several people, say **voi**, friends or not: *Voi di dove siete?* (Where are you all from?)\n\n## Loro and \"it\"\n\n*Loro* is the same for men, women and mixed groups. There's no everyday word for \"it\" as a subject; it's simply left out: *È bello* (It's beautiful), *Piove* (It's raining).\n\n:::examples\n- Tu parli italiano? — Do you speak Italian? (to a friend)\n- Lei parla italiano? — Do you speak Italian? (polite)\n- Voi siete pronti? — Are you all ready?\n:::",
+      "body_md": "An Italian verb ending already says who is doing the action, so the subject pronoun is usually left out: *Parlo italiano* (I speak Italian), *Siamo stanchi* (We're tired).\n\n| Person | Pronoun | English |\n| --- | --- | --- |\n| 1st singular | io | I |\n| 2nd singular | tu | you (one person, familiar) |\n| 3rd singular | lui / lei | he / she |\n| polite | Lei | you (one person, formal) |\n| 1st plural | noi | we |\n| 2nd plural | voi | you (several people) |\n| 3rd plural | loro | they |\n\n## When to say it\n\nAdd the pronoun only for emphasis or contrast: *Io lavoro e tu dormi!* (I'm working and you're asleep!), *Paga lui* (He's paying). Saying *io* in every sentence sounds pushy, and it's one of the surest signs of a beginner.\n\n## Tu or Lei?\n\nUse **tu** with friends, family, children and people your own age in relaxed settings. Use **Lei** with strangers, store staff, colleagues you don't know well, and anyone older or senior. When in doubt, say *Lei*.\n\n**Lei** is the word for \"she\", used as a polite \"you\", and it takes the same verb form: *Come sta?* (How are you? to someone you call Lei) against *Come stai?* (to a friend). Moving to *tu* is usually offered: *Possiamo darci del tu?* (Shall we say tu?)\n\nTo several people, say **voi**, friends or not: *Voi di dove siete?* (Where are you all from?)\n\n## Loro and \"it\"\n\n*Loro* is the same for men, women and mixed groups. There's no everyday word for \"it\" as a subject; it's simply left out: *È bello* (It's beautiful), *Piove* (It's raining).\n\n:::examples\n- Tu parli italiano? — Do you speak Italian? (to a friend)\n- Lei parla italiano? — Do you speak Italian? (polite)\n- Voi siete pronti? — Are you all ready?\n:::",
       "extras": {
         "unlocks": [
           "concept:it-subject-pronouns"
@@ -131,7 +131,7 @@
       "kind": "misc",
       "id": "it-essere-avere",
       "title": "Essere, avere and c'è",
-      "body_md": "**Essere** (to be) and **avere** (to have) are the two most important verbs in Italian. Both are irregular, and both are also the helper verbs of the past tense, so you'll use them constantly.\n\n| | essere | avere |\n| --- | --- | --- |\n| io | sono | ho |\n| tu | sei | hai |\n| lui / lei / Lei | è | ha |\n| noi | siamo | abbiamo |\n| voi | siete | avete |\n| loro | sono | hanno |\n\nThe h of *ho*, *hai*, *ha* and *hanno* is silent. It's only there to tell *ho* (I have) from *o* (or), and *ha* (has) from *a* (to).\n\n## Where Italian says \"have\" and English says \"be\"\n\n| Italian | Literally | English |\n| --- | --- | --- |\n| ho fame | I have hunger | I'm hungry |\n| ho sete | I have thirst | I'm thirsty |\n| ho caldo / freddo | I have heat / cold | I'm hot / cold |\n| ho sonno | I have sleep | I'm sleepy |\n| ho paura | I have fear | I'm scared |\n| ho ragione / torto | I have reason / wrong | I'm right / wrong |\n| ho vent'anni | I have twenty years | I'm twenty |\n| ho bisogno di... | I have need of | I need... |\n\nSaying *sono vent'anni* for your age is the classic beginner mistake. It means \"it's been twenty years\", not \"I'm twenty\".\n\n## C'è and ci sono\n\n\"There is\" is **c'è** and \"there are\" is **ci sono**: *C'è un bar qui vicino?* (Is there a café near here?), *In frigo ci sono le uova* (There are eggs in the fridge).\n\nDon't drop the *ci*. *È un problema* means \"It's a problem\"; *C'è un problema* means \"There's a problem\".\n\n:::examples\n- Sono di Milano, e tu? — I'm from Milan, and you?\n- Abbiamo una casa al mare. — We have a house by the sea.\n- Ci sono due bagni nell'appartamento. — There are two bathrooms in the flat.\n:::\n\n:::cloze{sentence=\"Ho ___, mangiamo?\" blank=\"fame\"}\n:::",
+      "body_md": "**Essere** (to be) and **avere** (to have) are the two most important verbs in Italian. Both are irregular, and both are also the helper verbs of the past tense, so you'll use them constantly.\n\n| | essere | avere |\n| --- | --- | --- |\n| io | sono | ho |\n| tu | sei | hai |\n| lui / lei / Lei | è | ha |\n| noi | siamo | abbiamo |\n| voi | siete | avete |\n| loro | sono | hanno |\n\nThe h of *ho*, *hai*, *ha* and *hanno* is silent. It's only there to tell *ho* (I have) from *o* (or), and *ha* (has) from *a* (to).\n\n## Where Italian says \"have\" and English says \"be\"\n\n| Italian | Literally | English |\n| --- | --- | --- |\n| ho fame | I have hunger | I'm hungry |\n| ho sete | I have thirst | I'm thirsty |\n| ho caldo / freddo | I have heat / cold | I'm hot / cold |\n| ho sonno | I have sleep | I'm sleepy |\n| ho paura | I have fear | I'm scared |\n| ho ragione / torto | I have reason / wrong | I'm right / wrong |\n| ho vent'anni | I have twenty years | I'm twenty |\n| ho bisogno di... | I have need of | I need... |\n\nSaying *sono vent'anni* for your age is the classic beginner mistake. It means \"it's been twenty years\", not \"I'm twenty\".\n\n## C'è and ci sono\n\n\"There is\" is **c'è** and \"there are\" is **ci sono**: *C'è un bar qui vicino?* (Is there a café near here?), *In frigo ci sono le uova* (There are eggs in the fridge).\n\nDon't drop the *ci*. *È un problema* means \"It's a problem\"; *C'è un problema* means \"There's a problem\".\n\n:::examples\n- Sono di Milano, e tu? — I'm from Milan, and you?\n- Abbiamo una casa al mare. — We have a house by the sea.\n- Ci sono due bagni nell'appartamento. — There are two bathrooms in the apartment.\n:::\n\n:::cloze{sentence=\"Ho ___, mangiamo?\" blank=\"fame\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:it-essere-avere"
@@ -196,7 +196,7 @@
       "kind": "misc",
       "id": "it-articulated-prepositions",
       "title": "Al, del, nel, sul, dal",
-      "body_md": "Five everyday prepositions merge with the definite article that follows them: **a** (to, at), **di** (of), **da** (from, at someone's place), **in** (in, into) and **su** (on).\n\n| | il | lo | l' | la | i | gli | le |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| a | al | allo | all' | alla | ai | agli | alle |\n| di | del | dello | dell' | della | dei | degli | delle |\n| da | dal | dallo | dall' | dalla | dai | dagli | dalle |\n| in | nel | nello | nell' | nella | nei | negli | nelle |\n| su | sul | sullo | sull' | sulla | sui | sugli | sulle |\n\nThe pattern is regular once you see it: *di* turns into **de-** and *in* into **ne-**, and the forms with lo, la, l', gli and le double the l.\n\n:::examples\n- Vado al cinema stasera. — I'm going to the cinema tonight.\n- Il libro è sul tavolo. — The book is on the table.\n- Le chiavi sono nella borsa. — The keys are in the bag.\n- Torno dall'ufficio alle sei. — I get back from the office at six.\n- È la macchina dei vicini. — It's the neighbours' car.\n:::\n\n## A or in?\n\nCities take **a**: *a Roma*, *a Milano*. Countries, regions and large islands take **in**, without an article: *in Italia*, *in Toscana*, *in Sicilia*. Many places around town also take a bare *in*: *in banca*, *in ufficio*, *in centro*, *in piazza*, *in cucina*. Others take *al*: *al bar*, *al mare*, *al ristorante*. Learn them in pairs, as Italians do.\n\n## Da: from, and at someone's place\n\n*Da* means \"from\": *Vengo da Napoli*. With a person it means \"at the home or shop of\": *Vado da Maria* (I'm going to Maria's), *dal medico* (to the doctor's).\n\n## Del: \"some\"\n\n*Di* plus the article also means \"some\": *del pane* (some bread), *dell'acqua* (some water), *degli amici* (some friends). It's optional, and Italians often leave it out: *Compro pane e latte.*\n\n:::cloze{sentence=\"Domani vado ___ stazione in autobus.\" blank=\"alla\"}\n:::",
+      "body_md": "Five everyday prepositions merge with the definite article that follows them: **a** (to, at), **di** (of), **da** (from, at someone's place), **in** (in, into) and **su** (on).\n\n| | il | lo | l' | la | i | gli | le |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| a | al | allo | all' | alla | ai | agli | alle |\n| di | del | dello | dell' | della | dei | degli | delle |\n| da | dal | dallo | dall' | dalla | dai | dagli | dalle |\n| in | nel | nello | nell' | nella | nei | negli | nelle |\n| su | sul | sullo | sull' | sulla | sui | sugli | sulle |\n\nThe pattern is regular once you see it: *di* turns into **de-** and *in* into **ne-**, and the forms with lo, la, l', gli and le double the l.\n\n:::examples\n- Vado al cinema stasera. — I'm going to the movies tonight.\n- Il libro è sul tavolo. — The book is on the table.\n- Le chiavi sono nella borsa. — The keys are in the bag.\n- Torno dall'ufficio alle sei. — I get back from the office at six.\n- È la macchina dei vicini. — It's the neighbors' car.\n:::\n\n## A or in?\n\nCities take **a**: *a Roma*, *a Milano*. Countries, regions and large islands take **in**, without an article: *in Italia*, *in Toscana*, *in Sicilia*. Many places around town also take a bare *in*: *in banca*, *in ufficio*, *in centro*, *in piazza*, *in cucina*. Others take *al*: *al bar*, *al mare*, *al ristorante*. Learn them in pairs, as Italians do.\n\n## Da: from, and at someone's place\n\n*Da* means \"from\": *Vengo da Napoli*. With a person it means \"at the home or store of\": *Vado da Maria* (I'm going to Maria's), *dal medico* (to the doctor's).\n\n## Del: \"some\"\n\n*Di* plus the article also means \"some\": *del pane* (some bread), *dell'acqua* (some water), *degli amici* (some friends). It's optional, and Italians often leave it out: *Compro pane e latte.*\n\n:::cloze{sentence=\"Domani vado ___ stazione in autobus.\" blank=\"alla\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:it-articulated-prepositions"
@@ -213,7 +213,7 @@
       "kind": "misc",
       "id": "it-adjectives",
       "title": "Adjectives: agreement and position",
-      "body_md": "Italian adjectives agree with their noun in gender and number, and most go **after** the noun.\n\n## Two families\n\n| | singular | plural |\n| --- | --- | --- |\n| -o adjectives, masculine | rosso | rossi |\n| -o adjectives, feminine | rossa | rosse |\n| -e adjectives, both genders | grande | grandi |\n\n*Un libro rosso, una casa rossa, due libri rossi, due case rosse.* An adjective in -e has only two forms: *un cane grande*, *una casa grande*, *due case grandi*.\n\nA few never change, mostly colours named after things: *blu*, *rosa*, *viola*. *Una macchina blu*, *due macchine blu*.\n\nA group of masculine and feminine nouns together takes the masculine plural: *Marco e Anna sono stanchi.*\n\nAdjectives in -co and -go keep the hard sound in the feminine plural, *bianche*, *lunghe*, and usually in the masculine too, *bianchi*, *lunghi*. Some soften instead, like the nouns: *simpatico*, *simpatici*.\n\n## Position\n\nMost adjectives follow the noun, always so for colours, nationalities and shapes: *una macchina rossa*, *un ragazzo italiano*. A few short, common ones usually go before it: *bello*, *buono*, *brutto*, *piccolo*, *grande*, *nuovo*, *vecchio*. *Una bella giornata*, *un piccolo problema*.\n\n## Bello and buono\n\nBefore a noun, **bello** changes the way the article does: *un bel ragazzo* (like *il*), *un bello zaino* (like *lo*), *un bell'albero* (like *l'*), *dei bei fiori* (like *i*). **Buono** shortens to **buon** before most masculine nouns, the way *uno* becomes *un*: *un buon amico*, *buon viaggio*.\n\n:::examples\n- Ho comprato una macchina rossa. — I bought a red car.\n- È un piccolo paese di montagna. — It's a small mountain village.\n- Queste scarpe sono troppo care. — These shoes are too expensive.\n- Abbiamo visto una bella casa antica. — We saw a beautiful old house.\n:::\n\n## Meaning changes with position\n\nA few adjectives mean something different before and after the noun:\n\n- *un caro amico* (a dear friend) / *un ristorante caro* (an expensive restaurant)\n- *un grande uomo* (a great man) / *un uomo grande* (a big man)\n- *un vecchio amico* (a friend of many years) / *un amico vecchio* (an elderly friend)\n- *diversi libri* (several books) / *libri diversi* (different books)",
+      "body_md": "Italian adjectives agree with their noun in gender and number, and most go **after** the noun.\n\n## Two families\n\n| | singular | plural |\n| --- | --- | --- |\n| -o adjectives, masculine | rosso | rossi |\n| -o adjectives, feminine | rossa | rosse |\n| -e adjectives, both genders | grande | grandi |\n\n*Un libro rosso, una casa rossa, due libri rossi, due case rosse.* An adjective in -e has only two forms: *un cane grande*, *una casa grande*, *due case grandi*.\n\nA few never change, mostly colors named after things: *blu*, *rosa*, *viola*. *Una macchina blu*, *due macchine blu*.\n\nA group of masculine and feminine nouns together takes the masculine plural: *Marco e Anna sono stanchi.*\n\nAdjectives in -co and -go keep the hard sound in the feminine plural, *bianche*, *lunghe*, and usually in the masculine too, *bianchi*, *lunghi*. Some soften instead, like the nouns: *simpatico*, *simpatici*.\n\n## Position\n\nMost adjectives follow the noun, always so for colors, nationalities and shapes: *una macchina rossa*, *un ragazzo italiano*. A few short, common ones usually go before it: *bello*, *buono*, *brutto*, *piccolo*, *grande*, *nuovo*, *vecchio*. *Una bella giornata*, *un piccolo problema*.\n\n## Bello and buono\n\nBefore a noun, **bello** changes the way the article does: *un bel ragazzo* (like *il*), *un bello zaino* (like *lo*), *un bell'albero* (like *l'*), *dei bei fiori* (like *i*). **Buono** shortens to **buon** before most masculine nouns, the way *uno* becomes *un*: *un buon amico*, *buon viaggio*.\n\n:::examples\n- Ho comprato una macchina rossa. — I bought a red car.\n- È un piccolo paese di montagna. — It's a small mountain village.\n- Queste scarpe sono troppo care. — These shoes are too expensive.\n- Abbiamo visto una bella casa antica. — We saw a beautiful old house.\n:::\n\n## Meaning changes with position\n\nA few adjectives mean something different before and after the noun:\n\n- *un caro amico* (a dear friend) / *un ristorante caro* (an expensive restaurant)\n- *un grande uomo* (a great man) / *un uomo grande* (a big man)\n- *un vecchio amico* (a friend of many years) / *un amico vecchio* (an elderly friend)\n- *diversi libri* (several books) / *libri diversi* (different books)",
       "extras": {
         "unlocks": [
           "concept:it-adjectives"
@@ -229,8 +229,8 @@
     {
       "kind": "misc",
       "id": "it-colors",
-      "title": "Colours: which ones agree",
-      "body_md": "Colours are adjectives, so they go after the noun and agree with it: *un vestito rosso*, *una gonna rossa*, *due vestiti rossi*, *due gonne rosse*.\n\n## Colours ending in -o have four forms\n\n| masculine | feminine | masculine plural | feminine plural |\n| --- | --- | --- | --- |\n| rosso | rossa | rossi | rosse |\n| giallo | gialla | gialli | gialle |\n| nero | nera | neri | nere |\n| bianco | bianca | bianchi | bianche |\n| grigio | grigia | grigi | grigie |\n\n*Bianco* keeps its hard sound with an **h**: *bianchi*, *bianche*. *Grigio* drops an i in the masculine plural: *grigi*.\n\n## Colours ending in -e have two\n\n| singular | plural |\n| --- | --- |\n| verde | verdi |\n| marrone | marroni |\n| arancione | arancioni |\n\nThe same form serves both genders: *un maglione verde*, *una borsa verde*, *due borse verdi*.\n\n## Colours that never change\n\n*Blu*, *rosa* and *viola* are the same for every noun. *Rosa* is a rose and *viola* a violet, colours named after things: *una macchina blu*, *due magliette rosa*, *dei fiori viola*.\n\nA colour of two words never changes either: *una camicia verde chiaro*, *due giacche blu scuro*.\n\n:::examples\n- Ho comprato due borse nere. — I bought two black bags.\n- Porto sempre i jeans blu. — I always wear blue jeans.\n- Le rose gialle sono le mie preferite. — Yellow roses are my favourites.\n- Due magliette rosa, per favore. — Two pink T-shirts, please.\n:::",
+      "title": "Colors: which ones agree",
+      "body_md": "Colors are adjectives, so they go after the noun and agree with it: *un vestito rosso*, *una gonna rossa*, *due vestiti rossi*, *due gonne rosse*.\n\n## Colors ending in -o have four forms\n\n| masculine | feminine | masculine plural | feminine plural |\n| --- | --- | --- | --- |\n| rosso | rossa | rossi | rosse |\n| giallo | gialla | gialli | gialle |\n| nero | nera | neri | nere |\n| bianco | bianca | bianchi | bianche |\n| grigio | grigia | grigi | grigie |\n\n*Bianco* keeps its hard sound with an **h**: *bianchi*, *bianche*. *Grigio* drops an i in the masculine plural: *grigi*.\n\n## Colors ending in -e have two\n\n| singular | plural |\n| --- | --- |\n| verde | verdi |\n| marrone | marroni |\n| arancione | arancioni |\n\nThe same form serves both genders: *un maglione verde*, *una borsa verde*, *due borse verdi*.\n\n## Colors that never change\n\n*Blu*, *rosa* and *viola* are the same for every noun. *Rosa* is a rose and *viola* a violet, colors named after things: *una macchina blu*, *due magliette rosa*, *dei fiori viola*.\n\nA color of two words never changes either: *una camicia verde chiaro*, *due giacche blu scuro*.\n\n:::examples\n- Ho comprato due borse nere. — I bought two black bags.\n- Porto sempre i jeans blu. — I always wear blue jeans.\n- Le rose gialle sono le mie preferite. — Yellow roses are my favorites.\n- Due magliette rosa, per favore. — Two pink T-shirts, please.\n:::",
       "extras": {
         "unlocks": [
           "concept:it-colors"
@@ -247,7 +247,7 @@
       "kind": "misc",
       "id": "it-numbers",
       "title": "Numbers and the time",
-      "body_md": "| | | | |\n| --- | --- | --- | --- |\n| 1 uno | 6 sei | 11 undici | 16 sedici |\n| 2 due | 7 sette | 12 dodici | 17 diciassette |\n| 3 tre | 8 otto | 13 tredici | 18 diciotto |\n| 4 quattro | 9 nove | 14 quattordici | 19 diciannove |\n| 5 cinque | 10 dieci | 15 quindici | 20 venti |\n\nTens: 30 trenta, 40 quaranta, 50 cinquanta, 60 sessanta, 70 settanta, 80 ottanta, 90 novanta. 100 is *cento*.\n\n## Joining tens and units\n\nEach number is written as one word: 23 *ventitré*, 45 *quarantacinque*, 67 *sessantasette*. Two small rules:\n\n- A ten drops its last vowel before *uno* and *otto*, the two that start with a vowel: 21 *ventuno*, 28 *ventotto*, 31 *trentuno*, 48 *quarantotto*.\n- *Tre* at the end of a longer number takes an accent: *ventitré*, *trentatré*.\n\n1000 is *mille*, but 2000 is *duemila*, and the year 2026 is *duemilaventisei*. A million is *un milione*.\n\n## Telling the time\n\nAsk *Che ore sono?* or *Che ora è?* Hours are plural, so the answer is **sono le** and the hour: *Sono le tre* (It's three o'clock). One o'clock, noon and midnight are singular: *È l'una*, *È mezzogiorno*, *È mezzanotte*.\n\nMinutes follow with **e** (past) or **meno** (to): *le tre e dieci* (ten past three), *le quattro meno un quarto* (a quarter to four), *le sette e mezza* (half past seven). \"At\" a time is **alle**: *alle otto*, but *all'una*. Timetables use the 24-hour clock: *alle diciotto*.\n\n:::examples\n- Ho ventotto anni. — I'm twenty-eight.\n- Sono le sette e mezza. — It's half past seven.\n- Il treno parte all'una. — The train leaves at one.\n- Costa trentatré euro. — It costs thirty-three euros.\n:::",
+      "body_md": "| | | | |\n| --- | --- | --- | --- |\n| 1 uno | 6 sei | 11 undici | 16 sedici |\n| 2 due | 7 sette | 12 dodici | 17 diciassette |\n| 3 tre | 8 otto | 13 tredici | 18 diciotto |\n| 4 quattro | 9 nove | 14 quattordici | 19 diciannove |\n| 5 cinque | 10 dieci | 15 quindici | 20 venti |\n\nTens: 30 trenta, 40 quaranta, 50 cinquanta, 60 sessanta, 70 settanta, 80 ottanta, 90 novanta. 100 is *cento*.\n\n## Joining tens and units\n\nEach number is written as one word: 23 *ventitré*, 45 *quarantacinque*, 67 *sessantasette*. Two small rules:\n\n- A ten drops its last vowel before *uno* and *otto*, the two that start with a vowel: 21 *ventuno*, 28 *ventotto*, 31 *trentuno*, 48 *quarantotto*.\n- *Tre* at the end of a longer number takes an accent: *ventitré*, *trentatré*.\n\n1000 is *mille*, but 2000 is *duemila*, and the year 2026 is *duemilaventisei*. A million is *un milione*.\n\n## Telling the time\n\nAsk *Che ore sono?* or *Che ora è?* Hours are plural, so the answer is **sono le** and the hour: *Sono le tre* (It's three o'clock). One o'clock, noon and midnight are singular: *È l'una*, *È mezzogiorno*, *È mezzanotte*.\n\nMinutes follow with **e** (past) or **meno** (to): *le tre e dieci* (ten past three), *le quattro meno un quarto* (a quarter to four), *le sette e mezza* (half past seven). \"At\" a time is **alle**: *alle otto*, but *all'una*. Schedules use the 24-hour clock: *alle diciotto*.\n\n:::examples\n- Ho ventotto anni. — I'm twenty-eight.\n- Sono le sette e mezza. — It's half past seven.\n- Il treno parte all'una. — The train leaves at one.\n- Costa trentatré euro. — It costs thirty-three euros.\n:::",
       "extras": {
         "unlocks": [
           "concept:it-numbers"
@@ -278,7 +278,7 @@
       "kind": "misc",
       "id": "it-piacere",
       "title": "Mi piace: liking things",
-      "body_md": "Italian has no verb that works like \"to like\". It says that something **pleases** someone: *Mi piace il caffè* is literally \"coffee pleases me\". The thing you like is the subject of the verb, and the person who likes it comes first as a small pronoun.\n\n| Italian | Literally | English |\n| --- | --- | --- |\n| mi piace | pleases me | I like |\n| ti piace | pleases you | you like |\n| gli piace | pleases him | he likes |\n| le piace | pleases her | she likes |\n| Le piace | pleases you (polite) | you like |\n| ci piace | pleases us | we like |\n| vi piace | pleases you all | you like |\n| gli piace | pleases them | they like |\n\n## Piace or piacciono?\n\nThe verb agrees with the thing liked, not with the person who likes it. One thing, or any activity, takes **piace**. Several things take **piacciono**.\n\n- *Mi piace la pizza.* (I like pizza.)\n- *Mi piacciono le fragole.* (I like strawberries.)\n- *Mi piace leggere.* (I like reading.)\n\n## With a name\n\nWith a name or a noun, use **a**: *A Marco piace il calcio* (Marco likes football). For emphasis there are stressed forms with *a* too: *A me piace, e a te?* \"Me too\" is **anche a me**, and \"me neither\" **neanche a me**. Answering *anch'io* here is the classic mistake.\n\n## Mi dispiace\n\n*Non mi piace* means \"I don't like it\". *Mi dispiace* is something else: it means \"I'm sorry\".\n\n:::examples\n- Mi piace molto questa città. — I really like this city.\n- Ci piacciono i film italiani. — We like Italian films.\n- A mia madre piace cucinare. — My mother likes cooking.\n:::\n\n:::cloze{sentence=\"Ti ___ i gatti?\" blank=\"piacciono\"}\n:::",
+      "body_md": "Italian has no verb that works like \"to like\". It says that something **pleases** someone: *Mi piace il caffè* is literally \"coffee pleases me\". The thing you like is the subject of the verb, and the person who likes it comes first as a small pronoun.\n\n| Italian | Literally | English |\n| --- | --- | --- |\n| mi piace | pleases me | I like |\n| ti piace | pleases you | you like |\n| gli piace | pleases him | he likes |\n| le piace | pleases her | she likes |\n| Le piace | pleases you (polite) | you like |\n| ci piace | pleases us | we like |\n| vi piace | pleases you all | you like |\n| gli piace | pleases them | they like |\n\n## Piace or piacciono?\n\nThe verb agrees with the thing liked, not with the person who likes it. One thing, or any activity, takes **piace**. Several things take **piacciono**.\n\n- *Mi piace la pizza.* (I like pizza.)\n- *Mi piacciono le fragole.* (I like strawberries.)\n- *Mi piace leggere.* (I like reading.)\n\n## With a name\n\nWith a name or a noun, use **a**: *A Marco piace il calcio* (Marco likes soccer). For emphasis there are stressed forms with *a* too: *A me piace, e a te?* \"Me too\" is **anche a me**, and \"me neither\" **neanche a me**. Answering *anch'io* here is the classic mistake.\n\n## Mi dispiace\n\n*Non mi piace* means \"I don't like it\". *Mi dispiace* is something else: it means \"I'm sorry\".\n\n:::examples\n- Mi piace molto questa città. — I really like this city.\n- Ci piacciono i film italiani. — We like Italian movies.\n- A mia madre piace cucinare. — My mother likes cooking.\n:::\n\n:::cloze{sentence=\"Ti ___ i gatti?\" blank=\"piacciono\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:it-piacere"
@@ -1218,7 +1218,7 @@
       "gloss": "she",
       "extras": {
         "example": "Lei è la mia vicina.",
-        "example_en": "She's my neighbour."
+        "example_en": "She's my neighbor."
       },
       "tags": [
         "pronomi"
@@ -1251,7 +1251,7 @@
         "article": "l'",
         "plural": "uomini",
         "example": "Quell'uomo è il mio vicino.",
-        "example_en": "That man is my neighbour."
+        "example_en": "That man is my neighbor."
       },
       "tags": [
         "people",
@@ -2011,7 +2011,7 @@
       "primary_form": "per favore",
       "gloss": "please",
       "extras": {
-        "literal": "for favour",
+        "literal": "for favor",
         "example": "Un caffè, per favore.",
         "example_en": "A coffee, please."
       },
@@ -2282,7 +2282,7 @@
         "article": "la",
         "plural": "schiene",
         "example": "Ho mal di schiena.",
-        "example_en": "I've got backache."
+        "example_en": "I have a backache."
       },
       "tags": [
         "body",
@@ -2944,7 +2944,7 @@
         "auxiliary": "avere",
         "participle": "guardato",
         "example": "Guardiamo un film stasera?",
-        "example_en": "Shall we watch a film tonight?"
+        "example_en": "Shall we watch a movie tonight?"
       },
       "tags": [
         "presente"
@@ -3986,7 +3986,7 @@
         "auxiliary": "avere",
         "participle": "cominciato",
         "example": "Il film comincia alle nove.",
-        "example_en": "The film starts at nine."
+        "example_en": "The movie starts at nine."
       },
       "tags": [
         "presente"
@@ -4421,10 +4421,10 @@
       "kind": "phrase",
       "id": "il-conto-per-favore",
       "primary_form": "il conto, per favore",
-      "gloss": "the bill, please",
+      "gloss": "the check, please",
       "extras": {
         "example": "Scusi, il conto, per favore.",
-        "example_en": "Excuse me, the bill, please."
+        "example_en": "Excuse me, the check, please."
       },
       "tags": [
         "greetings"
@@ -4522,7 +4522,7 @@
         "article": "il",
         "plural": "mercoledì",
         "example": "Il negozio è chiuso il mercoledì.",
-        "example_en": "The shop is closed on Wednesdays."
+        "example_en": "The store is closed on Wednesdays."
       },
       "tags": [
         "time",
@@ -4536,7 +4536,7 @@
       "gloss": "four",
       "extras": {
         "example": "Il negozio chiude alle quattro.",
-        "example_en": "The shop closes at four."
+        "example_en": "The store closes at four."
       },
       "tags": [
         "numeri"
@@ -4546,10 +4546,10 @@
       "kind": "phrase",
       "id": "dov-e-il-bagno",
       "primary_form": "dov'è il bagno?",
-      "gloss": "where's the toilet?",
+      "gloss": "where's the bathroom?",
       "extras": {
         "example": "Scusi, sa dov'è il bagno?",
-        "example_en": "Excuse me, do you know where the toilet is?"
+        "example_en": "Excuse me, do you know where the bathroom is?"
       },
       "tags": [
         "greetings"
@@ -4699,7 +4699,7 @@
       "extras": {
         "literal": "there is",
         "example": "C'è una farmacia qui vicino?",
-        "example_en": "Is there a chemist's near here?"
+        "example_en": "Is there a pharmacy near here?"
       },
       "tags": [
         "greetings"
@@ -4845,7 +4845,7 @@
       "extras": {
         "literal": "there are",
         "example": "Ci sono molti turisti in centro.",
-        "example_en": "There are lots of tourists in the centre."
+        "example_en": "There are lots of tourists downtown."
       },
       "tags": [
         "greetings"
@@ -4968,13 +4968,13 @@
       "kind": "noun",
       "id": "negozio",
       "primary_form": "negozio",
-      "gloss": "shop",
+      "gloss": "store",
       "extras": {
         "gender": "m",
         "article": "il",
         "plural": "negozi",
         "example": "Il negozio apre alle nove.",
-        "example_en": "The shop opens at nine."
+        "example_en": "The store opens at nine."
       },
       "tags": [
         "city",
@@ -5279,7 +5279,7 @@
         "article": "la",
         "plural": "chiese",
         "example": "La chiesa è in centro.",
-        "example_en": "The church is in the centre."
+        "example_en": "The church is in the center of town."
       },
       "tags": [
         "city",
@@ -5433,7 +5433,7 @@
       "kind": "adjective",
       "id": "grigio",
       "primary_form": "grigio",
-      "gloss": "grey",
+      "gloss": "gray",
       "extras": {
         "forms": {
           "ms": "grigio",
@@ -5442,7 +5442,7 @@
           "fp": "grigie"
         },
         "example": "Oggi il cielo è grigio.",
-        "example_en": "The sky is grey today."
+        "example_en": "The sky is gray today."
       },
       "tags": [
         "aggettivi",
@@ -5895,7 +5895,7 @@
         "article": "la",
         "plural": "chiavi",
         "example": "Hai le chiavi di casa?",
-        "example_en": "Have you got the house keys?"
+        "example_en": "Do you have the house keys?"
       },
       "tags": [
         "home",
@@ -6012,13 +6012,13 @@
       "kind": "noun",
       "id": "appartamento",
       "primary_form": "appartamento",
-      "gloss": "flat, apartment",
+      "gloss": "apartment",
       "extras": {
         "gender": "m",
         "article": "l'",
         "plural": "appartamenti",
         "example": "Il nostro appartamento è al terzo piano.",
-        "example_en": "Our flat is on the third floor."
+        "example_en": "Our apartment is on the third floor."
       },
       "tags": [
         "home",
@@ -6068,7 +6068,7 @@
           "fp": "viola"
         },
         "example": "Le melanzane sono viola.",
-        "example_en": "Aubergines are purple."
+        "example_en": "Eggplants are purple."
       },
       "tags": [
         "aggettivi",
@@ -6552,7 +6552,7 @@
         "chiesa",
         "museo"
       ],
-      "subtitle": "Town, street, square, shop, church and museum"
+      "subtitle": "Town, street, square, store, church and museum"
     },
     {
       "title": "La casa",

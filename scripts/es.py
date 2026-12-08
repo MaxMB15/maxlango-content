@@ -235,7 +235,7 @@ At the start of a clause they take a comma, and nothing else changes: *Sin embar
 
 :::examples
 - Llueve; sin embargo, salimos a pasear. — It's raining; however, we're going out for a walk.
-- El piso es pequeño; en cambio, el barrio es precioso. — The flat is small; the neighbourhood, on the other hand, is lovely.
+- El piso es pequeño; en cambio, el barrio es precioso. — The apartment is small; the neighborhood, on the other hand, is lovely.
 - Es difícil; aun así, es posible. — It's difficult; even so, it's possible.
 :::
 """,
@@ -299,7 +299,7 @@ An addition connective adds one more point to what was said.
 
 :::examples
 - Me gusta el té. También me gusta el café. — I like tea. I like coffee too.
-- La película es larga y, además, es aburrida. — The film is long, and on top of that it's boring.
+- La película es larga y, además, es aburrida. — The movie is long, and on top of that it's boring.
 - Llegó tarde y, encima, sin las llaves. — He turned up late, and without the keys on top of that.
 :::
 """,
@@ -336,7 +336,7 @@ In a sequence they mean the same and swap freely. **Después de** with an infini
 
 :::examples
 - Primero desayuno y después me ducho. — First I have breakfast and then I have a shower.
-- Comemos y luego vamos al cine. — We'll eat and then go to the cinema.
+- Comemos y luego vamos al cine. — We'll eat and then go to the movies.
 - Al final no fuimos a la playa. — In the end we didn't go to the beach.
 - ¡Por fin has llegado! — You're here at last!
 :::
@@ -358,7 +358,7 @@ pan | m | bread | food | | El pan todavía está caliente. | The bread is still 
 mesa | f | table | home | | Las llaves están en la mesa. | The keys are on the table.
 silla | f | chair | home | | Hay una silla libre al lado de la ventana. | There's a free chair by the window.
 puerta | f | door | home | | Alguien llama a la puerta. | Someone's knocking at the door.
-coche | m | car | transport | | Mi coche está en el taller. | My car is at the garage. | Latin America: el carro or el auto.
+coche | m | car | transport | | Mi coche está en el taller. | My car is at the mechanic's. | Latin America: el carro or el auto.
 árbol | m | tree | nature | | Este árbol tiene cien años. | This tree is a hundred years old.
 sol | m | sun | nature | | Hoy hace mucho sol. | It's very sunny today.
 noche | f | night | time | | Por la noche hace frío. | It's cold at night.
@@ -385,8 +385,8 @@ CONNECTIVES = connectors(
     """
 sin embargo | however | conn-contrast | Llueve; sin embargo, salimos a pasear. | It's raining; however, we're going out for a walk.
 es que | the thing is, it's just that | conn-cause | No puedo ir; es que tengo que trabajar. | I can't go; the thing is, I have to work.
-además | besides, on top of that | conn-addition | La película es larga y, además, es aburrida. | The film is long, and on top of that it's boring.
-luego | then, later | conn-sequence | Comemos y luego vamos al cine. | We'll eat and then go to the cinema.
+además | besides, on top of that | conn-addition | La película es larga y, además, es aburrida. | The movie is long, and on top of that it's boring.
+luego | then, later | conn-sequence | Comemos y luego vamos al cine. | We'll eat and then go to the movies.
 """,
     ["conectores"],
 )
@@ -403,7 +403,7 @@ aunque | although, even though | conj-subordinating | Aunque llueve, vamos a la 
 
 ITEMS = PAGES + interleave(NOUNS, VERBS, CONNECTIVES + CONJUNCTIONS)
 
-CORE = pack("es-core-v1", 2, "es", "Español · Lo esencial", ITEMS, DELTA)
+CORE = pack("es-core-v1", 3, "es", "Español · Lo esencial", ITEMS, DELTA)
 
 PACKS = [CORE, es_foundations.PACK, es_everyday.PACK, es_fluency.PACK]
 top1000.extend(PACKS, "es")

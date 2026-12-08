@@ -14,7 +14,7 @@ DELTA = [
     topic("body", "Corps", "body", ["articles"]),
     topic("city", "Ville", "city and places", ["articles"]),
     topic("greetings", "Salutations", "greetings and politeness", []),
-    topic("colors", "Couleurs", "colours", ["adjectifs"]),
+    topic("colors", "Couleurs", "colors", ["adjectifs"]),
 ]
 
 PAGES = [
@@ -85,7 +85,7 @@ French has two words for "you", and choosing one is a social decision you make i
 
 ## Tu or vous?
 
-Use **tu** with friends, family, children, animals and people your own age in casual settings. Use **vous** with strangers, shop staff, colleagues you don't know well, and anyone older or senior. When in doubt, say *vous*. Switching to tu is usually offered: *On peut se tutoyer ?* (Shall we say tu?)
+Use **tu** with friends, family, children, animals and people your own age in casual settings. Use **vous** with strangers, store staff, colleagues you don't know well, and anyone older or senior. When in doubt, say *vous*. Switching to tu is usually offered: *On peut se tutoyer ?* (Shall we say tu?)
 
 **Vous** is also the only plural "you", so a group of friends is *vous* too.
 
@@ -95,7 +95,7 @@ Use **tu** with friends, family, children, animals and people your own age in ca
 
 ## On
 
-*On* is grammatically "one", like "one never knows". In speech it almost always means **we**: *On va au cinéma ?* (Shall we go to the cinema?) It takes the il/elle form of the verb.
+*On* is grammatically "one", like "one never knows". In speech it almost always means **we**: *On va au cinéma ?* (Shall we go to the movies?) It takes the il/elle form of the verb.
 
 :::examples
 - Tu parles français ? — Do you speak French? (to a friend)
@@ -331,11 +331,11 @@ The prepositions **à** (to, at) and **de** (of, from) merge with *le* and *les*
 | de | **du** | de la | de l' | **des** |
 
 :::examples
-- Je vais au cinéma. — I'm going to the cinema.
+- Je vais au cinéma. — I'm going to the movies.
 - Elle est à la plage. — She's at the beach.
 - Il parle aux enfants. — He talks to the children.
 - Je viens du Canada. — I come from Canada.
-- C'est la voiture des voisins. — It's the neighbours' car.
+- C'est la voiture des voisins. — It's the neighbors' car.
 :::
 
 ## Countries and cities
@@ -407,11 +407,11 @@ A few adjectives mean different things before and after:
     ),
     page(
         "fr-colors",
-        "Colours: which ones agree",
+        "Colors: which ones agree",
         r"""
-Colours are adjectives, so they follow the adjectives page: they go after the noun and agree with it. *Un pull vert*, *une robe verte*, *des chaussures vertes*.
+Colors are adjectives, so they follow the adjectives page: they go after the noun and agree with it. *Un pull vert*, *une robe verte*, *des chaussures vertes*.
 
-## Most colours add -e and -s
+## Most colors add -e and -s
 
 | masculine | feminine | plural |
 | --- | --- | --- |
@@ -423,15 +423,15 @@ Colours are adjectives, so they follow the adjectives page: they go after the no
 
 *Blanc* has its own feminine, *blanche*. *Gris* already ends in **s**, so its masculine plural looks the same as its singular.
 
-## Colours ending in -e
+## Colors ending in -e
 
 *Rouge* and *jaune* already end in **-e**, so the feminine is the same and only the plural changes: *un sac rouge*, *une robe rouge*, *des fleurs jaunes*.
 
-## Colours that never change
+## Colors that never change
 
-A colour named after a thing stays as it is. *Marron* is a chestnut and *orange* is the fruit, so they never take -e or -s: *des yeux marron*, *des chaussures orange*. *Rose* is the main exception and agrees like any adjective: *des fleurs roses*. *Mauve* does the same.
+A color named after a thing stays as it is. *Marron* is a chestnut and *orange* is the fruit, so they never take -e or -s: *des yeux marron*, *des chaussures orange*. *Rose* is the main exception and agrees like any adjective: *des fleurs roses*. *Mauve* does the same.
 
-A colour of two words never changes either: *une robe bleu clair*, *des yeux bleu foncé*.
+A color of two words never changes either: *une robe bleu clair*, *des yeux bleu foncé*.
 
 :::examples
 - J'ai une voiture verte. — I have a green car.
@@ -497,7 +497,7 @@ Just like English "going to": conjugate *aller* and add the infinitive.
 
 :::examples
 - Je vais manger. — I'm going to eat.
-- On va voir un film ce soir. — We're going to see a film tonight.
+- On va voir un film ce soir. — We're going to see a movie tonight.
 - Il va pleuvoir. — It's going to rain.
 :::
 
@@ -568,7 +568,7 @@ cousine | f | cousin (female) | family
 homme | m | man | people
 garçon | m | boy | people
 bébé | m | baby | people
-voisin | m | neighbour | people
+voisin | m | neighbor | people
 nom | m | name; surname | people
 prénom | m | first name | people
 # body
@@ -615,7 +615,7 @@ salle de bains | f | bathroom | home | salles de bains
 salon | m | living room | home
 lit | m | bed | home
 clé | f | key | home
-appartement | m | flat, apartment | home
+appartement | m | apartment | home
 jardin | m | garden | home
 # time and calendar
 jour | m | day | time
@@ -637,7 +637,7 @@ dimanche | m | Sunday | time
 # city
 ville | f | town, city | city
 rue | f | street | city
-magasin | m | shop | city
+magasin | m | store | city
 marché | m | market | city
 boulangerie | f | bakery | city
 gare | f | train station | city
@@ -677,7 +677,7 @@ vert, verte, verts, vertes | green
 jaune, jaune, jaunes, jaunes | yellow
 noir, noire, noirs, noires | black
 blanc, blanche, blancs, blanches | white
-gris, grise, gris, grises | grey
+gris, grise, gris, grises | gray
 marron, marron, marron, marron | brown
 orange, orange, orange, orange | orange
 """
@@ -736,7 +736,7 @@ VERBS = [
     verb("travailler", "to work", [], pp="travaillé",
          example="Elle travaille à la banque.", example_en="She works at the bank."),
     verb("regarder", "to watch, to look at", [], pp="regardé",
-         example="On regarde un film ?", example_en="Shall we watch a film?"),
+         example="On regarde un film ?", example_en="Shall we watch a movie?"),
     verb("écouter", "to listen (to)", [], pp="écouté",
          example="J'écoute de la musique.", example_en="I'm listening to music."),
     verb("jouer", "to play", [], pp="joué",
@@ -752,7 +752,7 @@ VERBS = [
     verb("arriver", "to arrive; to happen", [], aux="être", pp="arrivé",
          example="Le train arrive à midi.", example_en="The train arrives at noon."),
     verb("commencer", "to begin, to start", [], pp="commencé",
-         example="Le film commence à huit heures.", example_en="The film starts at eight."),
+         example="Le film commence à huit heures.", example_en="The movie starts at eight."),
     verb("acheter", "to buy", ["food"], pp="acheté",
          present="achète achètes achète achetons achetez achètent", fut="achèter",
          example="J'achète du pain.", example_en="I'm buying bread."),
@@ -821,8 +821,8 @@ vous pouvez répéter ? | could you repeat that?
 parlez plus lentement, s'il vous plaît | please speak more slowly
 je ne sais pas | I don't know
 combien ça coûte ? | how much does it cost?
-l'addition, s'il vous plaît | the bill, please
-où sont les toilettes ? | where is the toilet?
+l'addition, s'il vous plaît | the check, please
+où sont les toilettes ? | where is the bathroom?
 il y a | there is, there are | it there has
 qu'est-ce que c'est ? | what is it? | what is it that it is?
 à quelle heure ? | at what time?
@@ -1008,7 +1008,7 @@ LABELS = {
 
 PACK = pack(
     "fr-foundations-v1",
-    8,
+    9,
     "fr",
     "Français · Fondations (A1)",
     ITEMS,

@@ -13,7 +13,7 @@ DELTA = [
     topic("body", "Cuerpo", "body", ["género"]),
     topic("city", "Ciudad", "city and places", ["género"]),
     topic("greetings", "Saludos", "greetings and politeness", []),
-    topic("colors", "Colores", "colours", ["adjetivos"]),
+    topic("colors", "Colores", "colors", ["adjetivos"]),
 ]
 
 PAGES = [
@@ -119,7 +119,7 @@ The verb ending already says who is doing it, so Spanish drops the pronoun most 
 
 **Usted** takes the verb form of *él* and *ella*: *¿Cómo está usted?* It comes from an old title, *vuestra merced* (your grace), which is why it takes the third-person verb. In writing it's shortened to *Ud.* or *Vd.*
 
-Spain uses *tú* widely: with friends, colleagues, people of your own age and often shop staff. Keep *usted* for older people, officials and formal settings. When in doubt, start with *usted* and let the other person offer *tú*: *Puedes tutearme* (You can call me tú).
+Spain uses *tú* widely: with friends, colleagues, people of your own age and often store staff. Keep *usted* for older people, officials and formal settings. When in doubt, start with *usted* and let the other person offer *tú*: *Puedes tutearme* (You can call me tú).
 
 ## Vosotros or ustedes?
 
@@ -127,7 +127,7 @@ In Spain, **vosotros** is a group of people you'd each call *tú*, and **ustedes
 
 ## Vos
 
-In Argentina, Uruguay and much of Central America, **vos** replaces *tú* and has its own verb forms: *vos hablás*, *vos tenés*, *vos sos*. You'll hear it in films and songs. This course teaches the *tú* forms of Spain, which every Spanish speaker understands.
+In Argentina, Uruguay and much of Central America, **vos** replaces *tú* and has its own verb forms: *vos hablás*, *vos tenés*, *vos sos*. You'll hear it in movies and songs. This course teaches the *tú* forms of Spain, which every Spanish speaker understands.
 
 ## Women only
 
@@ -175,7 +175,7 @@ Use **ser** for identity, origin, jobs, nationality, character, what something i
 
 Use **estar** for where people and things are, and for states that can change, such as moods, health and how food tastes today:
 
-- *Madrid está en el centro de España.* (Madrid is in the centre of Spain.)
+- *Madrid está en el centro de España.* (Madrid is in the center of Spain.)
 - *Estoy cansado. ¿Cómo estás?* (I'm tired. How are you?)
 - *La sopa está fría.* (The soup is cold.)
 
@@ -202,7 +202,7 @@ Age, hunger, thirst, heat and cold take **tener** (to have): *Tengo veinte años
 - Soy de Valencia, pero vivo en Madrid. — I'm from Valencia, but I live in Madrid.
 - La farmacia está al lado del banco. — The pharmacy is next to the bank.
 - Hay dos camas en la habitación. — There are two beds in the room.
-- Estamos muy contentos con el piso. — We're very happy with the flat.
+- Estamos muy contentos con el piso. — We're very happy with the apartment.
 :::
 
 :::cloze{sentence="Mis padres ___ en Málaga de vacaciones." blank="están"}
@@ -232,7 +232,7 @@ Every Spanish infinitive ends in **-ar**, **-er** or **-ir**. Take off those two
 *-Er* and *-ir* verbs share every ending except the nosotros and vosotros forms.
 
 :::examples
-- Vivo en un piso pequeño en el centro. — I live in a small flat in the centre.
+- Vivo en un piso pequeño en el centro. — I live in a small apartment downtown.
 - ¿Trabajas los sábados? — Do you work on Saturdays?
 - Mis hijos juegan en el parque. — My children are playing in the park.
 - Empezamos a las nueve. — We start at nine.
@@ -365,7 +365,7 @@ A question inside a statement keeps its accent: *No sé dónde vive* (I don't kn
 - ¿Dónde está la estación? — Where's the station?
 - ¿Cuántos años tienes? — How old are you?
 - ¿Con quién vives? — Who do you live with?
-- ¿Cuál es tu película favorita? — What's your favourite film?
+- ¿Cuál es tu película favorita? — What's your favorite movie?
 :::
 
 :::cloze{sentence="¿___ es tu cumpleaños? —El 3 de mayo." blank="Cuándo"}
@@ -413,7 +413,7 @@ To stress the person, or to say who *le* and *les* are, add *a* + a pronoun or a
 
 ## Careful with people
 
-*Me gustas* means "I fancy you". For family and friends, say *te quiero* (I love you) or *me cae bien* (I like him, her).
+*Me gustas* means "I have a crush on you". For family and friends, say *te quiero* (I love you) or *me cae bien* (I like him, her).
 
 :::examples
 - Me gusta mucho el pescado. — I really like fish.
@@ -471,11 +471,11 @@ A few short, common adjectives can come before the noun, and some change there:
     ),
     page(
         "es-colors",
-        "Colours: which ones agree",
+        "Colors: which ones agree",
         r"""
-Colours are adjectives, so they follow the adjectives page: they go after the noun and agree with it. *Un coche rojo*, *una casa roja*, *unos zapatos rojos*.
+Colors are adjectives, so they follow the adjectives page: they go after the noun and agree with it. *Un coche rojo*, *una casa roja*, *unos zapatos rojos*.
 
-## Colours ending in -o have four forms
+## Colors ending in -o have four forms
 
 | masculine | feminine | masculine plural | feminine plural |
 | --- | --- | --- | --- |
@@ -487,7 +487,7 @@ Colours are adjectives, so they follow the adjectives page: they go after the no
 
 ## The others only change for the plural
 
-A colour ending in **-e** or a consonant is the same for masculine and feminine. In the plural it adds **-s** after a vowel and **-es** after a consonant.
+A color ending in **-e** or a consonant is the same for masculine and feminine. In the plural it adds **-s** after a vowel and **-es** after a consonant.
 
 | singular | plural |
 | --- | --- |
@@ -502,11 +502,11 @@ A colour ending in **-e** or a consonant is the same for masculine and feminine.
 
 *Rosa* (a rose) and *naranja* (an orange) are named after things, so they don't change for gender: *un jersey rosa*, *una camiseta naranja*. In the plural you'll hear both *unas flores rosa* and *unas flores rosas*, and both are correct.
 
-A colour of two words never changes: *unos ojos azul claro*, *una falda verde oscuro*.
+A color of two words never changes: *unos ojos azul claro*, *una falda verde oscuro*.
 
 :::examples
 - Mi hermana tiene los ojos verdes. — My sister has green eyes.
-- Quiero las zapatillas negras. — I want the black trainers.
+- Quiero las zapatillas negras. — I want the black sneakers.
 - Las paredes de mi cuarto son azules. — My bedroom walls are blue.
 - Lleva una camiseta rosa. — She's wearing a pink T-shirt.
 :::
@@ -552,7 +552,7 @@ Spain writes a decimal comma and a thousands point: *3,5* is three and a half, *
 - *Son las cinco menos cuarto.* (It's quarter to five.)
 - *Son las siete y veinte.* (It's twenty past seven.)
 
-"At" is **a**: *a las nueve*. Add *de la mañana*, *de la tarde* or *de la noche* for a.m. and p.m. Timetables use the 24-hour clock: *a las 21:15*.
+"At" is **a**: *a las nueve*. Add *de la mañana*, *de la tarde* or *de la noche* for a.m. and p.m. Schedules use the 24-hour clock: *a las 21:15*.
 
 ## Days, months and dates
 
@@ -614,7 +614,7 @@ The easiest way to talk about the future is **ir a** + infinitive, just like Eng
 - Voy a llamar a mi madre esta tarde. — I'm going to call my mother this afternoon.
 - ¿Qué vais a hacer el sábado? — What are you all going to do on Saturday?
 - Tengo que trabajar mañana. — I have to work tomorrow.
-- Acabo de llegar a casa. — I've just got home.
+- Acabo de llegar a casa. — I just got home.
 :::
 
 :::cloze{sentence="Esta noche mi hermano y yo ___ a cenar en casa de mis abuelos." blank="vamos"}
@@ -743,10 +743,10 @@ no entiendo | I don't understand | Perdona, no entiendo. ¿Hablas inglés? | Sor
 más despacio, por favor | slower, please | Más despacio, por favor; estoy aprendiendo español. | Slower, please; I'm learning Spanish. | more slowly, please
 no sé | I don't know | —¿A qué hora abre el museo? —No sé. | "What time does the museum open?" "I don't know."
 ¿cuánto cuesta? | how much is it? | ¿Cuánto cuesta este libro? | How much is this book? | how much does it cost? | For several things: ¿cuánto cuestan?
-la cuenta, por favor | the bill, please | Camarero, la cuenta, por favor. | Waiter, the bill, please. | | In Spain the bill rarely comes until you ask for it.
-¿dónde está el baño? | where's the toilet? | Perdone, ¿dónde está el baño? | Excuse me, where's the toilet? | where is the bathroom? | In bars and restaurants you'll also see los servicios or los aseos.
+la cuenta, por favor | the check, please | Camarero, la cuenta, por favor. | Waiter, the check, please. | | In Spain the check rarely comes until you ask for it.
+¿dónde está el baño? | where's the bathroom? | Perdone, ¿dónde está el baño? | Excuse me, where's the bathroom? | where is the bathroom? | In bars and restaurants you'll also see los servicios or los aseos.
 ¿qué es esto? | what's this? | ¿Qué es esto? ¿Es pescado o carne? | What's this? Is it fish or meat?
-¿a qué hora? | at what time? | ¿A qué hora empieza la película? | What time does the film start?
+¿a qué hora? | at what time? | ¿A qué hora empieza la película? | What time does the movie start?
 ¡que aproveche! | enjoy your meal | Aquí tenéis la paella. ¡Que aproveche! | Here's your paella. Enjoy your meal! | may it do you good | Said to anyone you see eating, even strangers. Also ¡buen provecho!
 ¡salud! | cheers!; bless you! | ¡Salud! Por los novios. | Cheers! To the bride and groom. | health! | Also what you say when someone sneezes.
 bienvenido | welcome | Bienvenido a Madrid. | Welcome to Madrid. | well come | To a woman, bienvenida; to a group, bienvenidos.
@@ -769,15 +769,15 @@ marido | m | husband | family | | Mi marido es de Toledo. | My husband is from T
 mujer | f | woman; wife | family | | Te presento a mi mujer, Carmen. | This is my wife, Carmen. | Also la esposa, a little more formal.
 abuelo | m | grandfather | family | | Mi abuelo tiene ochenta años. | My grandfather is eighty. | Los abuelos are grandparents.
 abuela | f | grandmother | family | | Los domingos comemos en casa de la abuela. | On Sundays we have lunch at Grandma's.
-tío | m | uncle | family | | Mi tío vive en Argentina. | My uncle lives in Argentina. | In Spain, tío is also slang for "mate, guy".
-tía | f | aunt | family | | Mi tía tiene una tienda de ropa. | My aunt has a clothes shop.
+tío | m | uncle | family | | Mi tío vive en Argentina. | My uncle lives in Argentina. | In Spain, tío is also slang for "dude, guy".
+tía | f | aunt | family | | Mi tía tiene una tienda de ropa. | My aunt has a clothing store.
 primo | m | cousin (male) | family | | Mi primo y yo tenemos la misma edad. | My cousin and I are the same age.
 prima | f | cousin (female) | family | | Mi prima es profesora de música. | My cousin is a music teacher.
 novio | m | boyfriend; groom | family | | Lucía tiene un novio nuevo. | Lucía has a new boyfriend. | Los novios are also the bride and groom.
 novia | f | girlfriend; bride | family | | Su novia es italiana. | His girlfriend is Italian.
 familia | f | family | family | | Mi familia es muy grande. | My family is very big.
-hombre | m | man | people | | Ese hombre es mi vecino. | That man is my neighbour.
-chico | m | boy, young man | people | | El chico de la tienda es muy simpático. | The guy in the shop is very nice.
+hombre | m | man | people | | Ese hombre es mi vecino. | That man is my neighbor.
+chico | m | boy, young man | people | | El chico de la tienda es muy simpático. | The guy in the store is very nice.
 chica | f | girl, young woman | people | | Hay dos chicas nuevas en clase. | There are two new girls in the class.
 persona | f | person | people | | Tu padre es una persona muy simpática. | Your father is a very nice person. | Always feminine, even for a man.
 señor | m | man, gentleman; Mr | people | | Un señor pregunta por ti. | A man is asking for you. | La señora is a lady, or Mrs.
@@ -798,7 +798,7 @@ café | m | coffee; café | food | | ¿Tomamos un café? | Shall we have a coffe
 té | m | tea | food | | Por la tarde tomo un té con limón. | In the afternoon I have a tea with lemon.
 leche | f | milk | food | - | ¿Hay leche en la nevera? | Is there any milk in the fridge?
 vino | m | wine | food | | Un vino tinto, por favor. | A red wine, please. | Red wine is vino tinto, never vino rojo.
-cerveza | f | beer | food | | Dos cervezas, por favor. | Two beers, please. | Una caña is a small glass of draught beer.
+cerveza | f | beer | food | | Dos cervezas, por favor. | Two beers, please. | Una caña is a small glass of draft beer.
 zumo | m | juice | food | | Un zumo de naranja, por favor. | An orange juice, please. | Latin America: el jugo.
 azúcar | m | sugar | food | - | ¿Tomas el café con azúcar? | Do you take sugar in your coffee? | Usually masculine, though you'll also hear la azúcar.
 sal | f | salt | food | - | ¿Me pasas la sal? | Can you pass me the salt?
@@ -815,9 +815,9 @@ cena | f | dinner, supper | food | | En España la cena es tarde, a las diez. | 
 calle | f | street | city | | Vivo en la calle Mayor. | I live on Calle Mayor.
 ciudad | f | city, town | city | | Sevilla es una ciudad preciosa. | Seville is a beautiful city.
 plaza | f | square | city | | Nos vemos en la plaza a las seis. | See you in the square at six.
-tienda | f | shop | city | | La tienda abre a las diez. | The shop opens at ten.
+tienda | f | store | city | | La tienda abre a las diez. | The store opens at ten.
 banco | m | bank; bench | city | | El banco cierra a las dos. | The bank closes at two. | Also a bench in a park.
-colegio | m | school | city | | Los niños van al colegio a pie. | The children walk to school. | For children; a secondary school is un instituto.
+colegio | m | school | city | | Los niños van al colegio a pie. | The children walk to school. | For children; a high school is un instituto.
 hospital | m | hospital | city | | El hospital está al final de la calle. | The hospital is at the end of the street.
 restaurante | m | restaurant | city | | Conozco un restaurante muy bueno. | I know a very good restaurant.
 estación | f | station | city | | ¿Dónde está la estación de tren? | Where's the train station?
@@ -825,7 +825,7 @@ mercado | m | market | city | | Compro la fruta en el mercado. | I buy my fruit 
 iglesia | f | church | city | | La iglesia es del siglo XII. | The church dates from the 12th century.
 museo | m | museum | city | | El Museo del Prado está en Madrid. | The Prado museum is in Madrid.
 parque | m | park | city | | Los niños juegan en el parque. | The children are playing in the park.
-farmacia | f | pharmacy, chemist's | city | | ¿Hay una farmacia cerca de aquí? | Is there a pharmacy near here?
+farmacia | f | pharmacy | city | | ¿Hay una farmacia cerca de aquí? | Is there a pharmacy near here?
 hotel | m | hotel | city | | El hotel está cerca de la playa. | The hotel is near the beach.
 día | m | day | time | | Hoy es un día precioso. | It's a beautiful day today. | Masculine, though it ends in -a: buenos días.
 semana | f | week | time | | Trabajo cinco días a la semana. | I work five days a week.
@@ -842,14 +842,14 @@ jueves | m | Thursday | time | jueves | Los jueves salimos a cenar. | On Thursda
 viernes | m | Friday | time | viernes | El viernes por la noche hay un concierto. | There's a concert on Friday night.
 sábado | m | Saturday | time | | El sábado vamos a la playa. | On Saturday we're going to the beach.
 domingo | m | Sunday | time | | Los domingos como con mi familia. | On Sundays I have lunch with my family.
-piso | m | flat, apartment; floor | home | | Vivimos en un piso del centro. | We live in a flat in the centre. | Latin America: el departamento or el apartamento.
+piso | m | apartment; floor | home | | Vivimos en un piso del centro. | We live in an apartment downtown. | Latin America: el departamento or el apartamento.
 cocina | f | kitchen; cooking | home | | La cocina es pequeña pero muy bonita. | The kitchen is small but very pretty.
-baño | m | bathroom, toilet | home | | El piso tiene dos baños. | The flat has two bathrooms.
+baño | m | bathroom, toilet | home | | El piso tiene dos baños. | The apartment has two bathrooms.
 habitación | f | room; bedroom | home | | Mi habitación da a la calle. | My bedroom looks onto the street.
 cama | f | bed | home | | Me voy a la cama, estoy cansada. | I'm off to bed, I'm tired.
 jardín | m | garden | home | | Mis abuelos tienen un jardín con flores. | My grandparents have a garden with flowers.
 dinero | m | money | objects | - | No tengo dinero en efectivo. | I don't have any cash.
-móvil | m | mobile phone | objects | | ¿Me das tu número de móvil? | Can I have your mobile number? | Latin America: el celular.
+móvil | m | cell phone | objects | | ¿Me das tu número de móvil? | Can I have your cell number? | Latin America: el celular.
 llave | f | key | objects | | ¿Dónde están las llaves del coche? | Where are the car keys?
 trabajo | m | work; job | city | | Mi trabajo está muy cerca de casa. | My work is very close to home.
 idioma | m | language | people | | ¿Cuántos idiomas hablas? | How many languages do you speak? | Masculine, though it ends in -a.
@@ -878,7 +878,7 @@ VERBS = [
     verb("hacer", "to do; to make", [],
          present="hago haces hace hacemos hacéis hacen",
          pret="hice hiciste hizo hicimos hicisteis hicieron", fut="har", pp="hecho",
-         example="¿Qué haces el fin de semana?", example_en="What are you doing at the weekend?",
+         example="¿Qué haces el fin de semana?", example_en="What are you doing on the weekend?",
          note="Also the weather: hace frío, hace sol."),
     verb("poder", "can, to be able to", [], stem="o>ue", pret_stem="pud", fut="podr",
          example="¿Puedes cerrar la ventana?", example_en="Can you close the window?"),
@@ -939,7 +939,7 @@ VERBS = [
     verb("mirar", "to look at, to watch", [],
          example="Mira, ahí está el museo.", example_en="Look, there's the museum."),
     verb("buscar", "to look for", [],
-         example="Busco un piso en el centro.", example_en="I'm looking for a flat in the centre.",
+         example="Busco un piso en el centro.", example_en="I'm looking for an apartment downtown.",
          note="No word for \"for\": busco las llaves."),
     verb("llegar", "to arrive", [],
          example="El tren llega a las tres.", example_en="The train arrives at three."),
@@ -968,7 +968,7 @@ VERBS = [
          example="Voy a pedir una paella.", example_en="I'm going to order a paella.",
          note="Pedir asks for a thing; preguntar asks a question."),
     verb("jugar", "to play (a game, a sport)", [], stem="u>ue",
-         example="Los sábados juego al fútbol.", example_en="On Saturdays I play football.",
+         example="Los sábados juego al fútbol.", example_en="On Saturdays I play soccer.",
          note="An instrument takes tocar: toco la guitarra."),
     verb("gustar", "to please (to like)", [],
          example="Me gusta mucho tu casa.", example_en="I really like your house.",
@@ -981,7 +981,7 @@ VERBS = [
 ADJECTIVES = adjectives(
     """
 grande, grande, grandes, grandes | big, large; great | Viven en una casa muy grande. | They live in a very big house. | Before a singular noun it becomes gran and means "great": un gran amigo.
-pequeño, pequeña, pequeños, pequeñas | small, little | Tengo un piso pequeño en el centro. | I have a small flat in the centre.
+pequeño, pequeña, pequeños, pequeñas | small, little | Tengo un piso pequeño en el centro. | I have a small apartment downtown.
 bueno, buena, buenos, buenas | good | Este pan está muy bueno. | This bread is really good. | Before a masculine singular noun: buen. Un buen libro.
 malo, mala, malos, malas | bad | Es una mala idea. | It's a bad idea. | Before a masculine singular noun: mal. Un mal día.
 bonito, bonita, bonitos, bonitas | pretty, nice | Tienes una casa muy bonita. | You have a lovely house.
@@ -998,7 +998,7 @@ caliente, caliente, calientes, calientes | hot (to the touch) | Cuidado, la sopa
 frío, fría, fríos, frías | cold | Quiero una cerveza bien fría. | I want a nice cold beer.
 fácil, fácil, fáciles, fáciles | easy | El examen es muy fácil. | The exam is very easy.
 difícil, difícil, difíciles, difíciles | difficult, hard | El español no es tan difícil. | Spanish isn't that hard.
-caro, cara, caros, caras | expensive | Los restaurantes del centro son muy caros. | The restaurants in the centre are very expensive.
+caro, cara, caros, caras | expensive | Los restaurantes del centro son muy caros. | The restaurants downtown are very expensive.
 barato, barata, baratos, baratas | cheap | La fruta es barata en el mercado. | Fruit is cheap at the market.
 español, española, españoles, españolas | Spanish | Mi mujer es española. | My wife is Spanish. | No capital letter. The language is el español, or el castellano.
 """
@@ -1006,13 +1006,13 @@ español, española, españoles, españolas | Spanish | Mi mujer es española. |
     """
 rojo, roja, rojos, rojas | red | Tengo un coche rojo. | I have a red car.
 azul, azul, azules, azules | blue | Tienes unos ojos azules preciosos. | You have beautiful blue eyes.
-verde, verde, verdes, verdes | green | Las manzanas verdes son mis favoritas. | Green apples are my favourites.
+verde, verde, verdes, verdes | green | Las manzanas verdes son mis favoritas. | Green apples are my favorites.
 amarillo, amarilla, amarillos, amarillas | yellow | Me gustan las flores amarillas. | I like yellow flowers.
 negro, negra, negros, negras | black | Tengo un gato negro. | I have a black cat.
 blanco, blanca, blancos, blancas | white | En Andalucía hay muchos pueblos blancos. | There are lots of white villages in Andalusia. | Vino blanco is white wine.
-gris, gris, grises, grises | grey | Hoy el cielo está gris. | The sky is grey today.
+gris, gris, grises, grises | gray | Hoy el cielo está gris. | The sky is gray today.
 marrón, marrón, marrones, marrones | brown | Tengo los ojos marrones. | I have brown eyes. | For hair, castaño is more usual: pelo castaño.
-morado, morada, morados, moradas | purple | Las berenjenas son moradas. | Aubergines are purple.
+morado, morada, morados, moradas | purple | Las berenjenas son moradas. | Eggplants are purple.
 """,
     ["colors"],
 )
@@ -1026,7 +1026,7 @@ usted | you (one person, polite) | ¿Usted es la doctora Ruiz? | Are you Dr Ruiz
 ella | she | Ella vive en Bilbao. | She lives in Bilbao.
 nosotros | we | Nosotros comemos a las dos. | We have lunch at two. | | Nosotras for a group of women only.
 vosotros | you (several, familiar; Spain) | ¿Vosotros habláis inglés? | Do you all speak English? | | Vosotras for women only. Latin America says ustedes instead.
-ellos | they (men, or a mixed group) | Ellos viven en el centro. | They live in the centre. | | A group with even one man in it is ellos.
+ellos | they (men, or a mixed group) | Ellos viven en el centro. | They live downtown. | | A group with even one man in it is ellos.
 ellas | they (women only) | Ellas son mis primas. | They're my cousins.
 ustedes | you (several, polite; any group in Latin America) | ¿Ustedes son de aquí? | Are you from here? | | Takes the ellos form of the verb.
 """,
@@ -1064,7 +1064,7 @@ diez | ten | Son diez euros, por favor. | That's ten euros, please.
 CONNECTIVES = connectors(
     "connective",
     """
-primero | first | conn-sequence | Primero comemos y después vamos al cine. | First we'll eat and then we'll go to the cinema.
+primero | first | conn-sequence | Primero comemos y después vamos al cine. | First we'll eat and then we'll go to the movies.
 después | afterwards, then | conn-sequence | Ceno y después veo la tele. | I have dinner and then I watch TV.
 también | also, too | conn-addition | Me gusta el té. También me gusta el café. | I like tea. I like coffee too. | Me gusta el té. Me gusta también el café.
 """,
@@ -1189,7 +1189,7 @@ LABELS = {
 
 PACK = pack(
     "es-foundations-v1",
-    3,
+    4,
     "es",
     "Español · Fundamentos (A1)",
     ITEMS,

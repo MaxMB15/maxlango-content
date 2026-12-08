@@ -14,7 +14,7 @@ DELTA = [
     topic("body", "Corpo", "body", ["articoli"]),
     topic("city", "Città", "city and places", ["articoli"]),
     topic("greetings", "Saluti", "greetings and politeness", []),
-    topic("colors", "Colori", "colours", ["aggettivi"]),
+    topic("colors", "Colori", "colors", ["aggettivi"]),
 ]
 
 PAGES = [
@@ -96,7 +96,7 @@ Add the pronoun only for emphasis or contrast: *Io lavoro e tu dormi!* (I'm work
 
 ## Tu or Lei?
 
-Use **tu** with friends, family, children and people your own age in relaxed settings. Use **Lei** with strangers, shop staff, colleagues you don't know well, and anyone older or senior. When in doubt, say *Lei*.
+Use **tu** with friends, family, children and people your own age in relaxed settings. Use **Lei** with strangers, store staff, colleagues you don't know well, and anyone older or senior. When in doubt, say *Lei*.
 
 **Lei** is the word for "she", used as a polite "you", and it takes the same verb form: *Come sta?* (How are you? to someone you call Lei) against *Come stai?* (to a friend). Moving to *tu* is usually offered: *Possiamo darci del tu?* (Shall we say tu?)
 
@@ -157,7 +157,7 @@ Don't drop the *ci*. *È un problema* means "It's a problem"; *C'è un problema*
 :::examples
 - Sono di Milano, e tu? — I'm from Milan, and you?
 - Abbiamo una casa al mare. — We have a house by the sea.
-- Ci sono due bagni nell'appartamento. — There are two bathrooms in the flat.
+- Ci sono due bagni nell'appartamento. — There are two bathrooms in the apartment.
 :::
 
 :::cloze{sentence="Ho ___, mangiamo?" blank="fame"}
@@ -324,11 +324,11 @@ Five everyday prepositions merge with the definite article that follows them: **
 The pattern is regular once you see it: *di* turns into **de-** and *in* into **ne-**, and the forms with lo, la, l', gli and le double the l.
 
 :::examples
-- Vado al cinema stasera. — I'm going to the cinema tonight.
+- Vado al cinema stasera. — I'm going to the movies tonight.
 - Il libro è sul tavolo. — The book is on the table.
 - Le chiavi sono nella borsa. — The keys are in the bag.
 - Torno dall'ufficio alle sei. — I get back from the office at six.
-- È la macchina dei vicini. — It's the neighbours' car.
+- È la macchina dei vicini. — It's the neighbors' car.
 :::
 
 ## A or in?
@@ -337,7 +337,7 @@ Cities take **a**: *a Roma*, *a Milano*. Countries, regions and large islands ta
 
 ## Da: from, and at someone's place
 
-*Da* means "from": *Vengo da Napoli*. With a person it means "at the home or shop of": *Vado da Maria* (I'm going to Maria's), *dal medico* (to the doctor's).
+*Da* means "from": *Vengo da Napoli*. With a person it means "at the home or store of": *Vado da Maria* (I'm going to Maria's), *dal medico* (to the doctor's).
 
 ## Del: "some"
 
@@ -366,7 +366,7 @@ Italian adjectives agree with their noun in gender and number, and most go **aft
 
 *Un libro rosso, una casa rossa, due libri rossi, due case rosse.* An adjective in -e has only two forms: *un cane grande*, *una casa grande*, *due case grandi*.
 
-A few never change, mostly colours named after things: *blu*, *rosa*, *viola*. *Una macchina blu*, *due macchine blu*.
+A few never change, mostly colors named after things: *blu*, *rosa*, *viola*. *Una macchina blu*, *due macchine blu*.
 
 A group of masculine and feminine nouns together takes the masculine plural: *Marco e Anna sono stanchi.*
 
@@ -374,7 +374,7 @@ Adjectives in -co and -go keep the hard sound in the feminine plural, *bianche*,
 
 ## Position
 
-Most adjectives follow the noun, always so for colours, nationalities and shapes: *una macchina rossa*, *un ragazzo italiano*. A few short, common ones usually go before it: *bello*, *buono*, *brutto*, *piccolo*, *grande*, *nuovo*, *vecchio*. *Una bella giornata*, *un piccolo problema*.
+Most adjectives follow the noun, always so for colors, nationalities and shapes: *una macchina rossa*, *un ragazzo italiano*. A few short, common ones usually go before it: *bello*, *buono*, *brutto*, *piccolo*, *grande*, *nuovo*, *vecchio*. *Una bella giornata*, *un piccolo problema*.
 
 ## Bello and buono
 
@@ -402,11 +402,11 @@ A few adjectives mean something different before and after the noun:
     ),
     page(
         "it-colors",
-        "Colours: which ones agree",
+        "Colors: which ones agree",
         r"""
-Colours are adjectives, so they go after the noun and agree with it: *un vestito rosso*, *una gonna rossa*, *due vestiti rossi*, *due gonne rosse*.
+Colors are adjectives, so they go after the noun and agree with it: *un vestito rosso*, *una gonna rossa*, *due vestiti rossi*, *due gonne rosse*.
 
-## Colours ending in -o have four forms
+## Colors ending in -o have four forms
 
 | masculine | feminine | masculine plural | feminine plural |
 | --- | --- | --- | --- |
@@ -418,7 +418,7 @@ Colours are adjectives, so they go after the noun and agree with it: *un vestito
 
 *Bianco* keeps its hard sound with an **h**: *bianchi*, *bianche*. *Grigio* drops an i in the masculine plural: *grigi*.
 
-## Colours ending in -e have two
+## Colors ending in -e have two
 
 | singular | plural |
 | --- | --- |
@@ -428,16 +428,16 @@ Colours are adjectives, so they go after the noun and agree with it: *un vestito
 
 The same form serves both genders: *un maglione verde*, *una borsa verde*, *due borse verdi*.
 
-## Colours that never change
+## Colors that never change
 
-*Blu*, *rosa* and *viola* are the same for every noun. *Rosa* is a rose and *viola* a violet, colours named after things: *una macchina blu*, *due magliette rosa*, *dei fiori viola*.
+*Blu*, *rosa* and *viola* are the same for every noun. *Rosa* is a rose and *viola* a violet, colors named after things: *una macchina blu*, *due magliette rosa*, *dei fiori viola*.
 
-A colour of two words never changes either: *una camicia verde chiaro*, *due giacche blu scuro*.
+A color of two words never changes either: *una camicia verde chiaro*, *due giacche blu scuro*.
 
 :::examples
 - Ho comprato due borse nere. — I bought two black bags.
 - Porto sempre i jeans blu. — I always wear blue jeans.
-- Le rose gialle sono le mie preferite. — Yellow roses are my favourites.
+- Le rose gialle sono le mie preferite. — Yellow roses are my favorites.
 - Due magliette rosa, per favore. — Two pink T-shirts, please.
 :::
 """,
@@ -472,7 +472,7 @@ Each number is written as one word: 23 *ventitré*, 45 *quarantacinque*, 67 *ses
 
 Ask *Che ore sono?* or *Che ora è?* Hours are plural, so the answer is **sono le** and the hour: *Sono le tre* (It's three o'clock). One o'clock, noon and midnight are singular: *È l'una*, *È mezzogiorno*, *È mezzanotte*.
 
-Minutes follow with **e** (past) or **meno** (to): *le tre e dieci* (ten past three), *le quattro meno un quarto* (a quarter to four), *le sette e mezza* (half past seven). "At" a time is **alle**: *alle otto*, but *all'una*. Timetables use the 24-hour clock: *alle diciotto*.
+Minutes follow with **e** (past) or **meno** (to): *le tre e dieci* (ten past three), *le quattro meno un quarto* (a quarter to four), *le sette e mezza* (half past seven). "At" a time is **alle**: *alle otto*, but *all'una*. Schedules use the 24-hour clock: *alle diciotto*.
 
 :::examples
 - Ho ventotto anni. — I'm twenty-eight.
@@ -554,7 +554,7 @@ The verb agrees with the thing liked, not with the person who likes it. One thin
 
 ## With a name
 
-With a name or a noun, use **a**: *A Marco piace il calcio* (Marco likes football). For emphasis there are stressed forms with *a* too: *A me piace, e a te?* "Me too" is **anche a me**, and "me neither" **neanche a me**. Answering *anch'io* here is the classic mistake.
+With a name or a noun, use **a**: *A Marco piace il calcio* (Marco likes soccer). For emphasis there are stressed forms with *a* too: *A me piace, e a te?* "Me too" is **anche a me**, and "me neither" **neanche a me**. Answering *anch'io* here is the classic mistake.
 
 ## Mi dispiace
 
@@ -562,7 +562,7 @@ With a name or a noun, use **a**: *A Marco piace il calcio* (Marco likes footbal
 
 :::examples
 - Mi piace molto questa città. — I really like this city.
-- Ci piacciono i film italiani. — We like Italian films.
+- Ci piacciono i film italiani. — We like Italian movies.
 - A mia madre piace cucinare. — My mother likes cooking.
 :::
 
@@ -593,7 +593,7 @@ zia | f | aunt | family | zie | Domenica pranziamo dalla zia. | On Sunday we're 
 cugino | m | cousin (male) | family | cugini | Mio cugino ha la mia età. | My cousin is my age.
 cugina | f | cousin (female) | family | cugine | Mia cugina si sposa a giugno. | My cousin is getting married in June.
 # people
-uomo | m | man | people | uomini | Quell'uomo è il mio vicino. | That man is my neighbour.
+uomo | m | man | people | uomini | Quell'uomo è il mio vicino. | That man is my neighbor.
 donna | f | woman | people | donne | Chi è quella donna? | Who is that woman?
 ragazzo | m | boy, young man; boyfriend | people | ragazzi | Il ragazzo di Sara è simpatico. | Sara's boyfriend is nice.
 ragazza | f | girl, young woman; girlfriend | people | ragazze | Le ragazze giocano a pallavolo. | The girls are playing volleyball.
@@ -611,7 +611,7 @@ braccio | m | arm | body | braccia | Porta la borsa sotto il braccio. | She carr
 gamba | f | leg | body | gambe | Mi fanno male le gambe. | My legs hurt.
 piede | m | foot | body | piedi | Andiamo a piedi? | Shall we walk?
 dito | m | finger | body | dita | Il bambino conta con le dita. | The child counts on his fingers.
-schiena | f | back | body | schiene | Ho mal di schiena. | I've got backache.
+schiena | f | back | body | schiene | Ho mal di schiena. | I have a backache.
 cuore | m | heart | body | cuori | Ha un cuore d'oro. | He has a heart of gold.
 pancia | f | belly, tummy | body | pance | Il bambino ha mal di pancia. | The child has a tummy ache.
 dente | m | tooth | body | denti | Mi lavo i denti dopo cena. | I brush my teeth after dinner.
@@ -652,7 +652,7 @@ pomeriggio | m | afternoon | time | pomeriggi | Ci vediamo oggi pomeriggio? | Sh
 sera | f | evening | time | sere | La sera guardo la TV. | In the evening I watch TV.
 lunedì | m | Monday | time | lunedì | Il lunedì vado in palestra. | On Mondays I go to the gym.
 martedì | m | Tuesday | time | martedì | Martedì ho un esame. | I have an exam on Tuesday.
-mercoledì | m | Wednesday | time | mercoledì | Il negozio è chiuso il mercoledì. | The shop is closed on Wednesdays.
+mercoledì | m | Wednesday | time | mercoledì | Il negozio è chiuso il mercoledì. | The store is closed on Wednesdays.
 giovedì | m | Thursday | time | giovedì | Giovedì sera ceniamo fuori. | On Thursday evening we're eating out.
 venerdì | m | Friday | time | venerdì | Finalmente è venerdì! | At last it's Friday!
 sabato | m | Saturday | time | sabati | Sabato andiamo al mare. | On Saturday we're going to the seaside.
@@ -661,11 +661,11 @@ domenica | f | Sunday | time | domeniche | La domenica pranziamo dai nonni. | On
 città | f | city, town | city | città | Roma è una città bellissima. | Rome is a beautiful city.
 strada | f | street, road | city | strade | Attento quando attraversi la strada! | Careful when you cross the road!
 piazza | f | square | city | piazze | Ci vediamo in piazza alle otto. | See you in the square at eight.
-negozio | m | shop | city | negozi | Il negozio apre alle nove. | The shop opens at nine.
+negozio | m | store | city | negozi | Il negozio apre alle nove. | The store opens at nine.
 mercato | m | market | city | mercati | Il sabato c'è il mercato. | On Saturdays there's a market.
 stazione | f | station | city | stazioni | Scusi, dov'è la stazione? | Excuse me, where's the station?
 scuola | f | school | city | scuole | I bambini vanno a scuola a piedi. | The children walk to school.
-chiesa | f | church | city | chiese | La chiesa è in centro. | The church is in the centre.
+chiesa | f | church | city | chiese | La chiesa è in centro. | The church is in the center of town.
 banca | f | bank | city | banche | La banca chiude alle quattro. | The bank closes at four.
 ospedale | m | hospital | city | ospedali | L'ospedale è qui vicino. | The hospital is near here.
 ristorante | m | restaurant | city | ristoranti | Conosco un buon ristorante. | I know a good restaurant.
@@ -677,8 +677,8 @@ cucina | f | kitchen; cooking | home | cucine | Siamo tutti in cucina. | We're a
 bagno | m | bathroom | home | bagni | Il bagno è in fondo al corridoio. | The bathroom is at the end of the corridor.
 soggiorno | m | living room | home | soggiorni | Guardiamo la TV in soggiorno. | We watch TV in the living room.
 letto | m | bed | home | letti | Stasera vado a letto presto. | Tonight I'm going to bed early.
-chiave | f | key | home | chiavi | Hai le chiavi di casa? | Have you got the house keys?
-appartamento | m | flat, apartment | home | appartamenti | Il nostro appartamento è al terzo piano. | Our flat is on the third floor.
+chiave | f | key | home | chiavi | Hai le chiavi di casa? | Do you have the house keys?
+appartamento | m | apartment | home | appartamenti | Il nostro appartamento è al terzo piano. | Our apartment is on the third floor.
 giardino | m | garden | home | giardini | I bambini giocano in giardino. | The children are playing in the garden.
 # objects
 telefono | m | telephone | objects | telefoni | Il telefono squilla. | The phone is ringing.
@@ -712,10 +712,10 @@ verde, verde, verdi, verdi | green | Ha gli occhi verdi. | She has green eyes.
 giallo, gialla, gialli, gialle | yellow | Le banane sono gialle. | Bananas are yellow.
 nero, nera, neri, nere | black | Ho un gatto nero. | I have a black cat.
 bianco, bianca, bianchi, bianche | white | Il nonno ha i capelli bianchi. | Grandpa has white hair.
-grigio, grigia, grigi, grigie | grey | Oggi il cielo è grigio. | The sky is grey today.
+grigio, grigia, grigi, grigie | gray | Oggi il cielo è grigio. | The sky is gray today.
 marrone, marrone, marroni, marroni | brown | Ho una giacca marrone. | I have a brown jacket.
 rosa, rosa, rosa, rosa | pink | Mia figlia vuole le scarpe rosa. | My daughter wants the pink shoes.
-viola, viola, viola, viola | purple | Le melanzane sono viola. | Aubergines are purple.
+viola, viola, viola, viola | purple | Le melanzane sono viola. | Eggplants are purple.
 """
 )
 COLORS = {"rosso", "blu", "verde", "giallo", "nero", "bianco", "grigio", "marrone", "rosa", "viola"}
@@ -783,7 +783,7 @@ VERBS = [
     verb("lavorare", "to work", [], pp="lavorato",
          example="Lavora in un ospedale.", example_en="She works in a hospital."),
     verb("guardare", "to watch, to look at", [], pp="guardato",
-         example="Guardiamo un film stasera?", example_en="Shall we watch a film tonight?"),
+         example="Guardiamo un film stasera?", example_en="Shall we watch a movie tonight?"),
     verb("ascoltare", "to listen (to)", [], pp="ascoltato",
          example="Ascolto la radio in macchina.", example_en="I listen to the radio in the car."),
     verb("giocare", "to play", [], pp="giocato",
@@ -797,7 +797,7 @@ VERBS = [
     verb("arrivare", "to arrive", [], aux="essere", pp="arrivato",
          example="Il treno arriva a mezzogiorno.", example_en="The train arrives at noon."),
     verb("cominciare", "to begin, to start", [], pp="cominciato",
-         example="Il film comincia alle nove.", example_en="The film starts at nine."),
+         example="Il film comincia alle nove.", example_en="The movie starts at nine."),
     verb("comprare", "to buy", ["food"], pp="comprato",
          example="Compro il pane ogni mattina.", example_en="I buy bread every morning."),
     verb("finire", "to finish", [], pp="finito", isc=True,
@@ -843,7 +843,7 @@ buonanotte | good night | Buonanotte, dormi bene. | Good night, sleep well.
 grazie | thank you | Grazie per l'aiuto. | Thanks for the help.
 grazie mille | thanks a lot | Grazie mille, sei gentilissimo. | Thanks a lot, you're very kind. | a thousand thanks
 prego | you're welcome; please, go ahead | Prego, si accomodi. | Please, take a seat. | I pray | The answer to grazie, and the word that waves someone in or offers them something.
-per favore | please | Un caffè, per favore. | A coffee, please. | for favour
+per favore | please | Un caffè, per favore. | A coffee, please. | for favor
 scusa | sorry; excuse me (informal) | Scusa, sono in ritardo. | Sorry, I'm late.
 scusi | excuse me (polite) | Scusi, che ore sono? | Excuse me, what time is it?
 mi dispiace | I'm sorry | Mi dispiace, non posso venire. | I'm sorry, I can't come. | it displeases me
@@ -859,10 +859,10 @@ può ripetere? | could you repeat that? (polite) | Scusi, può ripetere più len
 più piano, per favore | slower, please | Più piano, per favore, sono straniero. | Slower, please, I'm a foreigner. | more softly
 non lo so | I don't know | Non lo so, chiedi a Marco. | I don't know, ask Marco. | I don't know it
 quanto costa? | how much is it? | Quanto costa questa borsa? | How much is this bag? | how much does it cost?
-il conto, per favore | the bill, please | Scusi, il conto, per favore. | Excuse me, the bill, please.
-dov'è il bagno? | where's the toilet? | Scusi, sa dov'è il bagno? | Excuse me, do you know where the toilet is?
-c'è | there is | C'è una farmacia qui vicino? | Is there a chemist's near here? | there is
-ci sono | there are | Ci sono molti turisti in centro. | There are lots of tourists in the centre. | there are
+il conto, per favore | the check, please | Scusi, il conto, per favore. | Excuse me, the check, please.
+dov'è il bagno? | where's the bathroom? | Scusi, sa dov'è il bagno? | Excuse me, do you know where the bathroom is?
+c'è | there is | C'è una farmacia qui vicino? | Is there a pharmacy near here? | there is
+ci sono | there are | Ci sono molti turisti in centro. | There are lots of tourists downtown. | there are
 che cos'è? | what is it? | Che cos'è questo? | What's this? | what thing is it?
 a che ora? | at what time? | A che ora parte il treno? | What time does the train leave?
 buon appetito | enjoy your meal | Buon appetito a tutti! | Enjoy your meal, everyone! | good appetite
@@ -880,7 +880,7 @@ PRONOUNS = phrases(
 io | I | Io sono di Milano, e tu? | I'm from Milan, and you? | | Usually left out, since the verb already says who: parlo italiano. Put it in to stress or contrast.
 tu | you (one person, familiar) | Tu sei di Roma? | Are you from Rome? | | For friends, family, children and people your own age.
 lui | he | Lui è mio fratello. | He's my brother.
-lei | she | Lei è la mia vicina. | She's my neighbour.
+lei | she | Lei è la mia vicina. | She's my neighbor.
 Lei | you (one person, polite) | Lei è il signor Bianchi? | Are you Mr Bianchi? | | The word for she, used as a polite you, with the same verb form. Often written with a capital.
 noi | we | Noi mangiamo alle otto. | We eat at eight.
 voi | you (several people) | Voi venite stasera? | Are you all coming tonight? | | Friends or not.
@@ -910,7 +910,7 @@ NUMBERS = phrases(
 uno | one | Ne prendo uno solo. | I'll just take one. | | Before a noun it's the article: un libro, una casa.
 due | two | Ho due fratelli. | I have two brothers.
 tre | three | Siamo in tre. | There are three of us.
-quattro | four | Il negozio chiude alle quattro. | The shop closes at four.
+quattro | four | Il negozio chiude alle quattro. | The store closes at four.
 cinque | five | Mia figlia ha cinque anni. | My daughter is five.
 sei | six | Vorrei sei uova, per favore. | I'd like six eggs, please. | | Also you are: tu sei.
 sette | seven | La settimana ha sette giorni. | A week has seven days.
@@ -1032,7 +1032,7 @@ LABELS = {
 
 PACK = pack(
     "it-foundations-v1",
-    2,
+    3,
     "it",
     "Italiano · Fondamenta (A1)",
     ITEMS,

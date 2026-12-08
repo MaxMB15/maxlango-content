@@ -15,7 +15,7 @@ DELTA = [
     topic("body", "Kroppen", "body", ["artiklar"]),
     topic("city", "Staden", "city and places", ["artiklar"]),
     topic("greetings", "Hälsningar", "greetings and politeness", []),
-    topic("colors", "Färger", "colours", ["adjektiv"]),
+    topic("colors", "Färger", "colors", ["adjektiv"]),
 ]
 
 PAGES = [
@@ -61,7 +61,7 @@ Before **a, o, u, å** they stay hard: *[kaka](lango:say)*, *[gata](lango:say)*,
 
 The same two sounds have other spellings. The soft k is also **tj** and **kj**: *[tjugo](lango:say)*. The sj-sound is also **sj, stj, skj** and **-tion**: *[sju](lango:say)*, *[station](lango:say)*. The y sound is also **j, dj, hj, lj**, with the first letter silent: *[hjälpa](lango:say)*, *[ljus](lango:say)*.
 
-## R and its neighbours
+## R and its neighbors
 
 The r is a quick tap of the tongue. In most of Sweden, **r** melts into a following **d, l, n, s, t**, and the pair becomes one sound with the tongue tip curled back: *[bord](lango:say)*, *[barn](lango:say)*, *[först](lango:say)*. *Rs* sounds like English *sh*. In Skåne, in the far south, the r is made at the back of the throat and doesn't melt.
 
@@ -178,7 +178,7 @@ With a job, a nationality or a religion, Swedish drops the *a*: *Hon är lärare
 
 :::examples
 - Är du hemma i kväll? — Are you home tonight?
-- Vi har en stor lägenhet i stan. — We have a big flat in town.
+- Vi har en stor lägenhet i stan. — We have a big apartment in town.
 - Han var sjuk i går. — He was ill yesterday.
 :::
 
@@ -282,7 +282,7 @@ At the end of the sentence, Swedish puts things in the same order as English: ho
 
 :::examples
 - I dag regnar det. — It's raining today.
-- På lördag spelar vi fotboll. — On Saturday we're playing football.
+- På lördag spelar vi fotboll. — On Saturday we're playing soccer.
 - Nu förstår jag! — Now I understand!
 :::
 
@@ -305,7 +305,7 @@ At the end of the sentence, Swedish puts things in the same order as English: ho
 - Jag dricker inte kaffe. — I don't drink coffee.
 - Hon är inte hemma. — She isn't home.
 - Vi kan inte komma i kväll. — We can't come tonight.
-- Jag har inte sett filmen. — I haven't seen the film.
+- Jag har inte sett filmen. — I haven't seen the movie.
 :::
 
 There's no *do* in a Swedish negative: *Jag förstår inte* (I don't understand), never *Jag gör inte förstå*.
@@ -530,7 +530,7 @@ The order is the same as in English, and a number is written as one word: *trett
 
 The trap is **halv**. *Halv tre* is **half past two**: half of the way *to* three. Every English speaker in Sweden has turned up an hour late at least once.
 
-Timetables and offices use the 24-hour clock: *klockan femton* (15.00).
+Schedules and offices use the 24-hour clock: *klockan femton* (15.00).
 
 ## Days
 
@@ -603,7 +603,7 @@ NOUNS = nouns(
     """
 # family and people
 pappa | en | pappan | pappor | dad, father | family | Min pappa jobbar på ett sjukhus. | My dad works at a hospital.
-mamma | en | mamman | mammor | mum, mother | family | Mamma lagar mat i köket. | Mum is cooking in the kitchen.
+mamma | en | mamman | mammor | mom, mother | family | Mamma lagar mat i köket. | Mom is cooking in the kitchen.
 bror | en | brodern | bröder | brother | family | Min bror bor i Malmö. | My brother lives in Malmö.
 syster | en | systern | systrar | sister | family | Har du en syster? | Do you have a sister?
 son | en | sonen | söner | son | family | Deras son går i skolan. | Their son is at school.
@@ -617,12 +617,12 @@ kusin | en | kusinen | kusiner | cousin | family | Min kusin kommer på besök i
 moster | en | mostern | mostrar | aunt (mother's sister) | family | Min moster bor i Kiruna. | My aunt lives in Kiruna.
 familj | en | familjen | familjer | family | family | Hela familjen äter middag tillsammans. | The whole family eats dinner together.
 syskon | ett | syskonet | syskon | brother or sister, sibling | family | Hur många syskon har du? | How many brothers and sisters do you have?
-pojke | en | pojken | pojkar | boy | people | Pojken spelar fotboll i parken. | The boy is playing football in the park.
+pojke | en | pojken | pojkar | boy | people | Pojken spelar fotboll i parken. | The boy is playing soccer in the park.
 flicka | en | flickan | flickor | girl | people | Flickan läser en bok. | The girl is reading a book.
-granne | en | grannen | grannar | neighbour | people | Vår granne har en stor hund. | Our neighbour has a big dog.
+granne | en | grannen | grannar | neighbor | people | Vår granne har en stor hund. | Our neighbor has a big dog.
 namn | ett | namnet | namn | name | people | Jag glömmer alltid hennes namn. | I always forget her name.
 människa | en | människan | människor | person, human being | people | Det är många människor i parken i dag. | There are a lot of people in the park today.
-kvinna | en | kvinnan | kvinnor | woman | people | Kvinnan i kassan är mycket snäll. | The woman at the till is very kind.
+kvinna | en | kvinnan | kvinnor | woman | people | Kvinnan i kassan är mycket snäll. | The woman at the register is very kind.
 # body
 huvud | ett | huvudet | huvuden | head | body | Jag har ont i huvudet. | I have a headache.
 öga | ett | ögat | ögon | eye | body | Hon har blå ögon. | She has blue eyes.
@@ -663,14 +663,14 @@ kanelbulle | en | kanelbullen | kanelbullar | cinnamon bun | food | En kanelbull
 smörgås | en | smörgåsen | smörgåsar | sandwich (open) | food | Jag gör en smörgås med ost. | I'm making a cheese sandwich.
 knäckebröd | ett | knäckebrödet | knäckebröd | crispbread | food | Svenskar äter mycket knäckebröd. | Swedes eat a lot of crispbread.
 # home
-rum | ett | rummet | rum | room | home | Lägenheten har tre rum och kök. | The flat has three rooms and a kitchen.
+rum | ett | rummet | rum | room | home | Lägenheten har tre rum och kök. | The apartment has three rooms and a kitchen.
 sovrum | ett | sovrummet | sovrum | bedroom | home | Sovrummet ligger på övervåningen. | The bedroom is upstairs.
 kök | ett | köket | kök | kitchen | home | Vi äter frukost i köket. | We have breakfast in the kitchen.
 badrum | ett | badrummet | badrum | bathroom | home | Badrummet är ledigt nu. | The bathroom is free now.
 vardagsrum | ett | vardagsrummet | vardagsrum | living room | home | Vi tittar på tv i vardagsrummet. | We watch TV in the living room.
 säng | en | sängen | sängar | bed | home | Katten sover i min säng. | The cat sleeps in my bed.
 nyckel | en | nyckeln | nycklar | key | home | Var är nyckeln till cykeln? | Where's the key to the bike?
-lägenhet | en | lägenheten | lägenheter | flat, apartment | home | De bor i en liten lägenhet. | They live in a small flat.
+lägenhet | en | lägenheten | lägenheter | apartment | home | De bor i en liten lägenhet. | They live in a small apartment.
 trädgård | en | trädgården | trädgårdar | garden | home | Barnen leker i trädgården. | The children are playing in the garden.
 soffa | en | soffan | soffor | sofa | home | Han sover på soffan i natt. | He's sleeping on the sofa tonight.
 # time
@@ -683,23 +683,23 @@ minut | en | minuten | minuter | minute | time | Bussen kommer om fem minuter. |
 morgon | en | morgonen | morgnar | morning | time | På morgonen är det kallt ute. | It's cold outside in the morning.
 eftermiddag | en | eftermiddagen | eftermiddagar | afternoon | time | Vi fikar varje eftermiddag. | We have a coffee break every afternoon.
 kväll | en | kvällen | kvällar | evening | time | Vad gör du på kvällarna? | What do you do in the evenings?
-måndag | en | måndagen | måndagar | Monday | time | Affären är stängd på måndagar. | The shop is closed on Mondays.
+måndag | en | måndagen | måndagar | Monday | time | Affären är stängd på måndagar. | The store is closed on Mondays.
 tisdag | en | tisdagen | tisdagar | Tuesday | time | Jag spelar tennis på tisdag. | I'm playing tennis on Tuesday.
 onsdag | en | onsdagen | onsdagar | Wednesday | time | Vi har svenska på onsdagar. | We have Swedish on Wednesdays.
 torsdag | en | torsdagen | torsdagar | Thursday | time | På torsdagar äter många ärtsoppa. | On Thursdays a lot of people eat pea soup.
-fredag | en | fredagen | fredagar | Friday | time | På fredag kväll ser vi en film. | On Friday evening we're watching a film.
-lördag | en | lördagen | lördagar | Saturday | time | Barnen får godis på lördagar. | The children get sweets on Saturdays.
+fredag | en | fredagen | fredagar | Friday | time | På fredag kväll ser vi en film. | On Friday evening we're watching a movie.
+lördag | en | lördagen | lördagar | Saturday | time | Barnen får godis på lördagar. | The children get candy on Saturdays.
 söndag | en | söndagen | söndagar | Sunday | time | På söndag sover jag länge. | On Sunday I'm having a lie-in.
 # city
 stad | en | staden | städer | town, city | city | Göteborg är en stor stad. | Gothenburg is a big city.
 gata | en | gatan | gator | street | city | Vi bor på en lugn gata. | We live on a quiet street.
-affär | en | affären | affärer | shop | city | Affären stänger klockan åtta. | The shop closes at eight.
+affär | en | affären | affärer | store | city | Affären stänger klockan åtta. | The store closes at eight.
 torg | ett | torget | torg | square, market square | city | Vi träffas på torget klockan tre. | We'll meet in the square at three.
 bageri | ett | bageriet | bagerier | bakery | city | Bageriet säljer goda kanelbullar. | The bakery sells good cinnamon buns.
 station | en | stationen | stationer | station | city | Hur kommer jag till stationen? | How do I get to the station?
 skola | en | skolan | skolor | school | city | Skolan ligger nära vårt hus. | The school is near our house.
 kyrka | en | kyrkan | kyrkor | church | city | Kyrkan är från 1200-talet. | The church is from the 13th century.
-sjukhus | ett | sjukhuset | sjukhus | hospital | city | Sjukhuset ligger i centrum. | The hospital is in the centre.
+sjukhus | ett | sjukhuset | sjukhus | hospital | city | Sjukhuset ligger i centrum. | The hospital is downtown.
 restaurang | en | restaurangen | restauranger | restaurant | city | Vi äter på en restaurang i kväll. | We're eating at a restaurant tonight.
 bro | en | bron | broar | bridge | city | Vi cyklar över bron. | We cycle over the bridge.
 jobb | ett | jobbet | jobb | job, work | city | Hon har ett nytt jobb. | She has a new job.
@@ -750,7 +750,7 @@ VERBS = [
     verb("ha", "to have", [], group="4", pres="har", pret="hade", sup="haft",
          example="Har du tid i morgon?", example_en="Do you have time tomorrow?"),
     verb("göra", "to do, to make", [], group="4", pres="gör", pret="gjorde", sup="gjort",
-         example="Vad gör du i helgen?", example_en="What are you doing at the weekend?"),
+         example="Vad gör du i helgen?", example_en="What are you doing on the weekend?"),
     verb("komma", "to come", [], group="4", pres="kommer", pret="kom", sup="kommit",
          example="Kommer du på festen?", example_en="Are you coming to the party?"),
     verb("vilja", "to want", [], group="4", pres="vill", pret="ville", sup="velat", fut="kommer att",
@@ -780,9 +780,9 @@ VERBS = [
     verb("arbeta", "to work", [], group="1",
          example="Hon arbetar på en bank.", example_en="She works at a bank."),
     verb("spela", "to play", [], group="1",
-         example="Barnen spelar fotboll.", example_en="The children are playing football."),
+         example="Barnen spelar fotboll.", example_en="The children are playing soccer."),
     verb("titta", "to look, to watch", [], group="1",
-         example="Vi tittar på en film i kväll.", example_en="We're watching a film tonight."),
+         example="Vi tittar på en film i kväll.", example_en="We're watching a movie tonight."),
     verb("lyssna", "to listen", [], group="1",
          example="Jag lyssnar på musik på bussen.", example_en="I listen to music on the bus."),
     verb("läsa", "to read; to study", [], group="2b",
@@ -802,7 +802,7 @@ VERBS = [
     verb("hitta", "to find", [], group="1",
          example="Jag hittar inte min telefon.", example_en="I can't find my phone."),
     verb("tycka", "to think (have an opinion)", [], group="2b", fut="kommer att",
-         example="Vad tycker du om filmen?", example_en="What do you think of the film?"),
+         example="Vad tycker du om filmen?", example_en="What do you think of the movie?"),
     verb("tänka", "to think", [], group="2b",
          example="Jag tänker på dig.", example_en="I'm thinking of you."),
     verb("ge", "to give", [], group="4", pres="ger", pret="gav", sup="gett",
@@ -810,11 +810,11 @@ VERBS = [
     verb("ta", "to take", [], group="4", pres="tar", pret="tog", sup="tagit",
          example="Vi tar tåget till Göteborg.", example_en="We're taking the train to Gothenburg."),
     verb("börja", "to begin, to start", [], group="1",
-         example="Filmen börjar klockan åtta.", example_en="The film starts at eight."),
+         example="Filmen börjar klockan åtta.", example_en="The movie starts at eight."),
     verb("stanna", "to stay; to stop", [], group="1",
          example="Vi stannar hemma i dag.", example_en="We're staying at home today."),
     verb("stå", "to stand", [], group="4", pres="står", pret="stod", sup="stått",
-         example="Vi står i kö.", example_en="We're queueing."),
+         example="Vi står i kö.", example_en="We're waiting in line."),
     verb("sitta", "to sit", [], group="4", pres="sitter", pret="satt", sup="suttit",
          example="Får jag sitta bredvid dig?", example_en="May I sit next to you?"),
     verb("ligga", "to lie; to be (somewhere)", [], group="4", pres="ligger", pret="låg", sup="legat",
@@ -831,13 +831,13 @@ VERBS = [
          fut="kommer att",
          example="Förstår du vad jag menar?", example_en="Do you understand what I mean?"),
     verb("åka", "to go (by car, bus, train), to travel", ["transport"], group="2b",
-         example="Vi åker till landet i helgen.", example_en="We're going to the countryside at the weekend."),
+         example="Vi åker till landet i helgen.", example_en="We're going to the countryside on the weekend."),
     verb("prata", "to talk, to chat", [], group="1",
          example="Vi pratar ofta i telefon.", example_en="We often talk on the phone."),
     verb("fika", "to have a coffee break", ["food"], group="1",
          example="Ska vi fika efter jobbet?", example_en="Shall we get a coffee after work?"),
     verb("gilla", "to like", [], group="1",
-         example="Jag gillar din nya tröja.", example_en="I like your new jumper."),
+         example="Jag gillar din nya tröja.", example_en="I like your new sweater."),
 ]
 
 PHRASES = phrases(
@@ -878,7 +878,7 @@ talar du engelska? | do you speak English? | Ursäkta, talar du engelska? | Excu
 jag förstår inte | I don't understand | Förlåt, jag förstår inte. | Sorry, I don't understand.
 kan du upprepa det? | could you say that again? | Förlåt, kan du upprepa det? | Sorry, could you say that again? | can you repeat it
 vad kostar det? | how much is it? | Ursäkta, vad kostar det? | Excuse me, how much is it? | what costs it
-var är toaletten? | where's the toilet? | Ursäkta, var är toaletten? | Excuse me, where's the toilet?
+var är toaletten? | where's the bathroom? | Ursäkta, var är toaletten? | Excuse me, where's the bathroom?
 vad är klockan? | what time is it? | Vet du vad klockan är? | Do you know what time it is? | what is the clock
 vad heter du? | what's your name? | Hej! Vad heter du? | Hi! What's your name? | what are you called
 var bor du? | where do you live? | Var bor du någonstans? | Whereabouts do you live?
@@ -1063,7 +1063,7 @@ LABELS = {
 
 PACK = pack(
     "sv-foundations-v1",
-    2,
+    3,
     "sv",
     "Svenska · Grunder (A1)",
     ITEMS,

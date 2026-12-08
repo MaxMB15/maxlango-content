@@ -29,11 +29,11 @@
  },
  "jongen": {
   "title": "Jongens en meisjes",
-  "subtitle": "Boy, girl, baby, neighbour, name, egg and town"
+  "subtitle": "Boy, girl, baby, neighbor, name, egg and town"
  },
  "koekje": {
   "title": "Koekje, kopje en ijsje",
-  "subtitle": "Biscuit, roll, a beer, cup, ice cream, a bit"
+  "subtitle": "Cookie, roll, a beer, cup, ice cream, a bit"
  },
  "een": {
   "title": "Van één tot tien",
@@ -57,7 +57,7 @@
  },
  "prettig-kennis-te-maken": {
   "title": "Proost en eet smakelijk",
-  "subtitle": "Nice to meet you, the bill, cheers, enjoy your meal"
+  "subtitle": "Nice to meet you, the check, cheers, enjoy your meal"
  },
  "zoon": {
   "title": "Familie",
@@ -81,11 +81,11 @@
  },
  "suiker": {
   "title": "Hagelslag en stroopwafels",
-  "subtitle": "Sugar, salt, rice, butter, cake and Dutch sweets"
+  "subtitle": "Sugar, salt, rice, butter, cake and Dutch candy"
  },
  "slaapkamer": {
   "title": "Kamers in huis",
-  "subtitle": "Rooms, a bed, a flat, the garden and keys"
+  "subtitle": "Rooms, a bed, an apartment, the garden and keys"
  },
  "week": {
   "title": "Week, maand en jaar",
@@ -97,7 +97,7 @@
  },
  "straat": {
   "title": "In de stad",
-  "subtitle": "Street, shop, market, bakery, station, school, church"
+  "subtitle": "Street, store, market, bakery, station, school, church"
  },
  "ziekenhuis": {
   "title": "Gracht, plein en brug",

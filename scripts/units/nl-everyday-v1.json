@@ -45,7 +45,7 @@
  },
  "kleding": {
   "title": "Kleding",
-  "subtitle": "Shirts, trousers, skirts, dresses, coats"
+  "subtitle": "Shirts, pants, skirts, dresses, coats"
  },
  "schoen": {
   "title": "Schoenen en accessoires",
@@ -57,7 +57,7 @@
  },
  "ik-kan-niet-meer": {
   "title": "Op tijd en in de rij",
-  "subtitle": "Queueing, shopping, paying and being late"
+  "subtitle": "Waiting in line, shopping, paying and being late"
  },
  "weer": {
   "title": "Weer en seizoenen",
@@ -85,7 +85,7 @@
  },
  "film": {
   "title": "Vrije tijd",
-  "subtitle": "Films, music, sport, parties and birthdays"
+  "subtitle": "Movies, music, sports, parties and birthdays"
  },
  "prijs": {
   "title": "Afrekenen",

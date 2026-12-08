@@ -1,7 +1,7 @@
 {
   "$schema": "https://maxmb15.github.io/maxlango-content/schema/pack-v1.json",
   "id": "sv-foundations-v1",
-  "version": 2,
+  "version": 3,
   "language": "sv",
   "name": "Svenska · Grunder (A1)",
   "author": "Max Boksem",
@@ -86,7 +86,7 @@
       "id": "colors",
       "kind": "topic",
       "label": "Färger",
-      "labelGloss": "colours",
+      "labelGloss": "colors",
       "dependsOn": [
         "adjektiv"
       ]
@@ -97,7 +97,7 @@
       "kind": "misc",
       "id": "sv-pronunciation",
       "title": "Reading Swedish aloud",
-      "body_md": "Swedish spelling is regular enough that you can read most words aloud once you know a handful of rules. The alphabet has three extra letters at the end, **å, ä, ö**, and they are separate letters, not a, a and o with marks on.\n\n## The vowels\n\nSwedish has nine vowel letters, and four of them have no English match.\n\n| Spelling | Sound | Example |\n| --- | --- | --- |\n| å | \"o\" as in *more* | *[båt](lango:say)*, *[två](lango:say)* |\n| ä | \"e\" as in *bed*; before r, like the *a* in *cat* | *[äta](lango:say)*, *[där](lango:say)* |\n| ö | \"e\" said with rounded lips, like the *u* in *fur* | *[öga](lango:say)*, *[dörr](lango:say)* |\n| y | \"ee\" said with tightly rounded lips | *[ny](lango:say)*, *[fyra](lango:say)* |\n| u | long: \"ee\" pushed forward through pursed lips | *[hus](lango:say)*, *[ut](lango:say)* |\n| o | mostly \"oo\" as in *food*, sometimes like å | *[sol](lango:say)*, *[son](lango:say)* |\n\nThe **o** is the unpredictable one: *sol* (sun) has the \"oo\" sound, *son* (son) and *komma* (come) the å sound. Listen to each new word once.\n\n## Long and short\n\nEvery stressed syllable is long: either the vowel is long, or the consonant after it is. A double consonant makes the vowel before it short:\n\n- *[tak](lango:say)* (roof) and *[tack](lango:say)* (thanks)\n- *[vit](lango:say)* (white) and *[vitt](lango:say)* (white, for an ett-word)\n\n## Soft k, g and sk\n\nBefore **e, i, y, ä, ö**, three common letters soften:\n\n| Spelling | Sound | Example |\n| --- | --- | --- |\n| k | like *sh* in *sheep*, said further forward | *[kyrka](lango:say)*, *[kök](lango:say)* |\n| g | \"y\" as in *yes* | *[göra](lango:say)*, *[gärna](lango:say)* |\n| sk | the **sj-sound**, a breathy whoosh with no English match | *[skicka](lango:say)*, *[sked](lango:say)* |\n\nBefore **a, o, u, å** they stay hard: *[kaka](lango:say)*, *[gata](lango:say)*, *[skola](lango:say)*. A few words break the rule, such as *kille* (guy) and *kilo*, which keep a hard k.\n\nThe same two sounds have other spellings. The soft k is also **tj** and **kj**: *[tjugo](lango:say)*. The sj-sound is also **sj, stj, skj** and **-tion**: *[sju](lango:say)*, *[station](lango:say)*. The y sound is also **j, dj, hj, lj**, with the first letter silent: *[hjälpa](lango:say)*, *[ljus](lango:say)*.\n\n## R and its neighbours\n\nThe r is a quick tap of the tongue. In most of Sweden, **r** melts into a following **d, l, n, s, t**, and the pair becomes one sound with the tongue tip curled back: *[bord](lango:say)*, *[barn](lango:say)*, *[först](lango:say)*. *Rs* sounds like English *sh*. In Skåne, in the far south, the r is made at the back of the throat and doesn't melt.\n\n## Words said shorter than they're spelled\n\nA few of the most common words have a spoken form of their own. Read them this way and you'll sound natural from day one:\n\n| Written | Said |\n| --- | --- |\n| jag | ja |\n| mig, dig, sig | mej, dej, sej |\n| de, dem | dom |\n| det | de |\n| och | å |\n| med | me |\n\n## Word melody\n\nSwedish words carry one of two melodies. *Anden* with a single falling tone is \"the duck\"; *anden* with two rises and falls is \"the spirit\". You'll be understood with either, so copy the melody of the recordings and don't worry about it yet.\n\n## This unit's words\n\n- *[hej](lango:say)*: just like English *hey*.\n- *[hej då](lango:say)*: **å** is the *o* of *more*: \"hey DOH\".\n- *[god morgon](lango:say)*: in this greeting the **d** of *god* is silent and so is the **g** of *morgon*: \"goo MOR-ron\".\n- *[god natt](lango:say)*: the double **t** keeps the **a** short: \"goo NATT\".\n- *[tack](lango:say)*: a short **a** before **ck**. Compare *[tak](lango:say)*, roof, with a long one.\n- *[tack så mycket](lango:say)*: **y** is \"ee\" with tightly rounded lips, and the **t** of *mycket* is silent: \"tack soh MÜK-keh\".\n- *[varsågod](lango:say)*: one word, the **rs** melts into a *sh*, and the stress falls on *god*: \"vah-shoh-GOOD\".",
+      "body_md": "Swedish spelling is regular enough that you can read most words aloud once you know a handful of rules. The alphabet has three extra letters at the end, **å, ä, ö**, and they are separate letters, not a, a and o with marks on.\n\n## The vowels\n\nSwedish has nine vowel letters, and four of them have no English match.\n\n| Spelling | Sound | Example |\n| --- | --- | --- |\n| å | \"o\" as in *more* | *[båt](lango:say)*, *[två](lango:say)* |\n| ä | \"e\" as in *bed*; before r, like the *a* in *cat* | *[äta](lango:say)*, *[där](lango:say)* |\n| ö | \"e\" said with rounded lips, like the *u* in *fur* | *[öga](lango:say)*, *[dörr](lango:say)* |\n| y | \"ee\" said with tightly rounded lips | *[ny](lango:say)*, *[fyra](lango:say)* |\n| u | long: \"ee\" pushed forward through pursed lips | *[hus](lango:say)*, *[ut](lango:say)* |\n| o | mostly \"oo\" as in *food*, sometimes like å | *[sol](lango:say)*, *[son](lango:say)* |\n\nThe **o** is the unpredictable one: *sol* (sun) has the \"oo\" sound, *son* (son) and *komma* (come) the å sound. Listen to each new word once.\n\n## Long and short\n\nEvery stressed syllable is long: either the vowel is long, or the consonant after it is. A double consonant makes the vowel before it short:\n\n- *[tak](lango:say)* (roof) and *[tack](lango:say)* (thanks)\n- *[vit](lango:say)* (white) and *[vitt](lango:say)* (white, for an ett-word)\n\n## Soft k, g and sk\n\nBefore **e, i, y, ä, ö**, three common letters soften:\n\n| Spelling | Sound | Example |\n| --- | --- | --- |\n| k | like *sh* in *sheep*, said further forward | *[kyrka](lango:say)*, *[kök](lango:say)* |\n| g | \"y\" as in *yes* | *[göra](lango:say)*, *[gärna](lango:say)* |\n| sk | the **sj-sound**, a breathy whoosh with no English match | *[skicka](lango:say)*, *[sked](lango:say)* |\n\nBefore **a, o, u, å** they stay hard: *[kaka](lango:say)*, *[gata](lango:say)*, *[skola](lango:say)*. A few words break the rule, such as *kille* (guy) and *kilo*, which keep a hard k.\n\nThe same two sounds have other spellings. The soft k is also **tj** and **kj**: *[tjugo](lango:say)*. The sj-sound is also **sj, stj, skj** and **-tion**: *[sju](lango:say)*, *[station](lango:say)*. The y sound is also **j, dj, hj, lj**, with the first letter silent: *[hjälpa](lango:say)*, *[ljus](lango:say)*.\n\n## R and its neighbors\n\nThe r is a quick tap of the tongue. In most of Sweden, **r** melts into a following **d, l, n, s, t**, and the pair becomes one sound with the tongue tip curled back: *[bord](lango:say)*, *[barn](lango:say)*, *[först](lango:say)*. *Rs* sounds like English *sh*. In Skåne, in the far south, the r is made at the back of the throat and doesn't melt.\n\n## Words said shorter than they're spelled\n\nA few of the most common words have a spoken form of their own. Read them this way and you'll sound natural from day one:\n\n| Written | Said |\n| --- | --- |\n| jag | ja |\n| mig, dig, sig | mej, dej, sej |\n| de, dem | dom |\n| det | de |\n| och | å |\n| med | me |\n\n## Word melody\n\nSwedish words carry one of two melodies. *Anden* with a single falling tone is \"the duck\"; *anden* with two rises and falls is \"the spirit\". You'll be understood with either, so copy the melody of the recordings and don't worry about it yet.\n\n## This unit's words\n\n- *[hej](lango:say)*: just like English *hey*.\n- *[hej då](lango:say)*: **å** is the *o* of *more*: \"hey DOH\".\n- *[god morgon](lango:say)*: in this greeting the **d** of *god* is silent and so is the **g** of *morgon*: \"goo MOR-ron\".\n- *[god natt](lango:say)*: the double **t** keeps the **a** short: \"goo NATT\".\n- *[tack](lango:say)*: a short **a** before **ck**. Compare *[tak](lango:say)*, roof, with a long one.\n- *[tack så mycket](lango:say)*: **y** is \"ee\" with tightly rounded lips, and the **t** of *mycket* is silent: \"tack soh MÜK-keh\".\n- *[varsågod](lango:say)*: one word, the **rs** melts into a *sh*, and the stress falls on *god*: \"vah-shoh-GOOD\".",
       "extras": {
         "unlocks": [
           "concept:sv-pronunciation"
@@ -131,7 +131,7 @@
       "kind": "misc",
       "id": "sv-vara-ha",
       "title": "Vara and ha",
-      "body_md": "**Vara** (to be) and **ha** (to have) are the two verbs you'll use most. Like every Swedish verb, each has one form for all persons in a tense.\n\n| | vara | ha |\n| --- | --- | --- |\n| present | är | har |\n| past | var | hade |\n| perfect | har varit | har haft |\n\n*Jag är, du är, hon är, vi är, ni är, de är.* No *am, is, are* to choose between.\n\n## Where Swedish differs from English\n\n| Swedish | Literally | English |\n| --- | --- | --- |\n| jag fryser | I freeze | I'm cold |\n| jag har rätt | I have right | I'm right |\n| jag har bråttom | I have hurry | I'm in a hurry |\n| jag har ont i magen | I have pain in the stomach | I have a stomach ache |\n| hon är trettio år | she is thirty years | she's thirty |\n| det finns | it is found | there is, there are |\n\n*Jag är kall* means you are cold-hearted, or cold to the touch. When you feel cold, say **jag fryser**.\n\nFor *there is* Swedish uses **det finns**, not *det är*: *Det finns en bra restaurang här.*\n\n## No article for jobs\n\nWith a job, a nationality or a religion, Swedish drops the *a*: *Hon är lärare* (She's a teacher), *Jag är engelsman*. *Hon är en lärare* sounds as if you're picking her out from a group.\n\n:::examples\n- Är du hemma i kväll? — Are you home tonight?\n- Vi har en stor lägenhet i stan. — We have a big flat in town.\n- Han var sjuk i går. — He was ill yesterday.\n:::\n\n:::cloze{sentence=\"Vi ___ två barn och en hund.\" blank=\"har\"}\n:::\n\n:::cloze{sentence=\"Min syster ___ läkare i Umeå.\" blank=\"är\"}\n:::",
+      "body_md": "**Vara** (to be) and **ha** (to have) are the two verbs you'll use most. Like every Swedish verb, each has one form for all persons in a tense.\n\n| | vara | ha |\n| --- | --- | --- |\n| present | är | har |\n| past | var | hade |\n| perfect | har varit | har haft |\n\n*Jag är, du är, hon är, vi är, ni är, de är.* No *am, is, are* to choose between.\n\n## Where Swedish differs from English\n\n| Swedish | Literally | English |\n| --- | --- | --- |\n| jag fryser | I freeze | I'm cold |\n| jag har rätt | I have right | I'm right |\n| jag har bråttom | I have hurry | I'm in a hurry |\n| jag har ont i magen | I have pain in the stomach | I have a stomach ache |\n| hon är trettio år | she is thirty years | she's thirty |\n| det finns | it is found | there is, there are |\n\n*Jag är kall* means you are cold-hearted, or cold to the touch. When you feel cold, say **jag fryser**.\n\nFor *there is* Swedish uses **det finns**, not *det är*: *Det finns en bra restaurang här.*\n\n## No article for jobs\n\nWith a job, a nationality or a religion, Swedish drops the *a*: *Hon är lärare* (She's a teacher), *Jag är engelsman*. *Hon är en lärare* sounds as if you're picking her out from a group.\n\n:::examples\n- Är du hemma i kväll? — Are you home tonight?\n- Vi har en stor lägenhet i stan. — We have a big apartment in town.\n- Han var sjuk i går. — He was ill yesterday.\n:::\n\n:::cloze{sentence=\"Vi ___ två barn och en hund.\" blank=\"har\"}\n:::\n\n:::cloze{sentence=\"Min syster ___ läkare i Umeå.\" blank=\"är\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:sv-vara-ha"
@@ -162,7 +162,7 @@
       "kind": "misc",
       "id": "sv-word-order",
       "title": "Verb second",
-      "body_md": "The most important rule of Swedish word order: in a main clause, **the verb is the second element**. Not the second word, the second *element*. Whatever comes first, the verb follows it.\n\n| First | Verb | Rest |\n| --- | --- | --- |\n| Jag | åker | till Stockholm i morgon. |\n| I morgon | åker | jag till Stockholm. |\n| Till Stockholm | åker | jag i morgon. |\n\nWhen anything other than the subject starts the sentence, the subject moves to just after the verb. English speakers write *I morgon jag åker*, and it's wrong every time.\n\nSwedes start sentences with a time or place word all the time, so you'll need this rule from the first day: *Nu regnar det. I helgen ska vi bada. Här bor jag.*\n\n## Inte and other short adverbs\n\n**Inte** (not), **alltid** (always), **ofta** (often), **aldrig** (never) and **också** (also) go straight after the verb, or after the subject if the subject has moved behind the verb:\n\n- *Hon kommer **alltid** sent.*\n- *I dag kommer hon **inte**.*\n\n## Two verbs stay together\n\nUnlike Dutch and German, Swedish doesn't send a second verb to the end. It follows the first one, as in English:\n\n- *Jag vill åka till Stockholm i morgon.*\n- *Jag har läst boken.*\n\n## How, where, when\n\nAt the end of the sentence, Swedish puts things in the same order as English: how, then where, then when. *Jag åker **med tåg** **till Stockholm** **i morgon**.*\n\n:::examples\n- I dag regnar det. — It's raining today.\n- På lördag spelar vi fotboll. — On Saturday we're playing football.\n- Nu förstår jag! — Now I understand!\n:::\n\n:::cloze{sentence=\"På söndag ___ vi till landet.\" blank=\"åker\"}\n:::",
+      "body_md": "The most important rule of Swedish word order: in a main clause, **the verb is the second element**. Not the second word, the second *element*. Whatever comes first, the verb follows it.\n\n| First | Verb | Rest |\n| --- | --- | --- |\n| Jag | åker | till Stockholm i morgon. |\n| I morgon | åker | jag till Stockholm. |\n| Till Stockholm | åker | jag i morgon. |\n\nWhen anything other than the subject starts the sentence, the subject moves to just after the verb. English speakers write *I morgon jag åker*, and it's wrong every time.\n\nSwedes start sentences with a time or place word all the time, so you'll need this rule from the first day: *Nu regnar det. I helgen ska vi bada. Här bor jag.*\n\n## Inte and other short adverbs\n\n**Inte** (not), **alltid** (always), **ofta** (often), **aldrig** (never) and **också** (also) go straight after the verb, or after the subject if the subject has moved behind the verb:\n\n- *Hon kommer **alltid** sent.*\n- *I dag kommer hon **inte**.*\n\n## Two verbs stay together\n\nUnlike Dutch and German, Swedish doesn't send a second verb to the end. It follows the first one, as in English:\n\n- *Jag vill åka till Stockholm i morgon.*\n- *Jag har läst boken.*\n\n## How, where, when\n\nAt the end of the sentence, Swedish puts things in the same order as English: how, then where, then when. *Jag åker **med tåg** **till Stockholm** **i morgon**.*\n\n:::examples\n- I dag regnar det. — It's raining today.\n- På lördag spelar vi fotboll. — On Saturday we're playing soccer.\n- Nu förstår jag! — Now I understand!\n:::\n\n:::cloze{sentence=\"På söndag ___ vi till landet.\" blank=\"åker\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:sv-word-order"
@@ -179,7 +179,7 @@
       "kind": "misc",
       "id": "sv-negation",
       "title": "Inte, ingen and inget",
-      "body_md": "## Inte\n\n**Inte** is *not*. In a main clause it comes after the verb. With two verbs, it comes after the first:\n\n:::examples\n- Jag dricker inte kaffe. — I don't drink coffee.\n- Hon är inte hemma. — She isn't home.\n- Vi kan inte komma i kväll. — We can't come tonight.\n- Jag har inte sett filmen. — I haven't seen the film.\n:::\n\nThere's no *do* in a Swedish negative: *Jag förstår inte* (I don't understand), never *Jag gör inte förstå*.\n\n## Ingen, inget, inga\n\nFor *no* or *not any* before a noun, Swedish has a word that agrees with the noun:\n\n| | Positive | Negative |\n| --- | --- | --- |\n| en-word | en bil | ingen bil |\n| ett-word | ett hus | inget hus |\n| plural | barn | inga barn |\n\n*Vi har ingen bil* (We don't have a car) is more natural than *Vi har inte en bil*. In speech you'll also hear **inte någon, inte något, inte några**: *Vi har inte någon bil.* Both are correct.\n\n## In a subordinate clause\n\nAfter words like *att, om, när* and *eftersom*, **inte** moves in front of the verb: *Jag tror att han **inte** kommer.* The conjunctions page explains why.\n\n## Other negatives\n\n| Swedish | English |\n| --- | --- |\n| aldrig | never |\n| ingenting | nothing |\n| ingen | nobody |\n| ingenstans | nowhere |\n| inte längre | no longer |\n| inte än | not yet |\n\n:::cloze{sentence=\"Hon har ___ syskon.\" blank=\"inga\"}\n:::",
+      "body_md": "## Inte\n\n**Inte** is *not*. In a main clause it comes after the verb. With two verbs, it comes after the first:\n\n:::examples\n- Jag dricker inte kaffe. — I don't drink coffee.\n- Hon är inte hemma. — She isn't home.\n- Vi kan inte komma i kväll. — We can't come tonight.\n- Jag har inte sett filmen. — I haven't seen the movie.\n:::\n\nThere's no *do* in a Swedish negative: *Jag förstår inte* (I don't understand), never *Jag gör inte förstå*.\n\n## Ingen, inget, inga\n\nFor *no* or *not any* before a noun, Swedish has a word that agrees with the noun:\n\n| | Positive | Negative |\n| --- | --- | --- |\n| en-word | en bil | ingen bil |\n| ett-word | ett hus | inget hus |\n| plural | barn | inga barn |\n\n*Vi har ingen bil* (We don't have a car) is more natural than *Vi har inte en bil*. In speech you'll also hear **inte någon, inte något, inte några**: *Vi har inte någon bil.* Both are correct.\n\n## In a subordinate clause\n\nAfter words like *att, om, när* and *eftersom*, **inte** moves in front of the verb: *Jag tror att han **inte** kommer.* The conjunctions page explains why.\n\n## Other negatives\n\n| Swedish | English |\n| --- | --- |\n| aldrig | never |\n| ingenting | nothing |\n| ingen | nobody |\n| ingenstans | nowhere |\n| inte längre | no longer |\n| inte än | not yet |\n\n:::cloze{sentence=\"Hon har ___ syskon.\" blank=\"inga\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:sv-negation"
@@ -249,7 +249,7 @@
       "kind": "misc",
       "id": "sv-numbers-time",
       "title": "Numbers and telling the time",
-      "body_md": "## Numbers\n\n| | |\n| --- | --- |\n| 0 noll | 11 elva |\n| 1 en, ett | 12 tolv |\n| 2 två | 13 tretton |\n| 3 tre | 14 fjorton |\n| 4 fyra | 15 femton |\n| 5 fem | 16 sexton |\n| 6 sex | 17 sjutton |\n| 7 sju | 18 arton |\n| 8 åtta | 19 nitton |\n| 9 nio | 20 tjugo |\n| 10 tio | 21 tjugoett |\n\nTens: 30 trettio, 40 fyrtio, 50 femtio, 60 sextio, 70 sjuttio, 80 åttio, 90 nittio, 100 hundra, 1000 tusen.\n\nThe order is the same as in English, and a number is written as one word: *trettiosju* (37), *tvåhundrafemtio* (250). In speech the tens get shorter: *tjugo* is said \"tjugi\" or \"tjugå\", *fyrtio* \"förti\".\n\n*One* agrees with the noun: *en bil, ett hus*. When you count, it's *ett*: *ett, två, tre*.\n\n## Telling the time\n\n*Vad är klockan?* asks the time. The answer starts with *Den är...* or *Klockan är...*.\n\n| Time | Swedish | Literally |\n| --- | --- | --- |\n| 2:00 | klockan två | the clock two |\n| 2:15 | kvart över två | quarter over two |\n| 2:20 | tjugo över två | twenty over two |\n| 2:25 | fem i halv tre | five to half three |\n| 2:30 | halv tre | half three |\n| 2:35 | fem över halv tre | five over half three |\n| 2:45 | kvart i tre | quarter to three |\n\nThe trap is **halv**. *Halv tre* is **half past two**: half of the way *to* three. Every English speaker in Sweden has turned up an hour late at least once.\n\nTimetables and offices use the 24-hour clock: *klockan femton* (15.00).\n\n## Days\n\nDays are written with a small letter: *måndag, tisdag, onsdag, torsdag, fredag, lördag, söndag*. *På måndag* is \"on Monday\" (this coming one), *på måndagar* is \"on Mondays\".\n\n:::examples\n- Jag är tjugofem år. — I'm twenty-five.\n- Bussen går kvart i åtta. — The bus leaves at a quarter to eight.\n- Vi ses på fredag klockan sju. — See you on Friday at seven.\n:::\n\n:::cloze{sentence=\"Filmen börjar ___ nio, alltså 20.30.\" blank=\"halv\"}\n:::",
+      "body_md": "## Numbers\n\n| | |\n| --- | --- |\n| 0 noll | 11 elva |\n| 1 en, ett | 12 tolv |\n| 2 två | 13 tretton |\n| 3 tre | 14 fjorton |\n| 4 fyra | 15 femton |\n| 5 fem | 16 sexton |\n| 6 sex | 17 sjutton |\n| 7 sju | 18 arton |\n| 8 åtta | 19 nitton |\n| 9 nio | 20 tjugo |\n| 10 tio | 21 tjugoett |\n\nTens: 30 trettio, 40 fyrtio, 50 femtio, 60 sextio, 70 sjuttio, 80 åttio, 90 nittio, 100 hundra, 1000 tusen.\n\nThe order is the same as in English, and a number is written as one word: *trettiosju* (37), *tvåhundrafemtio* (250). In speech the tens get shorter: *tjugo* is said \"tjugi\" or \"tjugå\", *fyrtio* \"förti\".\n\n*One* agrees with the noun: *en bil, ett hus*. When you count, it's *ett*: *ett, två, tre*.\n\n## Telling the time\n\n*Vad är klockan?* asks the time. The answer starts with *Den är...* or *Klockan är...*.\n\n| Time | Swedish | Literally |\n| --- | --- | --- |\n| 2:00 | klockan två | the clock two |\n| 2:15 | kvart över två | quarter over two |\n| 2:20 | tjugo över två | twenty over two |\n| 2:25 | fem i halv tre | five to half three |\n| 2:30 | halv tre | half three |\n| 2:35 | fem över halv tre | five over half three |\n| 2:45 | kvart i tre | quarter to three |\n\nThe trap is **halv**. *Halv tre* is **half past two**: half of the way *to* three. Every English speaker in Sweden has turned up an hour late at least once.\n\nSchedules and offices use the 24-hour clock: *klockan femton* (15.00).\n\n## Days\n\nDays are written with a small letter: *måndag, tisdag, onsdag, torsdag, fredag, lördag, söndag*. *På måndag* is \"on Monday\" (this coming one), *på måndagar* is \"on Mondays\".\n\n:::examples\n- Jag är tjugofem år. — I'm twenty-five.\n- Bussen går kvart i åtta. — The bus leaves at a quarter to eight.\n- Vi ses på fredag klockan sju. — See you on Friday at seven.\n:::\n\n:::cloze{sentence=\"Filmen börjar ___ nio, alltså 20.30.\" blank=\"halv\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:sv-numbers-time"
@@ -375,13 +375,13 @@
       "kind": "noun",
       "id": "mamma",
       "primary_form": "mamma",
-      "gloss": "mum, mother",
+      "gloss": "mom, mother",
       "extras": {
         "article": "en",
         "definite": "mamman",
         "plural": "mammor",
         "example": "Mamma lagar mat i köket.",
-        "example_en": "Mum is cooking in the kitchen."
+        "example_en": "Mom is cooking in the kitchen."
       },
       "tags": [
         "family",
@@ -581,7 +581,7 @@
         "past": "gjorde",
         "group": "4",
         "example": "Vad gör du i helgen?",
-        "example_en": "What are you doing at the weekend?"
+        "example_en": "What are you doing on the weekend?"
       },
       "tags": [
         "presens"
@@ -1168,7 +1168,7 @@
         "definite": "pojken",
         "plural": "pojkar",
         "example": "Pojken spelar fotboll i parken.",
-        "example_en": "The boy is playing football in the park."
+        "example_en": "The boy is playing soccer in the park."
       },
       "tags": [
         "people",
@@ -1262,13 +1262,13 @@
       "kind": "noun",
       "id": "granne",
       "primary_form": "granne",
-      "gloss": "neighbour",
+      "gloss": "neighbor",
       "extras": {
         "article": "en",
         "definite": "grannen",
         "plural": "grannar",
         "example": "Vår granne har en stor hund.",
-        "example_en": "Our neighbour has a big dog."
+        "example_en": "Our neighbor has a big dog."
       },
       "tags": [
         "people",
@@ -1430,7 +1430,7 @@
         "definite": "kvinnan",
         "plural": "kvinnor",
         "example": "Kvinnan i kassan är mycket snäll.",
-        "example_en": "The woman at the till is very kind."
+        "example_en": "The woman at the register is very kind."
       },
       "tags": [
         "people",
@@ -2216,7 +2216,7 @@
         "past": "spelade",
         "group": "1",
         "example": "Barnen spelar fotboll.",
-        "example_en": "The children are playing football."
+        "example_en": "The children are playing soccer."
       },
       "tags": [
         "presens"
@@ -2362,7 +2362,7 @@
         "past": "tittade",
         "group": "1",
         "example": "Vi tittar på en film i kväll.",
-        "example_en": "We're watching a film tonight."
+        "example_en": "We're watching a movie tonight."
       },
       "tags": [
         "presens"
@@ -3561,7 +3561,7 @@
         "definite": "rummet",
         "plural": "rum",
         "example": "Lägenheten har tre rum och kök.",
-        "example_en": "The flat has three rooms and a kitchen."
+        "example_en": "The apartment has three rooms and a kitchen."
       },
       "tags": [
         "home",
@@ -3592,7 +3592,7 @@
         "past": "tyckte",
         "group": "2b",
         "example": "Vad tycker du om filmen?",
-        "example_en": "What do you think of the film?"
+        "example_en": "What do you think of the movie?"
       },
       "tags": [
         "presens"
@@ -3945,13 +3945,13 @@
       "kind": "noun",
       "id": "lagenhet",
       "primary_form": "lägenhet",
-      "gloss": "flat, apartment",
+      "gloss": "apartment",
       "extras": {
         "article": "en",
         "definite": "lägenheten",
         "plural": "lägenheter",
         "example": "De bor i en liten lägenhet.",
-        "example_en": "They live in a small flat."
+        "example_en": "They live in a small apartment."
       },
       "tags": [
         "home",
@@ -4099,7 +4099,7 @@
         "past": "började",
         "group": "1",
         "example": "Filmen börjar klockan åtta.",
-        "example_en": "The film starts at eight."
+        "example_en": "The movie starts at eight."
       },
       "tags": [
         "presens"
@@ -4341,7 +4341,7 @@
         "past": "stod",
         "group": "4",
         "example": "Vi står i kö.",
-        "example_en": "We're queueing."
+        "example_en": "We're waiting in line."
       },
       "tags": [
         "presens"
@@ -4670,7 +4670,7 @@
         "definite": "måndagen",
         "plural": "måndagar",
         "example": "Affären är stängd på måndagar.",
-        "example_en": "The shop is closed on Mondays."
+        "example_en": "The store is closed on Mondays."
       },
       "tags": [
         "time",
@@ -4842,10 +4842,10 @@
       "kind": "phrase",
       "id": "var-ar-toaletten",
       "primary_form": "var är toaletten?",
-      "gloss": "where's the toilet?",
+      "gloss": "where's the bathroom?",
       "extras": {
         "example": "Ursäkta, var är toaletten?",
-        "example_en": "Excuse me, where's the toilet?"
+        "example_en": "Excuse me, where's the bathroom?"
       },
       "tags": [
         "fragor"
@@ -4912,7 +4912,7 @@
         "definite": "fredagen",
         "plural": "fredagar",
         "example": "På fredag kväll ser vi en film.",
-        "example_en": "On Friday evening we're watching a film."
+        "example_en": "On Friday evening we're watching a movie."
       },
       "tags": [
         "time",
@@ -4929,7 +4929,7 @@
         "definite": "lördagen",
         "plural": "lördagar",
         "example": "Barnen får godis på lördagar.",
-        "example_en": "The children get sweets on Saturdays."
+        "example_en": "The children get candy on Saturdays."
       },
       "tags": [
         "time",
@@ -5185,13 +5185,13 @@
       "kind": "noun",
       "id": "affar",
       "primary_form": "affär",
-      "gloss": "shop",
+      "gloss": "store",
       "extras": {
         "article": "en",
         "definite": "affären",
         "plural": "affärer",
         "example": "Affären stänger klockan åtta.",
-        "example_en": "The shop closes at eight."
+        "example_en": "The store closes at eight."
       },
       "tags": [
         "city",
@@ -5357,7 +5357,7 @@
         "past": "åkte",
         "group": "2b",
         "example": "Vi åker till landet i helgen.",
-        "example_en": "We're going to the countryside at the weekend."
+        "example_en": "We're going to the countryside on the weekend."
       },
       "tags": [
         "presens",
@@ -5533,7 +5533,7 @@
         "definite": "sjukhuset",
         "plural": "sjukhus",
         "example": "Sjukhuset ligger i centrum.",
-        "example_en": "The hospital is in the centre."
+        "example_en": "The hospital is downtown."
       },
       "tags": [
         "city",
@@ -5762,7 +5762,7 @@
         "past": "gillade",
         "group": "1",
         "example": "Jag gillar din nya tröja.",
-        "example_en": "I like your new jumper."
+        "example_en": "I like your new sweater."
       },
       "tags": [
         "presens"
@@ -5982,7 +5982,7 @@
         "fru"
       ],
       "page_id": "sv-possessives",
-      "subtitle": "Dad, mum, brother, sister, son and daughter"
+      "subtitle": "Dad, mom, brother, sister, son and daughter"
     },
     {
       "title": "Färger",
@@ -6073,7 +6073,7 @@
         "manniska",
         "kvinna"
       ],
-      "subtitle": "Boy, girl, neighbour, name, person, woman"
+      "subtitle": "Boy, girl, neighbor, name, person, woman"
     },
     {
       "title": "Se och säga",
@@ -6247,7 +6247,7 @@
         "bageri",
         "station"
       ],
-      "subtitle": "Town, street, shop, square, bakery, station"
+      "subtitle": "Town, street, store, square, bakery, station"
     },
     {
       "title": "Skola och jobb",
@@ -6274,7 +6274,7 @@
         "cykel",
         "telefon"
       ],
-      "subtitle": "Flat, garden, sofa, where you live and are from"
+      "subtitle": "Apartment, garden, sofa, where you live and are from"
     }
   ]
 }

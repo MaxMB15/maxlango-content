@@ -68,7 +68,7 @@
  },
  "broek": {
   "example": "Ik koop een nieuwe broek.",
-  "example_en": "I'm buying new trousers."
+  "example_en": "I'm buying new pants."
  },
  "bus": {
   "example": "Ik neem de bus naar school.",
@@ -96,7 +96,7 @@
  },
  "eng": {
   "example": "Die film was echt eng.",
-  "example_en": "That film was really scary."
+  "example_en": "That movie was really scary."
  },
  "euro": {
   "example": "Een kopje koffie kost drie euro.",
@@ -112,7 +112,7 @@
  },
  "film": {
   "example": "Welke film wil je zien?",
-  "example_en": "Which film do you want to see?"
+  "example_en": "Which movie do you want to see?"
  },
  "fles": {
   "example": "We drinken een fles wijn bij het eten.",
@@ -180,7 +180,7 @@
  },
  "huisarts": {
   "example": "Bel eerst je huisarts.",
-  "example_en": "Call your GP first."
+  "example_en": "Call your doctor first."
  },
  "ik-ben-aan-het": {
   "example": "Ik ben aan het koken, bel me later.",
@@ -200,7 +200,7 @@
  },
  "in-de-rij-staan": {
   "example": "We staan al een half uur in de rij.",
-  "example_en": "We've been queuing for half an hour."
+  "example_en": "We've been waiting in line for half an hour."
  },
  "jammer": {
   "example": "Jammer dat je niet kunt komen.",
@@ -228,7 +228,7 @@
  },
  "kassa": {
   "example": "Je kunt betalen bij de kassa.",
-  "example_en": "You can pay at the till."
+  "example_en": "You can pay at the register."
  },
  "kleding": {
   "example": "Ik geef veel geld uit aan kleding.",
@@ -443,7 +443,7 @@
  },
  "sport": {
   "example": "Voetbal is de populairste sport in Nederland.",
-  "example_en": "Football is the most popular sport in the Netherlands."
+  "example_en": "Soccer is the most popular sport in the Netherlands."
  },
  "strand": {
   "example": "We liggen de hele dag op het strand.",
@@ -471,7 +471,7 @@
  },
  "tram": {
   "example": "Deze tram gaat naar het centrum.",
-  "example_en": "This tram goes to the centre."
+  "example_en": "This tram goes downtown."
  },
  "trein": {
   "example": "De trein heeft tien minuten vertraging.",
@@ -479,11 +479,11 @@
  },
  "trui": {
   "example": "Deze trui is lekker warm.",
-  "example_en": "This jumper is nice and warm."
+  "example_en": "This sweater is nice and warm."
  },
  "vakantie": {
   "example": "Waar ga je naartoe op vakantie?",
-  "example_en": "Where are you going on holiday?"
+  "example_en": "Where are you going on vacation?"
  },
  "varken": {
   "example": "Op de boerderij wonen drie varkens.",
@@ -539,7 +539,7 @@
  },
  "vrolijk": {
   "example": "Mijn buurvrouw is altijd vrolijk.",
-  "example_en": "My neighbour is always cheerful."
+  "example_en": "My neighbor is always cheerful."
  },
  "wat-is-er-aan-de-hand": {
   "example": "Je bent zo stil, wat is er aan de hand?",
@@ -575,7 +575,7 @@
  },
  "zin-hebben-in": {
   "example": "We hebben echt zin in de vakantie.",
-  "example_en": "We're really looking forward to the holiday."
+  "example_en": "We're really looking forward to the vacation."
  },
  "zomer": {
   "example": "Deze zomer gaan we naar Italië.",

@@ -1,7 +1,7 @@
 {
   "$schema": "https://maxmb15.github.io/maxlango-content/schema/pack-v1.json",
   "id": "nl-fluency-v1",
-  "version": 8,
+  "version": 9,
   "language": "nl",
   "name": "Nederlands · Vloeiend (B1)",
   "author": "Max Boksem",
@@ -88,7 +88,7 @@
       "kind": "misc",
       "id": "nl-om-te",
       "title": "Om ... te",
-      "body_md": "Where English uses *to* + verb, Dutch uses **te** + infinitive, often inside **om ... te**, with everything else in between.\n\n## Om ... te: in order to\n\n:::examples\n- Ik ga naar de winkel om brood te kopen. — I'm going to the shop to buy bread.\n- Het is te koud om buiten te zitten. — It's too cold to sit outside.\n- Ik heb geen tijd om te koken. — I have no time to cook.\n:::\n\n## Te without om\n\nAfter verbs like *proberen, beginnen, vergeten, hopen, durven, besluiten*, the *om* is optional or left out:\n\n- *Ik probeer (om) Nederlands te leren.*\n- *Vergeet niet de deur dicht te doen.*\n\n## No te\n\nThe modal verbs (*kunnen, willen, moeten, mogen, zullen*) and a few others (*gaan, komen, laten, zien, horen*) take a bare infinitive: *Ik wil slapen*, *Ik ga zwemmen*, *Laat me gaan*.\n\n## Separable verbs\n\n**Te** goes between the prefix and the verb: *op te bellen*, *mee te nemen*, *uit te gaan*.",
+      "body_md": "Where English uses *to* + verb, Dutch uses **te** + infinitive, often inside **om ... te**, with everything else in between.\n\n## Om ... te: in order to\n\n:::examples\n- Ik ga naar de winkel om brood te kopen. — I'm going to the store to buy bread.\n- Het is te koud om buiten te zitten. — It's too cold to sit outside.\n- Ik heb geen tijd om te koken. — I have no time to cook.\n:::\n\n## Te without om\n\nAfter verbs like *proberen, beginnen, vergeten, hopen, durven, besluiten*, the *om* is optional or left out:\n\n- *Ik probeer (om) Nederlands te leren.*\n- *Vergeet niet de deur dicht te doen.*\n\n## No te\n\nThe modal verbs (*kunnen, willen, moeten, mogen, zullen*) and a few others (*gaan, komen, laten, zien, horen*) take a bare infinitive: *Ik wil slapen*, *Ik ga zwemmen*, *Laat me gaan*.\n\n## Separable verbs\n\n**Te** goes between the prefix and the verb: *op te bellen*, *mee te nemen*, *uit te gaan*.",
       "extras": {
         "unlocks": [
           "concept:nl-om-te"
@@ -102,7 +102,7 @@
       "kind": "misc",
       "id": "nl-relative-pronouns",
       "title": "Die, dat and waar-",
-      "body_md": "The relative pronoun follows the noun's article: **die** for de-words and all plurals, **dat** for singular het-words.\n\n:::examples\n- De man die daar staat, is mijn buurman. — The man who's standing there is my neighbour.\n- Het boek dat ik lees, is spannend. — The book I'm reading is exciting.\n- De boeken die ik lees, zijn spannend. — The books I'm reading are exciting.\n:::\n\nThe relative clause is a subordinate clause, so the verb goes to the end.\n\n## Wie after a preposition (people)\n\n*De vrouw met wie ik praat.* (The woman I'm talking to.)\n\n## Waar + preposition (things)\n\nFor things, Dutch doesn't say *met die* or *over dat*. It says **waarmee, waarover, waarop, waarin**:\n\n- *Het mes waarmee ik snijd.* (The knife I'm cutting with.)\n- *Het onderwerp waarover we praten.* (The subject we're talking about.)\n\nThis is the same pattern as *ermee, erover* on the page about **er**.\n\n## Wat\n\nAfter *alles, iets, niets, het enige* and after a whole clause, use **wat**: *Alles wat je zegt*, *Hij komt niet, wat jammer is.*",
+      "body_md": "The relative pronoun follows the noun's article: **die** for de-words and all plurals, **dat** for singular het-words.\n\n:::examples\n- De man die daar staat, is mijn buurman. — The man who's standing there is my neighbor.\n- Het boek dat ik lees, is spannend. — The book I'm reading is exciting.\n- De boeken die ik lees, zijn spannend. — The books I'm reading are exciting.\n:::\n\nThe relative clause is a subordinate clause, so the verb goes to the end.\n\n## Wie after a preposition (people)\n\n*De vrouw met wie ik praat.* (The woman I'm talking to.)\n\n## Waar + preposition (things)\n\nFor things, Dutch doesn't say *met die* or *over dat*. It says **waarmee, waarover, waarop, waarin**:\n\n- *Het mes waarmee ik snijd.* (The knife I'm cutting with.)\n- *Het onderwerp waarover we praten.* (The subject we're talking about.)\n\nThis is the same pattern as *ermee, erover* on the page about **er**.\n\n## Wat\n\nAfter *alles, iets, niets, het enige* and after a whole clause, use **wat**: *Alles wat je zegt*, *Hij komt niet, wat jammer is.*",
       "extras": {
         "unlocks": [
           "concept:nl-relative-pronouns"
@@ -133,7 +133,7 @@
       "kind": "misc",
       "id": "nl-conditional",
       "title": "Zou: the conditional",
-      "body_md": "**Zou** / **zouden** plus an infinitive is Dutch *would*.\n\n| | zullen (past) |\n| --- | --- |\n| ik, jij, hij | zou |\n| wij, jullie, zij | zouden |\n\n## Politeness\n\n:::examples\n- Zou je me kunnen helpen? — Could you help me?\n- Ik zou graag een kamer reserveren. — I'd like to book a room.\n- Je zou eens met hem moeten praten. — You should talk to him some time.\n:::\n\n## If\n\nUnlike French, Dutch allows *zou* on both sides of *als*, and speech often uses the simple past:\n\n- *Als ik rijk was, zou ik een boot kopen.* (If I were rich, I'd buy a boat.)\n- *Als ik rijk zou zijn, zou ik een boot kopen.* (Same meaning.)\n\nMissed chances use *had* or *was*: *Als ik het had geweten, was ik gekomen.* (If I'd known, I'd have come.)\n\n## Hearsay\n\nLike French, the conditional marks a rumour: *De minister zou ontslag nemen.* (The minister is said to be resigning.)",
+      "body_md": "**Zou** / **zouden** plus an infinitive is Dutch *would*.\n\n| | zullen (past) |\n| --- | --- |\n| ik, jij, hij | zou |\n| wij, jullie, zij | zouden |\n\n## Politeness\n\n:::examples\n- Zou je me kunnen helpen? — Could you help me?\n- Ik zou graag een kamer reserveren. — I'd like to book a room.\n- Je zou eens met hem moeten praten. — You should talk to him some time.\n:::\n\n## If\n\nUnlike French, Dutch allows *zou* on both sides of *als*, and speech often uses the simple past:\n\n- *Als ik rijk was, zou ik een boot kopen.* (If I were rich, I'd buy a boat.)\n- *Als ik rijk zou zijn, zou ik een boot kopen.* (Same meaning.)\n\nMissed chances use *had* or *was*: *Als ik het had geweten, was ik gekomen.* (If I'd known, I'd have come.)\n\n## Hearsay\n\nLike French, the conditional marks a rumor: *De minister zou ontslag nemen.* (The minister is said to be resigning.)",
       "extras": {
         "unlocks": [
           "concept:nl-conditional"
@@ -150,7 +150,7 @@
       "kind": "misc",
       "id": "nl-untranslatables",
       "title": "Gezellig, lekker and uitwaaien",
-      "body_md": "Some Dutch words carry a whole idea that English needs a sentence for. You'll hear these every day.\n\n## Gezellig\n\nA place, an evening, a person or a conversation can be *gezellig*: cosy, convivial, relaxed, warm, with people you like. A birthday party is *gezellig*. So is a crowded café, a candle on a table, or a chat with a neighbour. *Ongezellig* is the opposite, and a real criticism.\n\n*Het was heel gezellig!* is the standard thing to say when leaving.\n\n## Lekker\n\nLiterally \"tasty\", but it's used for anything pleasant: *lekker weer* (lovely weather), *lekker slapen* (sleep well), *lekker bezig* (doing great). *Ik voel me niet lekker* means \"I don't feel well\".\n\n## Uitwaaien\n\nTo go for a walk in strong wind, usually by the sea, to clear your head.\n\n## Gedogen\n\nTo officially tolerate something that's technically illegal. The Dutch coffeeshop policy is the famous case. The word says a lot about how the Netherlands governs.\n\n## Polderen\n\nTo reach a decision by long consensus between everyone involved. Named after the polders, reclaimed land that only stayed dry because neighbours cooperated.\n\n## Borrel\n\nDrinks and snacks after work or on a Friday afternoon. *Kom je ook naar de borrel?*\n\n## Sterkte and beterschap\n\n*Beterschap* is \"get well soon\". *Sterkte* (\"strength\") is what you wish someone facing something hard: an exam, an illness, a funeral. English has no single word for it.",
+      "body_md": "Some Dutch words carry a whole idea that English needs a sentence for. You'll hear these every day.\n\n## Gezellig\n\nA place, an evening, a person or a conversation can be *gezellig*: cozy, convivial, relaxed, warm, with people you like. A birthday party is *gezellig*. So is a crowded café, a candle on a table, or a chat with a neighbor. *Ongezellig* is the opposite, and a real criticism.\n\n*Het was heel gezellig!* is the standard thing to say when leaving.\n\n## Lekker\n\nLiterally \"tasty\", but it's used for anything pleasant: *lekker weer* (lovely weather), *lekker slapen* (sleep well), *lekker bezig* (doing great). *Ik voel me niet lekker* means \"I don't feel well\".\n\n## Uitwaaien\n\nTo go for a walk in strong wind, usually by the sea, to clear your head.\n\n## Gedogen\n\nTo officially tolerate something that's technically illegal. The Dutch coffeeshop policy is the famous case. The word says a lot about how the Netherlands governs.\n\n## Polderen\n\nTo reach a decision by long consensus between everyone involved. Named after the polders, reclaimed land that only stayed dry because neighbors cooperated.\n\n## Borrel\n\nDrinks and snacks after work or on a Friday afternoon. *Kom je ook naar de borrel?*\n\n## Sterkte and beterschap\n\n*Beterschap* is \"get well soon\". *Sterkte* (\"strength\") is what you wish someone facing something hard: an exam, an illness, a funeral. English has no single word for it.",
       "extras": {
         "unlocks": [
           "concept:nl-untranslatables"
@@ -164,7 +164,7 @@
       "kind": "misc",
       "id": "nl-false-friends",
       "title": "False friends",
-      "body_md": "Dutch and English share so much that learners guess, and usually guess right. These are where guessing fails.\n\n| Dutch | Means | Not |\n| --- | --- | --- |\n| eventueel | possibly, if need be | eventually (*uiteindelijk*) |\n| actueel | current, topical | actual (*werkelijk*) |\n| brutaal | cheeky | brutal (*wreed*) |\n| slim | clever | slim (*slank*) |\n| bellen | to phone; to ring | to bell |\n| de brand | fire | brand (*het merk*) |\n| de kok | cook | cock |\n| de room | cream | room (*de kamer*) |\n| het bad | bath | bad (*slecht*) |\n| de rok | skirt | rock (*de rots*) |\n| eerlijk | honest; fair | early (*vroeg*) |\n| wandelen | to go for a walk | to wander (*zwerven*) |\n| de winkel | shop | winkle |\n| door | through; by | door (*de deur*) |\n| durven | to dare | |\n| de map | folder | map (*de kaart*) |\n| de hut | cabin | hut |\n| de gift | donation | gift (*het cadeau*) |\n| het cadeau | present, gift | |\n\n*Gift* is the classic one: a *gift* is a donation, and *het gif* is poison.",
+      "body_md": "Dutch and English share so much that learners guess, and usually guess right. These are where guessing fails.\n\n| Dutch | Means | Not |\n| --- | --- | --- |\n| eventueel | possibly, if need be | eventually (*uiteindelijk*) |\n| actueel | current, topical | actual (*werkelijk*) |\n| brutaal | cheeky | brutal (*wreed*) |\n| slim | clever | slim (*slank*) |\n| bellen | to phone; to ring | to bell |\n| de brand | fire | brand (*het merk*) |\n| de kok | cook | cock |\n| de room | cream | room (*de kamer*) |\n| het bad | bath | bad (*slecht*) |\n| de rok | skirt | rock (*de rots*) |\n| eerlijk | honest; fair | early (*vroeg*) |\n| wandelen | to go for a walk | to wander (*zwerven*) |\n| de winkel | store | winkle |\n| door | through; by | door (*de deur*) |\n| durven | to dare | |\n| de map | folder | map (*de kaart*) |\n| de hut | cabin | hut |\n| de gift | donation | gift (*het cadeau*) |\n| het cadeau | present, gift | |\n\n*Gift* is the classic one: a *gift* is a donation, and *het gif* is poison.",
       "extras": {
         "unlocks": [
           "concept:nl-false-friends"
@@ -298,14 +298,14 @@
       "kind": "adjective",
       "id": "gezellig",
       "primary_form": "gezellig",
-      "gloss": "cosy, convivial, fun",
+      "gloss": "cozy, convivial, fun",
       "extras": {
         "forms": {
           "base": "gezellig",
           "inflected": "gezellige"
         },
         "example": "We hebben een gezellig café in de buurt gevonden.",
-        "example_en": "We found a cosy café in the neighbourhood."
+        "example_en": "We found a cozy café in the neighborhood."
       },
       "tags": [
         "bijvoeglijke-naamwoorden"
@@ -1072,7 +1072,7 @@
       "extras": {
         "literal": "you know well",
         "example": "Ik bedoel die winkel, je weet wel, naast het station.",
-        "example_en": "I mean that shop, you know, next to the station."
+        "example_en": "I mean that store, you know, next to the station."
       },
       "tags": [
         "uitdrukkingen"
@@ -1211,7 +1211,7 @@
       "extras": {
         "literal": "they're cake and egg",
         "example": "Sinds de basisschool zijn ze koek en ei.",
-        "example_en": "They've been thick as thieves since primary school."
+        "example_en": "They've been thick as thieves since elementary school."
       },
       "tags": [
         "idioms"
@@ -2131,7 +2131,7 @@
           "inflected": "gulle"
         },
         "example": "Onze buren zijn altijd erg gul met cadeautjes.",
-        "example_en": "Our neighbours are always very generous with presents."
+        "example_en": "Our neighbors are always very generous with presents."
       },
       "tags": [
         "bijvoeglijke-naamwoorden"
@@ -2411,7 +2411,7 @@
           "inflected": "zachte"
         },
         "example": "Deze trui is heerlijk zacht.",
-        "example_en": "This jumper is lovely and soft."
+        "example_en": "This sweater is lovely and soft."
       },
       "tags": [
         "bijvoeglijke-naamwoorden"
@@ -2454,7 +2454,7 @@
       "extras": {
         "literal": "it'll be sausage to me",
         "example": "Wat de buren ervan vinden, het zal me worst wezen.",
-        "example_en": "I couldn't care less what the neighbours think."
+        "example_en": "I couldn't care less what the neighbors think."
       },
       "tags": [
         "idioms"
@@ -2645,11 +2645,11 @@
       "kind": "noun",
       "id": "gezelligheid",
       "primary_form": "gezelligheid",
-      "gloss": "cosiness, conviviality",
+      "gloss": "coziness, conviviality",
       "extras": {
         "article": "de",
         "example": "Ik mis de gezelligheid van mijn studententijd.",
-        "example_en": "I miss the cosy fun of my student days."
+        "example_en": "I miss the cozy fun of my student days."
       },
       "tags": [
         "idioms",
@@ -2833,7 +2833,7 @@
       "extras": {
         "literal": "into the little points",
         "example": "Ze heeft het feest tot in de puntjes geregeld.",
-        "example_en": "She organised the party down to the last detail."
+        "example_en": "She organized the party down to the last detail."
       },
       "tags": [
         "idioms"
@@ -3148,7 +3148,7 @@
       "extras": {
         "literal": "I have mind in it",
         "example": "Morgen gaan we op vakantie, ik heb er zin in!",
-        "example_en": "We're going on holiday tomorrow, I'm looking forward to it!"
+        "example_en": "We're going on vacation tomorrow, I'm looking forward to it!"
       },
       "tags": [
         "uitdrukkingen"
@@ -3232,7 +3232,7 @@
         "article": "de",
         "plural": "kamers",
         "example": "Ik huur een kamer in het centrum.",
-        "example_en": "I rent a room in the city centre."
+        "example_en": "I rent a room downtown."
       },
       "tags": [
         "valse-vrienden",
@@ -3293,7 +3293,7 @@
       ],
       "extras": {
         "example": "Nog maar één kilometer, kom op!",
-        "example_en": "Only one more kilometre, come on!"
+        "example_en": "Only one more kilometer, come on!"
       }
     },
     {
@@ -3307,7 +3307,7 @@
           "inflected": "stoere"
         },
         "example": "Hij vindt zichzelf heel stoer op zijn motor.",
-        "example_en": "He thinks he's really cool on his motorbike."
+        "example_en": "He thinks he's really cool on his motorcycle."
       },
       "tags": [
         "bijvoeglijke-naamwoorden"
@@ -3474,7 +3474,7 @@
         "roeien-met-de-riemen-die-je-hebt"
       ],
       "page_id": "nl-untranslatables",
-      "subtitle": "Cosiness, after-work drinks and sayings"
+      "subtitle": "Coziness, after-work drinks and sayings"
     },
     {
       "title": "Valse vrienden",
@@ -3614,7 +3614,7 @@
         "belangrijk",
         "mogelijk"
       ],
-      "subtitle": "Cosy, honest, cheeky, clever, important"
+      "subtitle": "Cozy, honest, cheeky, clever, important"
     },
     {
       "title": "Trots en jaloers",

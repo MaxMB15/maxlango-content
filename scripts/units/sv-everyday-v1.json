@@ -1,7 +1,7 @@
 {
  "glomma": {
   "title": "Har du glömt?",
-  "subtitle": "To forget, use, clean, wash, wash up and shop"
+  "subtitle": "To forget, use, clean, wash, do the dishes and shop"
  },
  "ringa": {
   "title": "Ringde du?",
@@ -53,7 +53,7 @@
  },
  "troja": {
   "title": "Kläder",
-  "subtitle": "Jumper, shirt, dress, jacket, shoes, umbrella"
+  "subtitle": "Sweater, shirt, dress, jacket, shoes, umbrella"
  },
  "vader": {
   "title": "Vädret",
@@ -81,19 +81,19 @@
  },
  "sjuk": {
   "title": "Sjuk och frisk",
-  "subtitle": "Ill, healthy, free, busy, boring and cosy"
+  "subtitle": "Ill, healthy, free, busy, boring and cozy"
  },
  "fritid": {
   "title": "Fritid",
-  "subtitle": "Films, concerts, football, museums, parties"
+  "subtitle": "Movies, concerts, soccer, museums, parties"
  },
  "krona": {
   "title": "Handla",
-  "subtitle": "Price, wallet, receipt, checkout, queue, sale"
+  "subtitle": "Price, wallet, receipt, checkout, line, sale"
  },
  "golv": {
   "title": "Hemma",
-  "subtitle": "Floor, wall, ceiling, fridge, lamp, cooker"
+  "subtitle": "Floor, wall, ceiling, fridge, lamp, stove"
  },
  "bebis": {
   "title": "Familj och vänner",
@@ -101,6 +101,6 @@
  },
  "kyckling": {
   "title": "Mat",
-  "subtitle": "Chicken, soup, sausage, sweets and meatballs"
+  "subtitle": "Chicken, soup, sausage, candy and meatballs"
  }
 }

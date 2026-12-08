@@ -151,13 +151,13 @@ Spain decides by the time words. If the period is over, use the indefinido. If y
 | el año pasado | este año |
 | hace dos días | alguna vez |
 
-*Ayer fui al cine* (I went to the cinema yesterday), but *Hoy he ido al cine* (I've been to the cinema today).
+*Ayer fui al cine* (I went to the movies yesterday), but *Hoy he ido al cine* (I've been to the movies today).
 
 Latin America and the Canary Islands use the indefinido for nearly all of these: *Hoy fui al cine.*
 
 :::examples
 - Ayer cené con mis padres. — Yesterday I had dinner with my parents.
-- ¿Qué hiciste el fin de semana? — What did you do at the weekend?
+- ¿Qué hiciste el fin de semana? — What did you do on the weekend?
 - El año pasado estuvimos en Perú. — Last year we were in Peru.
 - No pude dormir anoche. — I couldn't sleep last night.
 :::
@@ -209,7 +209,7 @@ Only three verbs are irregular:
 
 ## Imperfecto or indefinido?
 
-In a story the imperfect sets the scene and the preterite moves the action along. Think of a film: the imperfect is the background, and the preterite is what happens in front of it.
+In a story the imperfect sets the scene and the preterite moves the action along. Think of a movie: the imperfect is the background, and the preterite is what happens in front of it.
 
 *Hacía buen tiempo y la playa estaba llena. De repente, empezó a llover y todos se fueron a casa.* (The weather was nice and the beach was full. Suddenly it started to rain and everyone went home.)
 
@@ -284,7 +284,7 @@ In the plural, *nos*, *os* and *se* can also mean "each other": *Nos vemos maña
 :::examples
 - Me levanto a las siete y desayuno en casa. — I get up at seven and have breakfast at home.
 - ¿A qué hora te acuestas? — What time do you go to bed?
-- Nos vamos de vacaciones mañana. — We're going on holiday tomorrow.
+- Nos vamos de vacaciones mañana. — We're going on vacation tomorrow.
 - Mis hijos se visten solos. — My children get dressed by themselves.
 :::
 
@@ -425,7 +425,7 @@ After *si* (if), Spanish uses the present, as English does: *Si llueve, nos qued
 **Más** + adjective + **que** is "more ... than", and **menos** ... **que** is "less ... than":
 
 - *Madrid es más grande que Sevilla.* (Madrid is bigger than Seville.)
-- *Este piso es menos caro que el otro.* (This flat is less expensive than the other one.)
+- *Este piso es menos caro que el otro.* (This apartment is less expensive than the other one.)
 
 Before a number, use **de**: *Tiene más de cien años.* (It's over a hundred years old.)
 
@@ -509,7 +509,7 @@ Both often translate as "for", but they don't swap. **Para** looks ahead to a go
 
 :::examples
 - Trabajo para una empresa alemana. — I work for a German company.
-- Vamos a dar un paseo por el centro. — Let's go for a walk around the centre.
+- Vamos a dar un paseo por el centro. — Let's go for a walk around downtown.
 - Gracias por la invitación. — Thanks for the invitation.
 :::
 
@@ -602,7 +602,7 @@ Every Spanish noun is masculine or feminine, and the articles and adjectives aro
 - **-or**: *el color*, *el dolor*, *el ordenador*.
 - **-aje**: *el viaje*, *el garaje*.
 - **-ma**, in words that come from Greek: *el problema*, *el tema*, *el programa*, *el idioma*.
-- Days, months, languages, colours, rivers and seas: *el lunes*, *el español*, *el rojo*, *el Ebro*, *el Mediterráneo*.
+- Days, months, languages, colors, rivers and seas: *el lunes*, *el español*, *el rojo*, *el Ebro*, *el Mediterráneo*.
 
 ## Usually feminine
 
@@ -715,13 +715,13 @@ NOUNS = nouns(
 ropa | f | clothes | clothing | - | Tengo que lavar la ropa. | I need to do the washing. | Always singular: la ropa means "clothes".
 camisa | f | shirt | clothing | | Llevas una camisa muy elegante. | You're wearing a very smart shirt.
 camiseta | f | T-shirt | clothing | | En verano solo llevo camisetas. | In summer I only wear T-shirts. | Mexico says la playera; Argentina, la remera.
-pantalón | m | trousers | clothing | | Estos pantalones me quedan grandes. | These trousers are too big for me. | One pair can be el pantalón or los pantalones.
+pantalón | m | pants | clothing | | Estos pantalones me quedan grandes. | These pants are too big for me. | One pair can be el pantalón or los pantalones.
 falda | f | skirt | clothing | | Me he comprado una falda azul. | I've bought a blue skirt.
 vestido | m | dress | clothing | | ¡Qué vestido tan bonito! | What a lovely dress!
 zapato | m | shoe | clothing | | Necesito unos zapatos para la boda. | I need some shoes for the wedding.
 abrigo | m | coat | clothing | | Ponte el abrigo, que hace frío. | Put your coat on, it's cold.
 chaqueta | f | jacket | clothing | | Esta chaqueta es de cuero. | This jacket is leather. | Mexico says la chamarra; Argentina, la campera.
-jersey | m | jumper, sweater | clothing | jerséis | Mi abuela me hace un jersey cada invierno. | My grandmother knits me a jumper every winter. | Latin America: el suéter.
+jersey | m | sweater | clothing | jerséis | Mi abuela me hace un jersey cada invierno. | My grandmother knits me a sweater every winter. | Latin America: el suéter.
 tiempo | m | weather; time | weather | | ¿Qué tiempo hace en Madrid? | What's the weather like in Madrid? | Also "time": no tengo tiempo. The time on the clock is la hora.
 calor | m | heat | weather | - | ¡Qué calor hace hoy! | It's so hot today! | Hace calor: it's hot. Tengo calor: I'm hot.
 lluvia | f | rain | weather | | Con esta lluvia no salimos. | We're not going out in this rain.
@@ -736,24 +736,24 @@ viaje | m | trip, journey | travel | | ¿Qué tal el viaje? | How was the trip?
 billete | m | ticket; banknote | travel | | He comprado los billetes de tren por internet. | I've bought the train tickets online. | Latin America: el boleto or el pasaje. A ticket for a show is una entrada.
 maleta | f | suitcase | travel | | Todavía no he hecho la maleta. | I still haven't packed. | Hacer la maleta: to pack.
 pasaporte | m | passport | travel | | No olvides el pasaporte. | Don't forget your passport.
-aeropuerto | m | airport | travel | | El aeropuerto está a veinte minutos del centro. | The airport is twenty minutes from the centre.
+aeropuerto | m | airport | travel | | El aeropuerto está a veinte minutos del centro. | The airport is twenty minutes from downtown.
 playa | f | beach | travel | | Pasamos el día en la playa. | We spent the day at the beach.
-montaña | f | mountain | travel | | Los fines de semana vamos a la montaña. | At weekends we go to the mountains.
+montaña | f | mountain | travel | | Los fines de semana vamos a la montaña. | On weekends we go to the mountains.
 mapa | m | map | travel | | ¿Tienes un mapa de la ciudad? | Do you have a map of the city? | Masculine, though it ends in -a.
-equipaje | m | luggage | travel | - | Solo llevo equipaje de mano. | I've only got hand luggage.
+equipaje | m | luggage | travel | - | Solo llevo equipaje de mano. | I only have a carry-on.
 tren | m | train | transport | | El tren sale del andén tres. | The train leaves from platform three.
 avión | m | plane | transport | | Odio viajar en avión. | I hate flying.
 autobús | m | bus | transport | autobuses | El autobús para delante de mi casa. | The bus stops outside my house. | Mexico says el camión; Argentina, el colectivo; the Canaries and the Caribbean, la guagua.
-metro | m | underground, metro | transport | | Voy al trabajo en metro. | I go to work on the metro.
-moto | f | motorbike | transport | | Mi hermano tiene una moto roja. | My brother has a red motorbike. | Feminine: it's short for la motocicleta.
-oficina | f | office | work | | Trabajo en una oficina en el centro. | I work in an office in the centre.
+metro | m | subway, metro | transport | | Voy al trabajo en metro. | I go to work on the metro.
+moto | f | motorcycle | transport | | Mi hermano tiene una moto roja. | My brother has a red motorcycle. | Feminine: it's short for la motocicleta.
+oficina | f | office | work | | Trabajo en una oficina en el centro. | I work in an office downtown.
 empresa | f | company, firm | work | | Es una empresa pequeña de cinco personas. | It's a small company of five people.
 jefe | m | boss | work | | Mi jefe me ha dado el viernes libre. | My boss has given me Friday off. | A woman boss is la jefa.
 reunión | f | meeting | work | | Tengo una reunión a las diez. | I have a meeting at ten.
 ordenador | m | computer | work | | Mi ordenador es muy lento. | My computer is very slow. | Latin America: la computadora.
-correo | m | email; post | work | | Te mando un correo con los detalles. | I'll send you an email with the details. | Correos is the post office.
+correo | m | email; mail | work | | Te mando un correo con los detalles. | I'll send you an email with the details. | Correos is the post office.
 cliente | m | customer, client | work | | Hoy tenemos muchos clientes. | We've got a lot of customers today. | A woman is la cliente or la clienta.
-compañero | m | colleague; classmate | work | | Como con mis compañeros de trabajo. | I have lunch with my workmates. | Compañero de piso: flatmate.
+compañero | m | colleague; classmate | work | | Como con mis compañeros de trabajo. | I have lunch with my workmates. | Compañero de piso: roommate.
 examen | m | exam | work | exámenes | Mañana tengo un examen de inglés. | I have an English exam tomorrow.
 aula | f | classroom | work | | El aula está en el segundo piso. | The classroom is on the second floor. | Feminine, but el aula: like el agua, it starts with a stressed a.
 problema | m | problem | work | | No hay ningún problema. | There's no problem at all. | Masculine, though it ends in -a.
@@ -765,11 +765,11 @@ medicamento | m | medicine, drug | health | | Tómate este medicamento dos veces
 receta | f | prescription; recipe | health | | Este medicamento no necesita receta. | This medicine doesn't need a prescription. | Also a recipe: la receta de la paella.
 espalda | f | back | health | | Mi padre tiene problemas de espalda. | My father has back problems.
 estómago | m | stomach | health | | Me duele el estómago. | I've got a stomach ache.
-película | f | film | leisure | | ¿Vemos una película esta noche? | Shall we watch a film tonight?
-cine | m | cinema | leisure | | Vamos al cine el viernes. | We're going to the cinema on Friday.
+película | f | movie | leisure | | ¿Vemos una película esta noche? | Shall we watch a movie tonight?
+cine | m | movie theater | leisure | | Vamos al cine el viernes. | We're going to the movies on Friday.
 música | f | music | leisure | - | ¿Qué música te gusta? | What music do you like?
-fútbol | m | football | leisure | - | El fútbol es el deporte más popular de España. | Football is Spain's most popular sport.
-deporte | m | sport | leisure | | Hago deporte tres veces por semana. | I do sport three times a week.
+fútbol | m | soccer | leisure | - | El fútbol es el deporte más popular de España. | Soccer is Spain's most popular sport.
+deporte | m | sport | leisure | | Hago deporte tres veces por semana. | I play sports three times a week.
 fiesta | f | party; public holiday | leisure | | El sábado hay una fiesta en casa de Luis. | There's a party at Luis's place on Saturday. | Also a public holiday: mañana es fiesta.
 concierto | m | concert | leisure | | El concierto empieza a las nueve. | The concert starts at nine.
 canción | f | song | leisure | | Esta canción me encanta. | I love this song.
@@ -788,11 +788,11 @@ sueño | m | sleepiness; dream | feelings | | Tengo mucho sueño. | I'm really s
 prisa | f | hurry | feelings | - | Lo siento, tengo prisa. | Sorry, I'm in a hurry. | Much of Latin America says apuro.
 suerte | f | luck | feelings | - | ¡Buena suerte con el examen! | Good luck with the exam!
 salón | m | living room | home | | Vemos la tele en el salón. | We watch TV in the living room. | Latin America: la sala.
-dormitorio | m | bedroom | home | | El piso tiene tres dormitorios. | The flat has three bedrooms.
+dormitorio | m | bedroom | home | | El piso tiene tres dormitorios. | The apartment has three bedrooms.
 ducha | f | shower | home | | La ducha no funciona. | The shower doesn't work.
 nevera | f | fridge | home | | Hay cerveza en la nevera. | There's beer in the fridge. | Latin America: el refrigerador, or la heladera in Argentina.
 sofá | m | sofa | home | | Me quedo dormido en el sofá. | I fall asleep on the sofa.
-armario | m | wardrobe; cupboard | home | | La ropa está en el armario. | The clothes are in the wardrobe.
+armario | m | closet; cabinet | home | | La ropa está en el armario. | The clothes are in the closet.
 comida | f | food; lunch | food | | La comida española es muy variada. | Spanish food is very varied. | In Spain also the main meal, eaten around two.
 patata | f | potato | food | | La tortilla lleva huevos y patatas. | Spanish omelette is made with eggs and potatoes. | Latin America: la papa.
 tomate | m | tomato | food | | El gazpacho se hace con tomate. | Gazpacho is made with tomatoes.
@@ -864,9 +864,9 @@ VERBS = [
          example="Hoy pago yo.", example_en="It's on me today.",
          note="No \"for\" in Spanish: pagar la cena is to pay for dinner."),
     verb("viajar", "to travel", [],
-         example="Me encanta viajar en tren.", example_en="I love travelling by train."),
+         example="Me encanta viajar en tren.", example_en="I love traveling by train."),
     verb("esperar", "to wait (for); to hope", [],
-         example="Te espero en la puerta del cine.", example_en="I'll wait for you outside the cinema."),
+         example="Te espero en la puerta del cine.", example_en="I'll wait for you outside the movie theater."),
     verb("ayudar", "to help", [],
          example="¿Te ayudo con las bolsas?", example_en="Shall I help you with the bags?"),
     verb("cambiar", "to change", [],
@@ -879,7 +879,7 @@ VERBS = [
     verb("perder", "to lose; to miss", [], stem="e>ie",
          example="Si no te das prisa, vas a perder el tren.", example_en="If you don't hurry, you'll miss the train."),
     verb("cerrar", "to close", [], stem="e>ie",
-         example="Las tiendas cierran a las nueve.", example_en="The shops close at nine."),
+         example="Las tiendas cierran a las nueve.", example_en="The stores close at nine."),
     verb("preguntar", "to ask (a question)", [],
          example="Voy a preguntar el precio.", example_en="I'm going to ask the price.",
          note="To ask for something is pedir."),
@@ -920,9 +920,9 @@ triste, triste, tristes, tristes | sad | ¿Por qué estás triste? | Why are you
 enfadado, enfadada, enfadados, enfadadas | angry | Mi padre está enfadado conmigo. | My father is angry with me. | Latin America: enojado.
 nervioso, nerviosa, nerviosos, nerviosas | nervous | Estoy nerviosa por la entrevista. | I'm nervous about the interview.
 preocupado, preocupada, preocupados, preocupadas | worried | Estamos preocupados por el abuelo. | We're worried about Grandad.
-tranquilo, tranquila, tranquilos, tranquilas | calm, quiet | Vivo en un barrio muy tranquilo. | I live in a very quiet neighbourhood. | Tranquilo on its own: don't worry, calm down.
+tranquilo, tranquila, tranquilos, tranquilas | calm, quiet | Vivo en un barrio muy tranquilo. | I live in a very quiet neighborhood. | Tranquilo on its own: don't worry, calm down.
 aburrido, aburrida, aburridos, aburridas | bored; boring | Estoy aburrido: no hay nada en la tele. | I'm bored: there's nothing on TV. | Estar aburrido is bored; ser aburrido is boring.
-divertido, divertida, divertidos, divertidas | fun, funny | La película es muy divertida. | The film is really funny.
+divertido, divertida, divertidos, divertidas | fun, funny | La película es muy divertida. | The movie is really funny.
 serio, seria, serios, serias | serious | Tu hermano es muy serio. | Your brother is very serious.
 tímido, tímida, tímidos, tímidas | shy | De pequeña era muy tímida. | She was very shy as a child.
 perezoso, perezosa, perezosos, perezosas | lazy | Mi gato es muy perezoso. | My cat is very lazy. | Spain also says vago.
@@ -964,10 +964,10 @@ ya veremos | we'll see | —¿Vamos a ganar? —Ya veremos. | "Are we going to w
 ¡buen viaje! | have a good trip! | Adiós, ¡buen viaje! | Bye, have a good trip!
 ¡cuidado! | careful!, watch out! | ¡Cuidado, que quema! | Careful, it's hot!
 ¿qué te pasa? | what's wrong? | Tienes mala cara. ¿Qué te pasa? | You don't look well. What's wrong? | what happens to you
-ida y vuelta | return (ticket) | Un billete de ida y vuelta a Bilbao, por favor. | A return ticket to Bilbao, please. | going and coming back | One way is solo ida.
+ida y vuelta | return (ticket) | Un billete de ida y vuelta a Bilbao, por favor. | A round-trip ticket to Bilbao, please. | going and coming back | One way is solo ida.
 ya lo sé | I know | —Hace frío. —Ya lo sé. | "It's cold." "I know." | already I know it
 no me lo creo | I can't believe it | ¿Has ganado la lotería? ¡No me lo creo! | You've won the lottery? I can't believe it!
-me lo llevo | I'll take it | Este jersey me gusta. Me lo llevo. | I like this jumper. I'll take it.
+me lo llevo | I'll take it | Este jersey me gusta. Me lo llevo. | I like this sweater. I'll take it.
 te lo prometo | I promise | Mañana te devuelvo el dinero, te lo prometo. | I'll pay you back tomorrow, I promise.
 ¿me lo dejas? | can I borrow it? | ¡Qué libro tan interesante! ¿Me lo dejas? | What an interesting book. Can I borrow it? | will you leave it to me?
 ¿te importa? | do you mind? | ¿Te importa si abro la ventana? | Do you mind if I open the window?
@@ -982,7 +982,7 @@ CONNECTIVES = connectors(
     """
 por eso | that's why, so | conn-consequence | Estaba cansado, por eso me fui a casa. | I was tired, so I went home.
 así que | so | conn-consequence | Llueve mucho, así que nos quedamos en casa. | It's pouring, so we're staying in.
-entonces | so, then | conn-consequence | —No tengo coche. —Entonces vamos en metro. | "I haven't got a car." "Then let's take the metro."
+entonces | so, then | conn-consequence | —No tengo coche. —Entonces vamos en metro. | "I don't have a car." "Then let's take the metro."
 en cambio | whereas, on the other hand | conn-contrast | Mi hermano es muy alto; yo, en cambio, soy bajo. | My brother is very tall; I, on the other hand, am short.
 de todas formas | anyway, in any case | conn-contrast | No sé si puedo ir, pero de todas formas te llamo. | I don't know if I can go, but I'll call you anyway.
 al final | in the end | conn-sequence | Al final no fuimos a la playa. | In the end we didn't go to the beach.
@@ -1082,7 +1082,7 @@ LABELS = {**topic_labels(DELTA), "home": "En casa", "food": "La comida"}
 
 PACK = pack(
     "es-everyday-v1",
-    2,
+    3,
     "es",
     "Español · Día a día (A2)",
     ITEMS,

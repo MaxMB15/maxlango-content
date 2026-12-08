@@ -185,7 +185,7 @@ pues | phrase | well; then; since
 esperar | verb | to wait (for); to hope
 gobierno | noun | government
 pensar | verb | to think
-cuenta | noun | bill; account
+cuenta | noun | check, bill; account
 mientras | conjunction | while
 nadie | phrase | nobody, no one
 otras | phrase | others, other (feminine)
@@ -219,7 +219,7 @@ sentir | verb | to feel; to be sorry
 foto | noun | photo
 entender | verb | to understand
 fuera | phrase | outside, out
-hacia | phrase | towards
+hacia | phrase | toward
 sino | conjunction | but, rather (after a negative)
 cambiar | verb | to change
 fin | noun | end; aim
@@ -229,7 +229,7 @@ perder | verb | to lose; to miss
 presidente | noun | president
 empezar | verb | to begin, to start
 palabra | noun | word
-punto | noun | point; dot, full stop
+punto | noun | point; dot, period
 niño | noun | child, boy
 final | noun | end
 cierto, cierta, ciertos, ciertas | adjective | true; certain
@@ -268,7 +268,7 @@ mañana | noun | morning
 mañana | phrase | tomorrow
 siguiente, siguiente, siguientes, siguientes | adjective | next, following
 alguna | phrase | some, any (feminine)
-favor | noun | favour (por favor: please)
+favor | noun | favor (por favor: please)
 mil | phrase | thousand
 claro | phrase | of course, sure
 pueblo | noun | village, small town; people
@@ -330,7 +330,7 @@ quién | phrase | who?
 cuánto | phrase | how much?
 cuatro | phrase | four
 varios | phrase | several (masculine)
-centro | noun | centre
+centro | noun | center
 pasado | noun | past
 ojo | noun | eye
 económico, económica, económicos, económicas | adjective | economic; cheap
@@ -369,7 +369,7 @@ pagar | verb | to pay (for)
 necesario | adjective | necessary
 escuchar | verb | to listen to
 medida | noun | measure; size
-película | noun | film
+película | noun | movie
 considerar | verb | to consider
 miembro | noun | member
 mantener | verb | to keep; to support
@@ -401,7 +401,7 @@ ningún | phrase | no, not any (before a masculine noun)
 realmente | phrase | really
 mirar | verb | to look at, to watch
 difícil | adjective | difficult, hard
-programa | noun | programme
+programa | noun | program
 falta | noun | lack; mistake; foul
 población | noun | population
 tarde | noun | afternoon, evening
@@ -418,7 +418,7 @@ sacar | verb | to take out; to get (a grade)
 respuesta | noun | answer, reply
 actual | adjective | current, present-day
 peor | adjective | worse; worst
-organización | noun | organisation
+organización | noun | organization
 luz | noun | light
 caer | verb | to fall
 proceso | noun | process
@@ -590,7 +590,7 @@ voto | noun | vote
 fiesta | noun | party; public holiday
 alrededor | phrase | around (alrededor de)
 peso | noun | weight; peso (currency)
-color | noun | colour
+color | noun | color
 objetivo | noun | aim, objective
 probar | verb | to try; to taste; to test
 muerto, muerta, muertos, muertas | adjective | dead
@@ -635,7 +635,7 @@ cultura | noun | culture
 perfecto, perfecta, perfectos, perfectas | adjective | perfect
 aumentar | verb | to increase
 isla | noun | island
-departamento | noun | department; flat (Latin America)
+departamento | noun | department; apartment (Latin America)
 material | noun | material
 segundo, segunda, segundos, segundas | adjective | second
 noticia | noun | piece of news; (noticias) the news
@@ -644,9 +644,9 @@ cultural, cultural, culturales, culturales | adjective | cultural
 entrada | noun | entrance; ticket
 justo, justa, justos, justas | adjective | fair; exact; (adverb) just, exactly
 firmar | verb | to sign
-puerto | noun | port, harbour
+puerto | noun | port, harbor
 animal | noun | animal
-cumplir | verb | to fulfil, to keep; to turn (an age)
+cumplir | verb | to fulfill, to keep; to turn (an age)
 texto | noun | text
 prueba | noun | test; proof
 respecto a | phrase | regarding, with regard to
@@ -677,7 +677,7 @@ sol | noun | sun
 edificio | noun | building
 médico | noun | doctor
 ministerio | noun | ministry
-reconocer | verb | to recognise; to admit
+reconocer | verb | to recognize; to admit
 encantar | verb | to delight (me encanta: I love it)
 establecer | verb | to establish, to set up
 cortar | verb | to cut
@@ -693,7 +693,7 @@ durar | verb | to last
 duro, dura, duros, duras | adjective | hard; tough
 capacidad | noun | capacity, ability
 banda | noun | band; gang; strip
-defensa | noun | defence
+defensa | noun | defense
 propiedad | noun | property
 jugador | noun | player
 personaje | noun | character (in a story); figure
@@ -725,7 +725,7 @@ modelo | noun | model
 condición | noun | condition
 hermoso, hermosa, hermosos, hermosas | adjective | beautiful
 contigo | phrase | with you (informal)
-fútbol | noun | football
+fútbol | noun | soccer
 interesante, interesante, interesantes, interesantes | adjective | interesting
 evento | noun | event
 tecnología | noun | technology
@@ -803,14 +803,14 @@ imposible | adjective | impossible
 celebrar | verb | to celebrate
 diferencia | noun | difference
 alma | noun | soul
-juicio | noun | trial; judgement
+juicio | noun | trial; judgment
 caminar | verb | to walk
-maestro | noun | (primary school) teacher; master
+maestro | noun | (elementary school) teacher; master
 mandar | verb | to send; to order
 motivo | noun | reason, motive
 contrario, contraria, contrarios, contrarias | adjective | opposite (al contrario: on the contrary)
 actualmente | phrase | currently, nowadays
-mamá | noun | mum
+mamá | noun | mom
 violencia | noun | violence
 cielo | noun | sky; heaven
 cuarto | noun | room; quarter
@@ -830,12 +830,12 @@ ropa | noun | clothes
 probablemente | phrase | probably
 solamente | phrase | only
 religioso, religiosa, religiosos, religiosas | adjective | religious
-vecino | noun | neighbour
+vecino | noun | neighbor
 edición | noun | edition
-cine | noun | cinema
+cine | noun | movie theater
 arma | noun | weapon
 amar | verb | to love
-instituto | noun | secondary school; institute
+instituto | noun | high school; institute
 asegurar | verb | to ensure; to insure
 agosto | noun | August | note=No capital letter, and usually no article: en agosto.
 género | noun | genre, kind; gender
@@ -848,7 +848,7 @@ televisión | noun | television
 unión | noun | union
 destacar | verb | to stand out; to highlight
 responsabilidad | noun | responsibility
-barrio | noun | neighbourhood, district
+barrio | noun | neighborhood, district
 crítica | noun | criticism; review
 solución | noun | solution
 luchar | verb | to fight, to struggle
@@ -876,7 +876,7 @@ totalmente | phrase | totally, completely
 materia | noun | matter; (school) subject
 tribunal | noun | court
 señora | noun | woman, lady; Mrs; madam
-nota | noun | note; mark (grade)
+nota | noun | note; grade
 lindo, linda, lindos, lindas | adjective | pretty, lovely
 muestra | noun | sample; sign; show
 revolución | noun | revolution
@@ -908,7 +908,7 @@ merecer | verb | to deserve
 curso | noun | course; school year
 doctor | noun | doctor
 declarar | verb | to declare; to testify
-caja | noun | box; till
+caja | noun | box; register
 esfuerzo | noun | effort
 ganas | phrase | wish, urge (tener ganas de: to feel like)
 correcto, correcta, correctos, correctas | adjective | correct, right
@@ -952,8 +952,8 @@ cercano, cercana, cercanos, cercanas | adjective | close, nearby
 expresión | noun | expression
 grave, grave, graves, graves | adjective | serious
 deseo | noun | wish, desire
-plazo | noun | period; deadline; instalment
-delito | noun | crime, offence
+plazo | noun | period; deadline; installment
+delito | noun | crime, offense
 teoría | noun | theory
 oro | noun | gold
 expresar | verb | to express
@@ -974,7 +974,7 @@ actuar | verb | to act
 enorme, enorme, enormes, enormes | adjective | huge, enormous
 agente | noun | agent; police officer
 levantar | verb | to lift, to raise
-organizar | verb | to organise
+organizar | verb | to organize
 vuestro | phrase | your, yours (vosotros)
 inversión | noun | investment
 tradicional, tradicional, tradicionales, tradicionales | adjective | traditional

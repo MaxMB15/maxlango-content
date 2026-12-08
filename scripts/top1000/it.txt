@@ -191,7 +191,7 @@ fuori | phrase | out, outside
 poco, poca, pochi, poche | adjective | little, few; (adv.) not much, not very
 voi | phrase | you (several people)
 qualcuno | phrase | someone, somebody; anyone
-verso | phrase | towards; around, about (time)
+verso | phrase | toward; around, about (time)
 insieme | phrase | together
 posto | noun | place; seat; job
 comune, comune, comuni, comuni | adjective | common, shared; (il comune) town council
@@ -218,7 +218,7 @@ scuola | noun | school
 quasi | phrase | almost, nearly
 sì | phrase | yes
 libro | noun | book
-punto | noun | point; full stop
+punto | noun | point; period
 diventare | verb | to become
 sulle | phrase | on the, about the (su + le)
 alto | adjective | tall; high
@@ -270,7 +270,7 @@ idea | noun | idea
 infatti | connective | indeed, in fact
 rimanere | verb | to stay, to remain
 iniziare | verb | to start, to begin
-film | noun | film
+film | noun | movie
 pure | phrase | also, too; (spoken) go ahead
 spesso | phrase | often
 numero | noun | number
@@ -337,10 +337,10 @@ giusto, giusta, giusti, giuste | adjective | right, fair; (adv.) just, exactly
 marzo | noun | March | note=No capital letter, and usually no article: a marzo.
 quattro | phrase | four
 milione | noun | million | g=m | pl=milioni
-vicino, vicina, vicini, vicine | adjective | near, close; (il vicino) neighbour
+vicino, vicina, vicini, vicine | adjective | near, close; (il vicino) neighbor
 madre | noun | mother
 principale, principale, principali, principali | adjective | main, principal
-centro | noun | centre
+centro | noun | center
 forma | noun | form, shape
 termine | noun | term; end
 lingua | noun | language; tongue
@@ -378,7 +378,7 @@ successo | noun | success; hit
 partito | noun | (political) party
 internazionale, internazionale, internazionali, internazionali | adjective | international
 progetto | noun | project, plan
-favore | noun | favour (per favore: please)
+favore | noun | favor (per favore: please)
 simile, simile, simili, simili | adjective | similar
 riguardare | verb | to concern, to be about
 prodotto | noun | product
@@ -404,7 +404,7 @@ giovane | adjective | young
 sera | noun | evening
 ricerca | noun | research; search
 paura | noun | fear
-piano | noun | floor, storey; plan; piano
+piano | noun | floor, story; plan; piano
 parere | verb | to seem (pare che: it seems that)
 cultura | noun | culture
 precedente, precedente, precedenti, precedenti | adjective | previous
@@ -429,7 +429,7 @@ passato | noun | past
 civile, civile, civili, civili | adjective | civil
 futuro | noun | future
 speciale, speciale, speciali, speciali | adjective | special
-voto | noun | vote; mark, grade
+voto | noun | vote; grade
 campo | noun | field; camp
 nascere | verb | to be born
 significare | verb | to mean
@@ -452,7 +452,7 @@ ruolo | noun | role
 spiegare | verb | to explain
 pagare | verb | to pay (for)
 piede | noun | foot
-conto | noun | bill; account
+conto | noun | check, bill; account
 abbastanza | phrase | enough; quite
 possibilità | noun | possibility, chance
 entrambi | phrase | both (fem. entrambe)
@@ -461,7 +461,7 @@ controllare | verb | to check
 presto | phrase | soon; early
 presente, presente, presenti, presenti | adjective | present
 chiamare | verb | to call
-rete | noun | network; net; goal (football)
+rete | noun | network; net; goal (soccer)
 pagina | noun | page
 presso | phrase | at, near; care of (c/o)
 francese, francese, francesi, francesi | adjective | French
@@ -540,7 +540,7 @@ mancare | verb | to be missing; to miss (mi manchi)
 basso | adjective | short (in height); low
 raccontare | verb | to tell (a story)
 nota | noun | note
-programma | noun | programme; plan
+programma | noun | program; plan
 relazione | noun | relationship; report
 nero | adjective | black
 soluzione | noun | solution
@@ -600,13 +600,13 @@ cuore | noun | heart
 passo | noun | step; pass
 stagione | noun | season
 tramite | phrase | through, via
-colore | noun | colour
+colore | noun | color
 salvare | verb | to save
 minuto | noun | minute
 oggetto | noun | object
 scena | noun | scene
 naturale, naturale, naturali, naturali | adjective | natural
-chiaro, chiara, chiari, chiare | adjective | clear; light (colour)
+chiaro, chiara, chiari, chiare | adjective | clear; light (color)
 musica | noun | music
 ricordo | noun | memory (something remembered)
 macchina | noun | car; machine
@@ -643,7 +643,7 @@ studente | noun | student
 cane | noun | dog
 successivo, successiva, successivi, successive | adjective | next, following
 interessante, interessante, interessanti, interessanti | adjective | interesting
-realizzare | verb | to carry out; to realise
+realizzare | verb | to carry out; to realize
 processo | noun | process; trial
 pieno | adjective | full
 risultare | verb | to turn out, to prove
@@ -697,7 +697,7 @@ guidare | verb | to drive
 giornale | noun | newspaper
 produrre | verb | to produce
 misura | noun | measure; size
-difesa | noun | defence
+difesa | noun | defense
 canale | noun | channel; canal
 struttura | noun | structure
 popolo | noun | people, nation
@@ -711,7 +711,7 @@ sangue | noun | blood | pl=-
 richiedere | verb | to require; to request
 fase | noun | phase, stage
 edizione | noun | edition
-metro | noun | metre; (la metro) underground
+metro | noun | meter; (la metro) subway
 bellissimo, bellissima, bellissimi, bellissime | adjective | very beautiful, gorgeous
 moderno, moderna, moderni, moderne | adjective | modern
 movimento | noun | movement
@@ -728,7 +728,7 @@ intorno | phrase | around (intorno a: around)
 accettare | verb | to accept
 fornire | verb | to provide, to supply
 tardi | phrase | late
-mamma | noun | mum, mom
+mamma | noun | mom
 impresa | noun | business, firm; feat
 crescere | verb | to grow, to grow up
 moglie | noun | wife
@@ -766,7 +766,7 @@ metodo | noun | method
 episodio | noun | episode
 discorso | noun | speech; talk
 attacco | noun | attack
-riconoscere | verb | to recognise
+riconoscere | verb | to recognize
 aria | noun | air
 assolutamente | phrase | absolutely
 oh | phrase | oh
@@ -808,9 +808,9 @@ dunque | phrase | so, therefore; well then
 esattamente | phrase | exactly
 gara | noun | race, competition
 ascoltare | verb | to listen (to)
-organizzare | verb | to organise
+organizzare | verb | to organize
 costare | verb | to cost
-calcio | noun | football (soccer); kick
+calcio | noun | soccer; kick
 discussione | noun | discussion; argument
 disposizione | noun | provision; (a disposizione) available
 commerciale, commerciale, commerciali, commerciali | adjective | commercial
@@ -827,7 +827,7 @@ mille | phrase | a thousand
 ovvero | phrase | that is, or rather
 ottimo, ottima, ottimi, ottime | adjective | excellent
 commento | noun | comment
-organizzazione | noun | organisation
+organizzazione | noun | organization
 lezione | noun | lesson, class
 fermare | verb | to stop
 vento | noun | wind
@@ -848,7 +848,7 @@ contratto | noun | contract
 esame | noun | exam
 temere | verb | to fear, to be afraid
 apparire | verb | to appear
-teatro | noun | theatre
+teatro | noun | theater
 banca | noun | bank
 affare | noun | deal, bargain; (gli affari) business
 dormire | verb | to sleep
@@ -856,7 +856,7 @@ concetto | noun | concept
 legale, legale, legali, legali | adjective | legal; (il legale) lawyer
 sorella | noun | sister
 energia | noun | energy
-porto | noun | port, harbour
+porto | noun | port, harbor
 ritenere | verb | to believe, to consider
 massa | noun | mass
 sette | phrase | seven
@@ -874,13 +874,13 @@ completo, completa, completi, complete | adjective | complete; full (no vacancie
 stampa | noun | press; printing
 condividere | verb | to share
 scopo | noun | aim, purpose
-passaggio | noun | passage; lift (in a car)
+passaggio | noun | passage; ride (in a car)
 dollaro | noun | dollar
 bocca | noun | mouth
 peggio | phrase | worse; (il peggio) the worst
 purtroppo | phrase | unfortunately
 teoria | noun | theory
-posta | noun | mail, post; post office
+posta | noun | mail; post office
 rischio | noun | risk
 uccidere | verb | to kill
 ufficio | noun | office
@@ -963,7 +963,7 @@ smettere | verb | to stop (doing), to quit
 parlamento | noun | parliament
 ambiente | noun | environment; atmosphere
 violenza | noun | violence
-vacanza | noun | holiday
+vacanza | noun | vacation
 obiettivo | noun | goal, objective
 costituzione | noun | constitution
 Natale | noun | Christmas | g=m | pl=-
@@ -979,7 +979,7 @@ scorso, scorsa, scorsi, scorse | adjective | last (l'anno scorso: last year)
 vino | noun | wine
 principe | noun | prince
 direttore | noun | director, manager
-cinema | noun | cinema
+cinema | noun | movie theater
 fede | noun | faith
 particolarmente | phrase | particularly
 stasera | phrase | tonight, this evening
@@ -995,8 +995,8 @@ spirito | noun | spirit; wit
 ridere | verb | to laugh
 scrittore | noun | writer
 missione | noun | mission
-cellulare | noun | mobile phone
-comportamento | noun | behaviour
+cellulare | noun | cell phone
+comportamento | noun | behavior
 caro | adjective | expensive; dear
 manifestazione | noun | demonstration, protest; event
 principio | noun | principle; beginning

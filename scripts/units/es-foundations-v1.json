@@ -85,7 +85,7 @@
  },
  "calle": {
   "title": "En la ciudad",
-  "subtitle": "Street, city, square, shop, bank, school"
+  "subtitle": "Street, city, square, store, bank, school"
  },
  "estacion": {
   "title": "Lugares públicos",
@@ -93,7 +93,7 @@
  },
  "piso": {
   "title": "La casa",
-  "subtitle": "Flat, kitchen, bathroom, room, bed and garden"
+  "subtitle": "Apartment, kitchen, bathroom, room, bed and garden"
  },
  "vivir": {
   "title": "Vivir y necesitar",
@@ -117,7 +117,7 @@
  },
  "mas-despacio-por-favor": {
   "title": "En el bar",
-  "subtitle": "Slower please, the bill, cheers, enjoy your meal"
+  "subtitle": "Slower please, the check, cheers, enjoy your meal"
  },
  "dia": {
   "title": "Días, semanas y horas",

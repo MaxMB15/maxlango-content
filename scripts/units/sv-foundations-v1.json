@@ -29,7 +29,7 @@
  },
  "pappa": {
   "title": "Min familj",
-  "subtitle": "Dad, mum, brother, sister, son and daughter"
+  "subtitle": "Dad, mom, brother, sister, son and daughter"
  },
  "rod": {
   "title": "Färger",
@@ -57,7 +57,7 @@
  },
  "pojke": {
   "title": "Människor",
-  "subtitle": "Boy, girl, neighbour, name, person, woman"
+  "subtitle": "Boy, girl, neighbor, name, person, woman"
  },
  "fa": {
   "title": "Se och säga",
@@ -93,7 +93,7 @@
  },
  "stad": {
   "title": "I staden",
-  "subtitle": "Town, street, shop, square, bakery, station"
+  "subtitle": "Town, street, store, square, bakery, station"
  },
  "skola": {
   "title": "Skola och jobb",
@@ -101,7 +101,7 @@
  },
  "lagenhet": {
   "title": "Var bor du?",
-  "subtitle": "Flat, garden, sofa, where you live and are from"
+  "subtitle": "Apartment, garden, sofa, where you live and are from"
  },
  "jo": {
   "title": "Tack för maten",

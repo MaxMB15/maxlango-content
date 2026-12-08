@@ -1,7 +1,7 @@
 {
   "$schema": "https://maxmb15.github.io/maxlango-content/schema/pack-v1.json",
   "id": "es-foundations-v1",
-  "version": 3,
+  "version": 4,
   "language": "es",
   "name": "Español · Fundamentos (A1)",
   "author": "Max Boksem",
@@ -77,7 +77,7 @@
       "id": "colors",
       "kind": "topic",
       "label": "Colores",
-      "labelGloss": "colours",
+      "labelGloss": "colors",
       "dependsOn": [
         "adjetivos"
       ]
@@ -105,7 +105,7 @@
       "kind": "misc",
       "id": "es-subject-pronouns",
       "title": "Yo, tú, usted and vosotros",
-      "body_md": "Spanish has four words for \"you\". Which one you pick depends on how many people you're talking to, how well you know them, and which side of the Atlantic you're on.\n\n| Person | Pronoun | English |\n| --- | --- | --- |\n| 1st singular | yo | I |\n| 2nd singular | tú | you (one person, familiar) |\n| | usted | you (one person, polite) |\n| 3rd singular | él / ella | he / she |\n| 1st plural | nosotros / nosotras | we |\n| 2nd plural | vosotros / vosotras | you (several, familiar, Spain only) |\n| | ustedes | you (several, polite; any group in Latin America) |\n| 3rd plural | ellos / ellas | they |\n\n## Usually left out\n\nThe verb ending already says who is doing it, so Spanish drops the pronoun most of the time: *Hablo español*, not *yo hablo español*. Put it in to stress or contrast: *Yo trabajo y tú descansas.* (I work and you rest.)\n\n\"It\" as a subject has no word at all: *Es tarde* (It's late), *Llueve* (It's raining).\n\n## Tú or usted?\n\n**Usted** takes the verb form of *él* and *ella*: *¿Cómo está usted?* It comes from an old title, *vuestra merced* (your grace), which is why it takes the third-person verb. In writing it's shortened to *Ud.* or *Vd.*\n\nSpain uses *tú* widely: with friends, colleagues, people of your own age and often shop staff. Keep *usted* for older people, officials and formal settings. When in doubt, start with *usted* and let the other person offer *tú*: *Puedes tutearme* (You can call me tú).\n\n## Vosotros or ustedes?\n\nIn Spain, **vosotros** is a group of people you'd each call *tú*, and **ustedes** a group you'd each call *usted*. In Latin America *vosotros* isn't used: *ustedes* is for any group, friends and children included. *Ustedes* takes the verb form of *ellos*: *¿Ustedes son de aquí?*\n\n## Vos\n\nIn Argentina, Uruguay and much of Central America, **vos** replaces *tú* and has its own verb forms: *vos hablás*, *vos tenés*, *vos sos*. You'll hear it in films and songs. This course teaches the *tú* forms of Spain, which every Spanish speaker understands.\n\n## Women only\n\n*Nosotras*, *vosotras* and *ellas* are for groups made up only of women. A group with even one man in it takes the masculine: Ana and Pedro are *ellos*.\n\n:::examples\n- Somos de Valencia. — We're from Valencia.\n- ¿Usted es el señor García? — Are you Mr García?\n- ¿Vosotros venís a la fiesta? — Are you all coming to the party?\n- Ellas viven en Bilbao. — They live in Bilbao.\n:::\n\n:::sort{groups=\"Tú (a friend): perdona, ¿cómo estás?, ¿de dónde eres? | Usted (a stranger): disculpe, ¿cómo está usted?, ¿puede repetir?\"}\n:::",
+      "body_md": "Spanish has four words for \"you\". Which one you pick depends on how many people you're talking to, how well you know them, and which side of the Atlantic you're on.\n\n| Person | Pronoun | English |\n| --- | --- | --- |\n| 1st singular | yo | I |\n| 2nd singular | tú | you (one person, familiar) |\n| | usted | you (one person, polite) |\n| 3rd singular | él / ella | he / she |\n| 1st plural | nosotros / nosotras | we |\n| 2nd plural | vosotros / vosotras | you (several, familiar, Spain only) |\n| | ustedes | you (several, polite; any group in Latin America) |\n| 3rd plural | ellos / ellas | they |\n\n## Usually left out\n\nThe verb ending already says who is doing it, so Spanish drops the pronoun most of the time: *Hablo español*, not *yo hablo español*. Put it in to stress or contrast: *Yo trabajo y tú descansas.* (I work and you rest.)\n\n\"It\" as a subject has no word at all: *Es tarde* (It's late), *Llueve* (It's raining).\n\n## Tú or usted?\n\n**Usted** takes the verb form of *él* and *ella*: *¿Cómo está usted?* It comes from an old title, *vuestra merced* (your grace), which is why it takes the third-person verb. In writing it's shortened to *Ud.* or *Vd.*\n\nSpain uses *tú* widely: with friends, colleagues, people of your own age and often store staff. Keep *usted* for older people, officials and formal settings. When in doubt, start with *usted* and let the other person offer *tú*: *Puedes tutearme* (You can call me tú).\n\n## Vosotros or ustedes?\n\nIn Spain, **vosotros** is a group of people you'd each call *tú*, and **ustedes** a group you'd each call *usted*. In Latin America *vosotros* isn't used: *ustedes* is for any group, friends and children included. *Ustedes* takes the verb form of *ellos*: *¿Ustedes son de aquí?*\n\n## Vos\n\nIn Argentina, Uruguay and much of Central America, **vos** replaces *tú* and has its own verb forms: *vos hablás*, *vos tenés*, *vos sos*. You'll hear it in movies and songs. This course teaches the *tú* forms of Spain, which every Spanish speaker understands.\n\n## Women only\n\n*Nosotras*, *vosotras* and *ellas* are for groups made up only of women. A group with even one man in it takes the masculine: Ana and Pedro are *ellos*.\n\n:::examples\n- Somos de Valencia. — We're from Valencia.\n- ¿Usted es el señor García? — Are you Mr García?\n- ¿Vosotros venís a la fiesta? — Are you all coming to the party?\n- Ellas viven en Bilbao. — They live in Bilbao.\n:::\n\n:::sort{groups=\"Tú (a friend): perdona, ¿cómo estás?, ¿de dónde eres? | Usted (a stranger): disculpe, ¿cómo está usted?, ¿puede repetir?\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:es-subject-pronouns"
@@ -122,7 +122,7 @@
       "kind": "misc",
       "id": "es-ser-estar",
       "title": "Ser, estar and hay",
-      "body_md": "English has one verb \"to be\". Spanish has two, **ser** and **estar**, and choosing between them is the first big decision a learner makes.\n\n| | ser | estar |\n| --- | --- | --- |\n| yo | soy | estoy |\n| tú | eres | estás |\n| él, ella, usted | es | está |\n| nosotros | somos | estamos |\n| vosotros | sois | estáis |\n| ellos, ellas, ustedes | son | están |\n\n## Ser: what something is\n\nUse **ser** for identity, origin, jobs, nationality, character, what something is made of, the time and the date:\n\n- *Soy Ana. Soy de Sevilla.* (I'm Ana. I'm from Seville.)\n- *Es enfermera.* (She's a nurse.) No *una* before the job.\n- *Mi hermano es muy simpático.* (My brother is very nice.)\n- *Son las tres. Hoy es lunes.* (It's three o'clock. Today is Monday.)\n\n## Estar: where and how something is\n\nUse **estar** for where people and things are, and for states that can change, such as moods, health and how food tastes today:\n\n- *Madrid está en el centro de España.* (Madrid is in the centre of Spain.)\n- *Estoy cansado. ¿Cómo estás?* (I'm tired. How are you?)\n- *La sopa está fría.* (The soup is cold.)\n\nPlace always takes *estar*, even for a city that won't move. The one exception is an event: *La fiesta es en mi casa* (The party is at my place), because an event \"takes place\".\n\n## One adjective, two meanings\n\nThe verb can change what an adjective means: *Juan es aburrido* (Juan is boring), but *Juan está aburrido* (Juan is bored). The B1 pack has more of these pairs.\n\n## Hay: there is, there are\n\n**Hay**, a form of *haber*, says that something exists. It has one form for singular and plural:\n\n- *Hay un banco en la plaza.* (There's a bank in the square.)\n- *Hay dos hoteles cerca.* (There are two hotels nearby.)\n\n*Hay* goes with *un*, *una*, a number or no article. Once you say *el* or *la*, you're asking where a known thing is, and that takes *estar*: *¿Hay una farmacia por aquí?* (Is there a pharmacy around here?), but *¿Dónde está la farmacia?* (Where's the pharmacy?)\n\n## Tener where English says \"be\"\n\nAge, hunger, thirst, heat and cold take **tener** (to have): *Tengo veinte años* (I'm twenty), *Tengo hambre* (I'm hungry), *Tengo frío* (I'm cold).\n\n:::examples\n- Soy de Valencia, pero vivo en Madrid. — I'm from Valencia, but I live in Madrid.\n- La farmacia está al lado del banco. — The pharmacy is next to the bank.\n- Hay dos camas en la habitación. — There are two beds in the room.\n- Estamos muy contentos con el piso. — We're very happy with the flat.\n:::\n\n:::cloze{sentence=\"Mis padres ___ en Málaga de vacaciones.\" blank=\"están\"}\n:::\n\n:::cloze{sentence=\"Mi madre ___ profesora de inglés.\" blank=\"es\"}\n:::",
+      "body_md": "English has one verb \"to be\". Spanish has two, **ser** and **estar**, and choosing between them is the first big decision a learner makes.\n\n| | ser | estar |\n| --- | --- | --- |\n| yo | soy | estoy |\n| tú | eres | estás |\n| él, ella, usted | es | está |\n| nosotros | somos | estamos |\n| vosotros | sois | estáis |\n| ellos, ellas, ustedes | son | están |\n\n## Ser: what something is\n\nUse **ser** for identity, origin, jobs, nationality, character, what something is made of, the time and the date:\n\n- *Soy Ana. Soy de Sevilla.* (I'm Ana. I'm from Seville.)\n- *Es enfermera.* (She's a nurse.) No *una* before the job.\n- *Mi hermano es muy simpático.* (My brother is very nice.)\n- *Son las tres. Hoy es lunes.* (It's three o'clock. Today is Monday.)\n\n## Estar: where and how something is\n\nUse **estar** for where people and things are, and for states that can change, such as moods, health and how food tastes today:\n\n- *Madrid está en el centro de España.* (Madrid is in the center of Spain.)\n- *Estoy cansado. ¿Cómo estás?* (I'm tired. How are you?)\n- *La sopa está fría.* (The soup is cold.)\n\nPlace always takes *estar*, even for a city that won't move. The one exception is an event: *La fiesta es en mi casa* (The party is at my place), because an event \"takes place\".\n\n## One adjective, two meanings\n\nThe verb can change what an adjective means: *Juan es aburrido* (Juan is boring), but *Juan está aburrido* (Juan is bored). The B1 pack has more of these pairs.\n\n## Hay: there is, there are\n\n**Hay**, a form of *haber*, says that something exists. It has one form for singular and plural:\n\n- *Hay un banco en la plaza.* (There's a bank in the square.)\n- *Hay dos hoteles cerca.* (There are two hotels nearby.)\n\n*Hay* goes with *un*, *una*, a number or no article. Once you say *el* or *la*, you're asking where a known thing is, and that takes *estar*: *¿Hay una farmacia por aquí?* (Is there a pharmacy around here?), but *¿Dónde está la farmacia?* (Where's the pharmacy?)\n\n## Tener where English says \"be\"\n\nAge, hunger, thirst, heat and cold take **tener** (to have): *Tengo veinte años* (I'm twenty), *Tengo hambre* (I'm hungry), *Tengo frío* (I'm cold).\n\n:::examples\n- Soy de Valencia, pero vivo en Madrid. — I'm from Valencia, but I live in Madrid.\n- La farmacia está al lado del banco. — The pharmacy is next to the bank.\n- Hay dos camas en la habitación. — There are two beds in the room.\n- Estamos muy contentos con el piso. — We're very happy with the apartment.\n:::\n\n:::cloze{sentence=\"Mis padres ___ en Málaga de vacaciones.\" blank=\"están\"}\n:::\n\n:::cloze{sentence=\"Mi madre ___ profesora de inglés.\" blank=\"es\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:es-ser-estar"
@@ -136,7 +136,7 @@
       "kind": "misc",
       "id": "es-present-tense",
       "title": "The present: -ar, -er and -ir",
-      "body_md": "Every Spanish infinitive ends in **-ar**, **-er** or **-ir**. Take off those two letters and add the ending for the person.\n\n| | hablar | comer | vivir |\n| --- | --- | --- | --- |\n| yo | hablo | como | vivo |\n| tú | hablas | comes | vives |\n| él, ella, usted | habla | come | vive |\n| nosotros | hablamos | comemos | vivimos |\n| vosotros | habláis | coméis | vivís |\n| ellos, ellas, ustedes | hablan | comen | viven |\n\n*-Er* and *-ir* verbs share every ending except the nosotros and vosotros forms.\n\n:::examples\n- Vivo en un piso pequeño en el centro. — I live in a small flat in the centre.\n- ¿Trabajas los sábados? — Do you work on Saturdays?\n- Mis hijos juegan en el parque. — My children are playing in the park.\n- Empezamos a las nueve. — We start at nine.\n:::\n\n## Stem-changing verbs\n\nIn many common verbs the last vowel of the stem changes when the stress falls on it. That's every form except nosotros and vosotros, so the verb makes a \"boot\" shape in the table.\n\n| Change | Verb | Forms |\n| --- | --- | --- |\n| e → ie | querer | quiero, quieres, quiere, queremos, queréis, quieren |\n| o → ue | poder | puedo, puedes, puede, podemos, podéis, pueden |\n| e → i | pedir | pido, pides, pide, pedimos, pedís, piden |\n| u → ue | jugar | juego, juegas, juega, jugamos, jugáis, juegan |\n\nYou can't tell from the infinitive. Dictionaries mark these verbs: *pensar (ie)*, *empezar (ie)*, *entender (ie)*, *volver (ue)*, *dormir (ue)*, *pedir (i)*. *Jugar* is the only u → ue verb.\n\n## Irregular yo forms\n\nSome verbs are regular except in the yo form:\n\n| Verb | yo | Verb | yo |\n| --- | --- | --- | --- |\n| hacer | hago | poner | pongo |\n| salir | salgo | conocer | conozco |\n| saber | sé | dar | doy |\n| ver | veo | traer | traigo |\n\n*Tener*, *venir* and *decir* add a stem change on top: *tengo, tienes*; *vengo, vienes*; *digo, dices*.\n\n## One tense for three English ones\n\n*Como* is \"I eat\", \"I'm eating\" and \"I do eat\". Spanish also uses the present for plans: *Mañana trabajo* (I'm working tomorrow). And where English asks \"Shall I...?\", Spanish asks in the present: *¿Abro la ventana?* (Shall I open the window?)\n\n:::predict{prompt=\"nosotros (escribir)\" answer=\"escribimos\"}\n:::\n\n:::predict{prompt=\"ellos (dormir)\" answer=\"duermen\"}\n:::",
+      "body_md": "Every Spanish infinitive ends in **-ar**, **-er** or **-ir**. Take off those two letters and add the ending for the person.\n\n| | hablar | comer | vivir |\n| --- | --- | --- | --- |\n| yo | hablo | como | vivo |\n| tú | hablas | comes | vives |\n| él, ella, usted | habla | come | vive |\n| nosotros | hablamos | comemos | vivimos |\n| vosotros | habláis | coméis | vivís |\n| ellos, ellas, ustedes | hablan | comen | viven |\n\n*-Er* and *-ir* verbs share every ending except the nosotros and vosotros forms.\n\n:::examples\n- Vivo en un piso pequeño en el centro. — I live in a small apartment downtown.\n- ¿Trabajas los sábados? — Do you work on Saturdays?\n- Mis hijos juegan en el parque. — My children are playing in the park.\n- Empezamos a las nueve. — We start at nine.\n:::\n\n## Stem-changing verbs\n\nIn many common verbs the last vowel of the stem changes when the stress falls on it. That's every form except nosotros and vosotros, so the verb makes a \"boot\" shape in the table.\n\n| Change | Verb | Forms |\n| --- | --- | --- |\n| e → ie | querer | quiero, quieres, quiere, queremos, queréis, quieren |\n| o → ue | poder | puedo, puedes, puede, podemos, podéis, pueden |\n| e → i | pedir | pido, pides, pide, pedimos, pedís, piden |\n| u → ue | jugar | juego, juegas, juega, jugamos, jugáis, juegan |\n\nYou can't tell from the infinitive. Dictionaries mark these verbs: *pensar (ie)*, *empezar (ie)*, *entender (ie)*, *volver (ue)*, *dormir (ue)*, *pedir (i)*. *Jugar* is the only u → ue verb.\n\n## Irregular yo forms\n\nSome verbs are regular except in the yo form:\n\n| Verb | yo | Verb | yo |\n| --- | --- | --- | --- |\n| hacer | hago | poner | pongo |\n| salir | salgo | conocer | conozco |\n| saber | sé | dar | doy |\n| ver | veo | traer | traigo |\n\n*Tener*, *venir* and *decir* add a stem change on top: *tengo, tienes*; *vengo, vienes*; *digo, dices*.\n\n## One tense for three English ones\n\n*Como* is \"I eat\", \"I'm eating\" and \"I do eat\". Spanish also uses the present for plans: *Mañana trabajo* (I'm working tomorrow). And where English asks \"Shall I...?\", Spanish asks in the present: *¿Abro la ventana?* (Shall I open the window?)\n\n:::predict{prompt=\"nosotros (escribir)\" answer=\"escribimos\"}\n:::\n\n:::predict{prompt=\"ellos (dormir)\" answer=\"duermen\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:es-present-tense"
@@ -170,7 +170,7 @@
       "kind": "misc",
       "id": "es-questions",
       "title": "Asking questions",
-      "body_md": "A written question opens with **¿** and closes with **?**. The marks sit around the question itself, which may be only part of the sentence: *Y tú, ¿de dónde eres?*\n\n## Yes-or-no questions\n\nThe easiest way is to say a statement with your voice rising at the end: *¿Hablas inglés?* (Do you speak English?) You can also put the subject after the verb: *¿Habla usted inglés?*, *¿Viene tu hermano?* Spanish has no helper like English \"do\".\n\n## Question words\n\nEvery question word carries a written accent.\n\n| Spanish | English |\n| --- | --- |\n| qué | what |\n| quién, quiénes | who |\n| dónde | where |\n| adónde | where to |\n| cuándo | when |\n| cómo | how |\n| cuánto, cuánta | how much |\n| cuántos, cuántas | how many |\n| cuál, cuáles | which, what |\n| por qué | why |\n\nThe question word comes first, then the verb, then the subject: *¿Dónde vive tu hermana?* (Where does your sister live?)\n\nA preposition goes before the question word, never at the end as in English: *¿Con quién vives?* (Who do you live with?), *¿De dónde eres?* (Where are you from?)\n\n*Cuánto* agrees with the noun it counts: *¿Cuántas hermanas tienes?*\n\n## Qué or cuál?\n\nBoth can mean \"what\". Before a noun, use **qué**: *¿Qué libro lees?* Before *ser*, **cuál** asks you to pick one answer from many: *¿Cuál es tu número de teléfono?* *¿Qué es...?* asks for a definition: *¿Qué es el gazpacho?* (What is gazpacho?)\n\n## The accent stays in a hidden question\n\nA question inside a statement keeps its accent: *No sé dónde vive* (I don't know where she lives). Without the accent the same words are connectors: *donde* (where, in a place), *cuando* (when), *como* (as, like), *que* (that), *porque* (because).\n\n:::examples\n- ¿Dónde está la estación? — Where's the station?\n- ¿Cuántos años tienes? — How old are you?\n- ¿Con quién vives? — Who do you live with?\n- ¿Cuál es tu película favorita? — What's your favourite film?\n:::\n\n:::cloze{sentence=\"¿___ es tu cumpleaños? —El 3 de mayo.\" blank=\"Cuándo\"}\n:::",
+      "body_md": "A written question opens with **¿** and closes with **?**. The marks sit around the question itself, which may be only part of the sentence: *Y tú, ¿de dónde eres?*\n\n## Yes-or-no questions\n\nThe easiest way is to say a statement with your voice rising at the end: *¿Hablas inglés?* (Do you speak English?) You can also put the subject after the verb: *¿Habla usted inglés?*, *¿Viene tu hermano?* Spanish has no helper like English \"do\".\n\n## Question words\n\nEvery question word carries a written accent.\n\n| Spanish | English |\n| --- | --- |\n| qué | what |\n| quién, quiénes | who |\n| dónde | where |\n| adónde | where to |\n| cuándo | when |\n| cómo | how |\n| cuánto, cuánta | how much |\n| cuántos, cuántas | how many |\n| cuál, cuáles | which, what |\n| por qué | why |\n\nThe question word comes first, then the verb, then the subject: *¿Dónde vive tu hermana?* (Where does your sister live?)\n\nA preposition goes before the question word, never at the end as in English: *¿Con quién vives?* (Who do you live with?), *¿De dónde eres?* (Where are you from?)\n\n*Cuánto* agrees with the noun it counts: *¿Cuántas hermanas tienes?*\n\n## Qué or cuál?\n\nBoth can mean \"what\". Before a noun, use **qué**: *¿Qué libro lees?* Before *ser*, **cuál** asks you to pick one answer from many: *¿Cuál es tu número de teléfono?* *¿Qué es...?* asks for a definition: *¿Qué es el gazpacho?* (What is gazpacho?)\n\n## The accent stays in a hidden question\n\nA question inside a statement keeps its accent: *No sé dónde vive* (I don't know where she lives). Without the accent the same words are connectors: *donde* (where, in a place), *cuando* (when), *como* (as, like), *que* (that), *porque* (because).\n\n:::examples\n- ¿Dónde está la estación? — Where's the station?\n- ¿Cuántos años tienes? — How old are you?\n- ¿Con quién vives? — Who do you live with?\n- ¿Cuál es tu película favorita? — What's your favorite movie?\n:::\n\n:::cloze{sentence=\"¿___ es tu cumpleaños? —El 3 de mayo.\" blank=\"Cuándo\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:es-questions"
@@ -187,7 +187,7 @@
       "kind": "misc",
       "id": "es-gustar",
       "title": "Me gusta: liking things",
-      "body_md": "Spanish doesn't say \"I like coffee\". It says \"coffee pleases me\": *Me gusta el café*. The thing you like is the subject of the verb, and the person who likes it is an indirect object pronoun.\n\n| Spanish | English |\n| --- | --- |\n| me gusta | I like |\n| te gusta | you like |\n| le gusta | he, she likes; you (usted) like |\n| nos gusta | we like |\n| os gusta | you (vosotros) like |\n| les gusta | they like; you (ustedes) like |\n\n## Gusta or gustan?\n\nThe verb agrees with the thing liked, not with the person:\n\n- *Me gusta el chocolate.* One thing: *gusta*.\n- *Me gustan las fresas.* Several things: *gustan*.\n- *Me gusta bailar.* An activity is always singular, even two of them: *Me gusta leer y cocinar.*\n\nThe thing liked takes an article where English has none: *Me gusta el café*, never *me gusta café*.\n\n## A mí, a ti, a Juan\n\nTo stress the person, or to say who *le* and *les* are, add *a* + a pronoun or a name: *A mí me gusta, ¿y a ti?* With a name the *le* stays: *A Juan le gusta el fútbol.* That's how you agree or disagree in a reply: *—Me gusta el jazz. —A mí también.* or *—A mí no.*\n\n## Other verbs that work the same way\n\n- **encantar**, to love (a thing): *Me encanta Madrid.*\n- **interesar**, to interest: *¿Te interesa la historia?*\n- **doler**, to hurt: *Me duelen los pies.* (My feet hurt.)\n- **apetecer**, to feel like (Spain): *¿Te apetece un café?*\n\n## Careful with people\n\n*Me gustas* means \"I fancy you\". For family and friends, say *te quiero* (I love you) or *me cae bien* (I like him, her).\n\n:::examples\n- Me gusta mucho el pescado. — I really like fish.\n- ¿Te gustan los perros? — Do you like dogs?\n- A mi madre le encanta bailar. — My mother loves dancing.\n:::\n\n:::cloze{sentence=\"A mis hijos no les ___ las verduras.\" blank=\"gustan\"}\n:::",
+      "body_md": "Spanish doesn't say \"I like coffee\". It says \"coffee pleases me\": *Me gusta el café*. The thing you like is the subject of the verb, and the person who likes it is an indirect object pronoun.\n\n| Spanish | English |\n| --- | --- |\n| me gusta | I like |\n| te gusta | you like |\n| le gusta | he, she likes; you (usted) like |\n| nos gusta | we like |\n| os gusta | you (vosotros) like |\n| les gusta | they like; you (ustedes) like |\n\n## Gusta or gustan?\n\nThe verb agrees with the thing liked, not with the person:\n\n- *Me gusta el chocolate.* One thing: *gusta*.\n- *Me gustan las fresas.* Several things: *gustan*.\n- *Me gusta bailar.* An activity is always singular, even two of them: *Me gusta leer y cocinar.*\n\nThe thing liked takes an article where English has none: *Me gusta el café*, never *me gusta café*.\n\n## A mí, a ti, a Juan\n\nTo stress the person, or to say who *le* and *les* are, add *a* + a pronoun or a name: *A mí me gusta, ¿y a ti?* With a name the *le* stays: *A Juan le gusta el fútbol.* That's how you agree or disagree in a reply: *—Me gusta el jazz. —A mí también.* or *—A mí no.*\n\n## Other verbs that work the same way\n\n- **encantar**, to love (a thing): *Me encanta Madrid.*\n- **interesar**, to interest: *¿Te interesa la historia?*\n- **doler**, to hurt: *Me duelen los pies.* (My feet hurt.)\n- **apetecer**, to feel like (Spain): *¿Te apetece un café?*\n\n## Careful with people\n\n*Me gustas* means \"I have a crush on you\". For family and friends, say *te quiero* (I love you) or *me cae bien* (I like him, her).\n\n:::examples\n- Me gusta mucho el pescado. — I really like fish.\n- ¿Te gustan los perros? — Do you like dogs?\n- A mi madre le encanta bailar. — My mother loves dancing.\n:::\n\n:::cloze{sentence=\"A mis hijos no les ___ las verduras.\" blank=\"gustan\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:es-gustar"
@@ -217,8 +217,8 @@
     {
       "kind": "misc",
       "id": "es-colors",
-      "title": "Colours: which ones agree",
-      "body_md": "Colours are adjectives, so they follow the adjectives page: they go after the noun and agree with it. *Un coche rojo*, *una casa roja*, *unos zapatos rojos*.\n\n## Colours ending in -o have four forms\n\n| masculine | feminine | masculine plural | feminine plural |\n| --- | --- | --- | --- |\n| rojo | roja | rojos | rojas |\n| amarillo | amarilla | amarillos | amarillas |\n| negro | negra | negros | negras |\n| blanco | blanca | blancos | blancas |\n| morado | morada | morados | moradas |\n\n## The others only change for the plural\n\nA colour ending in **-e** or a consonant is the same for masculine and feminine. In the plural it adds **-s** after a vowel and **-es** after a consonant.\n\n| singular | plural |\n| --- | --- |\n| verde | verdes |\n| azul | azules |\n| gris | grises |\n| marrón | marrones |\n\n*Marrón* loses its accent in the plural, because *marrones* already stresses the right syllable.\n\n## Rosa and naranja\n\n*Rosa* (a rose) and *naranja* (an orange) are named after things, so they don't change for gender: *un jersey rosa*, *una camiseta naranja*. In the plural you'll hear both *unas flores rosa* and *unas flores rosas*, and both are correct.\n\nA colour of two words never changes: *unos ojos azul claro*, *una falda verde oscuro*.\n\n:::examples\n- Mi hermana tiene los ojos verdes. — My sister has green eyes.\n- Quiero las zapatillas negras. — I want the black trainers.\n- Las paredes de mi cuarto son azules. — My bedroom walls are blue.\n- Lleva una camiseta rosa. — She's wearing a pink T-shirt.\n:::",
+      "title": "Colors: which ones agree",
+      "body_md": "Colors are adjectives, so they follow the adjectives page: they go after the noun and agree with it. *Un coche rojo*, *una casa roja*, *unos zapatos rojos*.\n\n## Colors ending in -o have four forms\n\n| masculine | feminine | masculine plural | feminine plural |\n| --- | --- | --- | --- |\n| rojo | roja | rojos | rojas |\n| amarillo | amarilla | amarillos | amarillas |\n| negro | negra | negros | negras |\n| blanco | blanca | blancos | blancas |\n| morado | morada | morados | moradas |\n\n## The others only change for the plural\n\nA color ending in **-e** or a consonant is the same for masculine and feminine. In the plural it adds **-s** after a vowel and **-es** after a consonant.\n\n| singular | plural |\n| --- | --- |\n| verde | verdes |\n| azul | azules |\n| gris | grises |\n| marrón | marrones |\n\n*Marrón* loses its accent in the plural, because *marrones* already stresses the right syllable.\n\n## Rosa and naranja\n\n*Rosa* (a rose) and *naranja* (an orange) are named after things, so they don't change for gender: *un jersey rosa*, *una camiseta naranja*. In the plural you'll hear both *unas flores rosa* and *unas flores rosas*, and both are correct.\n\nA color of two words never changes: *unos ojos azul claro*, *una falda verde oscuro*.\n\n:::examples\n- Mi hermana tiene los ojos verdes. — My sister has green eyes.\n- Quiero las zapatillas negras. — I want the black sneakers.\n- Las paredes de mi cuarto son azules. — My bedroom walls are blue.\n- Lleva una camiseta rosa. — She's wearing a pink T-shirt.\n:::",
       "extras": {
         "unlocks": [
           "concept:es-colors"
@@ -235,7 +235,7 @@
       "kind": "misc",
       "id": "es-numbers",
       "title": "Numbers, the time and the date",
-      "body_md": "## 0 to 29\n\n| | | | |\n| --- | --- | --- | --- |\n| 0 cero | 1 uno | 2 dos | 3 tres |\n| 4 cuatro | 5 cinco | 6 seis | 7 siete |\n| 8 ocho | 9 nueve | 10 diez | 11 once |\n| 12 doce | 13 trece | 14 catorce | 15 quince |\n| 16 dieciséis | 17 diecisiete | 18 dieciocho | 19 diecinueve |\n| 20 veinte | 21 veintiuno | 22 veintidós | 26 veintiséis |\n\nFrom 16 to 29 the numbers are written as one word.\n\n## 30 and up\n\nFrom 31, tens and units are joined by **y**: *treinta y uno*, *cuarenta y dos*, *noventa y nueve*. The tens are *treinta*, *cuarenta*, *cincuenta*, *sesenta*, *setenta*, *ochenta*, *noventa*.\n\n**Cien** is exactly 100; above it, **ciento**: *ciento veinte*. The hundreds agree with the noun: *doscientos euros*, *doscientas personas*. Three are irregular: *quinientos* (500), *setecientos* (700), *novecientos* (900). **Mil** is 1,000 and never takes *un*: *mil euros*, *dos mil*.\n\n**Uno** becomes **un** before a masculine noun and **una** before a feminine one: *un libro*, *veintiún años*, *una casa*.\n\nSpain writes a decimal comma and a thousands point: *3,5* is three and a half, *1.500* is fifteen hundred.\n\n## Telling the time\n\n*¿Qué hora es?* (What time is it?) One o'clock is singular, every other hour plural:\n\n- *Es la una.* (It's one o'clock.)\n- *Son las dos.* (It's two o'clock.)\n- *Son las tres y cuarto.* (It's quarter past three.)\n- *Son las cinco menos cuarto.* (It's quarter to five.)\n- *Son las siete y veinte.* (It's twenty past seven.)\n\n\"At\" is **a**: *a las nueve*. Add *de la mañana*, *de la tarde* or *de la noche* for a.m. and p.m. Timetables use the 24-hour clock: *a las 21:15*.\n\n## Days, months and dates\n\nDays and months take no capital letter. Before a day, use *el* instead of \"on\": *el lunes* (on Monday), *los lunes* (on Mondays).\n\nThe months are *enero*, *febrero*, *marzo*, *abril*, *mayo*, *junio*, *julio*, *agosto*, *septiembre*, *octubre*, *noviembre* and *diciembre*. A date is *el* + number + *de* + month: *el 5 de mayo*. For the first of the month, Spain says *el uno*, and Latin America *el primero*.\n\n:::examples\n- Tengo veintiún años. — I'm twenty-one.\n- El tren sale a las nueve y media. — The train leaves at half past nine.\n- Mi cumpleaños es el 12 de octubre. — My birthday is on the 12th of October.\n:::\n\n:::cloze{sentence=\"La película empieza a las diez y ___, a las 22:30.\" blank=\"media\"}\n:::",
+      "body_md": "## 0 to 29\n\n| | | | |\n| --- | --- | --- | --- |\n| 0 cero | 1 uno | 2 dos | 3 tres |\n| 4 cuatro | 5 cinco | 6 seis | 7 siete |\n| 8 ocho | 9 nueve | 10 diez | 11 once |\n| 12 doce | 13 trece | 14 catorce | 15 quince |\n| 16 dieciséis | 17 diecisiete | 18 dieciocho | 19 diecinueve |\n| 20 veinte | 21 veintiuno | 22 veintidós | 26 veintiséis |\n\nFrom 16 to 29 the numbers are written as one word.\n\n## 30 and up\n\nFrom 31, tens and units are joined by **y**: *treinta y uno*, *cuarenta y dos*, *noventa y nueve*. The tens are *treinta*, *cuarenta*, *cincuenta*, *sesenta*, *setenta*, *ochenta*, *noventa*.\n\n**Cien** is exactly 100; above it, **ciento**: *ciento veinte*. The hundreds agree with the noun: *doscientos euros*, *doscientas personas*. Three are irregular: *quinientos* (500), *setecientos* (700), *novecientos* (900). **Mil** is 1,000 and never takes *un*: *mil euros*, *dos mil*.\n\n**Uno** becomes **un** before a masculine noun and **una** before a feminine one: *un libro*, *veintiún años*, *una casa*.\n\nSpain writes a decimal comma and a thousands point: *3,5* is three and a half, *1.500* is fifteen hundred.\n\n## Telling the time\n\n*¿Qué hora es?* (What time is it?) One o'clock is singular, every other hour plural:\n\n- *Es la una.* (It's one o'clock.)\n- *Son las dos.* (It's two o'clock.)\n- *Son las tres y cuarto.* (It's quarter past three.)\n- *Son las cinco menos cuarto.* (It's quarter to five.)\n- *Son las siete y veinte.* (It's twenty past seven.)\n\n\"At\" is **a**: *a las nueve*. Add *de la mañana*, *de la tarde* or *de la noche* for a.m. and p.m. Schedules use the 24-hour clock: *a las 21:15*.\n\n## Days, months and dates\n\nDays and months take no capital letter. Before a day, use *el* instead of \"on\": *el lunes* (on Monday), *los lunes* (on Mondays).\n\nThe months are *enero*, *febrero*, *marzo*, *abril*, *mayo*, *junio*, *julio*, *agosto*, *septiembre*, *octubre*, *noviembre* and *diciembre*. A date is *el* + number + *de* + month: *el 5 de mayo*. For the first of the month, Spain says *el uno*, and Latin America *el primero*.\n\n:::examples\n- Tengo veintiún años. — I'm twenty-one.\n- El tren sale a las nueve y media. — The train leaves at half past nine.\n- Mi cumpleaños es el 12 de octubre. — My birthday is on the 12th of October.\n:::\n\n:::cloze{sentence=\"La película empieza a las diez y ___, a las 22:30.\" blank=\"media\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:es-numbers"
@@ -252,7 +252,7 @@
       "kind": "misc",
       "id": "es-ir-a",
       "title": "Ir a: the near future",
-      "body_md": "The easiest way to talk about the future is **ir a** + infinitive, just like English \"going to\".\n\n| | ir | + a + infinitive |\n| --- | --- | --- |\n| yo | voy | a comer |\n| tú | vas | a salir |\n| él, ella, usted | va | a llover |\n| nosotros | vamos | a ver |\n| vosotros | vais | a jugar |\n| ellos, ellas, ustedes | van | a estudiar |\n\n*Voy a estudiar* (I'm going to study) is the everyday future in speech, on both sides of the Atlantic. The future tense proper comes in the A2 pack.\n\n*Vamos a* also means \"let's\": *¡Vamos a comer!* (Let's eat!)\n\n## More verbs that take an infinitive\n\n| Spanish | English | Example |\n| --- | --- | --- |\n| tener que | to have to | Tengo que trabajar mañana. |\n| hay que | one has to, you need to | Hay que comprar pan. |\n| querer | to want to | Quiero aprender a nadar. |\n| poder | can | ¿Puedes venir? |\n| acabar de | to have just | Acabo de llegar. |\n| empezar a | to start to | Empieza a llover. |\n| volver a | to do again | Vuelvo a llamar. |\n\n*Hay que* has no person: it says what needs doing, by anyone.\n\n## Time words for the future\n\n*Mañana* (tomorrow), *pasado mañana* (the day after tomorrow), *esta tarde* (this afternoon), *esta noche* (tonight), *el lunes* (on Monday), *la semana que viene* (next week), *el año que viene* (next year).\n\n:::examples\n- Voy a llamar a mi madre esta tarde. — I'm going to call my mother this afternoon.\n- ¿Qué vais a hacer el sábado? — What are you all going to do on Saturday?\n- Tengo que trabajar mañana. — I have to work tomorrow.\n- Acabo de llegar a casa. — I've just got home.\n:::\n\n:::cloze{sentence=\"Esta noche mi hermano y yo ___ a cenar en casa de mis abuelos.\" blank=\"vamos\"}\n:::",
+      "body_md": "The easiest way to talk about the future is **ir a** + infinitive, just like English \"going to\".\n\n| | ir | + a + infinitive |\n| --- | --- | --- |\n| yo | voy | a comer |\n| tú | vas | a salir |\n| él, ella, usted | va | a llover |\n| nosotros | vamos | a ver |\n| vosotros | vais | a jugar |\n| ellos, ellas, ustedes | van | a estudiar |\n\n*Voy a estudiar* (I'm going to study) is the everyday future in speech, on both sides of the Atlantic. The future tense proper comes in the A2 pack.\n\n*Vamos a* also means \"let's\": *¡Vamos a comer!* (Let's eat!)\n\n## More verbs that take an infinitive\n\n| Spanish | English | Example |\n| --- | --- | --- |\n| tener que | to have to | Tengo que trabajar mañana. |\n| hay que | one has to, you need to | Hay que comprar pan. |\n| querer | to want to | Quiero aprender a nadar. |\n| poder | can | ¿Puedes venir? |\n| acabar de | to have just | Acabo de llegar. |\n| empezar a | to start to | Empieza a llover. |\n| volver a | to do again | Vuelvo a llamar. |\n\n*Hay que* has no person: it says what needs doing, by anyone.\n\n## Time words for the future\n\n*Mañana* (tomorrow), *pasado mañana* (the day after tomorrow), *esta tarde* (this afternoon), *esta noche* (tonight), *el lunes* (on Monday), *la semana que viene* (next week), *el año que viene* (next year).\n\n:::examples\n- Voy a llamar a mi madre esta tarde. — I'm going to call my mother this afternoon.\n- ¿Qué vais a hacer el sábado? — What are you all going to do on Saturday?\n- Tengo que trabajar mañana. — I have to work tomorrow.\n- Acabo de llegar a casa. — I just got home.\n:::\n\n:::cloze{sentence=\"Esta noche mi hermano y yo ___ a cenar en casa de mis abuelos.\" blank=\"vamos\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:es-ir-a"
@@ -601,7 +601,7 @@
           "fp": "pequeñas"
         },
         "example": "Tengo un piso pequeño en el centro.",
-        "example_en": "I have a small flat in the centre."
+        "example_en": "I have a small apartment downtown."
       },
       "tags": [
         "adjetivos"
@@ -753,7 +753,7 @@
       "extras": {
         "role": "conn-sequence",
         "example": "Primero comemos y después vamos al cine.",
-        "example_en": "First we'll eat and then we'll go to the cinema."
+        "example_en": "First we'll eat and then we'll go to the movies."
       },
       "tags": [
         "conectores"
@@ -839,7 +839,7 @@
         "auxiliary": "haber",
         "participle": "hecho",
         "example": "¿Qué haces el fin de semana?",
-        "example_en": "What are you doing at the weekend?",
+        "example_en": "What are you doing on the weekend?",
         "note": "Also the weather: hace frío, hace sol."
       },
       "tags": [
@@ -946,7 +946,7 @@
         "plural": "tíos",
         "example": "Mi tío vive en Argentina.",
         "example_en": "My uncle lives in Argentina.",
-        "note": "In Spain, tío is also slang for \"mate, guy\"."
+        "note": "In Spain, tío is also slang for \"dude, guy\"."
       },
       "tags": [
         "family",
@@ -1070,7 +1070,7 @@
         "article": "la",
         "plural": "tías",
         "example": "Mi tía tiene una tienda de ropa.",
-        "example_en": "My aunt has a clothes shop."
+        "example_en": "My aunt has a clothing store."
       },
       "tags": [
         "family",
@@ -1415,7 +1415,7 @@
         "article": "el",
         "plural": "hombres",
         "example": "Ese hombre es mi vecino.",
-        "example_en": "That man is my neighbour."
+        "example_en": "That man is my neighbor."
       },
       "tags": [
         "people",
@@ -1445,7 +1445,7 @@
         "article": "el",
         "plural": "chicos",
         "example": "El chico de la tienda es muy simpático.",
-        "example_en": "The guy in the shop is very nice."
+        "example_en": "The guy in the store is very nice."
       },
       "tags": [
         "people",
@@ -2032,7 +2032,7 @@
       "extras": {
         "note": "A group with even one man in it is ellos.",
         "example": "Ellos viven en el centro.",
-        "example_en": "They live in the centre."
+        "example_en": "They live downtown."
       },
       "tags": [
         "pronombres"
@@ -2810,7 +2810,7 @@
         "plural": "cervezas",
         "example": "Dos cervezas, por favor.",
         "example_en": "Two beers, please.",
-        "note": "Una caña is a small glass of draught beer."
+        "note": "Una caña is a small glass of draft beer."
       },
       "tags": [
         "food",
@@ -3890,13 +3890,13 @@
       "kind": "noun",
       "id": "tienda",
       "primary_form": "tienda",
-      "gloss": "shop",
+      "gloss": "store",
       "extras": {
         "gender": "f",
         "article": "la",
         "plural": "tiendas",
         "example": "La tienda abre a las diez.",
-        "example_en": "The shop opens at ten."
+        "example_en": "The store opens at ten."
       },
       "tags": [
         "city",
@@ -3959,7 +3959,7 @@
         "plural": "colegios",
         "example": "Los niños van al colegio a pie.",
         "example_en": "The children walk to school.",
-        "note": "For children; a secondary school is un instituto."
+        "note": "For children; a high school is un instituto."
       },
       "tags": [
         "city",
@@ -3979,7 +3979,7 @@
           "fp": "caras"
         },
         "example": "Los restaurantes del centro son muy caros.",
-        "example_en": "The restaurants in the centre are very expensive."
+        "example_en": "The restaurants downtown are very expensive."
       },
       "tags": [
         "adjetivos"
@@ -3994,7 +3994,7 @@
         "auxiliary": "haber",
         "participle": "buscado",
         "example": "Busco un piso en el centro.",
-        "example_en": "I'm looking for a flat in the centre.",
+        "example_en": "I'm looking for an apartment downtown.",
         "note": "No word for \"for\": busco las llaves."
       },
       "tags": [
@@ -4523,7 +4523,7 @@
       "kind": "noun",
       "id": "farmacia",
       "primary_form": "farmacia",
-      "gloss": "pharmacy, chemist's",
+      "gloss": "pharmacy",
       "extras": {
         "gender": "f",
         "article": "la",
@@ -4867,11 +4867,11 @@
       "kind": "phrase",
       "id": "la-cuenta-por-favor",
       "primary_form": "la cuenta, por favor",
-      "gloss": "the bill, please",
+      "gloss": "the check, please",
       "extras": {
-        "note": "In Spain the bill rarely comes until you ask for it.",
+        "note": "In Spain the check rarely comes until you ask for it.",
         "example": "Camarero, la cuenta, por favor.",
-        "example_en": "Waiter, the bill, please."
+        "example_en": "Waiter, the check, please."
       },
       "tags": [
         "greetings"
@@ -4988,12 +4988,12 @@
       "kind": "phrase",
       "id": "donde-esta-el-bano",
       "primary_form": "¿dónde está el baño?",
-      "gloss": "where's the toilet?",
+      "gloss": "where's the bathroom?",
       "extras": {
         "literal": "where is the bathroom?",
         "note": "In bars and restaurants you'll also see los servicios or los aseos.",
         "example": "Perdone, ¿dónde está el baño?",
-        "example_en": "Excuse me, where's the toilet?"
+        "example_en": "Excuse me, where's the bathroom?"
       },
       "tags": [
         "greetings"
@@ -5012,7 +5012,7 @@
           "fp": "verdes"
         },
         "example": "Las manzanas verdes son mis favoritas.",
-        "example_en": "Green apples are my favourites."
+        "example_en": "Green apples are my favorites."
       },
       "tags": [
         "adjetivos",
@@ -5337,7 +5337,7 @@
       "gloss": "at what time?",
       "extras": {
         "example": "¿A qué hora empieza la película?",
-        "example_en": "What time does the film start?"
+        "example_en": "What time does the movie start?"
       },
       "tags": [
         "greetings"
@@ -5537,13 +5537,13 @@
       "kind": "noun",
       "id": "piso",
       "primary_form": "piso",
-      "gloss": "flat, apartment; floor",
+      "gloss": "apartment; floor",
       "extras": {
         "gender": "m",
         "article": "el",
         "plural": "pisos",
         "example": "Vivimos en un piso del centro.",
-        "example_en": "We live in a flat in the centre.",
+        "example_en": "We live in an apartment downtown.",
         "note": "Latin America: el departamento or el apartamento."
       },
       "tags": [
@@ -5687,7 +5687,7 @@
         "article": "el",
         "plural": "baños",
         "example": "El piso tiene dos baños.",
-        "example_en": "The flat has two bathrooms."
+        "example_en": "The apartment has two bathrooms."
       },
       "tags": [
         "home",
@@ -5817,7 +5817,7 @@
       "kind": "adjective",
       "id": "gris",
       "primary_form": "gris",
-      "gloss": "grey",
+      "gloss": "gray",
       "extras": {
         "forms": {
           "ms": "gris",
@@ -5826,7 +5826,7 @@
           "fp": "grises"
         },
         "example": "Hoy el cielo está gris.",
-        "example_en": "The sky is grey today."
+        "example_en": "The sky is gray today."
       },
       "tags": [
         "adjetivos",
@@ -5893,7 +5893,7 @@
         "auxiliary": "haber",
         "participle": "jugado",
         "example": "Los sábados juego al fútbol.",
-        "example_en": "On Saturdays I play football.",
+        "example_en": "On Saturdays I play soccer.",
         "note": "An instrument takes tocar: toco la guitarra."
       },
       "tags": [
@@ -6026,13 +6026,13 @@
       "kind": "noun",
       "id": "movil",
       "primary_form": "móvil",
-      "gloss": "mobile phone",
+      "gloss": "cell phone",
       "extras": {
         "gender": "m",
         "article": "el",
         "plural": "móviles",
         "example": "¿Me das tu número de móvil?",
-        "example_en": "Can I have your mobile number?",
+        "example_en": "Can I have your cell number?",
         "note": "Latin America: el celular."
       },
       "tags": [
@@ -6187,7 +6187,7 @@
           "fp": "moradas"
         },
         "example": "Las berenjenas son moradas.",
-        "example_en": "Aubergines are purple."
+        "example_en": "Eggplants are purple."
       },
       "tags": [
         "adjetivos",
@@ -6587,7 +6587,7 @@
         "claro",
         "un-momento"
       ],
-      "subtitle": "Slower please, the bill, cheers, enjoy your meal"
+      "subtitle": "Slower please, the check, cheers, enjoy your meal"
     },
     {
       "title": "Abuelos y primos",
@@ -6678,7 +6678,7 @@
         "hospital",
         "restaurante"
       ],
-      "subtitle": "Street, city, square, shop, bank, school"
+      "subtitle": "Street, city, square, store, bank, school"
     },
     {
       "title": "Lugares públicos",
@@ -6731,7 +6731,7 @@
         "cama",
         "jardin"
       ],
-      "subtitle": "Flat, kitchen, bathroom, room, bed and garden"
+      "subtitle": "Apartment, kitchen, bathroom, room, bed and garden"
     },
     {
       "title": "Poder, decir y salir",

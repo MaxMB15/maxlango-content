@@ -104,7 +104,7 @@ French pairs tenses strictly in *if* sentences. The rule English speakers break:
 
 *Si* becomes *s'* only before *il* and *ils*: *s'il pleut*, but *si elle pleure*.
 
-## Reported speech and rumours
+## Reported speech and rumors
 
 Journalists use the conditional for unconfirmed facts: *Le président serait malade* means "the president is reportedly ill".
 """,
@@ -176,7 +176,7 @@ Written French and spoken French are further apart than written and spoken Engli
 | un truc | une chose | a thing |
 | bouffer | manger | to eat |
 | bosser | travailler | to work |
-| crevé | très fatigué | knackered |
+| crevé | très fatigué | wiped out |
 | sympa | sympathique | nice |
 
 ## Verlan
@@ -208,7 +208,7 @@ French and English share thousands of words, and most mean the same thing. These
 | --- | --- | --- |
 | actuellement | currently | actually (*en fait*) |
 | éventuellement | possibly | eventually (*finalement*) |
-| une librairie | a bookshop | a library (*une bibliothèque*) |
+| une librairie | a bookstore | a library (*une bibliothèque*) |
 | sensible | sensitive | sensible (*raisonnable*) |
 | attendre | to wait | to attend (*assister à*) |
 | rester | to stay | to rest (*se reposer*) |
@@ -269,7 +269,7 @@ The past before the past. Use the **imparfait** of avoir or être plus the parti
 
 The same verbs take être as in the passé composé.
 
-## Passé simple: recognise it, don't produce it
+## Passé simple: recognize it, don't produce it
 
 The **passé simple** is the literary past. Novels, fairy tales and history books use it where speech uses the passé composé. You'll meet it in the third person almost exclusively.
 
@@ -396,7 +396,7 @@ dépaysement | m | the feeling of being away from familiar surroundings | idioms
 rentrée | f | the September return to school and work | idioms
 terroir | m | the land and climate that give food its character | idioms
 bibliothèque | f | library | faux-amis
-librairie | f | bookshop | faux-amis
+librairie | f | bookstore | faux-amis
 location | f | rental | faux-amis
 déception | f | disappointment | faux-amis
 coin | m | corner | faux-amis
@@ -425,7 +425,7 @@ malin, maligne, malins, malignes | clever, crafty
 doux, douce, doux, douces | soft, gentle, sweet
 frais, fraîche, frais, fraîches | fresh, cool
 faux, fausse, faux, fausses | false, wrong
-crevé, crevée, crevés, crevées | knackered (informal)
+crevé, crevée, crevés, crevées | wiped out (informal)
 """
 )
 # "propre" is already taught in the everyday pack; keep one card for it.
@@ -440,7 +440,7 @@ VERBS = [
     verb("s'occuper", "to take care of, to deal with", [], pp="occupé", refl=True,
          example="Je m'occupe de tout.", example_en="I'll take care of everything."),
     verb("se tromper", "to be mistaken", [], pp="trompé", refl=True,
-         example="Je me suis trompé de numéro.", example_en="I dialled the wrong number."),
+         example="Je me suis trompé de numéro.", example_en="I dialed the wrong number."),
     verb("s'inquiéter", "to worry", ["feelings"], pp="inquiété", refl=True,
          present="inquiète inquiètes inquiète inquiétons inquiétez inquiètent",
          example="Ne t'inquiète pas.", example_en="Don't worry."),
@@ -691,7 +691,7 @@ LABELS = {
 
 PACK = pack(
     "fr-fluency-v1",
-    7,
+    8,
     "fr",
     "Français · Aisance (B1)",
     ITEMS,

@@ -1,7 +1,7 @@
 {
   "$schema": "https://maxmb15.github.io/maxlango-content/schema/pack-v1.json",
   "id": "nl-everyday-v1",
-  "version": 10,
+  "version": 11,
   "language": "nl",
   "name": "Nederlands · Dagelijks (A2)",
   "author": "Max Boksem",
@@ -148,7 +148,7 @@
       "kind": "misc",
       "id": "nl-perfect",
       "title": "The perfect tense",
-      "body_md": "The **voltooid tegenwoordige tijd** (perfectum) is the normal way to talk about the past in conversation: *ik heb gegeten* is \"I ate\" and \"I have eaten\".\n\nIt's **hebben** or **zijn** plus the **past participle**, and the participle goes to the end of the clause.\n\n:::examples\n- Ik heb gisteren pizza gegeten. — I ate pizza yesterday.\n- We zijn naar Gent gegaan. — We went to Ghent.\n- Heb je de film al gezien? — Have you seen the film yet?\n:::\n\n## Weak verbs: ge- + stem + t or d\n\nMost verbs are **weak**: **ge** + stem + **t** or **d**. Which one? Look at the last letter of the stem. If it's in **'t kofschip** (t, k, f, s, ch, p), use **t**. Otherwise use **d**.\n\n| Infinitive | Stem | Participle |\n| --- | --- | --- |\n| werken | werk | gewerkt |\n| maken | maak | gemaakt |\n| fietsen | fiets | gefietst |\n| wonen | woon | gewoond |\n| spelen | speel | gespeeld |\n\nUse the stem's sound in the infinitive: *leven → leef*, but v isn't in 't kofschip, so it's *geleefd*. *Reizen → gereisd* for the same reason.\n\nIf the stem already ends in t or d, add nothing: *praten → gepraat*, *antwoorden → geantwoord*.\n\n## Strong verbs: ge- + changed stem + en\n\nStrong verbs end in **-en**, and many change their vowel too. The last row is irregular. They all have to be learned:\n\n| | | |\n| --- | --- | --- |\n| eten → gegeten | drinken → gedronken | zien → gezien |\n| lezen → gelezen | schrijven → geschreven | nemen → genomen |\n| komen → gekomen | gaan → gegaan | doen → gedaan |\n| zijn → geweest | hebben → gehad | brengen → gebracht |\n\n## No ge- after be-, ge-, ver-, her-, ont-, er-\n\nThese prefixes are never stressed, and the participle doesn't add **ge**: *betalen → betaald*, *vertellen → verteld*, *gebruiken → gebruikt*, *ontmoeten → ontmoet*.\n\n:::predict{prompt=\"ik (werken)\" answer=\"heb gewerkt\"}\n:::",
+      "body_md": "The **voltooid tegenwoordige tijd** (perfectum) is the normal way to talk about the past in conversation: *ik heb gegeten* is \"I ate\" and \"I have eaten\".\n\nIt's **hebben** or **zijn** plus the **past participle**, and the participle goes to the end of the clause.\n\n:::examples\n- Ik heb gisteren pizza gegeten. — I ate pizza yesterday.\n- We zijn naar Gent gegaan. — We went to Ghent.\n- Heb je de film al gezien? — Have you seen the movie yet?\n:::\n\n## Weak verbs: ge- + stem + t or d\n\nMost verbs are **weak**: **ge** + stem + **t** or **d**. Which one? Look at the last letter of the stem. If it's in **'t kofschip** (t, k, f, s, ch, p), use **t**. Otherwise use **d**.\n\n| Infinitive | Stem | Participle |\n| --- | --- | --- |\n| werken | werk | gewerkt |\n| maken | maak | gemaakt |\n| fietsen | fiets | gefietst |\n| wonen | woon | gewoond |\n| spelen | speel | gespeeld |\n\nUse the stem's sound in the infinitive: *leven → leef*, but v isn't in 't kofschip, so it's *geleefd*. *Reizen → gereisd* for the same reason.\n\nIf the stem already ends in t or d, add nothing: *praten → gepraat*, *antwoorden → geantwoord*.\n\n## Strong verbs: ge- + changed stem + en\n\nStrong verbs end in **-en**, and many change their vowel too. The last row is irregular. They all have to be learned:\n\n| | | |\n| --- | --- | --- |\n| eten → gegeten | drinken → gedronken | zien → gezien |\n| lezen → gelezen | schrijven → geschreven | nemen → genomen |\n| komen → gekomen | gaan → gegaan | doen → gedaan |\n| zijn → geweest | hebben → gehad | brengen → gebracht |\n\n## No ge- after be-, ge-, ver-, her-, ont-, er-\n\nThese prefixes are never stressed, and the participle doesn't add **ge**: *betalen → betaald*, *vertellen → verteld*, *gebruiken → gebruikt*, *ontmoeten → ontmoet*.\n\n:::predict{prompt=\"ik (werken)\" answer=\"heb gewerkt\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:nl-perfect"
@@ -179,7 +179,7 @@
       "kind": "misc",
       "id": "nl-zinsdelen",
       "title": "The parts of a sentence",
-      "body_md": "Dutch schools teach grammar by **zinsdelen**: take a sentence apart and name each part. Grammar books, teachers and NT2 exams all use these names. Finding the parts is also how you check your own word order.\n\nFind them in this order. Each step uses the one before.\n\n## 1. Persoonsvorm\n\nThe finite verb, the one verb that changes with the time or the subject. Three ways to find it:\n\n- Change the time: *Ik **werk** hier* becomes *Ik **werkte** hier*. The word that changes is the persoonsvorm.\n- Change the subject to plural: *Hij **loopt*** becomes *Zij **lopen***.\n- Make a yes/no question: the persoonsvorm moves to the front. *Jij **hebt** een fiets* becomes ***Heb** jij een fiets?*\n\nIn a main clause it's always the second part (see *Verb second*).\n\n## 2. Onderwerp\n\nAsk **wie of wat + persoonsvorm?** *Wie heeft een cadeau gekocht?* **Lisa**. The onderwerp agrees with the persoonsvorm: *ik loop*, *wij lopen*.\n\n## 3. Werkwoordelijk gezegde\n\n**All the verbs** in the sentence: the persoonsvorm, plus any infinitive or participle, plus the prefix of a separable verb like *opbellen*. In *Lisa heeft gisteren een cadeau gekocht*, it is *heeft … gekocht*. The persoonsvorm is always part of it.\n\n## 4. Lijdend voorwerp\n\nAsk **wie of wat + gezegde + onderwerp?** *Wat heeft Lisa gekocht?* **Een cadeau**. Many sentences have none: *Daan fietst naar huis* doesn't.\n\n## 5. Meewerkend voorwerp\n\nThe person who gets something, or for whom something is done. Ask **aan wie?** or **voor wie?** It either has *aan* or *voor* already, or you could add it:\n\n:::examples\n- Ik geef mijn moeder bloemen. — I'm giving my mother flowers.\n- Ik geef bloemen aan mijn moeder. — I'm giving flowers to my mother.\n- Ik koop een cadeau voor mijn zus. — I'm buying a present for my sister.\n:::\n\nHere *mijn moeder*, *aan mijn moeder* and *voor mijn zus* are each the meewerkend voorwerp.\n\n## 6. Bijwoordelijke bepaling\n\nEverything else that says **when, where, how or why**: *gisteren*, *in Delft*, *met de trein*, *omdat het regent*. A sentence can have several, and each is a part of its own: *gisteren* and *in Delft* are two.\n\n## Your turn\n\nFind every part. A part the sentence doesn't have stays empty.\n\n:::parse{sentence=\"Mijn buurman heeft gisteravond zijn auto in de garage gezet.\" en=\"My neighbour put his car in the garage last night.\"}\nPersoonsvorm: heeft\nOnderwerp: Mijn buurman\nWerkwoordelijk gezegde: heeft gezet\nLijdend voorwerp: zijn auto\nMeewerkend voorwerp: -\nBijwoordelijke bepaling: gisteravond | in de garage\n:::\n\n:::parse{sentence=\"Vanavond stuurt Tom zijn oma een kaart.\" en=\"Tonight Tom is sending his grandma a card.\"}\nPersoonsvorm: stuurt\nOnderwerp: Tom\nWerkwoordelijk gezegde: stuurt\nLijdend voorwerp: een kaart\nMeewerkend voorwerp: zijn oma\nBijwoordelijke bepaling: Vanavond\n:::\n\n:::parse{sentence=\"Na het werk fietst Daan met zijn zus naar huis.\" en=\"After work, Daan cycles home with his sister.\"}\nPersoonsvorm: fietst\nOnderwerp: Daan\nWerkwoordelijk gezegde: fietst\nLijdend voorwerp: -\nMeewerkend voorwerp: -\nBijwoordelijke bepaling: Na het werk | met zijn zus | naar huis\n:::\n\n:::parse{sentence=\"De docent legt de regel nog een keer aan de klas uit.\" en=\"The teacher explains the rule to the class once more.\"}\nPersoonsvorm: legt\nOnderwerp: De docent\nWerkwoordelijk gezegde: legt uit\nLijdend voorwerp: de regel\nMeewerkend voorwerp: aan de klas\nBijwoordelijke bepaling: nog een keer\n:::\n\n:::parse{sentence=\"Heb jij je vader de foto's al gestuurd?\" en=\"Have you sent your father the photos yet?\"}\nPersoonsvorm: Heb\nOnderwerp: jij\nWerkwoordelijk gezegde: Heb gestuurd\nLijdend voorwerp: de foto's\nMeewerkend voorwerp: je vader\nBijwoordelijke bepaling: al\n:::\n\n## Zijn, worden, blijven\n\nWith these verbs (and *lijken*, *blijken*, *heten*) the sentence says what the onderwerp **is** or becomes: *Het huis is groot*. The verb and *groot* together are the **naamwoordelijk gezegde**, which takes the place of the werkwoordelijk gezegde. The games here leave those sentences out.",
+      "body_md": "Dutch schools teach grammar by **zinsdelen**: take a sentence apart and name each part. Grammar books, teachers and NT2 exams all use these names. Finding the parts is also how you check your own word order.\n\nFind them in this order. Each step uses the one before.\n\n## 1. Persoonsvorm\n\nThe finite verb, the one verb that changes with the time or the subject. Three ways to find it:\n\n- Change the time: *Ik **werk** hier* becomes *Ik **werkte** hier*. The word that changes is the persoonsvorm.\n- Change the subject to plural: *Hij **loopt*** becomes *Zij **lopen***.\n- Make a yes/no question: the persoonsvorm moves to the front. *Jij **hebt** een fiets* becomes ***Heb** jij een fiets?*\n\nIn a main clause it's always the second part (see *Verb second*).\n\n## 2. Onderwerp\n\nAsk **wie of wat + persoonsvorm?** *Wie heeft een cadeau gekocht?* **Lisa**. The onderwerp agrees with the persoonsvorm: *ik loop*, *wij lopen*.\n\n## 3. Werkwoordelijk gezegde\n\n**All the verbs** in the sentence: the persoonsvorm, plus any infinitive or participle, plus the prefix of a separable verb like *opbellen*. In *Lisa heeft gisteren een cadeau gekocht*, it is *heeft … gekocht*. The persoonsvorm is always part of it.\n\n## 4. Lijdend voorwerp\n\nAsk **wie of wat + gezegde + onderwerp?** *Wat heeft Lisa gekocht?* **Een cadeau**. Many sentences have none: *Daan fietst naar huis* doesn't.\n\n## 5. Meewerkend voorwerp\n\nThe person who gets something, or for whom something is done. Ask **aan wie?** or **voor wie?** It either has *aan* or *voor* already, or you could add it:\n\n:::examples\n- Ik geef mijn moeder bloemen. — I'm giving my mother flowers.\n- Ik geef bloemen aan mijn moeder. — I'm giving flowers to my mother.\n- Ik koop een cadeau voor mijn zus. — I'm buying a present for my sister.\n:::\n\nHere *mijn moeder*, *aan mijn moeder* and *voor mijn zus* are each the meewerkend voorwerp.\n\n## 6. Bijwoordelijke bepaling\n\nEverything else that says **when, where, how or why**: *gisteren*, *in Delft*, *met de trein*, *omdat het regent*. A sentence can have several, and each is a part of its own: *gisteren* and *in Delft* are two.\n\n## Your turn\n\nFind every part. A part the sentence doesn't have stays empty.\n\n:::parse{sentence=\"Mijn buurman heeft gisteravond zijn auto in de garage gezet.\" en=\"My neighbor put his car in the garage last night.\"}\nPersoonsvorm: heeft\nOnderwerp: Mijn buurman\nWerkwoordelijk gezegde: heeft gezet\nLijdend voorwerp: zijn auto\nMeewerkend voorwerp: -\nBijwoordelijke bepaling: gisteravond | in de garage\n:::\n\n:::parse{sentence=\"Vanavond stuurt Tom zijn oma een kaart.\" en=\"Tonight Tom is sending his grandma a card.\"}\nPersoonsvorm: stuurt\nOnderwerp: Tom\nWerkwoordelijk gezegde: stuurt\nLijdend voorwerp: een kaart\nMeewerkend voorwerp: zijn oma\nBijwoordelijke bepaling: Vanavond\n:::\n\n:::parse{sentence=\"Na het werk fietst Daan met zijn zus naar huis.\" en=\"After work, Daan cycles home with his sister.\"}\nPersoonsvorm: fietst\nOnderwerp: Daan\nWerkwoordelijk gezegde: fietst\nLijdend voorwerp: -\nMeewerkend voorwerp: -\nBijwoordelijke bepaling: Na het werk | met zijn zus | naar huis\n:::\n\n:::parse{sentence=\"De docent legt de regel nog een keer aan de klas uit.\" en=\"The teacher explains the rule to the class once more.\"}\nPersoonsvorm: legt\nOnderwerp: De docent\nWerkwoordelijk gezegde: legt uit\nLijdend voorwerp: de regel\nMeewerkend voorwerp: aan de klas\nBijwoordelijke bepaling: nog een keer\n:::\n\n:::parse{sentence=\"Heb jij je vader de foto's al gestuurd?\" en=\"Have you sent your father the photos yet?\"}\nPersoonsvorm: Heb\nOnderwerp: jij\nWerkwoordelijk gezegde: Heb gestuurd\nLijdend voorwerp: de foto's\nMeewerkend voorwerp: je vader\nBijwoordelijke bepaling: al\n:::\n\n## Zijn, worden, blijven\n\nWith these verbs (and *lijken*, *blijken*, *heten*) the sentence says what the onderwerp **is** or becomes: *Het huis is groot*. The verb and *groot* together are the **naamwoordelijk gezegde**, which takes the place of the werkwoordelijk gezegde. The games here leave those sentences out.",
       "extras": {
         "unlocks": [
           "concept:nl-zinsdelen"
@@ -295,7 +295,7 @@
       "kind": "misc",
       "id": "nl-modal-particles",
       "title": "Even, toch, maar, eens, hoor",
-      "body_md": "Dutch speakers soften, stress and colour almost every request with small words that don't translate. Get them right and you sound friendly. Leave them out and a correct sentence can sound curt.\n\n| Particle | Effect | Example |\n| --- | --- | --- |\n| even | \"just quickly\", makes a request small | Kun je even helpen? |\n| maar | \"go ahead\", encouraging | Kom maar binnen. |\n| eens | \"some time\", casual | Kijk eens! |\n| toch | \"surely\", \"after all\", seeks agreement | Je komt toch? |\n| hoor | reassures, softens | Het is goed, hoor. |\n| wel | contradicts a negative, \"actually\" | Ik kom wel. |\n| nou | impatience or emphasis | Nou, en? |\n| gewoon | \"just\", \"simply\" | Doe gewoon normaal. |\n\nThey stack, and the order is fixed: *Kom **toch maar even** binnen.* (Do come in for a bit, go on.)\n\n## Compare\n\n- *Geef me het zout.* Give me the salt. (Blunt.)\n- *Geef me **even** het zout.* Pass me the salt for a sec.\n- *Wil je me **even** het zout geven?* Could you pass me the salt? (Friendly.)\n\nThe best way to learn them is to notice them. Once you start hearing *even*, you'll hear it everywhere.",
+      "body_md": "Dutch speakers soften, stress and color almost every request with small words that don't translate. Get them right and you sound friendly. Leave them out and a correct sentence can sound curt.\n\n| Particle | Effect | Example |\n| --- | --- | --- |\n| even | \"just quickly\", makes a request small | Kun je even helpen? |\n| maar | \"go ahead\", encouraging | Kom maar binnen. |\n| eens | \"some time\", casual | Kijk eens! |\n| toch | \"surely\", \"after all\", seeks agreement | Je komt toch? |\n| hoor | reassures, softens | Het is goed, hoor. |\n| wel | contradicts a negative, \"actually\" | Ik kom wel. |\n| nou | impatience or emphasis | Nou, en? |\n| gewoon | \"just\", \"simply\" | Doe gewoon normaal. |\n\nThey stack, and the order is fixed: *Kom **toch maar even** binnen.* (Do come in for a bit, go on.)\n\n## Compare\n\n- *Geef me het zout.* Give me the salt. (Blunt.)\n- *Geef me **even** het zout.* Pass me the salt for a sec.\n- *Wil je me **even** het zout geven?* Could you pass me the salt? (Friendly.)\n\nThe best way to learn them is to notice them. Once you start hearing *even*, you'll hear it everywhere.",
       "extras": {
         "unlocks": [
           "concept:nl-modal-particles"
@@ -440,12 +440,12 @@
       "kind": "noun",
       "id": "broek",
       "primary_form": "broek",
-      "gloss": "trousers",
+      "gloss": "pants",
       "extras": {
         "article": "de",
         "plural": "broeken",
         "example": "Ik koop een nieuwe broek.",
-        "example_en": "I'm buying new trousers."
+        "example_en": "I'm buying new pants."
       },
       "tags": [
         "clothing",
@@ -656,12 +656,12 @@
       "kind": "noun",
       "id": "trui",
       "primary_form": "trui",
-      "gloss": "jumper, sweater",
+      "gloss": "sweater",
       "extras": {
         "article": "de",
         "plural": "truien",
         "example": "Deze trui is lekker warm.",
-        "example_en": "This jumper is nice and warm."
+        "example_en": "This sweater is nice and warm."
       },
       "tags": [
         "clothing",
@@ -941,7 +941,7 @@
           "inflected": "vrolijke"
         },
         "example": "Mijn buurvrouw is altijd vrolijk.",
-        "example_en": "My neighbour is always cheerful."
+        "example_en": "My neighbor is always cheerful."
       },
       "tags": [
         "bijvoeglijke-naamwoorden",
@@ -1569,12 +1569,12 @@
       "kind": "noun",
       "id": "vakantie",
       "primary_form": "vakantie",
-      "gloss": "holiday",
+      "gloss": "vacation",
       "extras": {
         "article": "de",
         "plural": "vakanties",
         "example": "Waar ga je naartoe op vakantie?",
-        "example_en": "Where are you going on holiday?"
+        "example_en": "Where are you going on vacation?"
       },
       "tags": [
         "travel",
@@ -1976,7 +1976,7 @@
       "kind": "noun",
       "id": "vliegtuig",
       "primary_form": "vliegtuig",
-      "gloss": "aeroplane",
+      "gloss": "airplane",
       "extras": {
         "article": "het",
         "plural": "vliegtuigen",
@@ -2146,7 +2146,7 @@
         "article": "de",
         "plural": "trams",
         "example": "Deze tram gaat naar het centrum.",
-        "example_en": "This tram goes to the centre."
+        "example_en": "This tram goes downtown."
       },
       "tags": [
         "transport",
@@ -2518,7 +2518,7 @@
           "inflected": "enge"
         },
         "example": "Die film was echt eng.",
-        "example_en": "That film was really scary."
+        "example_en": "That movie was really scary."
       },
       "tags": [
         "bijvoeglijke-naamwoorden",
@@ -2567,7 +2567,7 @@
         "participle": "gereisd",
         "past": "reisde / reisden",
         "example": "Ik reis graag.",
-        "example_en": "I like travelling."
+        "example_en": "I like traveling."
       },
       "tags": [
         "tegenwoordige-tijd",
@@ -2966,12 +2966,12 @@
       "kind": "noun",
       "id": "huisarts",
       "primary_form": "huisarts",
-      "gloss": "GP, family doctor",
+      "gloss": "family doctor",
       "extras": {
         "article": "de",
         "plural": "huisartsen",
         "example": "Bel eerst je huisarts.",
-        "example_en": "Call your GP first."
+        "example_en": "Call your doctor first."
       },
       "tags": [
         "health",
@@ -3303,12 +3303,12 @@
       "kind": "noun",
       "id": "film",
       "primary_form": "film",
-      "gloss": "film",
+      "gloss": "movie",
       "extras": {
         "article": "de",
         "plural": "films",
         "example": "Welke film wil je zien?",
-        "example_en": "Which film do you want to see?"
+        "example_en": "Which movie do you want to see?"
       },
       "tags": [
         "leisure",
@@ -3435,7 +3435,7 @@
         "article": "de",
         "plural": "sporten",
         "example": "Voetbal is de populairste sport in Nederland.",
-        "example_en": "Football is the most popular sport in the Netherlands."
+        "example_en": "Soccer is the most popular sport in the Netherlands."
       },
       "tags": [
         "leisure",
@@ -3530,7 +3530,7 @@
       "extras": {
         "literal": "to have mind in",
         "example": "We hebben echt zin in de vakantie.",
-        "example_en": "We're really looking forward to the holiday."
+        "example_en": "We're really looking forward to the vacation."
       },
       "tags": [
         "uitdrukkingen"
@@ -3936,7 +3936,7 @@
         "participle": "geopend",
         "past": "opende / openden",
         "example": "De winkel opent om negen uur.",
-        "example_en": "The shop opens at nine."
+        "example_en": "The store opens at nine."
       },
       "tags": [
         "tegenwoordige-tijd"
@@ -3980,12 +3980,12 @@
       "kind": "noun",
       "id": "kassa",
       "primary_form": "kassa",
-      "gloss": "till, checkout",
+      "gloss": "register, checkout",
       "extras": {
         "article": "de",
         "plural": "kassa's",
         "example": "Je kunt betalen bij de kassa.",
-        "example_en": "You can pay at the till."
+        "example_en": "You can pay at the register."
       },
       "tags": [
         "shopping",
@@ -4012,11 +4012,11 @@
       "kind": "phrase",
       "id": "in-de-rij-staan",
       "primary_form": "in de rij staan",
-      "gloss": "to queue",
+      "gloss": "to wait in line",
       "extras": {
         "literal": "to stand in the row",
         "example": "We staan al een half uur in de rij.",
-        "example_en": "We've been queuing for half an hour."
+        "example_en": "We've been waiting in line for half an hour."
       },
       "tags": [
         "uitdrukkingen"
@@ -4594,7 +4594,7 @@
       "kind": "conjunction",
       "id": "wanneer",
       "primary_form": "wanneer",
-      "gloss": "when (whenever, or in future)",
+      "gloss": "when (whenever, or in the future)",
       "extras": {
         "role": "conj-subordinating",
         "example": "Wanneer het mooi weer is, fietsen we.",
@@ -4968,7 +4968,7 @@
         "jas",
         "trui"
       ],
-      "subtitle": "Shirts, trousers, skirts, dresses, coats"
+      "subtitle": "Shirts, pants, skirts, dresses, coats"
     },
     {
       "title": "Schoenen en accessoires",
@@ -5011,7 +5011,7 @@
         "te-laat",
         "met-pinnen"
       ],
-      "subtitle": "Queueing, shopping, paying and being late"
+      "subtitle": "Waiting in line, shopping, paying and being late"
     },
     {
       "title": "Weer en seizoenen",
@@ -5110,7 +5110,7 @@
         "cadeau",
         "foto"
       ],
-      "subtitle": "Films, music, sport, parties and birthdays"
+      "subtitle": "Movies, music, sports, parties and birthdays"
     },
     {
       "title": "Afrekenen",

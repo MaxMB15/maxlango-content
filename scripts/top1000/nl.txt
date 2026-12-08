@@ -30,7 +30,7 @@ hij | phrase | he
 ook | connective | also, too
 ze | phrase | she, they, them (unstressed)
 door | phrase | through, by
-naar | phrase | to, towards
+naar | phrase | to, toward
 uit | phrase | out, out of, from
 bij | phrase | at, near, with
 dan | connective | then
@@ -171,7 +171,7 @@ samen | phrase | together
 stad | noun | town, city
 werk | noun | work, job
 nodig, nodige | adjective | necessary, needed
-toe | phrase | to, towards; shut
+toe | phrase | to, toward; shut
 leuk | adjective | nice, fun
 helpen | verb | to help
 spelen | verb | to play
@@ -202,7 +202,7 @@ geleden | phrase | ago
 lezen | verb | to read
 graag | phrase | gladly, with pleasure
 jou | phrase | you (object)
-wanneer | conjunction | when (whenever, or in future)
+wanneer | conjunction | when (whenever, or in the future)
 stellen | verb | to put; to pose (a question)
 schrijven | verb | to write
 paar | noun | pair, couple (een paar: a few)
@@ -226,7 +226,7 @@ waar, ware | adjective | true
 meisje | noun | girl
 helemaal | phrase | completely, totally
 leven | verb | to live
-film | noun | film
+film | noun | movie
 hand | noun | hand
 gebeuren | verb | to happen
 leren | verb | to learn; to teach
@@ -239,7 +239,7 @@ zorgen | verb | to take care (of), to see to
 Nederlands, Nederlandse | adjective | Dutch
 vrij | adjective | free; quite
 noemen | verb | to name, to call
-zaak | noun | matter, case; shop
+zaak | noun | matter, case; store
 familie | noun | family, relatives
 achter | phrase | behind
 sinds | conjunction | since
@@ -378,7 +378,7 @@ waarbij | phrase | in which, whereby
 leiden | verb | to lead
 vormen | verb | to form
 gevoel | noun | feeling
-punt | noun | point; full stop
+punt | noun | point; period
 daarna | connective | then, afterwards
 zowel | phrase | both (zowel … als: both … and)
 prachtig, prachtige | adjective | beautiful, splendid
@@ -387,7 +387,7 @@ openen | verb | to open
 open, open | adjective | open
 precies, precieze | adjective | exact; exactly
 vorig, vorige | adjective | previous, last
-programma | noun | programme
+programma | noun | program
 lekker | adjective | tasty; nice, pleasant
 blij | adjective | happy, glad
 gratis, gratis | adjective | free (of charge)
@@ -400,7 +400,7 @@ beeld | noun | image; statue
 bedanken | verb | to thank
 morgen | phrase | tomorrow; morning
 algemeen, algemene | adjective | general
-organisatie | noun | organisation
+organisatie | noun | organization
 kant | noun | side
 december | noun | December | pl=- | note=No capital letter, and usually no article: in december.
 dezelfde | phrase | the same (de-words)
@@ -422,7 +422,7 @@ project | noun | project
 hulp | noun | help | pl=-
 nadat | conjunction | after
 hard, harde | adjective | hard; loud; fast
-kleur | noun | colour
+kleur | noun | color
 leggen | verb | to lay, to put (down)
 reden | noun | reason
 bieden | verb | to offer
@@ -468,7 +468,7 @@ verdienen | verb | to earn; to deserve
 uiteindelijk | connective | in the end
 resultaat | noun | result
 zin | noun | sentence; (zin hebben in) to feel like
-wijk | noun | district, neighbourhood
+wijk | noun | district, neighborhood
 aandacht | noun | attention
 anderen | phrase | others, other people
 beide | phrase | both
@@ -482,7 +482,7 @@ los, losse | adjective | loose
 persoonlijk, persoonlijke | adjective | personal
 slapen | verb | to sleep
 reactie | noun | reaction, response
-buurt | noun | neighbourhood
+buurt | noun | neighborhood
 eten | noun | food
 onderzoeken | verb | to investigate, to examine
 februari | noun | February | pl=- | note=No capital letter, and usually no article: in februari.
@@ -525,7 +525,7 @@ raken | verb | to hit, to touch; to get (lost…)
 seizoen | noun | season
 sterk, sterke | adjective | strong
 kaart | noun | map; card
-heen | phrase | to, towards (waar ga je heen?)
+heen | phrase | to, toward (waar ga je heen?)
 ieder | phrase | every, each
 provincie | noun | province
 tien | phrase | ten
@@ -533,7 +533,7 @@ tekst | noun | text
 ver, verre | adjective | far
 bron | noun | source
 eiland | noun | island
-centrum | noun | centre
+centrum | noun | center
 dank | noun | thanks
 wit | adjective | white
 slaan | verb | to hit, to beat
@@ -541,7 +541,7 @@ telefoon | noun | telephone
 enorm, enorme | adjective | enormous, huge
 huidig, huidige | adjective | current, present
 vorm | noun | form, shape
-organiseren | verb | to organise
+organiseren | verb | to organize
 feit | noun | fact
 broer | noun | brother
 spel | noun | game
@@ -558,7 +558,7 @@ verkeerd, verkeerde | adjective | wrong
 voormalig, voormalige | adjective | former
 genieten | verb | to enjoy
 vertrouwen | verb | to trust
-meter | noun | metre
+meter | noun | meter
 dier | noun | animal
 alsof | conjunction | as if
 basis | noun | basis, base
@@ -719,7 +719,7 @@ zondag | noun | Sunday
 functie | noun | function; position
 medewerker | noun | employee, staff member
 zich bevinden | verb | to be (located)
-band | noun | band; tie; tyre
+band | noun | band; tie; tire
 slag | noun | blow, stroke; battle
 gezin | noun | family (household)
 ontmoeten | verb | to meet
@@ -742,7 +742,7 @@ makkelijk | adjective | easy
 invloed | noun | influence
 park | noun | park
 collega | noun | colleague
-winkel | noun | shop
+winkel | noun | store
 schuld | noun | guilt, fault; debt
 kunst | noun | art
 klant | noun | customer
@@ -775,7 +775,7 @@ serieus | adjective | serious
 muur | noun | wall
 schieten | verb | to shoot
 huwelijk | noun | marriage
-kilometer | noun | kilometre
+kilometer | noun | kilometer
 fantastisch, fantastische | adjective | fantastic
 gedurende | phrase | during
 lokaal, lokale | adjective | local
@@ -783,7 +783,7 @@ publiek | noun | audience, public | pl=-
 schrijver | noun | writer
 controle | noun | check, control
 reizen | verb | to travel
-vakantie | noun | holiday
+vakantie | noun | vacation
 netwerk | noun | network
 beperken | verb | to limit
 bewijzen | verb | to prove
@@ -865,7 +865,7 @@ blijkbaar | phrase | apparently
 jeugd | noun | youth
 komend, komende | adjective | coming, next
 respect | noun | respect
-leerling | noun | pupil
+leerling | noun | student
 opleiding | noun | education, training
 regelmatig, regelmatige | adjective | regular
 verschil | noun | difference
@@ -934,7 +934,7 @@ afbeelding | noun | image, picture
 afspraak | noun | appointment
 rijk, rijke | adjective | rich
 toevoegen | verb | to add
-cijfer | noun | figure; mark (grade)
+cijfer | noun | figure; grade
 vereniging | noun | association, club
 ster | noun | star
 compleet, complete | adjective | complete
@@ -955,10 +955,10 @@ moord | noun | murder
 politicus | noun | politician
 rusten | verb | to rest
 directeur | noun | director, manager
-gedrag | noun | behaviour
+gedrag | noun | behavior
 gezondheid | noun | health
 groen | adjective | green
-mama | noun | mum
+mama | noun | mom
 stichting | noun | foundation
 zover | phrase | so far
 tekenen | verb | to draw; to sign
@@ -994,7 +994,7 @@ eisen | verb | to demand
 bezoeker | noun | visitor
 strijd | noun | fight, struggle | pl=-
 verschillen | verb | to differ
-voetbal | noun | football | pl=-
+voetbal | noun | soccer | pl=-
 aflevering | noun | episode
 jammer | phrase | what a pity
 natuur | noun | nature | pl=-

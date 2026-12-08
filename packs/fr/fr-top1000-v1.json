@@ -2001,7 +2001,7 @@
           "fp": "dernières"
         },
         "example": "C'est le dernier jour des vacances.",
-        "example_en": "It's the last day of the holidays."
+        "example_en": "It's the last day of vacation."
       },
       "tags": [
         "adjectifs"
@@ -2380,7 +2380,7 @@
       "kind": "phrase",
       "id": "chez",
       "primary_form": "chez",
-      "gloss": "at (someone's home or shop)",
+      "gloss": "at (someone's home or store)",
       "tags": []
     },
     {
@@ -3275,7 +3275,7 @@
       "gloss": "they (all feminine)",
       "extras": {
         "example": "Elles sont au cinéma.",
-        "example_en": "They're at the cinema."
+        "example_en": "They're at the movies."
       },
       "tags": [
         "pronoms"
@@ -3358,7 +3358,7 @@
         "article": "le",
         "plural": "mois",
         "example": "Elle part en vacances le mois prochain.",
-        "example_en": "She's going on holiday next month."
+        "example_en": "She's going on vacation next month."
       },
       "tags": [
         "time",
@@ -3369,7 +3369,7 @@
       "kind": "phrase",
       "id": "vers",
       "primary_form": "vers",
-      "gloss": "towards; around (a time)",
+      "gloss": "toward; around (a time)",
       "tags": []
     },
     {
@@ -3448,7 +3448,7 @@
       "kind": "noun",
       "id": "service",
       "primary_form": "service",
-      "gloss": "service; favour",
+      "gloss": "service; favor",
       "extras": {
         "gender": "m",
         "article": "le",
@@ -3462,7 +3462,7 @@
       "kind": "noun",
       "id": "point",
       "primary_form": "point",
-      "gloss": "point; dot, full stop",
+      "gloss": "point; dot, period",
       "extras": {
         "gender": "m",
         "article": "le",
@@ -4146,7 +4146,7 @@
         "auxiliary": "avoir",
         "participle": "regardé",
         "example": "On regarde un film ?",
-        "example_en": "Shall we watch a film?"
+        "example_en": "Shall we watch a movie?"
       },
       "tags": [
         "présent"
@@ -4248,7 +4248,7 @@
         "auxiliary": "avoir",
         "participle": "commencé",
         "example": "Le film commence à huit heures.",
-        "example_en": "The film starts at eight."
+        "example_en": "The movie starts at eight."
       },
       "tags": [
         "présent"
@@ -4990,12 +4990,12 @@
       "kind": "noun",
       "id": "film",
       "primary_form": "film",
-      "gloss": "film",
+      "gloss": "movie",
       "extras": {
         "gender": "m",
         "article": "le",
         "example": "On regarde un film ce soir ?",
-        "example_en": "Shall we watch a film tonight?"
+        "example_en": "Shall we watch a movie tonight?"
       },
       "tags": [
         "leisure",
@@ -5888,7 +5888,7 @@
         "auxiliary": "avoir",
         "participle": "connu",
         "example": "J'ai connu Marie à l'université.",
-        "example_en": "I got to know Marie at university."
+        "example_en": "I got to know Marie in college."
       },
       "tags": [
         "présent"
@@ -6951,7 +6951,7 @@
         "gender": "f",
         "article": "la",
         "example": "L'automne est ma saison préférée.",
-        "example_en": "Autumn is my favourite season."
+        "example_en": "Autumn is my favorite season."
       },
       "tags": [
         "weather",
@@ -7745,7 +7745,7 @@
         },
         "position": "before the noun",
         "example": "Ce film est vraiment mauvais.",
-        "example_en": "This film is really bad."
+        "example_en": "This movie is really bad."
       },
       "tags": [
         "adjectifs"
@@ -8357,7 +8357,7 @@
           "fp": "anciennes"
         },
         "example": "C'est mon ancien professeur de maths.",
-        "example_en": "That's my former maths teacher."
+        "example_en": "That's my former math teacher."
       },
       "tags": [
         "adjectifs"
@@ -8473,7 +8473,7 @@
       "kind": "noun",
       "id": "centre",
       "primary_form": "centre",
-      "gloss": "centre",
+      "gloss": "center",
       "extras": {
         "gender": "m",
         "article": "le",
@@ -10071,7 +10071,7 @@
         "gender": "f",
         "article": "la",
         "example": "Le sport est bon pour la santé.",
-        "example_en": "Sport is good for your health."
+        "example_en": "Sports are good for your health."
       },
       "tags": [
         "health",
@@ -10718,7 +10718,7 @@
         "auxiliary": "avoir",
         "participle": "payé",
         "example": "Nous avons payé l'addition.",
-        "example_en": "We paid the bill."
+        "example_en": "We paid the check."
       },
       "tags": [
         "présent",
@@ -11943,7 +11943,7 @@
       "kind": "verb",
       "id": "realiser",
       "primary_form": "réaliser",
-      "gloss": "to carry out; to realise",
+      "gloss": "to carry out; to realize",
       "extras": {
         "auxiliary": "avoir",
         "participle": "réalisé"
@@ -12143,7 +12143,7 @@
       "gloss": "six",
       "extras": {
         "example": "Le magasin ferme à six heures.",
-        "example_en": "The shop closes at six."
+        "example_en": "The store closes at six."
       },
       "tags": [
         "nombres"
@@ -12317,7 +12317,7 @@
       "kind": "noun",
       "id": "organisation",
       "primary_form": "organisation",
-      "gloss": "organisation",
+      "gloss": "organization",
       "extras": {
         "gender": "f",
         "article": "l'",
@@ -12331,7 +12331,7 @@
       "kind": "noun",
       "id": "couleur",
       "primary_form": "couleur",
-      "gloss": "colour",
+      "gloss": "color",
       "extras": {
         "gender": "f",
         "article": "la",
@@ -12801,7 +12801,7 @@
         "gender": "m",
         "article": "le",
         "example": "Tu fais du sport le week-end ?",
-        "example_en": "Do you do any sport at the weekend?"
+        "example_en": "Do you play any sports on the weekend?"
       },
       "tags": [
         "leisure",
@@ -13444,7 +13444,7 @@
       "kind": "noun",
       "id": "entree",
       "primary_form": "entrée",
-      "gloss": "entrance; starter (of a meal)",
+      "gloss": "entrance; appetizer",
       "extras": {
         "gender": "f",
         "article": "l'",
@@ -13549,7 +13549,7 @@
       "kind": "noun",
       "id": "programme",
       "primary_form": "programme",
-      "gloss": "programme",
+      "gloss": "program",
       "extras": {
         "gender": "m",
         "article": "le",
@@ -14066,7 +14066,7 @@
       "kind": "noun",
       "id": "quartier",
       "primary_form": "quartier",
-      "gloss": "neighbourhood",
+      "gloss": "neighborhood",
       "extras": {
         "gender": "m",
         "article": "le",
@@ -14373,7 +14373,7 @@
       "kind": "noun",
       "id": "terrain",
       "primary_form": "terrain",
-      "gloss": "ground, land; pitch",
+      "gloss": "ground, land; field",
       "extras": {
         "gender": "m",
         "article": "le",
@@ -14571,7 +14571,7 @@
         "gender": "f",
         "article": "l'",
         "example": "L'église est au centre du village.",
-        "example_en": "The church is in the centre of the village."
+        "example_en": "The church is in the center of the village."
       },
       "tags": [
         "city",
@@ -15487,7 +15487,7 @@
       "kind": "noun",
       "id": "maitre",
       "primary_form": "maître",
-      "gloss": "master; primary school teacher",
+      "gloss": "master; elementary school teacher",
       "extras": {
         "gender": "m",
         "article": "le",
@@ -15543,7 +15543,7 @@
       "kind": "noun",
       "id": "honneur",
       "primary_form": "honneur",
-      "gloss": "honour",
+      "gloss": "honor",
       "extras": {
         "gender": "m",
         "article": "l'",
@@ -17243,7 +17243,7 @@
       "kind": "noun",
       "id": "avion",
       "primary_form": "avion",
-      "gloss": "aeroplane",
+      "gloss": "airplane",
       "extras": {
         "gender": "m",
         "article": "l'",
@@ -17495,7 +17495,7 @@
       "kind": "noun",
       "id": "defense",
       "primary_form": "défense",
-      "gloss": "defence",
+      "gloss": "defense",
       "extras": {
         "gender": "f",
         "article": "la",
@@ -17523,7 +17523,7 @@
       "kind": "noun",
       "id": "emission",
       "primary_form": "émission",
-      "gloss": "programme (TV, radio); emission",
+      "gloss": "program (TV, radio); emission",
       "extras": {
         "gender": "f",
         "article": "l'",
@@ -17542,7 +17542,7 @@
         "auxiliary": "avoir",
         "participle": "fermé",
         "example": "Le magasin ferme à sept heures.",
-        "example_en": "The shop closes at seven."
+        "example_en": "The store closes at seven."
       },
       "tags": [
         "présent"
@@ -18557,7 +18557,7 @@
       "kind": "verb",
       "id": "organiser",
       "primary_form": "organiser",
-      "gloss": "to organise",
+      "gloss": "to organize",
       "extras": {
         "auxiliary": "avoir",
         "participle": "organisé"
@@ -19690,7 +19690,7 @@
       "kind": "noun",
       "id": "note",
       "primary_form": "note",
-      "gloss": "note; mark, grade",
+      "gloss": "note; grade",
       "extras": {
         "gender": "f",
         "article": "la",
@@ -20183,7 +20183,7 @@
         "article": "l'",
         "plural": "hôpitaux",
         "example": "Mon oncle est à l'hôpital.",
-        "example_en": "My uncle is in hospital."
+        "example_en": "My uncle is in the hospital."
       },
       "tags": [
         "city",
@@ -20781,7 +20781,7 @@
       "kind": "adjective",
       "id": "clair",
       "primary_form": "clair",
-      "gloss": "clear; light (colour)",
+      "gloss": "clear; light (color)",
       "extras": {
         "forms": {
           "ms": "clair",
@@ -21126,7 +21126,7 @@
         "article": "le",
         "plural": "cieux",
         "example": "Le ciel est tout gris ce matin.",
-        "example_en": "The sky is all grey this morning."
+        "example_en": "The sky is all gray this morning."
       },
       "tags": [
         "weather",
@@ -21207,7 +21207,7 @@
       "kind": "verb",
       "id": "reconnaitre",
       "primary_form": "reconnaître",
-      "gloss": "to recognise; to admit",
+      "gloss": "to recognize; to admit",
       "extras": {
         "auxiliary": "avoir",
         "participle": "reconnu"
@@ -21270,7 +21270,7 @@
       "kind": "noun",
       "id": "port",
       "primary_form": "port",
-      "gloss": "port, harbour",
+      "gloss": "port, harbor",
       "extras": {
         "gender": "m",
         "article": "le",
@@ -21598,7 +21598,7 @@
       "kind": "phrase",
       "id": "les-vacances",
       "primary_form": "les vacances",
-      "gloss": "holidays",
+      "gloss": "vacation",
       "tags": []
     },
     {
@@ -22003,7 +22003,7 @@
       "kind": "verb",
       "id": "pratiquer",
       "primary_form": "pratiquer",
-      "gloss": "to practise (a sport, a job)",
+      "gloss": "to practice (a sport, a job)",
       "extras": {
         "auxiliary": "avoir",
         "participle": "pratiqué"
@@ -22715,7 +22715,7 @@
           "fp": "vertes"
         },
         "example": "Il porte un pull vert.",
-        "example_en": "He's wearing a green jumper."
+        "example_en": "He's wearing a green sweater."
       },
       "tags": [
         "adjectifs",

@@ -70,7 +70,7 @@ Most of them belong to -ere verbs, and many end in **-so**, **-sto** or **-tto**
 
 :::examples
 - Ieri sera ho mangiato una pizza. — I had a pizza last night.
-- Avete visto questo film? — Have you seen this film?
+- Avete visto questo film? — Have you seen this movie?
 - Ho perso le chiavi di casa. — I've lost my house keys.
 :::
 
@@ -162,9 +162,9 @@ Drop the **-re** of the infinitive and add **-vo, -vi, -va, -vamo, -vate, -vano*
 
 The loro form keeps the stress of the io form: *parlàvo*, *parlàvano*.
 
-## The film test
+## The movie test
 
-Imagine the past as a film. The **imperfetto** is the scenery and whatever was already going on. The **passato prossimo** is the action that moves the story on.
+Imagine the past as a movie. The **imperfetto** is the scenery and whatever was already going on. The **passato prossimo** is the action that moves the story on.
 
 | Use | Example |
 | --- | --- |
@@ -325,7 +325,7 @@ In speech, *avere* also takes *ci* before *lo*, *la*, *li* and *le*: *Hai le chi
 
 **Ne** stands for **di + something**, and above all for a quantity. Where English can drop the noun (*I've got three*), Italian has to say *ne*:
 
-- *Quanti figli hai? Ne ho tre.* (How many children have you got? Three.)
+- *Quanti figli hai? Ne ho tre.* (How many children do you have? Three.)
 - *Vuoi del vino? Sì, ne prendo un bicchiere.* (Some wine? Yes, I'll have a glass.)
 - *Che ne pensi?* (What do you think of it?)
 
@@ -537,8 +537,8 @@ And a few to learn by heart: *l'uovo → le uova*, *il paio → le paia*, *l'uom
 
 :::examples
 - Il problema è il prezzo. — The problem is the price.
-- Ho fatto tante foto in vacanza. — I took lots of photos on holiday.
-- Il cinema è vicino alla stazione. — The cinema is near the station.
+- Ho fatto tante foto in vacanza. — I took lots of photos on vacation.
+- Il cinema è vicino alla stazione. — The movie theater is near the station.
 :::
 
 :::sort{groups="Maschile: problema, cinema, fiore, sport, colore | Femminile: mano, foto, stazione, città, notte"}
@@ -577,7 +577,7 @@ The plain present already means "I'm doing": *Che fai?* (What are you doing?), *
 
 ## Stare per: about to
 
-**Stare per** and an infinitive means "to be about to": *Sto per uscire* (I'm about to go out), *Il film sta per cominciare* (The film is about to start).
+**Stare per** and an infinitive means "to be about to": *Sto per uscire* (I'm about to go out), *Il film sta per cominciare* (The movie is about to start).
 
 ## Pronouns
 
@@ -605,7 +605,7 @@ camicia | f | shirt | clothing | camicie | Questa camicia va stirata. | This shi
 gonna | f | skirt | clothing | gonne | Ti sta bene questa gonna. | That skirt suits you.
 cappotto | m | coat | clothing | cappotti | Questo cappotto è caldissimo. | This coat is really warm.
 giacca | f | jacket | clothing | giacche | Porta una giacca, stasera fa fresco. | Bring a jacket, it's chilly tonight.
-maglione | m | jumper, sweater | clothing | maglioni | La nonna mi ha fatto un maglione. | Grandma knitted me a jumper.
+maglione | m | sweater | clothing | maglioni | La nonna mi ha fatto un maglione. | Grandma knitted me a sweater.
 maglietta | f | T-shirt | clothing | magliette | D'estate porto solo magliette. | In summer I only wear T-shirts.
 scarpa | f | shoe | clothing | scarpe | Queste scarpe mi fanno male. | These shoes hurt my feet.
 cappello | m | hat | clothing | cappelli | Metti il cappello, c'è il sole. | Put your hat on, it's sunny.
@@ -624,7 +624,7 @@ estate | f | summer | weather | estati | D'estate andiamo sempre al mare. | In s
 inverno | m | winter | weather | inverni | L'inverno a Milano è freddo e umido. | Winter in Milan is cold and damp.
 primavera | f | spring | weather | primavere | In primavera fioriscono gli alberi. | In spring the trees blossom.
 autunno | m | autumn | weather | autunni | In autunno cadono le foglie. | In autumn the leaves fall.
-stagione | f | season | weather | stagioni | Qual è la tua stagione preferita? | What's your favourite season?
+stagione | f | season | weather | stagioni | Qual è la tua stagione preferita? | What's your favorite season?
 # travel
 viaggio | m | journey, trip | travel | viaggi | Il viaggio in treno dura tre ore. | The train journey takes three hours.
 biglietto | m | ticket | travel | biglietti | Ho comprato i biglietti online. | I bought the tickets online.
@@ -635,13 +635,13 @@ spiaggia | f | beach | travel | spiagge | Passiamo la giornata in spiaggia. | We
 mare | m | sea; seaside | travel | mari | La casa ha la vista sul mare. | The house has a sea view.
 montagna | f | mountain; the mountains | travel | montagne | D'inverno andiamo in montagna. | In winter we go to the mountains.
 paese | m | country; village | travel | paesi | L'Italia è un paese bellissimo. | Italy is a beautiful country.
-vacanza | f | holiday | travel | vacanze | Quest'anno andiamo in vacanza in Puglia. | This year we're going on holiday to Puglia.
+vacanza | f | vacation | travel | vacanze | Quest'anno andiamo in vacanza in Puglia. | This year we're going on vacation to Puglia.
 # transport
 aereo | m | plane | transport | aerei | L'aereo parte alle sei. | The plane leaves at six.
 treno | m | train | transport | treni | Il treno è in ritardo di venti minuti. | The train is twenty minutes late.
 autobus | m | bus | transport | autobus | Prendo l'autobus per andare al lavoro. | I take the bus to work.
 bicicletta | f | bicycle | transport | biciclette | Vado al lavoro in bicicletta. | I go to work by bike.
-metropolitana | f | underground, metro | transport | metropolitane | La metropolitana è più veloce. | The underground is quicker.
+metropolitana | f | subway, metro | transport | metropolitane | La metropolitana è più veloce. | The subway is faster.
 nave | f | ship | transport | navi | Andiamo in Sardegna in nave. | We're going to Sardinia by boat.
 aeroporto | m | airport | transport | aeroporti | Ti accompagno io all'aeroporto. | I'll take you to the airport.
 fermata | f | stop (bus, tram) | transport | fermate | Ci vediamo alla fermata del tram. | See you at the tram stop.
@@ -661,30 +661,30 @@ computer | m | computer | work | computer | Lavoro al computer tutto il giorno. 
 # health
 salute | f | health | health | | Il fumo fa male alla salute. | Smoking is bad for your health.
 medico | m | doctor | health | medici | Devo andare dal medico. | I have to go to the doctor's.
-farmacia | f | chemist's, pharmacy | health | farmacie | Compro l'aspirina in farmacia. | I buy aspirin at the chemist's.
+farmacia | f | pharmacy, drugstore | health | farmacie | Compro l'aspirina in farmacia. | I buy aspirin at the pharmacy.
 medicina | f | medicine | health | medicine | Prendi la medicina dopo i pasti. | Take the medicine after meals.
 raffreddore | m | cold (illness) | health | raffreddori | Ho il raffreddore da una settimana. | I've had a cold for a week.
 febbre | f | fever, temperature | health | febbri | Il bambino ha la febbre alta. | The child has a high temperature.
 dolore | m | pain | health | dolori | Ho un dolore alla spalla. | I've got a pain in my shoulder.
 appuntamento | m | appointment; date | health | appuntamenti | Ho un appuntamento dal dentista. | I have a dentist's appointment.
 # leisure
-film | m | film | leisure | film | Abbiamo visto un bel film ieri sera. | We saw a good film last night.
+film | m | movie | leisure | film | Abbiamo visto un bel film ieri sera. | We saw a good movie last night.
 musica | f | music | leisure | musiche | Ascolto musica mentre lavoro. | I listen to music while I work.
 canzone | f | song | leisure | canzoni | Questa canzone mi piace tantissimo. | I love this song.
-sport | m | sport | leisure | sport | Faccio sport tre volte alla settimana. | I do sport three times a week.
+sport | m | sport | leisure | sport | Faccio sport tre volte alla settimana. | I play sports three times a week.
 partita | f | match, game | leisure | partite | Stasera guardiamo la partita. | Tonight we're watching the match.
 gioco | m | game; toy | leisure | giochi | I bambini hanno tanti giochi. | The children have lots of toys.
 festa | f | party; holiday | leisure | feste | Sabato facciamo una festa. | We're having a party on Saturday.
 compleanno | m | birthday | leisure | compleanni | Buon compleanno, Marta! | Happy birthday, Marta!
 regalo | m | present, gift | leisure | regali | Grazie del regalo! | Thanks for the present!
 foto | f | photo | leisure | foto | Facciamo una foto tutti insieme? | Shall we take a photo all together?
-cinema | m | cinema | leisure | cinema | Andiamo al cinema stasera? | Shall we go to the cinema tonight?
+cinema | m | movie theater | leisure | cinema | Andiamo al cinema stasera? | Shall we go to the movies tonight?
 # shopping
 prezzo | m | price | shopping | prezzi | I prezzi sono saliti molto. | Prices have gone up a lot.
 euro | m | euro | shopping | euro | Sono dieci euro in tutto. | That's ten euros altogether.
 resto | m | change (money); the rest | shopping | resti | Tenga il resto. | Keep the change.
 carta di credito | f | credit card | shopping | carte di credito | Accettate la carta di credito? | Do you take credit cards?
-cassa | f | till, checkout | shopping | casse | Si paga alla cassa. | You pay at the till.
+cassa | f | register, checkout | shopping | casse | Si paga alla cassa. | You pay at the register.
 supermercato | m | supermarket | shopping | supermercati | Vado al supermercato a fare la spesa. | I'm going to the supermarket to do the shopping.
 scontrino | m | receipt | shopping | scontrini | Mi può dare lo scontrino? | Could you give me the receipt?
 # home
@@ -700,7 +700,7 @@ fiore | m | flower | nature | fiori | Ti ho comprato dei fiori. | I bought you s
 bosco | m | wood, forest | nature | boschi | Facciamo una passeggiata nel bosco. | Let's go for a walk in the woods.
 fiume | m | river | nature | fiumi | Il Tevere è il fiume di Roma. | The Tiber is Rome's river.
 lago | m | lake | nature | laghi | D'estate facciamo il bagno nel lago. | In summer we swim in the lake.
-campagna | f | countryside | nature | campagne | Il fine settimana andiamo in campagna. | At the weekend we go to the countryside.
+campagna | f | countryside | nature | campagne | Il fine settimana andiamo in campagna. | On the weekend we go to the countryside.
 # animals
 uccello | m | bird | animals | uccelli | Sento cantare gli uccelli. | I can hear the birds singing.
 cavallo | m | horse | animals | cavalli | Mia figlia va a cavallo. | My daughter goes horse riding.
@@ -725,7 +725,7 @@ lento, lenta, lenti, lente | slow | Il servizio in questo bar è lento. | The se
 felice, felice, felici, felici | happy | Sono felice per te! | I'm happy for you!
 triste, triste, tristi, tristi | sad | Perché sei così triste? | Why are you so sad?
 arrabbiato, arrabbiata, arrabbiati, arrabbiate | angry | Sei ancora arrabbiata con me? | Are you still angry with me?
-divertente, divertente, divertenti, divertenti | funny, fun | Il film è molto divertente. | The film is really funny.
+divertente, divertente, divertenti, divertenti | funny, fun | Il film è molto divertente. | The movie is really funny.
 serio, seria, seri, serie | serious | Mio padre è una persona seria. | My father is a serious person.
 timido, timida, timidi, timide | shy | Da piccolo ero molto timido. | I was very shy as a child.
 pigro, pigra, pigri, pigre | lazy | La domenica sono pigrissimo. | On Sundays I'm really lazy.
@@ -798,7 +798,7 @@ VERBS = [
     verb("chiudere", "to close", [], pp="chiuso",
          example="Chiudi la porta, per favore.", example_en="Close the door, please."),
     verb("chiedere", "to ask", [], pp="chiesto",
-         example="Posso chiederti un favore?", example_en="Can I ask you a favour?"),
+         example="Posso chiederti un favore?", example_en="Can I ask you a favor?"),
     verb("rispondere", "to answer, to reply", [], pp="risposto",
          example="Perché non rispondi al telefono?", example_en="Why don't you answer the phone?"),
     verb("perdere", "to lose; to miss (a train, a bus)", [], pp="perso",
@@ -830,7 +830,7 @@ VERBS = [
     verb("guidare", "to drive", ["transport"], pp="guidato",
          example="Guidi tu o guido io?", example_en="Are you driving, or shall I?"),
     verb("viaggiare", "to travel", ["travel"], pp="viaggiato",
-         example="Mi piace viaggiare da sola.", example_en="I like travelling on my own."),
+         example="Mi piace viaggiare da sola.", example_en="I like traveling on my own."),
     verb("portare", "to bring, to carry; to wear", [], pp="portato",
          example="Porto io il vino stasera.", example_en="I'll bring the wine tonight."),
     verb("provare", "to try; to try on", ["shopping"], pp="provato",
@@ -847,10 +847,10 @@ non ne ho idea | I've no idea | Dov'è Marco? Non ne ho idea. | Where's Marco? I
 me ne vado | I'm off, I'm leaving | È tardi, me ne vado. | It's late, I'm off. | I take myself away from here
 non ce la faccio più | I can't take it any more | Basta, non ce la faccio più! | That's it, I can't take any more! | I can't make it there any more
 ci sto | I'm in, count me in | Una pizza stasera? Ci sto! | Pizza tonight? I'm in! | I stay there
-ti va? | do you fancy it? | Ti va un gelato? | Do you fancy an ice cream? | does it go to you? | With a verb: ti va di uscire?
-ti voglio bene | I love you (family, friends) | Ti voglio bene, mamma. | I love you, Mum. | I want good for you | Ti amo is for a partner.
+ti va? | are you up for it? | Ti va un gelato? | Do you feel like some ice cream? | does it go to you? | With a verb: ti va di uscire?
+ti voglio bene | I love you (family, friends) | Ti voglio bene, mamma. | I love you, Mom. | I want good for you | Ti amo is for a partner.
 lo prendo | I'll take it | Mi piace, lo prendo. | I like it, I'll take it. | I take it
-mi dica | can I help you? (polite) | Buongiorno, mi dica. | Good morning, what can I get you? | tell me | What shop staff say to the next customer.
+mi dica | can I help you? (polite) | Buongiorno, mi dica. | Good morning, what can I get you? | tell me | What store staff say to the next customer.
 dimmi | tell me; yes? | Dimmi, che cosa è successo? | Tell me, what happened? | | The informal command di' (say) with mi, the m doubled.
 figurati | don't mention it; not at all | Grazie mille! — Figurati! | Thanks so much! — Don't mention it! | imagine (it) | To someone you call Lei: si figuri.
 fa bello | the weather's nice | Oggi fa bello, usciamo? | It's nice out today, shall we go out? | it makes beautiful
@@ -866,7 +866,7 @@ volentieri | gladly, I'd love to | Un caffè? Volentieri! | A coffee? I'd love o
 meno male | thank goodness | Meno male che sei arrivato! | Thank goodness you're here! | less bad
 avere bisogno di | to need | Ho bisogno di un po' di riposo. | I need a bit of rest. | to have need of
 avere voglia di | to feel like | Non ho voglia di cucinare stasera. | I don't feel like cooking tonight. | to have desire of
-fare la fila | to queue | Abbiamo fatto la fila per un'ora. | We queued for an hour. | to make the line
+fare la fila | to wait in line | Abbiamo fatto la fila per un'ora. | We waited in line for an hour. | to make the line
 fare la spesa | to do the food shopping | Il sabato facciamo la spesa. | We do the shopping on Saturdays. | to make the expense
 dai! | come on! | Dai, andiamo, è tardi! | Come on, let's go, it's late! | give! | Also to cheer someone on.
 """,
@@ -891,7 +891,7 @@ CONJUNCTIONS = connectors(
     """
 siccome | since, as (at the start of a sentence) | conj-subordinating | Siccome è tardi, prendiamo un taxi. | As it's late, let's take a taxi.
 mentre | while | conj-subordinating | Lui cucina mentre io lavoro. | He cooks while I work. | Mentre io lavoro, lui cucina.
-oppure | or (else) | conj-coordinating | Andiamo al cinema oppure restiamo a casa? | Shall we go to the cinema or stay in?
+oppure | or (else) | conj-coordinating | Andiamo al cinema oppure restiamo a casa? | Shall we go to the movies or stay in?
 finché | until; as long as | conj-subordinating | Aspetto finché non arrivi. | I'll wait until you arrive.
 """,
     ["congiunzioni"],
@@ -1005,7 +1005,7 @@ LABELS = {
 
 PACK = pack(
     "it-everyday-v1",
-    2,
+    3,
     "it",
     "Italiano · Ogni giorno (A2)",
     ITEMS,

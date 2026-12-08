@@ -53,7 +53,7 @@
  },
  "boutique": {
   "example": "Elle a une petite boutique de vêtements.",
-  "example_en": "She has a small clothes shop."
+  "example_en": "She has a small clothing store."
  },
  "bureau": {
   "example": "Mon bureau est au troisième étage.",
@@ -77,7 +77,7 @@
  },
  "ca-te-dit": {
   "example": "Un petit café, ça te dit ?",
-  "example_en": "A quick coffee, do you fancy it?"
+  "example_en": "A quick coffee, are you up for it?"
  },
  "cadeau": {
   "example": "Merci pour le cadeau, il est super !",
@@ -85,11 +85,11 @@
  },
  "caisse": {
   "example": "Il faut payer à la caisse.",
-  "example_en": "You have to pay at the till."
+  "example_en": "You have to pay at the register."
  },
  "calme": {
   "example": "Le quartier est très calme le soir.",
-  "example_en": "The neighbourhood is very quiet in the evening."
+  "example_en": "The neighborhood is very quiet in the evening."
  },
  "carte": {
   "example": "Le serveur nous apporte la carte.",
@@ -125,7 +125,7 @@
  },
  "ciel": {
   "example": "Le ciel est tout gris ce matin.",
-  "example_en": "The sky is all grey this morning."
+  "example_en": "The sky is all gray this morning."
  },
  "cochon": {
   "example": "Le fermier a trois cochons.",
@@ -153,7 +153,7 @@
  },
  "dernier": {
   "example": "C'est le dernier jour des vacances.",
-  "example_en": "It's the last day of the holidays."
+  "example_en": "It's the last day of vacation."
  },
  "douleur": {
   "example": "Elle a une douleur au genou.",
@@ -189,7 +189,7 @@
  },
  "faire-la-queue": {
   "example": "Je déteste faire la queue à la poste.",
-  "example_en": "I hate queuing at the post office."
+  "example_en": "I hate waiting in line at the post office."
  },
  "faire-les-courses": {
   "example": "Qui va faire les courses demain ?",
@@ -205,7 +205,7 @@
  },
  "film": {
   "example": "On regarde un film ce soir ?",
-  "example_en": "Shall we watch a film tonight?"
+  "example_en": "Shall we watch a movie tonight?"
  },
  "fleur": {
   "example": "Il m'a offert des fleurs.",
@@ -377,7 +377,7 @@
  },
  "pantalon": {
   "example": "Ce pantalon est un peu trop long.",
-  "example_en": "These trousers are a bit too long."
+  "example_en": "These pants are a bit too long."
  },
  "paresseux": {
   "example": "Mon chat est très paresseux.",
@@ -393,7 +393,7 @@
  },
  "patron": {
   "example": "Mon patron est en vacances cette semaine.",
-  "example_en": "My boss is on holiday this week."
+  "example_en": "My boss is on vacation this week."
  },
  "pays": {
   "example": "Tu as visité beaucoup de pays ?",
@@ -485,7 +485,7 @@
  },
  "saison": {
   "example": "L'automne est ma saison préférée.",
-  "example_en": "Autumn is my favourite season."
+  "example_en": "Autumn is my favorite season."
  },
  "salaire": {
   "example": "Son salaire n'est pas très élevé.",
@@ -497,7 +497,7 @@
  },
  "sante": {
   "example": "Le sport est bon pour la santé.",
-  "example_en": "Sport is good for your health."
+  "example_en": "Sports are good for your health."
  },
  "serieux": {
   "example": "Il est très sérieux au travail.",
@@ -509,7 +509,7 @@
  },
  "sport": {
   "example": "Tu fais du sport le week-end ?",
-  "example_en": "Do you do any sport at the weekend?"
+  "example_en": "Do you play any sports on the weekend?"
  },
  "sportif": {
   "example": "Elle est sportive, elle court tous les jours.",
@@ -529,7 +529,7 @@
  },
  "tant-pis": {
   "example": "Le magasin est fermé, tant pis.",
-  "example_en": "The shop is closed, oh well."
+  "example_en": "The store is closed, oh well."
  },
  "temps": {
   "example": "Quel temps fait-il chez toi ?",
@@ -545,7 +545,7 @@
  },
  "triste": {
   "example": "Ce film me rend triste.",
-  "example_en": "This film makes me sad."
+  "example_en": "This movie makes me sad."
  },
  "vache": {
   "example": "Les vaches sont dans le champ.",
@@ -573,7 +573,7 @@
  },
  "vetement": {
   "example": "Elle range ses vêtements dans l'armoire.",
-  "example_en": "She puts her clothes away in the wardrobe."
+  "example_en": "She puts her clothes away in the closet."
  },
  "vide": {
   "example": "Ma tasse est déjà vide !",

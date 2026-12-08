@@ -152,7 +152,7 @@ The conditional itself never goes straight after *si*. Spaniards do say *si tend
         "es-relative-pronouns",
         "La casa en la que vivo",
         r"""
-**Que** is the everyday word for "who", "which" and "that". English often drops "that"; Spanish never drops *que*: *la película que vimos ayer* is "the film we saw yesterday".
+**Que** is the everyday word for "who", "which" and "that". English often drops "that"; Spanish never drops *que*: *la película que vimos ayer* is "the movie we saw yesterday".
 
 | Word | Use | Example |
 | --- | --- | --- |
@@ -165,7 +165,7 @@ The conditional itself never goes straight after *si*. Spaniards do say *si tend
 
 ## The preposition goes first
 
-English can end a sentence with a preposition: "the flat I live in". Spanish can't, so the preposition goes before the relative: *el piso en el que vivo*, *la persona con la que hablé*.
+English can end a sentence with a preposition: "the apartment I live in". Spanish can't, so the preposition goes before the relative: *el piso en el que vivo*, *la persona con la que hablé*.
 
 The article agrees with the noun it refers back to: *el chico con el que*, *la chica con la que*, *los amigos con los que*.
 
@@ -175,7 +175,7 @@ The article agrees with the noun it refers back to: *el chico con el que*, *la c
 
 ## Cuyo
 
-*Cuyo* agrees with the thing owned, not the owner: *el vecino cuya hija es actriz* (the neighbour whose daughter is an actress). It's mostly written; in speech people rephrase.
+*Cuyo* agrees with the thing owned, not the owner: *el vecino cuya hija es actriz* (the neighbor whose daughter is an actress). It's mostly written; in speech people rephrase.
 
 :::examples
 - El hombre que habla con mi padre es mi profesor. — The man talking to my father is my teacher.
@@ -202,7 +202,7 @@ Spanish changes a lot between a chat with friends and a letter to the bank, and 
 
 ## Tú, usted and vos
 
-In Spain **tú** is normal with almost everyone, including shop staff and colleagues. **Usted** is for older people, officials, and anyone you want to keep at a polite distance. Much of Latin America uses *usted* more, and in Colombia and Costa Rica some families use it even with their children.
+In Spain **tú** is normal with almost everyone, including store staff and colleagues. **Usted** is for older people, officials, and anyone you want to keep at a polite distance. Much of Latin America uses *usted* more, and in Colombia and Costa Rica some families use it even with their children.
 
 **Ustedes** is the only plural "you" in Latin America and the Canary Islands, friendly or formal. Most of Spain uses *vosotros* with friends.
 
@@ -212,7 +212,7 @@ Argentina, Uruguay, Paraguay and much of Central America use **vos** in place of
 
 | Word | Meaning |
 | --- | --- |
-| tío, tía | mate, guy (literally uncle, aunt) |
+| tío, tía | dude, guy (literally uncle, aunt) |
 | guay | cool |
 | mola | it's cool, I like it |
 | currar, el curro | to work, a job |
@@ -228,7 +228,7 @@ Argentina, Uruguay, Paraguay and much of Central America use **vos** in place of
 | chévere | Venezuela, Colombia, the Caribbean | great |
 | padre, chido | Mexico | cool |
 | bacán | Chile, Peru | great |
-| che | Argentina, Uruguay | hey, mate |
+| che | Argentina, Uruguay | hey, man |
 | la plata | most of the region | money |
 | ¿mande? | Mexico | pardon?, yes? |
 
@@ -239,7 +239,7 @@ Some words are harmless in one country and rude in another. *Coger* (to take, to
 A formal letter or email opens with *Estimado señor* or *Estimada señora* and closes with *Atentamente* or *Un saludo*. To a friend, open with *Hola* and close with *Un abrazo* or *Besos*.
 
 :::examples
-- Tío, ¿vienes o qué? — Mate, are you coming or not?
+- Tío, ¿vienes o qué? — Dude, are you coming or not?
 - Me mola mucho tu chaqueta. — I really like your jacket.
 - ¿Vos sos de Buenos Aires? — Are you from Buenos Aires?
 :::
@@ -267,7 +267,7 @@ Some Spanish words look like English ones and mean something else. These cause t
 | actual | current | actual | real, verdadero |
 | éxito | success | exit | salida |
 | carpeta | folder | carpet | alfombra |
-| librería | bookshop | library | biblioteca |
+| librería | bookstore | library | biblioteca |
 | discusión | argument, row | discussion | conversación |
 | sensible | sensitive | sensible | sensato |
 | educado | polite | educated | culto |
@@ -275,7 +275,7 @@ Some Spanish words look like English ones and mean something else. These cause t
 | pariente | relative | parent | padre, madre |
 | fábrica | factory | fabric | tela |
 | molestar | to bother | to molest | abusar de |
-| realizar | to carry out | to realise | darse cuenta |
+| realizar | to carry out | to realize | darse cuenta |
 | asistir | to attend | to assist | ayudar |
 
 ## The classic mistakes
@@ -289,9 +289,9 @@ A Spaniard who's *constipado* has a cold and wants tissues, not a laxative.
 *Un éxito* is a success. The way out of a building is *la salida*.
 
 :::examples
-- La película fue un gran éxito. — The film was a big hit.
+- La película fue un gran éxito. — The movie was a big hit.
 - Tengo un catarro: estoy constipada. — I've got a cold.
-- Compré el libro en la librería de la esquina. — I bought the book at the bookshop on the corner.
+- Compré el libro en la librería de la esquina. — I bought the book at the bookstore on the corner.
 :::
 
 :::cloze{sentence="Mi mujer está ___: el bebé nace en mayo." blank="embarazada"}
@@ -341,7 +341,7 @@ Some are Spain-only. *Estar sin blanca* (to be broke) and *pasarlo bomba* (to ha
 
 ## Signs and adverts
 
-With a noun, the verb agrees with it: *Se vende piso* (Flat for sale), but *Se venden pisos*. This is the se of signs: *Se alquila* (To let), *Se habla inglés* (English spoken), *Se prohíbe fumar* (No smoking).
+With a noun, the verb agrees with it: *Se vende piso* (Apartment for sale), but *Se venden pisos*. This is the se of signs: *Se alquila* (To let), *Se habla inglés* (English spoken), *Se prohíbe fumar* (No smoking).
 
 ## Accidents
 
@@ -513,7 +513,7 @@ alma | f | soul | feelings | | Tiene un alma muy generosa. | She has a very gene
 águila | f | eagle | animals | | Vimos un águila en la montaña. | We saw an eagle in the mountains. | Feminine, but el águila and un águila, like el agua.
 éxito | m | success | falsos-amigos | | La obra ha sido un éxito. | The play has been a success. | Not "exit": that's la salida.
 carpeta | f | folder | falsos-amigos | | Guarda los documentos en esta carpeta. | Keep the documents in this folder. | Not "carpet": that's la alfombra.
-librería | f | bookshop | falsos-amigos | | Hay una librería muy buena en mi calle. | There's a very good bookshop on my street. | Not "library": that's la biblioteca.
+librería | f | bookstore | falsos-amigos | | Hay una librería muy buena en mi calle. | There's a very good bookstore on my street. | Not "library": that's la biblioteca.
 discusión | f | argument, row | falsos-amigos | | Tuvieron una discusión por el dinero. | They had a row about money. | Usually an argument, not a calm discussion.
 suceso | m | event, incident | falsos-amigos | | El periódico habla del suceso. | The paper reports on the incident. | Not "success": that's el éxito.
 pariente | m | relative | falsos-amigos | | Tengo parientes en Argentina. | I have relatives in Argentina. | Not "parent": parents are los padres.
@@ -539,14 +539,14 @@ VERBS = [
          note="Not \"to molest\". Works like gustar: me molesta el ruido."),
     verb("realizar", "to carry out, to do", ["falsos-amigos"],
          example="Realizamos una encuesta a mil personas.", example_en="We carried out a survey of a thousand people.",
-         note="Not \"to realise\": that's darse cuenta."),
+         note="Not \"to realize\": that's darse cuenta."),
     verb("asistir", "to attend", ["falsos-amigos"],
          example="Más de mil personas asistieron al concierto.", example_en="Over a thousand people attended the concert.",
          note="Asistir a: to attend. To assist is ayudar."),
     verb("aprobar", "to pass (an exam); to approve", [], stem="o>ue",
          example="¡He aprobado el examen de conducir!", example_en="I've passed my driving test!"),
     verb("suspender", "to fail (an exam); to call off", [],
-         example="Suspendí matemáticas en junio.", example_en="I failed maths in June.",
+         example="Suspendí matemáticas en junio.", example_en="I failed math in June.",
          note="Spain. Mexico says reprobar."),
     verb("convencer", "to convince", [],
          present="convenzo convences convence convencemos convencéis convencen",
@@ -571,7 +571,7 @@ VERBS = [
          example="Se nos ha acabado el café.", example_en="We've run out of coffee.",
          note="Acabar de + infinitive: to have just. Acabo de llegar: I've just arrived."),
     verb("alquilar", "to rent, to let", [],
-         example="Alquilamos un piso cerca de la playa.", example_en="We rented a flat near the beach."),
+         example="Alquilamos un piso cerca de la playa.", example_en="We rented an apartment near the beach."),
     verb("mentir", "to lie", [], stem="e>ie",
          example="Sé que me mientes.", example_en="I know you're lying to me."),
     verb("elegir", "to choose", [], stem="e>i",
@@ -593,7 +593,7 @@ VERBS = [
          pret_stem="mantuv", fut="mantendr",
          example="Es difícil mantener la calma.", example_en="It's hard to keep calm."),
     verb("quejarse", "to complain", [],
-         example="Mi vecino siempre se queja del ruido.", example_en="My neighbour is always complaining about the noise."),
+         example="Mi vecino siempre se queja del ruido.", example_en="My neighbor is always complaining about the noise."),
     verb("casarse", "to get married", [],
          example="Se casaron en Sevilla en 2015.", example_en="They got married in Seville in 2015.",
          note="Casarse con: to marry someone."),
@@ -635,7 +635,7 @@ majo, maja, majos, majas | nice, friendly | Tu novia es muy maja. | Your girlfri
     + adjectives(
         """
 necesario, necesaria, necesarios, necesarias | necessary | No es necesario reservar. | You don't need to book.
-imposible, imposible, imposibles, imposibles | impossible | Es imposible aparcar en el centro. | It's impossible to park in the centre.
+imposible, imposible, imposibles, imposibles | impossible | Es imposible aparcar en el centro. | It's impossible to park downtown.
 """
     )
 )
@@ -644,7 +644,7 @@ IDIOMS = phrases(
     """
 tomar el pelo | to pull someone's leg | ¿Me estás tomando el pelo? | Are you pulling my leg? | to take the hair
 estar en las nubes | to be miles away | Perdona, estaba en las nubes. | Sorry, I was miles away. | to be in the clouds
-costar un ojo de la cara | to cost an arm and a leg | El piso nos costó un ojo de la cara. | The flat cost us an arm and a leg. | to cost an eye from the face
+costar un ojo de la cara | to cost an arm and a leg | El piso nos costó un ojo de la cara. | The apartment cost us an arm and a leg. | to cost an eye from the face
 ser pan comido | to be a piece of cake | El examen fue pan comido. | The exam was a piece of cake. | to be eaten bread
 meter la pata | to put your foot in it | Le pregunté por su novia y metí la pata. | I asked him about his girlfriend and put my foot in it. | to put the paw in
 no tener pelos en la lengua | to not mince your words | Mi abuela no tiene pelos en la lengua. | My grandmother doesn't mince her words. | to have no hairs on your tongue
@@ -656,7 +656,7 @@ quedarse de piedra | to be stunned | Cuando me lo contó, me quedé de piedra. |
 dar en el clavo | to hit the nail on the head | Has dado en el clavo. | You've hit the nail on the head. | to hit on the nail
 no pegar ojo | to not sleep a wink | Con este calor no pego ojo. | I can't sleep a wink in this heat. | to not stick an eye
 irse por las ramas | to beat about the bush | No te vayas por las ramas y dime la verdad. | Stop beating about the bush and tell me the truth. | to go off along the branches
-hablar por los codos | to never stop talking | Mi vecina habla por los codos. | My neighbour never stops talking. | to talk through your elbows
+hablar por los codos | to never stop talking | Mi vecina habla por los codos. | My neighbor never stops talking. | to talk through your elbows
 estar sin blanca | to be broke | Este mes estoy sin blanca. | I'm broke this month. | to be without a blanca (an old coin) | Spain.
 dormir como un tronco | to sleep like a log | Después de la excursión dormí como un tronco. | After the hike I slept like a log. | to sleep like a trunk
 tener mala pata | to be unlucky | Tengo muy mala pata con los coches. | I have really bad luck with cars. | to have a bad paw
@@ -685,7 +685,7 @@ cada loco con su tema | each to their own | Él colecciona piedras. Cada loco co
 EXPRESSIONS = phrases(
     """
 vale la pena | it's worth it | Si vas a Granada, la Alhambra vale la pena. | If you go to Granada, the Alhambra is worth it. | it's worth the pain | Spain also says merece la pena.
-darse cuenta | to realise | No me di cuenta de la hora. | I didn't notice the time. | to give yourself account | Realizar is not "to realise".
+darse cuenta | to realize | No me di cuenta de la hora. | I didn't notice the time. | to give yourself account | Realizar is not "to realize".
 estar embarazada | to be pregnant | Mi hermana está embarazada de cinco meses. | My sister is five months pregnant. | | Not "embarrassed": that's tener vergüenza.
 tener que ver con | to have to do with | Eso no tiene nada que ver con nosotros. | That's got nothing to do with us. | to have to see with
 en absoluto | not at all | —¿Te molesta? —En absoluto. | "Does it bother you?" "Not at all." | | Not "absolutely": that's totalmente.
@@ -727,8 +727,8 @@ en cualquier caso | in any case | conn-contrast | No sé si iré; en cualquier c
 por lo tanto | therefore | conn-consequence | No hay mayoría; por lo tanto, habrá nuevas elecciones. | There's no majority; therefore, there'll be fresh elections.
 de hecho | in fact, actually | conn-cause | No está enfadado; de hecho, está muy contento. | He isn't angry; in fact, he's very happy.
 encima | on top of that | conn-addition | Llegó tarde y encima sin regalo. | He was late, and on top of that he didn't bring a present.
-es decir | that is, in other words | conn-addition | Vuelvo dentro de quince días, es decir, el día diez. | I'm back in a fortnight, that is, on the tenth.
-mientras tanto | meanwhile | conn-sequence | Yo hago la cena; mientras tanto, tú pones la mesa. | I'll make dinner; meanwhile, you lay the table.
+es decir | that is, in other words | conn-addition | Vuelvo dentro de quince días, es decir, el día diez. | I'm back in two weeks, that is, on the tenth.
+mientras tanto | meanwhile | conn-sequence | Yo hago la cena; mientras tanto, tú pones la mesa. | I'll make dinner; meanwhile, you set the table.
 finalmente | finally, in the end | conn-sequence | Lo pensó mucho y finalmente aceptó el trabajo. | She thought about it for a long time and finally took the job.
 """,
     ["conectores"],
@@ -824,7 +824,7 @@ LABELS = topic_labels(DELTA)
 
 PACK = pack(
     "es-fluency-v1",
-    2,
+    3,
     "es",
     "Español · Soltura (B1)",
     ITEMS,

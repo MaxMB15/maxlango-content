@@ -2394,7 +2394,7 @@
         "article": "l'",
         "plural": "uomini",
         "example": "Quell'uomo è il mio vicino.",
-        "example_en": "That man is my neighbour."
+        "example_en": "That man is my neighbor."
       },
       "tags": [
         "people",
@@ -3162,7 +3162,7 @@
         "auxiliary": "avere",
         "participle": "chiesto",
         "example": "Posso chiederti un favore?",
-        "example_en": "Can I ask you a favour?"
+        "example_en": "Can I ask you a favor?"
       },
       "tags": [
         "presente"
@@ -3969,7 +3969,7 @@
       "kind": "phrase",
       "id": "verso",
       "primary_form": "verso",
-      "gloss": "towards; around, about (time)",
+      "gloss": "toward; around, about (time)",
       "tags": []
     },
     {
@@ -4239,7 +4239,7 @@
       "gloss": "she",
       "extras": {
         "example": "Lei è la mia vicina.",
-        "example_en": "She's my neighbour."
+        "example_en": "She's my neighbor."
       },
       "tags": [
         "pronomi"
@@ -4504,7 +4504,7 @@
       "kind": "noun",
       "id": "punto",
       "primary_form": "punto",
-      "gloss": "point; full stop",
+      "gloss": "point; period",
       "extras": {
         "gender": "m",
         "article": "il",
@@ -4654,7 +4654,7 @@
         "auxiliary": "avere",
         "participle": "guardato",
         "example": "Guardiamo un film stasera?",
-        "example_en": "Shall we watch a film tonight?"
+        "example_en": "Shall we watch a movie tonight?"
       },
       "tags": [
         "presente"
@@ -6175,13 +6175,13 @@
       "kind": "noun",
       "id": "film",
       "primary_form": "film",
-      "gloss": "film",
+      "gloss": "movie",
       "extras": {
         "gender": "m",
         "article": "il",
         "plural": "film",
         "example": "Abbiamo visto un bel film ieri sera.",
-        "example_en": "We saw a good film last night."
+        "example_en": "We saw a good movie last night."
       },
       "tags": [
         "leisure",
@@ -6432,7 +6432,7 @@
       "extras": {
         "role": "conn-addition",
         "example": "Il film è lungo, inoltre è noioso.",
-        "example_en": "The film is long; besides, it's boring."
+        "example_en": "The movie is long; besides, it's boring."
       },
       "tags": [
         "connettivi"
@@ -7574,7 +7574,7 @@
         "article": "la",
         "plural": "chiese",
         "example": "La chiesa è in centro.",
-        "example_en": "The church is in the centre."
+        "example_en": "The church is in the center of town."
       },
       "tags": [
         "city",
@@ -7742,7 +7742,7 @@
       "gloss": "four",
       "extras": {
         "example": "Il negozio chiude alle quattro.",
-        "example_en": "The shop closes at four."
+        "example_en": "The store closes at four."
       },
       "tags": [
         "numeri"
@@ -7766,7 +7766,7 @@
       "kind": "adjective",
       "id": "vicino",
       "primary_form": "vicino",
-      "gloss": "near, close; (il vicino) neighbour",
+      "gloss": "near, close; (il vicino) neighbor",
       "extras": {
         "forms": {
           "ms": "vicino",
@@ -7817,7 +7817,7 @@
       "kind": "noun",
       "id": "centro",
       "primary_form": "centro",
-      "gloss": "centre",
+      "gloss": "center",
       "extras": {
         "gender": "m",
         "article": "il",
@@ -8804,7 +8804,7 @@
       "kind": "noun",
       "id": "favore",
       "primary_form": "favore",
-      "gloss": "favour (per favore: please)",
+      "gloss": "favor (per favore: please)",
       "extras": {
         "gender": "m",
         "article": "il",
@@ -9363,7 +9363,7 @@
       "kind": "noun",
       "id": "piano",
       "primary_form": "piano",
-      "gloss": "floor, storey; plan; piano",
+      "gloss": "floor, story; plan; piano",
       "extras": {
         "gender": "m",
         "article": "il",
@@ -10057,7 +10057,7 @@
       "kind": "noun",
       "id": "voto",
       "primary_form": "voto",
-      "gloss": "vote; mark, grade",
+      "gloss": "vote; grade",
       "extras": {
         "gender": "m",
         "article": "il",
@@ -10790,7 +10790,7 @@
       "kind": "noun",
       "id": "conto",
       "primary_form": "conto",
-      "gloss": "bill; account",
+      "gloss": "check, bill; account",
       "extras": {
         "gender": "m",
         "article": "il",
@@ -10995,7 +10995,7 @@
       "kind": "noun",
       "id": "rete",
       "primary_form": "rete",
-      "gloss": "network; net; goal (football)",
+      "gloss": "network; net; goal (soccer)",
       "extras": {
         "gender": "f",
         "article": "la",
@@ -12166,7 +12166,7 @@
         "auxiliary": "avere",
         "participle": "cominciato",
         "example": "Il film comincia alle nove.",
-        "example_en": "The film starts at nine."
+        "example_en": "The movie starts at nine."
       },
       "tags": [
         "presente"
@@ -12680,7 +12680,7 @@
       "kind": "noun",
       "id": "programma",
       "primary_form": "programma",
-      "gloss": "programme; plan",
+      "gloss": "program; plan",
       "extras": {
         "gender": "m",
         "article": "il",
@@ -12916,7 +12916,7 @@
       "extras": {
         "role": "conj-coordinating",
         "example": "Andiamo al cinema oppure restiamo a casa?",
-        "example_en": "Shall we go to the cinema or stay in?"
+        "example_en": "Shall we go to the movies or stay in?"
       },
       "tags": [
         "congiunzioni"
@@ -14010,7 +14010,7 @@
         "article": "la",
         "plural": "stagioni",
         "example": "Qual è la tua stagione preferita?",
-        "example_en": "What's your favourite season?"
+        "example_en": "What's your favorite season?"
       },
       "tags": [
         "weather",
@@ -14028,7 +14028,7 @@
       "kind": "noun",
       "id": "colore",
       "primary_form": "colore",
-      "gloss": "colour",
+      "gloss": "color",
       "extras": {
         "gender": "m",
         "article": "il",
@@ -14167,7 +14167,7 @@
       "kind": "adjective",
       "id": "chiaro",
       "primary_form": "chiaro",
-      "gloss": "clear; light (colour)",
+      "gloss": "clear; light (color)",
       "extras": {
         "forms": {
           "ms": "chiaro",
@@ -14407,7 +14407,7 @@
         "article": "la",
         "plural": "campagne",
         "example": "Il fine settimana andiamo in campagna.",
-        "example_en": "At the weekend we go to the countryside."
+        "example_en": "On the weekend we go to the countryside."
       },
       "tags": [
         "nature",
@@ -14983,7 +14983,7 @@
       "kind": "verb",
       "id": "realizzare",
       "primary_form": "realizzare",
-      "gloss": "to carry out; to realise",
+      "gloss": "to carry out; to realize",
       "extras": {
         "auxiliary": "avere",
         "participle": "realizzato"
@@ -16281,7 +16281,7 @@
       "kind": "noun",
       "id": "difesa",
       "primary_form": "difesa",
-      "gloss": "defence",
+      "gloss": "defense",
       "extras": {
         "gender": "f",
         "article": "la",
@@ -16524,7 +16524,7 @@
       "kind": "noun",
       "id": "metro",
       "primary_form": "metro",
-      "gloss": "metre; (la metro) underground",
+      "gloss": "meter; (la metro) subway",
       "extras": {
         "gender": "m",
         "article": "il",
@@ -16906,7 +16906,7 @@
       "kind": "noun",
       "id": "mamma",
       "primary_form": "mamma",
-      "gloss": "mum, mom",
+      "gloss": "mom",
       "extras": {
         "gender": "f",
         "article": "la",
@@ -17641,7 +17641,7 @@
       "kind": "verb",
       "id": "riconoscere",
       "primary_form": "riconoscere",
-      "gloss": "to recognise",
+      "gloss": "to recognize",
       "extras": {
         "auxiliary": "avere",
         "participle": "riconosciuto"
@@ -18539,7 +18539,7 @@
       "kind": "verb",
       "id": "organizzare",
       "primary_form": "organizzare",
-      "gloss": "to organise",
+      "gloss": "to organize",
       "extras": {
         "auxiliary": "avere",
         "participle": "organizzato"
@@ -18691,7 +18691,7 @@
       "kind": "noun",
       "id": "calcio",
       "primary_form": "calcio",
-      "gloss": "football (soccer); kick",
+      "gloss": "soccer; kick",
       "extras": {
         "gender": "m",
         "article": "il",
@@ -18954,7 +18954,7 @@
         "auxiliary": "avere",
         "participle": "viaggiato",
         "example": "Mi piace viaggiare da sola.",
-        "example_en": "I like travelling on my own."
+        "example_en": "I like traveling on my own."
       },
       "tags": [
         "presente",
@@ -19067,7 +19067,7 @@
       "kind": "noun",
       "id": "organizzazione",
       "primary_form": "organizzazione",
-      "gloss": "organisation",
+      "gloss": "organization",
       "extras": {
         "gender": "f",
         "article": "l'",
@@ -19697,7 +19697,7 @@
       "kind": "noun",
       "id": "teatro",
       "primary_form": "teatro",
-      "gloss": "theatre",
+      "gloss": "theater",
       "extras": {
         "gender": "m",
         "article": "il",
@@ -19869,7 +19869,7 @@
       "kind": "noun",
       "id": "porto",
       "primary_form": "porto",
-      "gloss": "port, harbour",
+      "gloss": "port, harbor",
       "extras": {
         "gender": "m",
         "article": "il",
@@ -20233,7 +20233,7 @@
       "kind": "noun",
       "id": "passaggio",
       "primary_form": "passaggio",
-      "gloss": "passage; lift (in a car)",
+      "gloss": "passage; ride (in a car)",
       "extras": {
         "gender": "m",
         "article": "il",
@@ -20306,7 +20306,7 @@
       "kind": "noun",
       "id": "posta",
       "primary_form": "posta",
-      "gloss": "mail, post; post office",
+      "gloss": "mail; post office",
       "extras": {
         "gender": "f",
         "article": "la",
@@ -20724,7 +20724,7 @@
         "article": "lo",
         "plural": "sport",
         "example": "Faccio sport tre volte alla settimana.",
-        "example_en": "I do sport three times a week."
+        "example_en": "I play sports three times a week."
       },
       "tags": [
         "leisure",
@@ -21765,7 +21765,7 @@
       "extras": {
         "literal": "in sum",
         "example": "Il film? Insomma, non mi è piaciuto molto.",
-        "example_en": "The film? Well, I didn't like it much."
+        "example_en": "The movie? Well, I didn't like it much."
       },
       "tags": [
         "expressions",
@@ -22251,13 +22251,13 @@
       "kind": "noun",
       "id": "vacanza",
       "primary_form": "vacanza",
-      "gloss": "holiday",
+      "gloss": "vacation",
       "extras": {
         "gender": "f",
         "article": "la",
         "plural": "vacanze",
         "example": "Quest'anno andiamo in vacanza in Puglia.",
-        "example_en": "This year we're going on holiday to Puglia."
+        "example_en": "This year we're going on vacation to Puglia."
       },
       "tags": [
         "travel",
@@ -22541,13 +22541,13 @@
       "kind": "noun",
       "id": "cinema",
       "primary_form": "cinema",
-      "gloss": "cinema",
+      "gloss": "movie theater",
       "extras": {
         "gender": "m",
         "article": "il",
         "plural": "cinema",
         "example": "Andiamo al cinema stasera?",
-        "example_en": "Shall we go to the cinema tonight?"
+        "example_en": "Shall we go to the movies tonight?"
       },
       "tags": [
         "leisure",
@@ -22912,7 +22912,7 @@
       "kind": "noun",
       "id": "cellulare",
       "primary_form": "cellulare",
-      "gloss": "mobile phone",
+      "gloss": "cell phone",
       "extras": {
         "gender": "m",
         "article": "il",
@@ -22926,7 +22926,7 @@
       "kind": "noun",
       "id": "comportamento",
       "primary_form": "comportamento",
-      "gloss": "behaviour",
+      "gloss": "behavior",
       "extras": {
         "gender": "m",
         "article": "il",

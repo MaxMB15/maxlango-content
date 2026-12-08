@@ -1,7 +1,7 @@
 {
   "$schema": "https://maxmb15.github.io/maxlango-content/schema/pack-v1.json",
   "id": "es-fluency-v1",
-  "version": 2,
+  "version": 3,
   "language": "es",
   "name": "Español · Soltura (B1)",
   "author": "Max Boksem",
@@ -95,7 +95,7 @@
       "kind": "misc",
       "id": "es-relative-pronouns",
       "title": "La casa en la que vivo",
-      "body_md": "**Que** is the everyday word for \"who\", \"which\" and \"that\". English often drops \"that\"; Spanish never drops *que*: *la película que vimos ayer* is \"the film we saw yesterday\".\n\n| Word | Use | Example |\n| --- | --- | --- |\n| que | people and things, most of the time | La chica que vive arriba es médica. |\n| quien, quienes | people, after a preposition | El amigo con quien viajé es de Lima. |\n| el que, la que, los que, las que | after a preposition | La casa en la que vivo es pequeña. |\n| lo que | what, the thing that | No entiendo lo que dices. |\n| donde | where | Es el bar donde nos conocimos. |\n| cuyo, cuya | whose (formal) | Es una autora cuyas novelas me encantan. |\n\n## The preposition goes first\n\nEnglish can end a sentence with a preposition: \"the flat I live in\". Spanish can't, so the preposition goes before the relative: *el piso en el que vivo*, *la persona con la que hablé*.\n\nThe article agrees with the noun it refers back to: *el chico con el que*, *la chica con la que*, *los amigos con los que*.\n\n## Lo que\n\n*Lo que* is \"what\" inside a sentence, and it can open one: *Lo que necesito es dormir* (What I need is sleep). A direct question uses *qué*: *¿Qué necesitas?*\n\n## Cuyo\n\n*Cuyo* agrees with the thing owned, not the owner: *el vecino cuya hija es actriz* (the neighbour whose daughter is an actress). It's mostly written; in speech people rephrase.\n\n:::examples\n- El hombre que habla con mi padre es mi profesor. — The man talking to my father is my teacher.\n- Esa es la razón por la que me fui. — That's the reason I left.\n- Haz lo que quieras. — Do whatever you like.\n- Es el pueblo donde nació mi abuela. — It's the village where my grandmother was born.\n:::\n\n:::cloze{sentence=\"El autobús ___ va al aeropuerto sale cada hora.\" blank=\"que\"}\n:::\n\n:::cloze{sentence=\"Te voy a contar ___ pasó ayer.\" blank=\"lo que\"}\n:::",
+      "body_md": "**Que** is the everyday word for \"who\", \"which\" and \"that\". English often drops \"that\"; Spanish never drops *que*: *la película que vimos ayer* is \"the movie we saw yesterday\".\n\n| Word | Use | Example |\n| --- | --- | --- |\n| que | people and things, most of the time | La chica que vive arriba es médica. |\n| quien, quienes | people, after a preposition | El amigo con quien viajé es de Lima. |\n| el que, la que, los que, las que | after a preposition | La casa en la que vivo es pequeña. |\n| lo que | what, the thing that | No entiendo lo que dices. |\n| donde | where | Es el bar donde nos conocimos. |\n| cuyo, cuya | whose (formal) | Es una autora cuyas novelas me encantan. |\n\n## The preposition goes first\n\nEnglish can end a sentence with a preposition: \"the apartment I live in\". Spanish can't, so the preposition goes before the relative: *el piso en el que vivo*, *la persona con la que hablé*.\n\nThe article agrees with the noun it refers back to: *el chico con el que*, *la chica con la que*, *los amigos con los que*.\n\n## Lo que\n\n*Lo que* is \"what\" inside a sentence, and it can open one: *Lo que necesito es dormir* (What I need is sleep). A direct question uses *qué*: *¿Qué necesitas?*\n\n## Cuyo\n\n*Cuyo* agrees with the thing owned, not the owner: *el vecino cuya hija es actriz* (the neighbor whose daughter is an actress). It's mostly written; in speech people rephrase.\n\n:::examples\n- El hombre que habla con mi padre es mi profesor. — The man talking to my father is my teacher.\n- Esa es la razón por la que me fui. — That's the reason I left.\n- Haz lo que quieras. — Do whatever you like.\n- Es el pueblo donde nació mi abuela. — It's the village where my grandmother was born.\n:::\n\n:::cloze{sentence=\"El autobús ___ va al aeropuerto sale cada hora.\" blank=\"que\"}\n:::\n\n:::cloze{sentence=\"Te voy a contar ___ pasó ayer.\" blank=\"lo que\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:es-relative-pronouns"
@@ -112,7 +112,7 @@
       "kind": "misc",
       "id": "es-register",
       "title": "Tío, qué guay: register",
-      "body_md": "Spanish changes a lot between a chat with friends and a letter to the bank, and between Spain and Latin America.\n\n## Tú, usted and vos\n\nIn Spain **tú** is normal with almost everyone, including shop staff and colleagues. **Usted** is for older people, officials, and anyone you want to keep at a polite distance. Much of Latin America uses *usted* more, and in Colombia and Costa Rica some families use it even with their children.\n\n**Ustedes** is the only plural \"you\" in Latin America and the Canary Islands, friendly or formal. Most of Spain uses *vosotros* with friends.\n\nArgentina, Uruguay, Paraguay and much of Central America use **vos** in place of *tú*, with present forms of its own: *vos tenés*, *vos sos*, *vos hablás*.\n\n## Spoken Spain\n\n| Word | Meaning |\n| --- | --- |\n| tío, tía | mate, guy (literally uncle, aunt) |\n| guay | cool |\n| mola | it's cool, I like it |\n| currar, el curro | to work, a job |\n| la pasta | money |\n| majo | nice, friendly |\n| flipar | to be amazed |\n| en plan | like, kind of |\n\n## Spoken Latin America\n\n| Word | Where | Meaning |\n| --- | --- | --- |\n| chévere | Venezuela, Colombia, the Caribbean | great |\n| padre, chido | Mexico | cool |\n| bacán | Chile, Peru | great |\n| che | Argentina, Uruguay | hey, mate |\n| la plata | most of the region | money |\n| ¿mande? | Mexico | pardon?, yes? |\n\nSome words are harmless in one country and rude in another. *Coger* (to take, to catch) is everyday Spanish in Spain but vulgar in Mexico and Argentina, where people *toman* the bus.\n\n## Writing\n\nA formal letter or email opens with *Estimado señor* or *Estimada señora* and closes with *Atentamente* or *Un saludo*. To a friend, open with *Hola* and close with *Un abrazo* or *Besos*.\n\n:::examples\n- Tío, ¿vienes o qué? — Mate, are you coming or not?\n- Me mola mucho tu chaqueta. — I really like your jacket.\n- ¿Vos sos de Buenos Aires? — Are you from Buenos Aires?\n:::\n\n:::sort{groups=\"España (Spain): guay, mola, majo | Latinoamérica (Latin America): chévere, chido, bacán\"}\n:::\n\n:::cloze{sentence=\"Con mis amigos de Madrid uso vosotros, pero en Lima uso ___.\" blank=\"ustedes\"}\n:::",
+      "body_md": "Spanish changes a lot between a chat with friends and a letter to the bank, and between Spain and Latin America.\n\n## Tú, usted and vos\n\nIn Spain **tú** is normal with almost everyone, including store staff and colleagues. **Usted** is for older people, officials, and anyone you want to keep at a polite distance. Much of Latin America uses *usted* more, and in Colombia and Costa Rica some families use it even with their children.\n\n**Ustedes** is the only plural \"you\" in Latin America and the Canary Islands, friendly or formal. Most of Spain uses *vosotros* with friends.\n\nArgentina, Uruguay, Paraguay and much of Central America use **vos** in place of *tú*, with present forms of its own: *vos tenés*, *vos sos*, *vos hablás*.\n\n## Spoken Spain\n\n| Word | Meaning |\n| --- | --- |\n| tío, tía | dude, guy (literally uncle, aunt) |\n| guay | cool |\n| mola | it's cool, I like it |\n| currar, el curro | to work, a job |\n| la pasta | money |\n| majo | nice, friendly |\n| flipar | to be amazed |\n| en plan | like, kind of |\n\n## Spoken Latin America\n\n| Word | Where | Meaning |\n| --- | --- | --- |\n| chévere | Venezuela, Colombia, the Caribbean | great |\n| padre, chido | Mexico | cool |\n| bacán | Chile, Peru | great |\n| che | Argentina, Uruguay | hey, man |\n| la plata | most of the region | money |\n| ¿mande? | Mexico | pardon?, yes? |\n\nSome words are harmless in one country and rude in another. *Coger* (to take, to catch) is everyday Spanish in Spain but vulgar in Mexico and Argentina, where people *toman* the bus.\n\n## Writing\n\nA formal letter or email opens with *Estimado señor* or *Estimada señora* and closes with *Atentamente* or *Un saludo*. To a friend, open with *Hola* and close with *Un abrazo* or *Besos*.\n\n:::examples\n- Tío, ¿vienes o qué? — Dude, are you coming or not?\n- Me mola mucho tu chaqueta. — I really like your jacket.\n- ¿Vos sos de Buenos Aires? — Are you from Buenos Aires?\n:::\n\n:::sort{groups=\"España (Spain): guay, mola, majo | Latinoamérica (Latin America): chévere, chido, bacán\"}\n:::\n\n:::cloze{sentence=\"Con mis amigos de Madrid uso vosotros, pero en Lima uso ___.\" blank=\"ustedes\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:es-register"
@@ -129,7 +129,7 @@
       "kind": "misc",
       "id": "es-false-friends",
       "title": "Embarazada is not embarrassed",
-      "body_md": "Some Spanish words look like English ones and mean something else. These cause the most trouble.\n\n| Spanish | Means | Not | Which is |\n| --- | --- | --- | --- |\n| embarazada | pregnant | embarrassed | avergonzado |\n| constipado | having a cold | constipated | estreñido |\n| actual | current | actual | real, verdadero |\n| éxito | success | exit | salida |\n| carpeta | folder | carpet | alfombra |\n| librería | bookshop | library | biblioteca |\n| discusión | argument, row | discussion | conversación |\n| sensible | sensitive | sensible | sensato |\n| educado | polite | educated | culto |\n| suceso | event, incident | success | éxito |\n| pariente | relative | parent | padre, madre |\n| fábrica | factory | fabric | tela |\n| molestar | to bother | to molest | abusar de |\n| realizar | to carry out | to realise | darse cuenta |\n| asistir | to attend | to assist | ayudar |\n\n## The classic mistakes\n\n*Está embarazada* means \"she's pregnant\". Someone who's embarrassed *tiene vergüenza*, or in Latin America *está apenado*.\n\nA Spaniard who's *constipado* has a cold and wants tissues, not a laxative.\n\n*Actual* means \"current\": *el presidente actual* is the current president, and *actualmente* is \"nowadays\". \"Actually\" is *en realidad* or *de hecho*.\n\n*Un éxito* is a success. The way out of a building is *la salida*.\n\n:::examples\n- La película fue un gran éxito. — The film was a big hit.\n- Tengo un catarro: estoy constipada. — I've got a cold.\n- Compré el libro en la librería de la esquina. — I bought the book at the bookshop on the corner.\n:::\n\n:::cloze{sentence=\"Mi mujer está ___: el bebé nace en mayo.\" blank=\"embarazada\"}\n:::\n\n:::cloze{sentence=\"Ese chico es muy ___: siempre da las gracias.\" blank=\"educado\"}\n:::",
+      "body_md": "Some Spanish words look like English ones and mean something else. These cause the most trouble.\n\n| Spanish | Means | Not | Which is |\n| --- | --- | --- | --- |\n| embarazada | pregnant | embarrassed | avergonzado |\n| constipado | having a cold | constipated | estreñido |\n| actual | current | actual | real, verdadero |\n| éxito | success | exit | salida |\n| carpeta | folder | carpet | alfombra |\n| librería | bookstore | library | biblioteca |\n| discusión | argument, row | discussion | conversación |\n| sensible | sensitive | sensible | sensato |\n| educado | polite | educated | culto |\n| suceso | event, incident | success | éxito |\n| pariente | relative | parent | padre, madre |\n| fábrica | factory | fabric | tela |\n| molestar | to bother | to molest | abusar de |\n| realizar | to carry out | to realize | darse cuenta |\n| asistir | to attend | to assist | ayudar |\n\n## The classic mistakes\n\n*Está embarazada* means \"she's pregnant\". Someone who's embarrassed *tiene vergüenza*, or in Latin America *está apenado*.\n\nA Spaniard who's *constipado* has a cold and wants tissues, not a laxative.\n\n*Actual* means \"current\": *el presidente actual* is the current president, and *actualmente* is \"nowadays\". \"Actually\" is *en realidad* or *de hecho*.\n\n*Un éxito* is a success. The way out of a building is *la salida*.\n\n:::examples\n- La película fue un gran éxito. — The movie was a big hit.\n- Tengo un catarro: estoy constipada. — I've got a cold.\n- Compré el libro en la librería de la esquina. — I bought the book at the bookstore on the corner.\n:::\n\n:::cloze{sentence=\"Mi mujer está ___: el bebé nace en mayo.\" blank=\"embarazada\"}\n:::\n\n:::cloze{sentence=\"Ese chico es muy ___: siempre da las gracias.\" blank=\"educado\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:es-false-friends"
@@ -163,7 +163,7 @@
       "kind": "misc",
       "id": "es-se",
       "title": "Se habla español: impersonal se",
-      "body_md": "## People in general\n\n**Se** + a third-person verb says what people in general do, with nobody in particular as the subject: *Aquí se come muy bien* (You eat very well here). *¿Cómo se dice \"window\" en español?* (How do you say \"window\" in Spanish?)\n\n## Signs and adverts\n\nWith a noun, the verb agrees with it: *Se vende piso* (Flat for sale), but *Se venden pisos*. This is the se of signs: *Se alquila* (To let), *Se habla inglés* (English spoken), *Se prohíbe fumar* (No smoking).\n\n## Accidents\n\nWhen something happens that nobody meant, Spanish makes the thing the subject and adds the person as an indirect pronoun: *Se me ha roto el móvil* (My phone's broken; I broke it, but not on purpose). *Se nos ha acabado la leche* (We've run out of milk). *Se le cayeron las llaves* (She dropped her keys).\n\nThe verb agrees with the thing: *se me ha olvidado el nombre*, but *se me han olvidado los nombres*.\n\n## Other ways to say \"they\" and \"you\"\n\nA third-person plural verb with no subject also works: *Dicen que va a llover* (They say it's going to rain). *Me han robado la cartera* (Someone's stolen my wallet). And **uno** speaks for anyone: *Uno nunca sabe* (You never know).\n\n:::examples\n- En España se cena muy tarde. — In Spain people have dinner very late.\n- Se busca camarero. — Waiter wanted.\n- Se me ha olvidado la contraseña. — I've forgotten the password.\n:::\n\n:::cloze{sentence=\"En esta tienda ___ habla inglés y francés.\" blank=\"se\"}\n:::\n\n:::cloze{sentence=\"A Luis se le ___ las gafas en el tren.\" blank=\"olvidaron\"}\n:::",
+      "body_md": "## People in general\n\n**Se** + a third-person verb says what people in general do, with nobody in particular as the subject: *Aquí se come muy bien* (You eat very well here). *¿Cómo se dice \"window\" en español?* (How do you say \"window\" in Spanish?)\n\n## Signs and adverts\n\nWith a noun, the verb agrees with it: *Se vende piso* (Apartment for sale), but *Se venden pisos*. This is the se of signs: *Se alquila* (To let), *Se habla inglés* (English spoken), *Se prohíbe fumar* (No smoking).\n\n## Accidents\n\nWhen something happens that nobody meant, Spanish makes the thing the subject and adds the person as an indirect pronoun: *Se me ha roto el móvil* (My phone's broken; I broke it, but not on purpose). *Se nos ha acabado la leche* (We've run out of milk). *Se le cayeron las llaves* (She dropped her keys).\n\nThe verb agrees with the thing: *se me ha olvidado el nombre*, but *se me han olvidado los nombres*.\n\n## Other ways to say \"they\" and \"you\"\n\nA third-person plural verb with no subject also works: *Dicen que va a llover* (They say it's going to rain). *Me han robado la cartera* (Someone's stolen my wallet). And **uno** speaks for anyone: *Uno nunca sabe* (You never know).\n\n:::examples\n- En España se cena muy tarde. — In Spain people have dinner very late.\n- Se busca camarero. — Waiter wanted.\n- Se me ha olvidado la contraseña. — I've forgotten the password.\n:::\n\n:::cloze{sentence=\"En esta tienda ___ habla inglés y francés.\" blank=\"se\"}\n:::\n\n:::cloze{sentence=\"A Luis se le ___ las gafas en el tren.\" blank=\"olvidaron\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:es-se"
@@ -488,10 +488,10 @@
       "kind": "phrase",
       "id": "darse-cuenta",
       "primary_form": "darse cuenta",
-      "gloss": "to realise",
+      "gloss": "to realize",
       "extras": {
         "literal": "to give yourself account",
-        "note": "Realizar is not \"to realise\".",
+        "note": "Realizar is not \"to realize\".",
         "example": "No me di cuenta de la hora.",
         "example_en": "I didn't notice the time."
       },
@@ -507,7 +507,7 @@
       "extras": {
         "literal": "to cost an eye from the face",
         "example": "El piso nos costó un ojo de la cara.",
-        "example_en": "The flat cost us an arm and a leg."
+        "example_en": "The apartment cost us an arm and a leg."
       },
       "tags": [
         "idioms"
@@ -1104,7 +1104,7 @@
         "participle": "realizado",
         "example": "Realizamos una encuesta a mil personas.",
         "example_en": "We carried out a survey of a thousand people.",
-        "note": "Not \"to realise\": that's darse cuenta."
+        "note": "Not \"to realize\": that's darse cuenta."
       },
       "tags": [
         "presente",
@@ -1511,7 +1511,7 @@
       "extras": {
         "role": "conn-addition",
         "example": "Vuelvo dentro de quince días, es decir, el día diez.",
-        "example_en": "I'm back in a fortnight, that is, on the tenth."
+        "example_en": "I'm back in two weeks, that is, on the tenth."
       },
       "tags": [
         "conectores"
@@ -1592,7 +1592,7 @@
         "auxiliary": "haber",
         "participle": "suspendido",
         "example": "Suspendí matemáticas en junio.",
-        "example_en": "I failed maths in June.",
+        "example_en": "I failed math in June.",
         "note": "Spain. Mexico says reprobar."
       },
       "tags": [
@@ -1716,7 +1716,7 @@
       "extras": {
         "role": "conn-sequence",
         "example": "Yo hago la cena; mientras tanto, tú pones la mesa.",
-        "example_en": "I'll make dinner; meanwhile, you lay the table."
+        "example_en": "I'll make dinner; meanwhile, you set the table."
       },
       "tags": [
         "conectores"
@@ -1833,7 +1833,7 @@
       "extras": {
         "literal": "to talk through your elbows",
         "example": "Mi vecina habla por los codos.",
-        "example_en": "My neighbour never stops talking."
+        "example_en": "My neighbor never stops talking."
       },
       "tags": [
         "idioms"
@@ -2738,7 +2738,7 @@
         "auxiliary": "haber",
         "participle": "alquilado",
         "example": "Alquilamos un piso cerca de la playa.",
-        "example_en": "We rented a flat near the beach."
+        "example_en": "We rented an apartment near the beach."
       },
       "tags": [
         "presente"
@@ -3663,13 +3663,13 @@
       "kind": "noun",
       "id": "libreria",
       "primary_form": "librería",
-      "gloss": "bookshop",
+      "gloss": "bookstore",
       "extras": {
         "gender": "f",
         "article": "la",
         "plural": "librerías",
         "example": "Hay una librería muy buena en mi calle.",
-        "example_en": "There's a very good bookshop on my street.",
+        "example_en": "There's a very good bookstore on my street.",
         "note": "Not \"library\": that's la biblioteca."
       },
       "tags": [
@@ -3922,7 +3922,7 @@
         "auxiliary": "haber",
         "participle": "quejado",
         "example": "Mi vecino siempre se queja del ruido.",
-        "example_en": "My neighbour is always complaining about the noise."
+        "example_en": "My neighbor is always complaining about the noise."
       },
       "tags": [
         "presente",
@@ -4068,7 +4068,7 @@
           "fp": "imposibles"
         },
         "example": "Es imposible aparcar en el centro.",
-        "example_en": "It's impossible to park in the centre."
+        "example_en": "It's impossible to park downtown."
       },
       "tags": [
         "adjetivos"
@@ -4271,7 +4271,7 @@
         "en-absoluto"
       ],
       "page_id": "es-false-friends",
-      "subtitle": "Success, folder, bookshop, row, factory, pregnant"
+      "subtitle": "Success, folder, bookstore, row, factory, pregnant"
     },
     {
       "title": "Más falsos amigos",
@@ -4465,7 +4465,7 @@
         "de-hecho",
         "encima"
       ],
-      "subtitle": "Worth it, realise, just in case, therefore, in fact"
+      "subtitle": "Worth it, realize, just in case, therefore, in fact"
     },
     {
       "title": "Es decir",

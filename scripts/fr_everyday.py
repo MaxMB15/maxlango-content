@@ -67,7 +67,7 @@ It has two parts: the present of **avoir** (or **être**, see the next page) and
 :::examples
 - J'ai mangé une pizza hier soir. — I ate a pizza last night.
 - Nous avons fini le travail. — We've finished the work.
-- Tu as vu ce film ? — Have you seen this film?
+- Tu as vu ce film ? — Have you seen this movie?
 :::
 
 ## Negation and questions
@@ -140,9 +140,9 @@ Take the **nous** form of the present, drop **-ons**, add **-ais, -ais, -ait, -i
 | vous | parliez | étiez |
 | ils | parlaient | étaient |
 
-## The film test
+## The movie test
 
-Imagine the past as a film. The **imparfait** is the scenery and what was already going on. The **passé composé** is the action that moves the plot.
+Imagine the past as a movie. The **imparfait** is the scenery and what was already going on. The **passé composé** is the action that moves the plot.
 
 :::examples
 - Il pleuvait quand je suis sorti. — It was raining when I went out.
@@ -397,7 +397,7 @@ A few nouns change meaning with gender. They're worth knowing because the wrong 
 | le poste (job, post) | la poste (post office) |
 | le mode (method, mood) | la mode (fashion) |
 | le vase (vase) | la vase (mud) |
-| le moule (mould) | la moule (mussel) |
+| le moule (mold) | la moule (mussel) |
 | le manche (handle) | la manche (sleeve); la Manche (English Channel) |
 """,
         ["genre"],
@@ -411,12 +411,12 @@ NOUNS = nouns(
 # clothing
 vêtement | m | piece of clothing | clothing
 chemise | f | shirt | clothing
-pantalon | m | trousers | clothing
+pantalon | m | pants | clothing
 jupe | f | skirt | clothing
 robe | f | dress | clothing
 manteau | m | coat | clothing | manteaux
 veste | f | jacket | clothing
-pull | m | jumper, sweater | clothing
+pull | m | sweater | clothing
 chaussure | f | shoe | clothing
 chaussette | f | sock | clothing
 chapeau | m | hat | clothing | chapeaux
@@ -444,11 +444,11 @@ plage | f | beach | travel
 mer | f | sea | travel
 montagne | f | mountain | travel
 pays | m | country | travel | pays
-avion | m | aeroplane | transport
+avion | m | airplane | transport
 train | m | train | transport
 bus | m | bus | transport | bus
 vélo | m | bicycle | transport
-métro | m | underground, metro | transport
+métro | m | subway, metro | transport
 bateau | m | boat | transport | bateaux
 aéroport | m | airport | transport
 carte | f | map; card; menu | travel
@@ -468,14 +468,14 @@ ordinateur | m | computer | work
 # health
 santé | f | health | health
 médecin | m | doctor | health
-pharmacie | f | chemist's, pharmacy | health
+pharmacie | f | pharmacy, drugstore | health
 médicament | m | medicine (a drug) | health
 rhume | m | cold (illness) | health
 fièvre | f | fever | health
 douleur | f | pain | health
 rendez-vous | m | appointment; date | health | rendez-vous
 # leisure
-film | m | film | leisure
+film | m | movie | leisure
 musique | f | music | leisure
 chanson | f | song | leisure
 sport | m | sport | leisure
@@ -490,9 +490,9 @@ prix | m | price | shopping | prix
 euro | m | euro | shopping
 monnaie | f | change (coins); currency | shopping
 carte bancaire | f | bank card | shopping | cartes bancaires
-caisse | f | till, checkout | shopping
+caisse | f | register, checkout | shopping
 supermarché | m | supermarket | shopping
-boutique | f | small shop | shopping
+boutique | f | small store | shopping
 # home and objects
 fourchette | f | fork | home
 couteau | m | knife | home | couteaux
@@ -591,10 +591,10 @@ VERBS = [
          present="ouvre ouvres ouvre ouvrons ouvrez ouvrent",
          example="Tu peux ouvrir la fenêtre ?", example_en="Can you open the window?"),
     verb("fermer", "to close", [], pp="fermé",
-         example="Le magasin ferme à sept heures.", example_en="The shop closes at seven."),
+         example="Le magasin ferme à sept heures.", example_en="The store closes at seven."),
     verb("connaître", "to know (a person, a place)", [], pp="connu",
          present="connais connais connaît connaissons connaissez connaissent", fut="connaîtr",
-         example="J'ai connu Marie à l'université.", example_en="I got to know Marie at university."),
+         example="J'ai connu Marie à l'université.", example_en="I got to know Marie in college."),
     verb("croire", "to believe", [], pp="cru",
          present="crois crois croit croyons croyez croient",
          example="Je n'ai pas cru son histoire.", example_en="I didn't believe his story."),
@@ -606,7 +606,7 @@ VERBS = [
          example="Tu as envoyé la photo à Paul ?", example_en="Did you send the photo to Paul?"),
     verb("payer", "to pay (for)", ["shopping"], pp="payé",
          present="paie paies paie payons payez paient", fut="paier",
-         example="Nous avons payé l'addition.", example_en="We paid the bill."),
+         example="Nous avons payé l'addition.", example_en="We paid the check."),
     verb("essayer", "to try; to try on", ["clothing"], pp="essayé",
          present="essaie essaies essaie essayons essayez essaient", fut="essaier",
          example="Elle a essayé la robe rouge.", example_en="She tried on the red dress."),
@@ -661,7 +661,7 @@ j'ai mal à la tête | I have a headache | I have hurt at the head
 je m'en fiche | I don't care (informal)
 c'est pas grave | it's no big deal | it's not serious
 à tout à l'heure | see you later (today)
-ça te dit ? | do you fancy it? | does that say to you?
+ça te dit ? | are you up for it? | does that say to you?
 volontiers | gladly, I'd love to
 tant pis | too bad, oh well | so much the worse
 tant mieux | so much the better, good
@@ -672,7 +672,7 @@ il vaut mieux... | it's better to... | it is worth better
 avoir besoin de | to need | to have need of
 avoir envie de | to feel like, to want | to have desire of
 avoir l'air | to seem, to look | to have the air
-faire la queue | to queue | to make the tail
+faire la queue | to wait in line | to make the tail
 faire les courses | to do the shopping | to make the runs
 """
     ,
@@ -773,7 +773,7 @@ LABELS = {
 
 PACK = pack(
     "fr-everyday-v1",
-    8,
+    9,
     "fr",
     "Français · Au quotidien (A2)",
     ITEMS,

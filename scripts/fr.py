@@ -248,7 +248,7 @@ At the start of a clause they take a comma and change nothing else: *De plus, il
 
 :::examples
 - J'aime le thé. J'aime aussi le café. — I like tea. I also like coffee.
-- Le film est long, de plus il est ennuyeux. — The film is long; moreover, it's boring.
+- Le film est long, de plus il est ennuyeux. — The movie is long; moreover, it's boring.
 - Il est en retard, et en plus il a oublié les clés. — He's late, and on top of that he forgot the keys.
 :::
 """,
@@ -295,7 +295,7 @@ A story often runs *d'abord*, then *ensuite* or *puis*, then *enfin*: *D'abord, 
 
 CORE = patch_core(
     "fr",
-    9,
+    10,
     {
         "manger": (conjugate("manger", pp="mangé"), {"auxiliary": "avoir", "participle": "mangé"}),
         "boire": (

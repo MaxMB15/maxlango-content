@@ -457,7 +457,7 @@
         "past": "gjorde",
         "group": "4",
         "example": "Vad gör du i helgen?",
-        "example_en": "What are you doing at the weekend?"
+        "example_en": "What are you doing on the weekend?"
       },
       "tags": [
         "presens"
@@ -990,7 +990,7 @@
         "past": "fanns",
         "group": "4",
         "example": "Finns det en bankomat här i närheten?",
-        "example_en": "Is there a cash machine near here?"
+        "example_en": "Is there an ATM near here?"
       },
       "tags": [
         "presens",
@@ -1490,7 +1490,7 @@
       "kind": "phrase",
       "id": "mot",
       "primary_form": "mot",
-      "gloss": "towards; against",
+      "gloss": "toward; against",
       "tags": []
     },
     {
@@ -1829,7 +1829,7 @@
         "past": "tyckte",
         "group": "2b",
         "example": "Vad tycker du om filmen?",
-        "example_en": "What do you think of the film?"
+        "example_en": "What do you think of the movie?"
       },
       "tags": [
         "presens"
@@ -1908,7 +1908,7 @@
         "past": "började",
         "group": "1",
         "example": "Filmen börjar klockan åtta.",
-        "example_en": "The film starts at eight."
+        "example_en": "The movie starts at eight."
       },
       "tags": [
         "presens"
@@ -2462,7 +2462,7 @@
         "past": "stod",
         "group": "4",
         "example": "Vi står i kö.",
-        "example_en": "We're queueing."
+        "example_en": "We're waiting in line."
       },
       "tags": [
         "presens"
@@ -2840,7 +2840,7 @@
         "definite": "kvinnan",
         "plural": "kvinnor",
         "example": "Kvinnan i kassan är mycket snäll.",
-        "example_en": "The woman at the till is very kind."
+        "example_en": "The woman at the register is very kind."
       },
       "tags": [
         "people",
@@ -3051,7 +3051,7 @@
         "past": "spelade",
         "group": "1",
         "example": "Barnen spelar fotboll.",
-        "example_en": "The children are playing football."
+        "example_en": "The children are playing soccer."
       },
       "tags": [
         "presens"
@@ -3722,7 +3722,7 @@
         "past": "gillade",
         "group": "1",
         "example": "Jag gillar din nya tröja.",
-        "example_en": "I like your new jumper."
+        "example_en": "I like your new sweater."
       },
       "tags": [
         "presens"
@@ -4359,7 +4359,7 @@
         "past": "åkte",
         "group": "2b",
         "example": "Vi åker till landet i helgen.",
-        "example_en": "We're going to the countryside at the weekend."
+        "example_en": "We're going to the countryside on the weekend."
       },
       "tags": [
         "presens",
@@ -4519,7 +4519,7 @@
       "extras": {
         "role": "conn-consequence",
         "example": "Tåget är inställt, vi får alltså ta bussen.",
-        "example_en": "The train's cancelled, so we'll have to take the bus.",
+        "example_en": "The train's canceled, so we'll have to take the bus.",
         "example_alternatives": [
           "Tåget är inställt, alltså får vi ta bussen."
         ]
@@ -5365,13 +5365,13 @@
       "kind": "noun",
       "id": "film",
       "primary_form": "film",
-      "gloss": "film",
+      "gloss": "movie",
       "extras": {
         "article": "en",
         "definite": "filmen",
         "plural": "filmer",
         "example": "Har du sett den nya filmen?",
-        "example_en": "Have you seen the new film?"
+        "example_en": "Have you seen the new movie?"
       },
       "tags": [
         "leisure",
@@ -6174,7 +6174,7 @@
       "kind": "phrase",
       "id": "emot",
       "primary_form": "emot",
-      "gloss": "against; towards",
+      "gloss": "against; toward",
       "tags": []
     },
     {
@@ -6310,7 +6310,7 @@
         "past": "tittade",
         "group": "1",
         "example": "Vi tittar på en film i kväll.",
-        "example_en": "We're watching a film tonight."
+        "example_en": "We're watching a movie tonight."
       },
       "tags": [
         "presens"
@@ -6486,13 +6486,13 @@
       "kind": "noun",
       "id": "mamma",
       "primary_form": "mamma",
-      "gloss": "mum, mother",
+      "gloss": "mom, mother",
       "extras": {
         "article": "en",
         "definite": "mamman",
         "plural": "mammor",
         "example": "Mamma lagar mat i köket.",
-        "example_en": "Mum is cooking in the kitchen."
+        "example_en": "Mom is cooking in the kitchen."
       },
       "tags": [
         "family",
@@ -6929,7 +6929,7 @@
         "past": "träffade",
         "group": "1",
         "example": "Jag träffade min fru på universitetet.",
-        "example_en": "I met my wife at university."
+        "example_en": "I met my wife in college."
       },
       "tags": [
         "presens"
@@ -7221,7 +7221,7 @@
       "extras": {
         "role": "conn-addition",
         "example": "Filmen är lång. Dessutom är den tråkig.",
-        "example_en": "The film is long. What's more, it's boring.",
+        "example_en": "The movie is long. What's more, it's boring.",
         "example_alternatives": [
           "Filmen är lång. Den är dessutom tråkig."
         ]
@@ -8410,7 +8410,7 @@
         "past": "undrade",
         "group": "1",
         "example": "Jag undrar om hon har fått mitt mejl.",
-        "example_en": "I wonder if she's got my email."
+        "example_en": "I wonder if she got my email."
       },
       "tags": [
         "presens"
@@ -8462,7 +8462,7 @@
           "pl": "korta"
         },
         "example": "Filmen var ganska kort.",
-        "example_en": "The film was quite short."
+        "example_en": "The movie was quite short."
       },
       "tags": [
         "adjektiv"
@@ -8814,7 +8814,7 @@
         "definite": "historien",
         "plural": "historier",
         "example": "Jag läser historia på universitetet.",
-        "example_en": "I'm studying history at university."
+        "example_en": "I'm studying history in college."
       },
       "tags": [
         "society",
@@ -9189,7 +9189,7 @@
         "definite": "rummet",
         "plural": "rum",
         "example": "Lägenheten har tre rum och kök.",
-        "example_en": "The flat has three rooms and a kitchen."
+        "example_en": "The apartment has three rooms and a kitchen."
       },
       "tags": [
         "home",
@@ -9593,7 +9593,7 @@
       "extras": {
         "role": "conj-subordinating",
         "example": "Han lagar mat medan jag dukar bordet.",
-        "example_en": "He cooks while I lay the table.",
+        "example_en": "He cooks while I set the table.",
         "example_alternatives": [
           "Medan jag dukar bordet lagar han mat."
         ]
@@ -10009,7 +10009,7 @@
       "kind": "verb",
       "id": "inse",
       "primary_form": "inse",
-      "gloss": "to realise",
+      "gloss": "to realize",
       "extras": {
         "auxiliary": "ha",
         "supine": "insett",
@@ -10395,7 +10395,7 @@
       "kind": "noun",
       "id": "kompis",
       "primary_form": "kompis",
-      "gloss": "friend, mate",
+      "gloss": "friend, buddy",
       "extras": {
         "article": "en",
         "definite": "kompisen",
@@ -11198,7 +11198,7 @@
         "past": "hann",
         "group": "4",
         "example": "Hinner vi äta innan filmen?",
-        "example_en": "Do we have time to eat before the film?"
+        "example_en": "Do we have time to eat before the movie?"
       },
       "tags": [
         "presens"
@@ -11364,7 +11364,7 @@
         "past": "sprang",
         "group": "4",
         "example": "Han springer fem kilometer varje morgon.",
-        "example_en": "He runs five kilometres every morning."
+        "example_en": "He runs five kilometers every morning."
       },
       "tags": [
         "presens"
@@ -12382,7 +12382,7 @@
       "kind": "noun",
       "id": "program",
       "primary_form": "program",
-      "gloss": "programme",
+      "gloss": "program",
       "extras": {
         "article": "ett",
         "definite": "programmet",
@@ -12475,13 +12475,13 @@
       "kind": "noun",
       "id": "lagenhet",
       "primary_form": "lägenhet",
-      "gloss": "flat, apartment",
+      "gloss": "apartment",
       "extras": {
         "article": "en",
         "definite": "lägenheten",
         "plural": "lägenheter",
         "example": "De bor i en liten lägenhet.",
-        "example_en": "They live in a small flat."
+        "example_en": "They live in a small apartment."
       },
       "tags": [
         "home",
@@ -14385,7 +14385,7 @@
       "kind": "noun",
       "id": "tjanst",
       "primary_form": "tjänst",
-      "gloss": "service; favour; job",
+      "gloss": "service; favor; job",
       "extras": {
         "article": "en",
         "definite": "tjänsten",
@@ -14482,7 +14482,7 @@
         "definite": "chefen",
         "plural": "chefer",
         "example": "Min chef är på semester.",
-        "example_en": "My boss is on holiday."
+        "example_en": "My boss is on vacation."
       },
       "tags": [
         "work",
@@ -14963,7 +14963,7 @@
       "kind": "noun",
       "id": "elev",
       "primary_form": "elev",
-      "gloss": "pupil, student",
+      "gloss": "student",
       "extras": {
         "article": "en",
         "definite": "eleven",
@@ -15019,7 +15019,7 @@
       "kind": "noun",
       "id": "organisation",
       "primary_form": "organisation",
-      "gloss": "organisation",
+      "gloss": "organization",
       "extras": {
         "article": "en",
         "definite": "organisationen",
@@ -15900,7 +15900,7 @@
       "kind": "noun",
       "id": "meter",
       "primary_form": "meter",
-      "gloss": "metre",
+      "gloss": "meter",
       "extras": {
         "article": "en",
         "definite": "metern",
@@ -15914,7 +15914,7 @@
       "kind": "noun",
       "id": "mobil",
       "primary_form": "mobil",
-      "gloss": "mobile phone",
+      "gloss": "cell phone",
       "extras": {
         "article": "en",
         "definite": "mobilen",
@@ -16462,7 +16462,7 @@
       "kind": "noun",
       "id": "post",
       "primary_form": "post",
-      "gloss": "post, mail",
+      "gloss": "mail",
       "extras": {
         "article": "en",
         "definite": "posten",
@@ -16679,13 +16679,13 @@
       "kind": "noun",
       "id": "fotboll",
       "primary_form": "fotboll",
-      "gloss": "football",
+      "gloss": "soccer",
       "extras": {
         "article": "en",
         "definite": "fotbollen",
         "plural": "fotbollar",
         "example": "Han spelar fotboll två gånger i veckan.",
-        "example_en": "He plays football twice a week."
+        "example_en": "He plays soccer twice a week."
       },
       "tags": [
         "leisure",
@@ -16828,7 +16828,7 @@
       "kind": "noun",
       "id": "punkt",
       "primary_form": "punkt",
-      "gloss": "point; full stop",
+      "gloss": "point; period",
       "extras": {
         "article": "en",
         "definite": "punkten",
@@ -17917,7 +17917,7 @@
         "definite": "fredagen",
         "plural": "fredagar",
         "example": "På fredag kväll ser vi en film.",
-        "example_en": "On Friday evening we're watching a film."
+        "example_en": "On Friday evening we're watching a movie."
       },
       "tags": [
         "time",
@@ -17983,7 +17983,7 @@
         "definite": "pojken",
         "plural": "pojkar",
         "example": "Pojken spelar fotboll i parken.",
-        "example_en": "The boy is playing football in the park."
+        "example_en": "The boy is playing soccer in the park."
       },
       "tags": [
         "people",
@@ -18335,13 +18335,13 @@
       "kind": "noun",
       "id": "affar",
       "primary_form": "affär",
-      "gloss": "shop",
+      "gloss": "store",
       "extras": {
         "article": "en",
         "definite": "affären",
         "plural": "affärer",
         "example": "Affären stänger klockan åtta.",
-        "example_en": "The shop closes at eight."
+        "example_en": "The store closes at eight."
       },
       "tags": [
         "city",
@@ -18452,7 +18452,7 @@
       "kind": "noun",
       "id": "butik",
       "primary_form": "butik",
-      "gloss": "shop",
+      "gloss": "store",
       "extras": {
         "article": "en",
         "definite": "butiken",
@@ -18807,7 +18807,7 @@
       "kind": "noun",
       "id": "farg",
       "primary_form": "färg",
-      "gloss": "colour; paint",
+      "gloss": "color; paint",
       "extras": {
         "article": "en",
         "definite": "färgen",
@@ -20997,7 +20997,7 @@
         "definite": "sjukhuset",
         "plural": "sjukhus",
         "example": "Sjukhuset ligger i centrum.",
-        "example_en": "The hospital is in the centre."
+        "example_en": "The hospital is downtown."
       },
       "tags": [
         "city",

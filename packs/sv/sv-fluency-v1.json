@@ -1,7 +1,7 @@
 {
   "$schema": "https://maxmb15.github.io/maxlango-content/schema/pack-v1.json",
   "id": "sv-fluency-v1",
-  "version": 1,
+  "version": 2,
   "language": "sv",
   "name": "Svenska · Flyt (B1)",
   "author": "Max Boksem",
@@ -96,7 +96,7 @@
       "kind": "misc",
       "id": "sv-relative-som",
       "title": "Som: who, which and that",
-      "body_md": "**Som** is the all-purpose relative word. It means *who*, *which* and *that*, for people and things, singular and plural:\n\n- *Mannen **som** bor bredvid är polis.* (The man who lives next door is a police officer.)\n- *Boken **som** ligger på bordet är min.* (The book that's on the table is mine.)\n\nA relative clause is a bisats, so *inte* and the other short adverbs go before its verb: *en film som jag **aldrig** har sett* (a film I've never seen).\n\n## When som can go\n\nAs with English *that*, you can leave out **som** when it's the object of its clause, but never when it's the subject:\n\n| som is the object | som is the subject |\n| --- | --- |\n| filmen (som) vi såg i går | filmen som gick på tv i går |\n| en vän (som) jag träffade i Lund | en vän som bor i Lund |\n\n## The preposition goes last\n\nSwedish never puts a preposition in front of *som*. It goes to the end of the clause, as in relaxed English:\n\n- *huset som vi bor i* (the house we live in)\n- *flickan som jag pratade med* (the girl I was talking to)\n\n*I som* and *med som* are never possible.\n\n## Där, dit, vars, vilket\n\n| Swedish | English | Example |\n| --- | --- | --- |\n| där | where (at) | staden där jag föddes |\n| dit | where (to) | landet dit de flyttade |\n| vars | whose | en granne vars son spelar fotboll |\n| vilket | which (a whole idea) | Han kom för sent, vilket var typiskt. |\n\n**Vilket** points back to a whole statement, not a single noun: *Hon fick jobbet, vilket gladde alla.* (She got the job, which pleased everyone.)\n\n## Det är ... som\n\nSwedish likes to put the important part first with *det är ... som*: *Det är Anna som har bakat kakan* (It's Anna who baked the cake). It's the usual way to stress one part: *Det var i går som hon ringde* (It was yesterday that she called, not today).\n\n:::examples\n- Det är en låt som alla kan. — It's a song everyone knows.\n- Var är tröjan jag köpte i lördags? — Where's the jumper I bought on Saturday?\n- Det är min bror som bor i Umeå. — It's my brother who lives in Umeå.\n:::\n\n:::cloze{sentence=\"Det är huset som vi bodde ___ förut.\" blank=\"i\"}\n:::\n\n:::cloze{sentence=\"Jag har en kollega ___ pappa är från Chile.\" blank=\"vars\"}\n:::",
+      "body_md": "**Som** is the all-purpose relative word. It means *who*, *which* and *that*, for people and things, singular and plural:\n\n- *Mannen **som** bor bredvid är polis.* (The man who lives next door is a police officer.)\n- *Boken **som** ligger på bordet är min.* (The book that's on the table is mine.)\n\nA relative clause is a bisats, so *inte* and the other short adverbs go before its verb: *en film som jag **aldrig** har sett* (a movie I've never seen).\n\n## When som can go\n\nAs with English *that*, you can leave out **som** when it's the object of its clause, but never when it's the subject:\n\n| som is the object | som is the subject |\n| --- | --- |\n| filmen (som) vi såg i går | filmen som gick på tv i går |\n| en vän (som) jag träffade i Lund | en vän som bor i Lund |\n\n## The preposition goes last\n\nSwedish never puts a preposition in front of *som*. It goes to the end of the clause, as in relaxed English:\n\n- *huset som vi bor i* (the house we live in)\n- *flickan som jag pratade med* (the girl I was talking to)\n\n*I som* and *med som* are never possible.\n\n## Där, dit, vars, vilket\n\n| Swedish | English | Example |\n| --- | --- | --- |\n| där | where (at) | staden där jag föddes |\n| dit | where (to) | landet dit de flyttade |\n| vars | whose | en granne vars son spelar fotboll |\n| vilket | which (a whole idea) | Han kom för sent, vilket var typiskt. |\n\n**Vilket** points back to a whole statement, not a single noun: *Hon fick jobbet, vilket gladde alla.* (She got the job, which pleased everyone.)\n\n## Det är ... som\n\nSwedish likes to put the important part first with *det är ... som*: *Det är Anna som har bakat kakan* (It's Anna who baked the cake). It's the usual way to stress one part: *Det var i går som hon ringde* (It was yesterday that she called, not today).\n\n:::examples\n- Det är en låt som alla kan. — It's a song everyone knows.\n- Var är tröjan jag köpte i lördags? — Where's the sweater I bought on Saturday?\n- Det är min bror som bor i Umeå. — It's my brother who lives in Umeå.\n:::\n\n:::cloze{sentence=\"Det är huset som vi bodde ___ förut.\" blank=\"i\"}\n:::\n\n:::cloze{sentence=\"Jag har en kollega ___ pappa är från Chile.\" blank=\"vars\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:sv-relative-som"
@@ -110,7 +110,7 @@
       "kind": "misc",
       "id": "sv-passive",
       "title": "The passive: byggs, byggdes",
-      "body_md": "English makes the passive with *be*: *The house was built in 1890.* Swedish has two ways, and the more common one is a single letter: **-s**.\n\n## The s-passive\n\nAdd **-s** to the active form. In the present, the **-r** goes first:\n\n| | Active | Passive |\n| --- | --- | --- |\n| present | Man bygger ett hus. | Ett hus byggs. |\n| past | Man byggde ett hus. | Ett hus byggdes. |\n| perfect | Man har byggt ett hus. | Ett hus har byggts. |\n| future | Man ska bygga ett hus. | Ett hus ska byggas. |\n\nIn group 2 the *-er* of the present usually goes too: *stänger → stängs, köper → köps*. A stem that already ends in *-s* keeps its *e*: *läser → läses*.\n\nThe s-passive is everywhere in news, instructions and signs:\n\n- *Här talas svenska.* (Swedish is spoken here.)\n- *Biljetter säljs i kassan.* (Tickets are sold at the till.)\n- *Vägen stängs i natt.* (The road is being closed tonight.)\n\n## Av: by\n\nThe person or thing doing the action takes **av**: *Huset ritades av en känd arkitekt.* (The house was designed by a famous architect.)\n\n## Bli + participle\n\nThe other passive is **bli** and the participle, which agrees like an adjective: *Katten blev påkörd av en bil* (The cat was hit by a car). *Fönstren blev krossade* (The windows got smashed). It's more about what happened to someone, often suddenly. The s-passive is more neutral, and the usual choice in writing.\n\n## Vara + participle: a state\n\nWith *är* or *var*, the participle describes a state, not an action, as on the perfect page: *Dörren stängs klockan sex* (is shut at six, an action), but *Dörren är stängd* (is shut, a state).\n\n## Man: the passive you don't need\n\nIn speech Swedes often skip the passive and use **man** (one, people, you): *Man säger så.* (That's what people say.) *Hur stavar man det?* (How do you spell it?)\n\n## Not every -s is a passive\n\n*Hoppas, trivas, finnas* and the other s-verbs from the A2 pack only look passive. And *vi ses* means \"see each other\", not \"we are seen\".\n\n:::examples\n- Huset byggdes på 1700-talet. — The house was built in the 18th century.\n- Resultatet meddelas i morgon. — The result will be announced tomorrow.\n- Hon blev erbjuden jobbet. — She was offered the job.\n:::\n\n:::cloze{sentence=\"Svenska ___ i Sverige och Finland.\" blank=\"talas\"}\n:::\n\n:::cloze{sentence=\"Mötet har ___ till fredag.\" blank=\"flyttats\"}\n:::",
+      "body_md": "English makes the passive with *be*: *The house was built in 1890.* Swedish has two ways, and the more common one is a single letter: **-s**.\n\n## The s-passive\n\nAdd **-s** to the active form. In the present, the **-r** goes first:\n\n| | Active | Passive |\n| --- | --- | --- |\n| present | Man bygger ett hus. | Ett hus byggs. |\n| past | Man byggde ett hus. | Ett hus byggdes. |\n| perfect | Man har byggt ett hus. | Ett hus har byggts. |\n| future | Man ska bygga ett hus. | Ett hus ska byggas. |\n\nIn group 2 the *-er* of the present usually goes too: *stänger → stängs, köper → köps*. A stem that already ends in *-s* keeps its *e*: *läser → läses*.\n\nThe s-passive is everywhere in news, instructions and signs:\n\n- *Här talas svenska.* (Swedish is spoken here.)\n- *Biljetter säljs i kassan.* (Tickets are sold at the box office.)\n- *Vägen stängs i natt.* (The road is being closed tonight.)\n\n## Av: by\n\nThe person or thing doing the action takes **av**: *Huset ritades av en känd arkitekt.* (The house was designed by a famous architect.)\n\n## Bli + participle\n\nThe other passive is **bli** and the participle, which agrees like an adjective: *Katten blev påkörd av en bil* (The cat was hit by a car). *Fönstren blev krossade* (The windows got smashed). It's more about what happened to someone, often suddenly. The s-passive is more neutral, and the usual choice in writing.\n\n## Vara + participle: a state\n\nWith *är* or *var*, the participle describes a state, not an action, as on the perfect page: *Dörren stängs klockan sex* (is shut at six, an action), but *Dörren är stängd* (is shut, a state).\n\n## Man: the passive you don't need\n\nIn speech Swedes often skip the passive and use **man** (one, people, you): *Man säger så.* (That's what people say.) *Hur stavar man det?* (How do you spell it?)\n\n## Not every -s is a passive\n\n*Hoppas, trivas, finnas* and the other s-verbs from the A2 pack only look passive. And *vi ses* means \"see each other\", not \"we are seen\".\n\n:::examples\n- Huset byggdes på 1700-talet. — The house was built in the 18th century.\n- Resultatet meddelas i morgon. — The result will be announced tomorrow.\n- Hon blev erbjuden jobbet. — She was offered the job.\n:::\n\n:::cloze{sentence=\"Svenska ___ i Sverige och Finland.\" blank=\"talas\"}\n:::\n\n:::cloze{sentence=\"Mötet har ___ till fredag.\" blank=\"flyttats\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:sv-passive"
@@ -178,7 +178,7 @@
       "kind": "misc",
       "id": "sv-untranslatables",
       "title": "Lagom, fika and allemansrätten",
-      "body_md": "Some Swedish words carry an idea that English needs a whole sentence for. They also say a lot about how Swedes see the world.\n\n## Lagom\n\nNot too much and not too little: just right. Coffee can be *lagom varmt*, a flat *lagom stor*, a party *lagom lång*. *Lagom är bäst* is close to a national motto. *Lagom* never takes an ending: *en lagom portion*.\n\n## Fika\n\nA break for coffee or tea with something sweet, ideally in company. It's both a verb (*Ska vi fika?*) and a noun (*Vi tar en fika*). At many workplaces the morning and afternoon *fika* is close to sacred.\n\n## Allemansrätten\n\nThe right of public access. Anyone may walk, cycle, camp for a night, and pick berries and mushrooms on almost any land, even private land, as long as they don't disturb or destroy. Children learn it as *inte störa, inte förstöra*.\n\n## Jantelagen\n\nThe \"Jante law\": the unwritten rule that you shouldn't think you're better than anyone else. It's why Swedes tend to play down their own success. The name comes from a 1933 novel by the Danish-Norwegian writer Aksel Sandemose.\n\n## Fredagsmys\n\n\"Friday cosiness\": an evening on the sofa with the family, tacos or crisps, and a film. *Mys* is the noun behind *mysig*. Saturday has its own ritual, *lördagsgodis*: the one day of the week many children get sweets.\n\n## Smultronställe\n\nLiterally \"a wild strawberry patch\": a small, special place you love and don't tell everyone about. Ingmar Bergman's film *Smultronstället* (Wild Strawberries) takes its title from it.\n\n## Gökotta\n\nGetting up at dawn to go outside and listen to the birds. *Gök* is the cuckoo.\n\n## Mellanmål\n\n\"Between-meal\": the afternoon snack, a proper part of the Swedish day, at school and at home.\n\n:::examples\n- Det är lagom varmt i vattnet. — The water's just the right temperature.\n- Vi fikar klockan tre. — We have our coffee break at three.\n- Det här är mitt smultronställe. — This is my special place.\n:::",
+      "body_md": "Some Swedish words carry an idea that English needs a whole sentence for. They also say a lot about how Swedes see the world.\n\n## Lagom\n\nNot too much and not too little: just right. Coffee can be *lagom varmt*, an apartment *lagom stor*, a party *lagom lång*. *Lagom är bäst* is close to a national motto. *Lagom* never takes an ending: *en lagom portion*.\n\n## Fika\n\nA break for coffee or tea with something sweet, ideally in company. It's both a verb (*Ska vi fika?*) and a noun (*Vi tar en fika*). At many workplaces the morning and afternoon *fika* is close to sacred.\n\n## Allemansrätten\n\nThe right of public access. Anyone may walk, cycle, camp for a night, and pick berries and mushrooms on almost any land, even private land, as long as they don't disturb or destroy. Children learn it as *inte störa, inte förstöra*.\n\n## Jantelagen\n\nThe \"Jante law\": the unwritten rule that you shouldn't think you're better than anyone else. It's why Swedes tend to play down their own success. The name comes from a 1933 novel by the Danish-Norwegian writer Aksel Sandemose.\n\n## Fredagsmys\n\n\"Friday coziness\": an evening on the sofa with the family, tacos or chips, and a movie. *Mys* is the noun behind *mysig*. Saturday has its own ritual, *lördagsgodis*: the one day of the week many children get candy.\n\n## Smultronställe\n\nLiterally \"a wild strawberry patch\": a small, special place you love and don't tell everyone about. Ingmar Bergman's movie *Smultronstället* (Wild Strawberries) takes its title from it.\n\n## Gökotta\n\nGetting up at dawn to go outside and listen to the birds. *Gök* is the cuckoo.\n\n## Mellanmål\n\n\"Between-meal\": the afternoon snack, a proper part of the Swedish day, at school and at home.\n\n:::examples\n- Det är lagom varmt i vattnet. — The water's just the right temperature.\n- Vi fikar klockan tre. — We have our coffee break at three.\n- Det här är mitt smultronställe. — This is my special place.\n:::",
       "extras": {
         "unlocks": [
           "concept:sv-untranslatables"
@@ -192,7 +192,7 @@
       "kind": "misc",
       "id": "sv-false-friends",
       "title": "False friends",
-      "body_md": "Swedish and English share a lot of words, and learners guess, usually right. These are the places where guessing goes wrong.\n\n| Swedish | Means | Not |\n| --- | --- | --- |\n| eventuell, eventuellt | possible, any; possibly | eventual, eventually (*så småningom, till slut*) |\n| aktuell | current, topical | actual (*verklig, faktisk*) |\n| sensibel | sensitive | sensible (*förnuftig*) |\n| sympatisk | likeable, nice | sympathetic (*förstående*) |\n| genial | brilliant, ingenious | genial (*vänlig*) |\n| konsekvent | consistent | consequent |\n| gift | married | gift (*en present*) |\n| en glass | an ice cream | a glass (*ett glas*) |\n| en fart | speed | |\n| en novell | a short story | a novel (*en roman*) |\n| en rock | a coat; rock music | a rock (*en sten*) |\n| ett prov | a test | a proof (*ett bevis*) |\n| en chef | a boss | a chef (*en kock*) |\n| ett barn | a child | a barn (*en lada*) |\n| en semester | a holiday | a semester (*en termin*) |\n| en fabrik | a factory | fabric (*ett tyg*) |\n| kissa | to pee | to kiss (*pussa, kyssa*) |\n| slut | finished, over; sold out | |\n\n*Eventuellt* is the classic. *Jag kommer eventuellt* means \"I might come\", not \"I'll get there in the end\".\n\n*Gift* is a double trap: as an adjective it means married, and *ett gift* is a poison.\n\n*Slut* has none of its English meaning: *Mjölken är slut* (We're out of milk), *Det är slut mellan oss* (It's over between us).\n\nA *farthinder* is a speed bump, and *full fart* is full speed.\n\n:::examples\n- Jag kommer eventuellt lite senare. — I might come a bit later.\n- Hon är en väldigt sympatisk person. — She's a really likeable person.\n- Biljetterna är slut. — The tickets are sold out.\n:::\n\n:::cloze{sentence=\"Kan jag få ett ___ vatten?\" blank=\"glas\"}\n:::\n\n:::cloze{sentence=\"Barnen vill ha ___ efter maten.\" blank=\"glass\"}\n:::",
+      "body_md": "Swedish and English share a lot of words, and learners guess, usually right. These are the places where guessing goes wrong.\n\n| Swedish | Means | Not |\n| --- | --- | --- |\n| eventuell, eventuellt | possible, any; possibly | eventual, eventually (*så småningom, till slut*) |\n| aktuell | current, topical | actual (*verklig, faktisk*) |\n| sensibel | sensitive | sensible (*förnuftig*) |\n| sympatisk | likeable, nice | sympathetic (*förstående*) |\n| genial | brilliant, ingenious | genial (*vänlig*) |\n| konsekvent | consistent | consequent |\n| gift | married | gift (*en present*) |\n| en glass | an ice cream | a glass (*ett glas*) |\n| en fart | speed | |\n| en novell | a short story | a novel (*en roman*) |\n| en rock | a coat; rock music | a rock (*en sten*) |\n| ett prov | a test | a proof (*ett bevis*) |\n| en chef | a boss | a chef (*en kock*) |\n| ett barn | a child | a barn (*en lada*) |\n| en semester | a vacation | a semester (*en termin*) |\n| en fabrik | a factory | fabric (*ett tyg*) |\n| kissa | to pee | to kiss (*pussa, kyssa*) |\n| slut | finished, over; sold out | |\n\n*Eventuellt* is the classic. *Jag kommer eventuellt* means \"I might come\", not \"I'll get there in the end\".\n\n*Gift* is a double trap: as an adjective it means married, and *ett gift* is a poison.\n\n*Slut* has none of its English meaning: *Mjölken är slut* (We're out of milk), *Det är slut mellan oss* (It's over between us).\n\nA *farthinder* is a speed bump, and *full fart* is full speed.\n\n:::examples\n- Jag kommer eventuellt lite senare. — I might come a bit later.\n- Hon är en väldigt sympatisk person. — She's a really likeable person.\n- Biljetterna är slut. — The tickets are sold out.\n:::\n\n:::cloze{sentence=\"Kan jag få ett ___ vatten?\" blank=\"glas\"}\n:::\n\n:::cloze{sentence=\"Barnen vill ha ___ efter maten.\" blank=\"glass\"}\n:::",
       "extras": {
         "unlocks": [
           "concept:sv-false-friends"
@@ -520,7 +520,7 @@
       "extras": {
         "role": "conn-contrast",
         "example": "Lägenheten är liten, men å andra sidan är den billig.",
-        "example_en": "The flat is small, but on the other hand it's cheap.",
+        "example_en": "The apartment is small, but on the other hand it's cheap.",
         "example_alternatives": [
           "Lägenheten är liten, men den är å andra sidan billig."
         ]
@@ -557,7 +557,7 @@
         "past": "undrade",
         "group": "1",
         "example": "Jag undrar om hon har fått mitt mejl.",
-        "example_en": "I wonder if she's got my email."
+        "example_en": "I wonder if she got my email."
       },
       "tags": [
         "presens"
@@ -949,7 +949,7 @@
       "extras": {
         "role": "conn-consequence",
         "example": "Tåget är inställt, vi får alltså ta bussen.",
-        "example_en": "The train's cancelled, so we'll have to take the bus.",
+        "example_en": "The train's canceled, so we'll have to take the bus.",
         "example_alternatives": [
           "Tåget är inställt, alltså får vi ta bussen."
         ]
@@ -1549,7 +1549,7 @@
         "definite": "historien",
         "plural": "historier",
         "example": "Jag läser historia på universitetet.",
-        "example_en": "I'm studying history at university."
+        "example_en": "I'm studying history in college."
       },
       "tags": [
         "society",
@@ -1710,7 +1710,7 @@
       "extras": {
         "literal": "to put rhubarb on something",
         "example": "Grannen har lagt rabarber på vår parkeringsplats.",
-        "example_en": "The neighbour has grabbed our parking space."
+        "example_en": "The neighbor has grabbed our parking space."
       },
       "tags": [
         "idioms"
@@ -1728,7 +1728,7 @@
           "pl": "avundsjuka"
         },
         "example": "Jag är lite avundsjuk på din semester.",
-        "example_en": "I'm a bit jealous of your holiday."
+        "example_en": "I'm a bit jealous of your vacation."
       },
       "tags": [
         "adjektiv",
@@ -1975,7 +1975,7 @@
         "definite": "vikingen",
         "plural": "vikingar",
         "example": "Vikingarna reste ända till Konstantinopel.",
-        "example_en": "The Vikings travelled all the way to Constantinople."
+        "example_en": "The Vikings traveled all the way to Constantinople."
       },
       "tags": [
         "society",
@@ -3010,7 +3010,7 @@
         "group": "1",
         "reflexive": true,
         "example": "Mamma oroar sig alltid för mig.",
-        "example_en": "Mum always worries about me."
+        "example_en": "Mom always worries about me."
       },
       "tags": [
         "presens",
@@ -3475,12 +3475,12 @@
       "kind": "noun",
       "id": "fredagsmys",
       "primary_form": "fredagsmys",
-      "gloss": "a cosy Friday night in",
+      "gloss": "a cozy Friday night in",
       "extras": {
         "article": "ett",
         "definite": "fredagsmyset",
         "example": "Vi har fredagsmys med tacos och film.",
-        "example_en": "We're having a cosy Friday night in with tacos and a film."
+        "example_en": "We're having a cozy Friday night in with tacos and a movie."
       },
       "tags": [
         "idioms",
