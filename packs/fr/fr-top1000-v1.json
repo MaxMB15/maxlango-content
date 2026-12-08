@@ -1,7 +1,7 @@
 {
   "$schema": "https://maxmb15.github.io/maxlango-content/schema/pack-v1.json",
   "id": "fr-top1000-v1",
-  "version": 1,
+  "version": 2,
   "language": "fr",
   "name": "Français · Les 1000 mots les plus fréquents",
   "author": "Max Boksem",

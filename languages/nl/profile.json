@@ -2,7 +2,7 @@
   "$schema": "https://maxlango/schemas/profile-v1.json",
   "code": "nl",
   "name": "Dutch",
-  "version": 3,
+  "version": 4,
   "capitalizeNouns": false,
   "pronouns": {
     "1s": "ik",
@@ -69,6 +69,7 @@
       "role": "base-tense",
       "appliesTo": { "kind": "verb" },
       "dependsOn": [],
+      "personEndings": [[""], ["t", ""], ["t", ""], ["en", "n"], ["en", "n"], ["en", "n"]],
       "patterns": [
         {
           "matchSuffix": "en",
@@ -93,7 +94,15 @@
       "label": "Onvoltooid verleden tijd",
       "labelGloss": "imperfect",
       "order": 2,
-      "dependsOn": ["tegenwoordige-tijd"]
+      "dependsOn": ["tegenwoordige-tijd"],
+      "personEndings": [
+        ["te", "de", ""],
+        ["te", "de", ""],
+        ["te", "de", ""],
+        ["ten", "den", "en"],
+        ["ten", "den", "en"],
+        ["ten", "den", "en"]
+      ]
     },
     {
       "id": "toekomende-tijd",

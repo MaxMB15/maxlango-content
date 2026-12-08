@@ -2,7 +2,7 @@
   "$schema": "https://maxlango/schemas/profile-v1.json",
   "code": "it",
   "name": "Italian",
-  "version": 2,
+  "version": 3,
   "capitalizeNouns": false,
   "pronouns": {
     "1s": "io",
@@ -78,6 +78,14 @@
       "role": "base-tense",
       "appliesTo": { "kind": "verb" },
       "dependsOn": [],
+      "personEndings": [
+        ["o"],
+        ["i"],
+        ["a", "e"],
+        ["iamo", "amo"],
+        ["ate", "ete", "ite"],
+        ["ano", "ono"]
+      ],
       "patterns": [
         {
           "matchSuffix": "are",
@@ -168,6 +176,7 @@
       "labelGloss": "imperfect",
       "order": 2,
       "dependsOn": ["presente"],
+      "personEndings": [["vo"], ["vi"], ["va"], ["vamo"], ["vate"], ["vano"]],
       "patterns": [
         {
           "matchSuffix": "re",
@@ -185,6 +194,7 @@
       "labelGloss": "simple future",
       "order": 3,
       "dependsOn": ["presente"],
+      "personEndings": [["ò"], ["ai"], ["à"], ["emo"], ["ete"], ["anno"]],
       "patterns": [
         {
           "matchSuffix": "are",
@@ -251,6 +261,7 @@
       "labelGloss": "conditional",
       "order": 4,
       "dependsOn": ["presente"],
+      "personEndings": [["ei"], ["esti"], ["ebbe"], ["emmo"], ["este"], ["ebbero"]],
       "patterns": [
         {
           "matchSuffix": "are",
@@ -317,6 +328,7 @@
       "labelGloss": "present subjunctive",
       "order": 5,
       "dependsOn": ["presente"],
+      "personEndings": [["i", "a"], ["i", "a"], ["i", "a"], ["iamo"], ["iate"], ["ino", "ano"]],
       "pronouns": {
         "1s": "che io",
         "2s": "che tu",

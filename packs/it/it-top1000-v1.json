@@ -1,7 +1,7 @@
 {
   "$schema": "https://maxmb15.github.io/maxlango-content/schema/pack-v1.json",
   "id": "it-top1000-v1",
-  "version": 1,
+  "version": 2,
   "language": "it",
   "name": "Italiano · Le 1000 parole più comuni",
   "author": "Max Boksem",

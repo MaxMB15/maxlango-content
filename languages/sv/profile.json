@@ -2,7 +2,7 @@
   "$schema": "https://maxlango/schemas/profile-v1.json",
   "code": "sv",
   "name": "Swedish",
-  "version": 2,
+  "version": 3,
   "capitalizeNouns": false,
   "pronouns": {
     "1s": "jag",
@@ -121,42 +121,11 @@
       ]
     },
     {
-      "id": "perfekt",
-      "kind": "tense",
-      "label": "Perfekt",
-      "labelGloss": "present perfect",
-      "order": 1,
-      "dependsOn": ["presens"],
-      "patterns": [
-        {
-          "matchSuffix": "a",
-          "stemStrip": 1,
-          "rule": "Use **har** with the supine: drop the **-a** and add **-at** (tala → har talat) or **-t** (läsa → har läst). Every person takes the same form.",
-          "subtitle": "Har plus the supine, the same for every person.",
-          "endings": ["-at / -t", "-at / -t", "-at / -t", "-at / -t", "-at / -t", "-at / -t"]
-        },
-        {
-          "matchSuffix": "o",
-          "stemStrip": 0,
-          "rule": "Use **har** with the supine: add **-tt** (bo → har bott). Every person takes the same form.",
-          "subtitle": "Har plus the supine, the same for every person.",
-          "endings": ["-tt", "-tt", "-tt", "-tt", "-tt", "-tt"]
-        },
-        {
-          "matchSuffix": "å",
-          "stemStrip": 0,
-          "rule": "Use **har** with the supine: add **-tt** (gå → har gått). Every person takes the same form.",
-          "subtitle": "Har plus the supine, the same for every person.",
-          "endings": ["-tt", "-tt", "-tt", "-tt", "-tt", "-tt"]
-        }
-      ]
-    },
-    {
       "id": "preteritum",
       "kind": "tense",
       "label": "Preteritum",
       "labelGloss": "simple past",
-      "order": 2,
+      "order": 1,
       "dependsOn": ["presens"],
       "patterns": [
         {
@@ -186,6 +155,37 @@
           "rule": "Add **-dde** (nå → nådde). Every person takes the same form.",
           "subtitle": "One form for every person: jag nådde, vi nådde.",
           "endings": ["-dde", "-dde", "-dde", "-dde", "-dde", "-dde"]
+        }
+      ]
+    },
+    {
+      "id": "perfekt",
+      "kind": "tense",
+      "label": "Perfekt",
+      "labelGloss": "present perfect",
+      "order": 2,
+      "dependsOn": ["presens"],
+      "patterns": [
+        {
+          "matchSuffix": "a",
+          "stemStrip": 1,
+          "rule": "Use **har** with the supine: drop the **-a** and add **-at** (tala → har talat) or **-t** (läsa → har läst). Every person takes the same form.",
+          "subtitle": "Har plus the supine, the same for every person.",
+          "endings": ["-at / -t", "-at / -t", "-at / -t", "-at / -t", "-at / -t", "-at / -t"]
+        },
+        {
+          "matchSuffix": "o",
+          "stemStrip": 0,
+          "rule": "Use **har** with the supine: add **-tt** (bo → har bott). Every person takes the same form.",
+          "subtitle": "Har plus the supine, the same for every person.",
+          "endings": ["-tt", "-tt", "-tt", "-tt", "-tt", "-tt"]
+        },
+        {
+          "matchSuffix": "å",
+          "stemStrip": 0,
+          "rule": "Use **har** with the supine: add **-tt** (gå → har gått). Every person takes the same form.",
+          "subtitle": "Har plus the supine, the same for every person.",
+          "endings": ["-tt", "-tt", "-tt", "-tt", "-tt", "-tt"]
         }
       ]
     },

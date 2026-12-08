@@ -48,7 +48,7 @@ sys.path.insert(0, str(HERE))
 from common import PERSONS, pack, slug  # noqa: E402
 
 SOURCE_DIR = HERE / "top1000"
-VERSION = 1
+VERSION = 2
 UNIT_SIZE = 10
 KINDS = ("noun", "verb", "adjective", "phrase", "conjunction", "connective")
 

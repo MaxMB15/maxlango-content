@@ -2,7 +2,7 @@
   "$schema": "https://maxlango/schemas/profile-v1.json",
   "code": "es",
   "name": "Spanish",
-  "version": 2,
+  "version": 3,
   "capitalizeNouns": false,
   "pronouns": {
     "1s": "yo",
@@ -78,6 +78,14 @@
       "role": "base-tense",
       "appliesTo": { "kind": "verb" },
       "dependsOn": [],
+      "personEndings": [
+        ["o", "oy"],
+        ["as", "es", "s"],
+        ["a", "e", ""],
+        ["amos", "emos", "imos"],
+        ["áis", "éis", "ís", "is"],
+        ["an", "en", "n"]
+      ],
       "patterns": [
         {
           "matchSuffix": "ar",
@@ -140,6 +148,14 @@
       "labelGloss": "simple past (preterite)",
       "order": 2,
       "dependsOn": ["presente"],
+      "personEndings": [
+        ["é", "í", "e", "i"],
+        ["aste", "iste", "ste"],
+        ["ó", "ió", "yó", "o", "e"],
+        ["amos", "imos", "mos"],
+        ["asteis", "isteis", "steis"],
+        ["aron", "ieron", "yeron", "eron"]
+      ],
       "patterns": [
         {
           "matchSuffix": "ar",
@@ -171,6 +187,14 @@
       "labelGloss": "imperfect",
       "order": 3,
       "dependsOn": ["presente"],
+      "personEndings": [
+        ["aba", "ía", "a"],
+        ["abas", "ías", "as"],
+        ["aba", "ía", "a"],
+        ["ábamos", "íamos", "amos"],
+        ["abais", "íais", "ais"],
+        ["aban", "ían", "an"]
+      ],
       "patterns": [
         {
           "matchSuffix": "ar",
@@ -202,6 +226,7 @@
       "labelGloss": "simple future",
       "order": 4,
       "dependsOn": ["presente"],
+      "personEndings": [["é"], ["ás"], ["á"], ["emos"], ["éis"], ["án"]],
       "patterns": [
         {
           "matchSuffix": "r",
@@ -219,6 +244,7 @@
       "labelGloss": "conditional",
       "order": 5,
       "dependsOn": ["presente"],
+      "personEndings": [["ía"], ["ías"], ["ía"], ["íamos"], ["íais"], ["ían"]],
       "patterns": [
         {
           "matchSuffix": "r",
@@ -236,6 +262,14 @@
       "labelGloss": "present subjunctive",
       "order": 6,
       "dependsOn": ["presente"],
+      "personEndings": [
+        ["e", "a", "é"],
+        ["es", "as", "és"],
+        ["e", "a", "é"],
+        ["emos", "amos"],
+        ["éis", "áis", "eis", "ais"],
+        ["en", "an", "én"]
+      ],
       "pronouns": {
         "1s": "que yo",
         "2s": "que tú",

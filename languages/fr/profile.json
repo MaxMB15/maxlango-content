@@ -2,7 +2,7 @@
   "$schema": "https://maxlango/schemas/profile-v1.json",
   "code": "fr",
   "name": "French",
-  "version": 3,
+  "version": 4,
   "capitalizeNouns": false,
   "pronouns": {
     "1s": "je",
@@ -78,6 +78,14 @@
       "role": "base-tense",
       "appliesTo": { "kind": "verb" },
       "dependsOn": [],
+      "personEndings": [
+        ["e", "s", "x", ""],
+        ["es", "s", "x"],
+        ["e", "t", "d", ""],
+        ["ons"],
+        ["ez", "es"],
+        ["ent", "ont"]
+      ],
       "patterns": [
         {
           "matchSuffix": "er",
@@ -161,6 +169,7 @@
       "labelGloss": "imperfect",
       "order": 2,
       "dependsOn": ["présent"],
+      "personEndings": [["ais"], ["ais"], ["ait"], ["ions"], ["iez"], ["aient"]],
       "patterns": [
         {
           "matchSuffix": "er",
@@ -213,6 +222,7 @@
       "labelGloss": "simple future",
       "order": 3,
       "dependsOn": ["présent"],
+      "personEndings": [["ai"], ["as"], ["a"], ["ons"], ["ez"], ["ont"]],
       "patterns": [
         {
           "matchSuffix": "er",
@@ -244,6 +254,7 @@
       "labelGloss": "conditional",
       "order": 4,
       "dependsOn": ["présent"],
+      "personEndings": [["ais"], ["ais"], ["ait"], ["ions"], ["iez"], ["aient"]],
       "patterns": [
         {
           "matchSuffix": "er",
@@ -275,6 +286,14 @@
       "labelGloss": "subjunctive",
       "order": 5,
       "dependsOn": ["présent"],
+      "personEndings": [
+        ["e", "s"],
+        ["es", "s"],
+        ["e", "t"],
+        ["ions", "ons"],
+        ["iez", "ez"],
+        ["ent"]
+      ],
       "pronouns": {
         "1s": "que je",
         "2s": "que tu",

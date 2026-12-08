@@ -68,7 +68,10 @@ TENSES = {
     "es": es_conj.TENSES,
     "it": it_conj.TENSES,
     "nl": nl_conj.TENSES,
-    "sv": sv_conj.TENSES,
+    # The profile teaches the preteritum before the perfekt. The generator
+    # keeps its own order, which the packs' bytes follow; tables are read by
+    # tense name, so the two orders needn't match.
+    "sv": ["presens", "preteritum", "perfekt", "futurum"],
 }
 PERSONS = ("1s", "2s", "3s", "1p", "2p", "3p")
 PERSON_TAGS = {

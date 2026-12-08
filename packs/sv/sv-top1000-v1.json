@@ -1,7 +1,7 @@
 {
   "$schema": "https://maxmb15.github.io/maxlango-content/schema/pack-v1.json",
   "id": "sv-top1000-v1",
-  "version": 1,
+  "version": 2,
   "language": "sv",
   "name": "Svenska · De 1000 vanligaste orden",
   "author": "Max Boksem",
@@ -2108,14 +2108,6 @@
           "2p": "håller",
           "3p": "håller"
         },
-        "perfekt": {
-          "1s": "har hållit",
-          "2s": "har hållit",
-          "3s": "har hållit",
-          "1p": "har hållit",
-          "2p": "har hållit",
-          "3p": "har hållit"
-        },
         "preteritum": {
           "1s": "höll",
           "2s": "höll",
@@ -2123,6 +2115,14 @@
           "1p": "höll",
           "2p": "höll",
           "3p": "höll"
+        },
+        "perfekt": {
+          "1s": "har hållit",
+          "2s": "har hållit",
+          "3s": "har hållit",
+          "1p": "har hållit",
+          "2p": "har hållit",
+          "3p": "har hållit"
         },
         "futurum": {
           "1s": "kommer att hålla",
@@ -3114,14 +3114,6 @@
           "2p": "lägger",
           "3p": "lägger"
         },
-        "perfekt": {
-          "1s": "har lagt",
-          "2s": "har lagt",
-          "3s": "har lagt",
-          "1p": "har lagt",
-          "2p": "har lagt",
-          "3p": "har lagt"
-        },
         "preteritum": {
           "1s": "la",
           "2s": "la",
@@ -3129,6 +3121,14 @@
           "1p": "la",
           "2p": "la",
           "3p": "la"
+        },
+        "perfekt": {
+          "1s": "har lagt",
+          "2s": "har lagt",
+          "3s": "har lagt",
+          "1p": "har lagt",
+          "2p": "har lagt",
+          "3p": "har lagt"
         },
         "futurum": {
           "1s": "kommer att lägga",
@@ -3163,14 +3163,6 @@
           "2p": "låter",
           "3p": "låter"
         },
-        "perfekt": {
-          "1s": "har låtit",
-          "2s": "har låtit",
-          "3s": "har låtit",
-          "1p": "har låtit",
-          "2p": "har låtit",
-          "3p": "har låtit"
-        },
         "preteritum": {
           "1s": "lät",
           "2s": "lät",
@@ -3178,6 +3170,14 @@
           "1p": "lät",
           "2p": "lät",
           "3p": "lät"
+        },
+        "perfekt": {
+          "1s": "har låtit",
+          "2s": "har låtit",
+          "3s": "har låtit",
+          "1p": "har låtit",
+          "2p": "har låtit",
+          "3p": "har låtit"
         },
         "futurum": {
           "1s": "kommer att låta",
@@ -3219,14 +3219,6 @@
           "2p": "jobbar",
           "3p": "jobbar"
         },
-        "perfekt": {
-          "1s": "har jobbat",
-          "2s": "har jobbat",
-          "3s": "har jobbat",
-          "1p": "har jobbat",
-          "2p": "har jobbat",
-          "3p": "har jobbat"
-        },
         "preteritum": {
           "1s": "jobbade",
           "2s": "jobbade",
@@ -3234,6 +3226,14 @@
           "1p": "jobbade",
           "2p": "jobbade",
           "3p": "jobbade"
+        },
+        "perfekt": {
+          "1s": "har jobbat",
+          "2s": "har jobbat",
+          "3s": "har jobbat",
+          "1p": "har jobbat",
+          "2p": "har jobbat",
+          "3p": "har jobbat"
         },
         "futurum": {
           "1s": "kommer att jobba",
@@ -3588,14 +3588,6 @@
           "2p": "slutar",
           "3p": "slutar"
         },
-        "perfekt": {
-          "1s": "har slutat",
-          "2s": "har slutat",
-          "3s": "har slutat",
-          "1p": "har slutat",
-          "2p": "har slutat",
-          "3p": "har slutat"
-        },
         "preteritum": {
           "1s": "slutade",
           "2s": "slutade",
@@ -3603,6 +3595,14 @@
           "1p": "slutade",
           "2p": "slutade",
           "3p": "slutade"
+        },
+        "perfekt": {
+          "1s": "har slutat",
+          "2s": "har slutat",
+          "3s": "har slutat",
+          "1p": "har slutat",
+          "2p": "har slutat",
+          "3p": "har slutat"
         },
         "futurum": {
           "1s": "kommer att sluta",
@@ -3637,14 +3637,6 @@
           "2p": "känns",
           "3p": "känns"
         },
-        "perfekt": {
-          "1s": "har känts",
-          "2s": "har känts",
-          "3s": "har känts",
-          "1p": "har känts",
-          "2p": "har känts",
-          "3p": "har känts"
-        },
         "preteritum": {
           "1s": "kändes",
           "2s": "kändes",
@@ -3652,6 +3644,14 @@
           "1p": "kändes",
           "2p": "kändes",
           "3p": "kändes"
+        },
+        "perfekt": {
+          "1s": "har känts",
+          "2s": "har känts",
+          "3s": "har känts",
+          "1p": "har känts",
+          "2p": "har känts",
+          "3p": "har känts"
         },
         "futurum": {
           "1s": "kommer att kännas",
@@ -3958,14 +3958,6 @@
           "2p": "menar",
           "3p": "menar"
         },
-        "perfekt": {
-          "1s": "har menat",
-          "2s": "har menat",
-          "3s": "har menat",
-          "1p": "har menat",
-          "2p": "har menat",
-          "3p": "har menat"
-        },
         "preteritum": {
           "1s": "menade",
           "2s": "menade",
@@ -3973,6 +3965,14 @@
           "1p": "menade",
           "2p": "menade",
           "3p": "menade"
+        },
+        "perfekt": {
+          "1s": "har menat",
+          "2s": "har menat",
+          "3s": "har menat",
+          "1p": "har menat",
+          "2p": "har menat",
+          "3p": "har menat"
         },
         "futurum": {
           "1s": "kommer att mena",
@@ -4151,14 +4151,6 @@
           "2p": "sätter",
           "3p": "sätter"
         },
-        "perfekt": {
-          "1s": "har satt",
-          "2s": "har satt",
-          "3s": "har satt",
-          "1p": "har satt",
-          "2p": "har satt",
-          "3p": "har satt"
-        },
         "preteritum": {
           "1s": "satte",
           "2s": "satte",
@@ -4166,6 +4158,14 @@
           "1p": "satte",
           "2p": "satte",
           "3p": "satte"
+        },
+        "perfekt": {
+          "1s": "har satt",
+          "2s": "har satt",
+          "3s": "har satt",
+          "1p": "har satt",
+          "2p": "har satt",
+          "3p": "har satt"
         },
         "futurum": {
           "1s": "kommer att sätta",
@@ -4235,14 +4235,6 @@
           "2p": "älskar",
           "3p": "älskar"
         },
-        "perfekt": {
-          "1s": "har älskat",
-          "2s": "har älskat",
-          "3s": "har älskat",
-          "1p": "har älskat",
-          "2p": "har älskat",
-          "3p": "har älskat"
-        },
         "preteritum": {
           "1s": "älskade",
           "2s": "älskade",
@@ -4250,6 +4242,14 @@
           "1p": "älskade",
           "2p": "älskade",
           "3p": "älskade"
+        },
+        "perfekt": {
+          "1s": "har älskat",
+          "2s": "har älskat",
+          "3s": "har älskat",
+          "1p": "har älskat",
+          "2p": "har älskat",
+          "3p": "har älskat"
         },
         "futurum": {
           "1s": "kommer att älska",
@@ -4460,14 +4460,6 @@
           "2p": "verkar",
           "3p": "verkar"
         },
-        "perfekt": {
-          "1s": "har verkat",
-          "2s": "har verkat",
-          "3s": "har verkat",
-          "1p": "har verkat",
-          "2p": "har verkat",
-          "3p": "har verkat"
-        },
         "preteritum": {
           "1s": "verkade",
           "2s": "verkade",
@@ -4475,6 +4467,14 @@
           "1p": "verkade",
           "2p": "verkade",
           "3p": "verkade"
+        },
+        "perfekt": {
+          "1s": "har verkat",
+          "2s": "har verkat",
+          "3s": "har verkat",
+          "1p": "har verkat",
+          "2p": "har verkat",
+          "3p": "har verkat"
         },
         "futurum": {
           "1s": "kommer att verka",
@@ -4558,14 +4558,6 @@
           "2p": "kollar",
           "3p": "kollar"
         },
-        "perfekt": {
-          "1s": "har kollat",
-          "2s": "har kollat",
-          "3s": "har kollat",
-          "1p": "har kollat",
-          "2p": "har kollat",
-          "3p": "har kollat"
-        },
         "preteritum": {
           "1s": "kollade",
           "2s": "kollade",
@@ -4573,6 +4565,14 @@
           "1p": "kollade",
           "2p": "kollade",
           "3p": "kollade"
+        },
+        "perfekt": {
+          "1s": "har kollat",
+          "2s": "har kollat",
+          "3s": "har kollat",
+          "1p": "har kollat",
+          "2p": "har kollat",
+          "3p": "har kollat"
         },
         "futurum": {
           "1s": "kommer att kolla",
@@ -4744,14 +4744,6 @@
           "2p": "drar",
           "3p": "drar"
         },
-        "perfekt": {
-          "1s": "har dragit",
-          "2s": "har dragit",
-          "3s": "har dragit",
-          "1p": "har dragit",
-          "2p": "har dragit",
-          "3p": "har dragit"
-        },
         "preteritum": {
           "1s": "drog",
           "2s": "drog",
@@ -4759,6 +4751,14 @@
           "1p": "drog",
           "2p": "drog",
           "3p": "drog"
+        },
+        "perfekt": {
+          "1s": "har dragit",
+          "2s": "har dragit",
+          "3s": "har dragit",
+          "1p": "har dragit",
+          "2p": "har dragit",
+          "3p": "har dragit"
         },
         "futurum": {
           "1s": "kommer att dra",
@@ -5037,14 +5037,6 @@
           "2p": "följer",
           "3p": "följer"
         },
-        "perfekt": {
-          "1s": "har följt",
-          "2s": "har följt",
-          "3s": "har följt",
-          "1p": "har följt",
-          "2p": "har följt",
-          "3p": "har följt"
-        },
         "preteritum": {
           "1s": "följde",
           "2s": "följde",
@@ -5052,6 +5044,14 @@
           "1p": "följde",
           "2p": "följde",
           "3p": "följde"
+        },
+        "perfekt": {
+          "1s": "har följt",
+          "2s": "har följt",
+          "3s": "har följt",
+          "1p": "har följt",
+          "2p": "har följt",
+          "3p": "har följt"
         },
         "futurum": {
           "1s": "kommer att följa",
@@ -5118,14 +5118,6 @@
           "2p": "gäller",
           "3p": "gäller"
         },
-        "perfekt": {
-          "1s": "har gällt",
-          "2s": "har gällt",
-          "3s": "har gällt",
-          "1p": "har gällt",
-          "2p": "har gällt",
-          "3p": "har gällt"
-        },
         "preteritum": {
           "1s": "gällde",
           "2s": "gällde",
@@ -5133,6 +5125,14 @@
           "1p": "gällde",
           "2p": "gällde",
           "3p": "gällde"
+        },
+        "perfekt": {
+          "1s": "har gällt",
+          "2s": "har gällt",
+          "3s": "har gällt",
+          "1p": "har gällt",
+          "2p": "har gällt",
+          "3p": "har gällt"
         },
         "futurum": {
           "1s": "kommer att gälla",
@@ -5167,14 +5167,6 @@
           "2p": "kör",
           "3p": "kör"
         },
-        "perfekt": {
-          "1s": "har kört",
-          "2s": "har kört",
-          "3s": "har kört",
-          "1p": "har kört",
-          "2p": "har kört",
-          "3p": "har kört"
-        },
         "preteritum": {
           "1s": "körde",
           "2s": "körde",
@@ -5182,6 +5174,14 @@
           "1p": "körde",
           "2p": "körde",
           "3p": "körde"
+        },
+        "perfekt": {
+          "1s": "har kört",
+          "2s": "har kört",
+          "3s": "har kört",
+          "1p": "har kört",
+          "2p": "har kört",
+          "3p": "har kört"
         },
         "futurum": {
           "1s": "kommer att köra",
@@ -5258,14 +5258,6 @@
           "2p": "kallar",
           "3p": "kallar"
         },
-        "perfekt": {
-          "1s": "har kallat",
-          "2s": "har kallat",
-          "3s": "har kallat",
-          "1p": "har kallat",
-          "2p": "har kallat",
-          "3p": "har kallat"
-        },
         "preteritum": {
           "1s": "kallade",
           "2s": "kallade",
@@ -5273,6 +5265,14 @@
           "1p": "kallade",
           "2p": "kallade",
           "3p": "kallade"
+        },
+        "perfekt": {
+          "1s": "har kallat",
+          "2s": "har kallat",
+          "3s": "har kallat",
+          "1p": "har kallat",
+          "2p": "har kallat",
+          "3p": "har kallat"
         },
         "futurum": {
           "1s": "kommer att kalla",
@@ -5328,14 +5328,6 @@
           "2p": "lämnar",
           "3p": "lämnar"
         },
-        "perfekt": {
-          "1s": "har lämnat",
-          "2s": "har lämnat",
-          "3s": "har lämnat",
-          "1p": "har lämnat",
-          "2p": "har lämnat",
-          "3p": "har lämnat"
-        },
         "preteritum": {
           "1s": "lämnade",
           "2s": "lämnade",
@@ -5343,6 +5335,14 @@
           "1p": "lämnade",
           "2p": "lämnade",
           "3p": "lämnade"
+        },
+        "perfekt": {
+          "1s": "har lämnat",
+          "2s": "har lämnat",
+          "3s": "har lämnat",
+          "1p": "har lämnat",
+          "2p": "har lämnat",
+          "3p": "har lämnat"
         },
         "futurum": {
           "1s": "kommer att lämna",
@@ -5565,14 +5565,6 @@
           "2p": "dör",
           "3p": "dör"
         },
-        "perfekt": {
-          "1s": "har dött",
-          "2s": "har dött",
-          "3s": "har dött",
-          "1p": "har dött",
-          "2p": "har dött",
-          "3p": "har dött"
-        },
         "preteritum": {
           "1s": "dog",
           "2s": "dog",
@@ -5580,6 +5572,14 @@
           "1p": "dog",
           "2p": "dog",
           "3p": "dog"
+        },
+        "perfekt": {
+          "1s": "har dött",
+          "2s": "har dött",
+          "3s": "har dött",
+          "1p": "har dött",
+          "2p": "har dött",
+          "3p": "har dött"
         },
         "futurum": {
           "1s": "kommer att dö",
@@ -5672,14 +5672,6 @@
           "2p": "fortsätter",
           "3p": "fortsätter"
         },
-        "perfekt": {
-          "1s": "har fortsatt",
-          "2s": "har fortsatt",
-          "3s": "har fortsatt",
-          "1p": "har fortsatt",
-          "2p": "har fortsatt",
-          "3p": "har fortsatt"
-        },
         "preteritum": {
           "1s": "fortsatte",
           "2s": "fortsatte",
@@ -5687,6 +5679,14 @@
           "1p": "fortsatte",
           "2p": "fortsatte",
           "3p": "fortsatte"
+        },
+        "perfekt": {
+          "1s": "har fortsatt",
+          "2s": "har fortsatt",
+          "3s": "har fortsatt",
+          "1p": "har fortsatt",
+          "2p": "har fortsatt",
+          "3p": "har fortsatt"
         },
         "futurum": {
           "1s": "kommer att fortsätta",
@@ -5860,14 +5860,6 @@
           "2p": "klarar",
           "3p": "klarar"
         },
-        "perfekt": {
-          "1s": "har klarat",
-          "2s": "har klarat",
-          "3s": "har klarat",
-          "1p": "har klarat",
-          "2p": "har klarat",
-          "3p": "har klarat"
-        },
         "preteritum": {
           "1s": "klarade",
           "2s": "klarade",
@@ -5875,6 +5867,14 @@
           "1p": "klarade",
           "2p": "klarade",
           "3p": "klarade"
+        },
+        "perfekt": {
+          "1s": "har klarat",
+          "2s": "har klarat",
+          "3s": "har klarat",
+          "1p": "har klarat",
+          "2p": "har klarat",
+          "3p": "har klarat"
         },
         "futurum": {
           "1s": "kommer att klara",
@@ -5962,14 +5962,6 @@
           "2p": "slår",
           "3p": "slår"
         },
-        "perfekt": {
-          "1s": "har slagit",
-          "2s": "har slagit",
-          "3s": "har slagit",
-          "1p": "har slagit",
-          "2p": "har slagit",
-          "3p": "har slagit"
-        },
         "preteritum": {
           "1s": "slog",
           "2s": "slog",
@@ -5977,6 +5969,14 @@
           "1p": "slog",
           "2p": "slog",
           "3p": "slog"
+        },
+        "perfekt": {
+          "1s": "har slagit",
+          "2s": "har slagit",
+          "3s": "har slagit",
+          "1p": "har slagit",
+          "2p": "har slagit",
+          "3p": "har slagit"
         },
         "futurum": {
           "1s": "kommer att slå",
@@ -6011,14 +6011,6 @@
           "2p": "skickar",
           "3p": "skickar"
         },
-        "perfekt": {
-          "1s": "har skickat",
-          "2s": "har skickat",
-          "3s": "har skickat",
-          "1p": "har skickat",
-          "2p": "har skickat",
-          "3p": "har skickat"
-        },
         "preteritum": {
           "1s": "skickade",
           "2s": "skickade",
@@ -6026,6 +6018,14 @@
           "1p": "skickade",
           "2p": "skickade",
           "3p": "skickade"
+        },
+        "perfekt": {
+          "1s": "har skickat",
+          "2s": "har skickat",
+          "3s": "har skickat",
+          "1p": "har skickat",
+          "2p": "har skickat",
+          "3p": "har skickat"
         },
         "futurum": {
           "1s": "kommer att skicka",
@@ -6407,14 +6407,6 @@
           "2p": "söker",
           "3p": "söker"
         },
-        "perfekt": {
-          "1s": "har sökt",
-          "2s": "har sökt",
-          "3s": "har sökt",
-          "1p": "har sökt",
-          "2p": "har sökt",
-          "3p": "har sökt"
-        },
         "preteritum": {
           "1s": "sökte",
           "2s": "sökte",
@@ -6422,6 +6414,14 @@
           "1p": "sökte",
           "2p": "sökte",
           "3p": "sökte"
+        },
+        "perfekt": {
+          "1s": "har sökt",
+          "2s": "har sökt",
+          "3s": "har sökt",
+          "1p": "har sökt",
+          "2p": "har sökt",
+          "3p": "har sökt"
         },
         "futurum": {
           "1s": "kommer att söka",
@@ -6456,14 +6456,6 @@
           "2p": "berättar",
           "3p": "berättar"
         },
-        "perfekt": {
-          "1s": "har berättat",
-          "2s": "har berättat",
-          "3s": "har berättat",
-          "1p": "har berättat",
-          "2p": "har berättat",
-          "3p": "har berättat"
-        },
         "preteritum": {
           "1s": "berättade",
           "2s": "berättade",
@@ -6471,6 +6463,14 @@
           "1p": "berättade",
           "2p": "berättade",
           "3p": "berättade"
+        },
+        "perfekt": {
+          "1s": "har berättat",
+          "2s": "har berättat",
+          "3s": "har berättat",
+          "1p": "har berättat",
+          "2p": "har berättat",
+          "3p": "har berättat"
         },
         "futurum": {
           "1s": "kommer att berätta",
@@ -6658,14 +6658,6 @@
           "2p": "ställer",
           "3p": "ställer"
         },
-        "perfekt": {
-          "1s": "har ställt",
-          "2s": "har ställt",
-          "3s": "har ställt",
-          "1p": "har ställt",
-          "2p": "har ställt",
-          "3p": "har ställt"
-        },
         "preteritum": {
           "1s": "ställde",
           "2s": "ställde",
@@ -6673,6 +6665,14 @@
           "1p": "ställde",
           "2p": "ställde",
           "3p": "ställde"
+        },
+        "perfekt": {
+          "1s": "har ställt",
+          "2s": "har ställt",
+          "3s": "har ställt",
+          "1p": "har ställt",
+          "2p": "har ställt",
+          "3p": "har ställt"
         },
         "futurum": {
           "1s": "kommer att ställa",
@@ -6822,14 +6822,6 @@
           "2p": "betyder",
           "3p": "betyder"
         },
-        "perfekt": {
-          "1s": "har betytt",
-          "2s": "har betytt",
-          "3s": "har betytt",
-          "1p": "har betytt",
-          "2p": "har betytt",
-          "3p": "har betytt"
-        },
         "preteritum": {
           "1s": "betydde",
           "2s": "betydde",
@@ -6837,6 +6829,14 @@
           "1p": "betydde",
           "2p": "betydde",
           "3p": "betydde"
+        },
+        "perfekt": {
+          "1s": "har betytt",
+          "2s": "har betytt",
+          "3s": "har betytt",
+          "1p": "har betytt",
+          "2p": "har betytt",
+          "3p": "har betytt"
         },
         "futurum": {
           "1s": "kommer att betyda",
@@ -6892,14 +6892,6 @@
           "2p": "skapar",
           "3p": "skapar"
         },
-        "perfekt": {
-          "1s": "har skapat",
-          "2s": "har skapat",
-          "3s": "har skapat",
-          "1p": "har skapat",
-          "2p": "har skapat",
-          "3p": "har skapat"
-        },
         "preteritum": {
           "1s": "skapade",
           "2s": "skapade",
@@ -6907,6 +6899,14 @@
           "1p": "skapade",
           "2p": "skapade",
           "3p": "skapade"
+        },
+        "perfekt": {
+          "1s": "har skapat",
+          "2s": "har skapat",
+          "3s": "har skapat",
+          "1p": "har skapat",
+          "2p": "har skapat",
+          "3p": "har skapat"
         },
         "futurum": {
           "1s": "kommer att skapa",
@@ -7009,14 +7009,6 @@
           "2p": "mår",
           "3p": "mår"
         },
-        "perfekt": {
-          "1s": "har mått",
-          "2s": "har mått",
-          "3s": "har mått",
-          "1p": "har mått",
-          "2p": "har mått",
-          "3p": "har mått"
-        },
         "preteritum": {
           "1s": "mådde",
           "2s": "mådde",
@@ -7024,6 +7016,14 @@
           "1p": "mådde",
           "2p": "mådde",
           "3p": "mådde"
+        },
+        "perfekt": {
+          "1s": "har mått",
+          "2s": "har mått",
+          "3s": "har mått",
+          "1p": "har mått",
+          "2p": "har mått",
+          "3p": "har mått"
         },
         "futurum": {
           "1s": "kommer att må",
@@ -7159,14 +7159,6 @@
           "2p": "lever",
           "3p": "lever"
         },
-        "perfekt": {
-          "1s": "har levt",
-          "2s": "har levt",
-          "3s": "har levt",
-          "1p": "har levt",
-          "2p": "har levt",
-          "3p": "har levt"
-        },
         "preteritum": {
           "1s": "levde",
           "2s": "levde",
@@ -7174,6 +7166,14 @@
           "1p": "levde",
           "2p": "levde",
           "3p": "levde"
+        },
+        "perfekt": {
+          "1s": "har levt",
+          "2s": "har levt",
+          "3s": "har levt",
+          "1p": "har levt",
+          "2p": "har levt",
+          "3p": "har levt"
         },
         "futurum": {
           "1s": "kommer att leva",
@@ -7267,14 +7267,6 @@
           "2p": "öppnar",
           "3p": "öppnar"
         },
-        "perfekt": {
-          "1s": "har öppnat",
-          "2s": "har öppnat",
-          "3s": "har öppnat",
-          "1p": "har öppnat",
-          "2p": "har öppnat",
-          "3p": "har öppnat"
-        },
         "preteritum": {
           "1s": "öppnade",
           "2s": "öppnade",
@@ -7282,6 +7274,14 @@
           "1p": "öppnade",
           "2p": "öppnade",
           "3p": "öppnade"
+        },
+        "perfekt": {
+          "1s": "har öppnat",
+          "2s": "har öppnat",
+          "3s": "har öppnat",
+          "1p": "har öppnat",
+          "2p": "har öppnat",
+          "3p": "har öppnat"
         },
         "futurum": {
           "1s": "kommer att öppna",
@@ -7419,14 +7419,6 @@
           "2p": "svarar",
           "3p": "svarar"
         },
-        "perfekt": {
-          "1s": "har svarat",
-          "2s": "har svarat",
-          "3s": "har svarat",
-          "1p": "har svarat",
-          "2p": "har svarat",
-          "3p": "har svarat"
-        },
         "preteritum": {
           "1s": "svarade",
           "2s": "svarade",
@@ -7434,6 +7426,14 @@
           "1p": "svarade",
           "2p": "svarade",
           "3p": "svarade"
+        },
+        "perfekt": {
+          "1s": "har svarat",
+          "2s": "har svarat",
+          "3s": "har svarat",
+          "1p": "har svarat",
+          "2p": "har svarat",
+          "3p": "har svarat"
         },
         "futurum": {
           "1s": "kommer att svara",
@@ -7535,14 +7535,6 @@
           "2p": "fattar",
           "3p": "fattar"
         },
-        "perfekt": {
-          "1s": "har fattat",
-          "2s": "har fattat",
-          "3s": "har fattat",
-          "1p": "har fattat",
-          "2p": "har fattat",
-          "3p": "har fattat"
-        },
         "preteritum": {
           "1s": "fattade",
           "2s": "fattade",
@@ -7550,6 +7542,14 @@
           "1p": "fattade",
           "2p": "fattade",
           "3p": "fattade"
+        },
+        "perfekt": {
+          "1s": "har fattat",
+          "2s": "har fattat",
+          "3s": "har fattat",
+          "1p": "har fattat",
+          "2p": "har fattat",
+          "3p": "har fattat"
         },
         "futurum": {
           "1s": "kommer att fatta",
@@ -7635,14 +7635,6 @@
           "2p": "fungerar",
           "3p": "fungerar"
         },
-        "perfekt": {
-          "1s": "har fungerat",
-          "2s": "har fungerat",
-          "3s": "har fungerat",
-          "1p": "har fungerat",
-          "2p": "har fungerat",
-          "3p": "har fungerat"
-        },
         "preteritum": {
           "1s": "fungerade",
           "2s": "fungerade",
@@ -7650,6 +7642,14 @@
           "1p": "fungerade",
           "2p": "fungerade",
           "3p": "fungerade"
+        },
+        "perfekt": {
+          "1s": "har fungerat",
+          "2s": "har fungerat",
+          "3s": "har fungerat",
+          "1p": "har fungerat",
+          "2p": "har fungerat",
+          "3p": "har fungerat"
         },
         "futurum": {
           "1s": "kommer att fungera",
@@ -7725,14 +7725,6 @@
           "2p": "ökar",
           "3p": "ökar"
         },
-        "perfekt": {
-          "1s": "har ökat",
-          "2s": "har ökat",
-          "3s": "har ökat",
-          "1p": "har ökat",
-          "2p": "har ökat",
-          "3p": "har ökat"
-        },
         "preteritum": {
           "1s": "ökade",
           "2s": "ökade",
@@ -7740,6 +7732,14 @@
           "1p": "ökade",
           "2p": "ökade",
           "3p": "ökade"
+        },
+        "perfekt": {
+          "1s": "har ökat",
+          "2s": "har ökat",
+          "3s": "har ökat",
+          "1p": "har ökat",
+          "2p": "har ökat",
+          "3p": "har ökat"
         },
         "futurum": {
           "1s": "kommer att öka",
@@ -7944,14 +7944,6 @@
           "2p": "inför",
           "3p": "inför"
         },
-        "perfekt": {
-          "1s": "har infört",
-          "2s": "har infört",
-          "3s": "har infört",
-          "1p": "har infört",
-          "2p": "har infört",
-          "3p": "har infört"
-        },
         "preteritum": {
           "1s": "införde",
           "2s": "införde",
@@ -7959,6 +7951,14 @@
           "1p": "införde",
           "2p": "införde",
           "3p": "införde"
+        },
+        "perfekt": {
+          "1s": "har infört",
+          "2s": "har infört",
+          "3s": "har infört",
+          "1p": "har infört",
+          "2p": "har infört",
+          "3p": "har infört"
         },
         "futurum": {
           "1s": "kommer att införa",
@@ -8075,14 +8075,6 @@
           "2p": "delar",
           "3p": "delar"
         },
-        "perfekt": {
-          "1s": "har delat",
-          "2s": "har delat",
-          "3s": "har delat",
-          "1p": "har delat",
-          "2p": "har delat",
-          "3p": "har delat"
-        },
         "preteritum": {
           "1s": "delade",
           "2s": "delade",
@@ -8090,6 +8082,14 @@
           "1p": "delade",
           "2p": "delade",
           "3p": "delade"
+        },
+        "perfekt": {
+          "1s": "har delat",
+          "2s": "har delat",
+          "3s": "har delat",
+          "1p": "har delat",
+          "2p": "har delat",
+          "3p": "har delat"
         },
         "futurum": {
           "1s": "kommer att dela",
@@ -8124,14 +8124,6 @@
           "2p": "bygger",
           "3p": "bygger"
         },
-        "perfekt": {
-          "1s": "har byggt",
-          "2s": "har byggt",
-          "3s": "har byggt",
-          "1p": "har byggt",
-          "2p": "har byggt",
-          "3p": "har byggt"
-        },
         "preteritum": {
           "1s": "byggde",
           "2s": "byggde",
@@ -8139,6 +8131,14 @@
           "1p": "byggde",
           "2p": "byggde",
           "3p": "byggde"
+        },
+        "perfekt": {
+          "1s": "har byggt",
+          "2s": "har byggt",
+          "3s": "har byggt",
+          "1p": "har byggt",
+          "2p": "har byggt",
+          "3p": "har byggt"
         },
         "futurum": {
           "1s": "kommer att bygga",
@@ -8228,14 +8228,6 @@
           "2p": "når",
           "3p": "når"
         },
-        "perfekt": {
-          "1s": "har nått",
-          "2s": "har nått",
-          "3s": "har nått",
-          "1p": "har nått",
-          "2p": "har nått",
-          "3p": "har nått"
-        },
         "preteritum": {
           "1s": "nådde",
           "2s": "nådde",
@@ -8243,6 +8235,14 @@
           "1p": "nådde",
           "2p": "nådde",
           "3p": "nådde"
+        },
+        "perfekt": {
+          "1s": "har nått",
+          "2s": "har nått",
+          "3s": "har nått",
+          "1p": "har nått",
+          "2p": "har nått",
+          "3p": "har nått"
         },
         "futurum": {
           "1s": "kommer att nå",
@@ -8577,14 +8577,6 @@
           "2p": "säljer",
           "3p": "säljer"
         },
-        "perfekt": {
-          "1s": "har sålt",
-          "2s": "har sålt",
-          "3s": "har sålt",
-          "1p": "har sålt",
-          "2p": "har sålt",
-          "3p": "har sålt"
-        },
         "preteritum": {
           "1s": "sålde",
           "2s": "sålde",
@@ -8592,6 +8584,14 @@
           "1p": "sålde",
           "2p": "sålde",
           "3p": "sålde"
+        },
+        "perfekt": {
+          "1s": "har sålt",
+          "2s": "har sålt",
+          "3s": "har sålt",
+          "1p": "har sålt",
+          "2p": "har sålt",
+          "3p": "har sålt"
         },
         "futurum": {
           "1s": "kommer att sälja",
@@ -8709,14 +8709,6 @@
           "2p": "sker",
           "3p": "sker"
         },
-        "perfekt": {
-          "1s": "har skett",
-          "2s": "har skett",
-          "3s": "har skett",
-          "1p": "har skett",
-          "2p": "har skett",
-          "3p": "har skett"
-        },
         "preteritum": {
           "1s": "skedde",
           "2s": "skedde",
@@ -8724,6 +8716,14 @@
           "1p": "skedde",
           "2p": "skedde",
           "3p": "skedde"
+        },
+        "perfekt": {
+          "1s": "har skett",
+          "2s": "har skett",
+          "3s": "har skett",
+          "1p": "har skett",
+          "2p": "har skett",
+          "3p": "har skett"
         },
         "futurum": {
           "1s": "kommer att ske",
@@ -8844,14 +8844,6 @@
           "2p": "ber",
           "3p": "ber"
         },
-        "perfekt": {
-          "1s": "har bett",
-          "2s": "har bett",
-          "3s": "har bett",
-          "1p": "har bett",
-          "2p": "har bett",
-          "3p": "har bett"
-        },
         "preteritum": {
           "1s": "bad",
           "2s": "bad",
@@ -8859,6 +8851,14 @@
           "1p": "bad",
           "2p": "bad",
           "3p": "bad"
+        },
+        "perfekt": {
+          "1s": "har bett",
+          "2s": "har bett",
+          "3s": "har bett",
+          "1p": "har bett",
+          "2p": "har bett",
+          "3p": "har bett"
         },
         "futurum": {
           "1s": "kommer att be",
@@ -8931,14 +8931,6 @@
           "2p": "innebär",
           "3p": "innebär"
         },
-        "perfekt": {
-          "1s": "har inneburit",
-          "2s": "har inneburit",
-          "3s": "har inneburit",
-          "1p": "har inneburit",
-          "2p": "har inneburit",
-          "3p": "har inneburit"
-        },
         "preteritum": {
           "1s": "innebar",
           "2s": "innebar",
@@ -8946,6 +8938,14 @@
           "1p": "innebar",
           "2p": "innebar",
           "3p": "innebar"
+        },
+        "perfekt": {
+          "1s": "har inneburit",
+          "2s": "har inneburit",
+          "3s": "har inneburit",
+          "1p": "har inneburit",
+          "2p": "har inneburit",
+          "3p": "har inneburit"
         },
         "futurum": {
           "1s": "kommer att innebära",
@@ -9012,14 +9012,6 @@
           "2p": "bryr er",
           "3p": "bryr sig"
         },
-        "perfekt": {
-          "1s": "har brytt mig",
-          "2s": "har brytt dig",
-          "3s": "har brytt sig",
-          "1p": "har brytt oss",
-          "2p": "har brytt er",
-          "3p": "har brytt sig"
-        },
         "preteritum": {
           "1s": "brydde mig",
           "2s": "brydde dig",
@@ -9027,6 +9019,14 @@
           "1p": "brydde oss",
           "2p": "brydde er",
           "3p": "brydde sig"
+        },
+        "perfekt": {
+          "1s": "har brytt mig",
+          "2s": "har brytt dig",
+          "3s": "har brytt sig",
+          "1p": "har brytt oss",
+          "2p": "har brytt er",
+          "3p": "har brytt sig"
         },
         "futurum": {
           "1s": "kommer att bry mig",
@@ -9460,14 +9460,6 @@
           "2p": "funkar",
           "3p": "funkar"
         },
-        "perfekt": {
-          "1s": "har funkat",
-          "2s": "har funkat",
-          "3s": "har funkat",
-          "1p": "har funkat",
-          "2p": "har funkat",
-          "3p": "har funkat"
-        },
         "preteritum": {
           "1s": "funkade",
           "2s": "funkade",
@@ -9475,6 +9467,14 @@
           "1p": "funkade",
           "2p": "funkade",
           "3p": "funkade"
+        },
+        "perfekt": {
+          "1s": "har funkat",
+          "2s": "har funkat",
+          "3s": "har funkat",
+          "1p": "har funkat",
+          "2p": "har funkat",
+          "3p": "har funkat"
         },
         "futurum": {
           "1s": "kommer att funka",
@@ -9667,14 +9667,6 @@
           "2p": "saknar",
           "3p": "saknar"
         },
-        "perfekt": {
-          "1s": "har saknat",
-          "2s": "har saknat",
-          "3s": "har saknat",
-          "1p": "har saknat",
-          "2p": "har saknat",
-          "3p": "har saknat"
-        },
         "preteritum": {
           "1s": "saknade",
           "2s": "saknade",
@@ -9682,6 +9674,14 @@
           "1p": "saknade",
           "2p": "saknade",
           "3p": "saknade"
+        },
+        "perfekt": {
+          "1s": "har saknat",
+          "2s": "har saknat",
+          "3s": "har saknat",
+          "1p": "har saknat",
+          "2p": "har saknat",
+          "3p": "har saknat"
         },
         "futurum": {
           "1s": "kommer att sakna",
@@ -9937,14 +9937,6 @@
           "2p": "förlorar",
           "3p": "förlorar"
         },
-        "perfekt": {
-          "1s": "har förlorat",
-          "2s": "har förlorat",
-          "3s": "har förlorat",
-          "1p": "har förlorat",
-          "2p": "har förlorat",
-          "3p": "har förlorat"
-        },
         "preteritum": {
           "1s": "förlorade",
           "2s": "förlorade",
@@ -9952,6 +9944,14 @@
           "1p": "förlorade",
           "2p": "förlorade",
           "3p": "förlorade"
+        },
+        "perfekt": {
+          "1s": "har förlorat",
+          "2s": "har förlorat",
+          "3s": "har förlorat",
+          "1p": "har förlorat",
+          "2p": "har förlorat",
+          "3p": "har förlorat"
         },
         "futurum": {
           "1s": "kommer att förlora",
@@ -10028,14 +10028,6 @@
           "2p": "inser",
           "3p": "inser"
         },
-        "perfekt": {
-          "1s": "har insett",
-          "2s": "har insett",
-          "3s": "har insett",
-          "1p": "har insett",
-          "2p": "har insett",
-          "3p": "har insett"
-        },
         "preteritum": {
           "1s": "insåg",
           "2s": "insåg",
@@ -10043,6 +10035,14 @@
           "1p": "insåg",
           "2p": "insåg",
           "3p": "insåg"
+        },
+        "perfekt": {
+          "1s": "har insett",
+          "2s": "har insett",
+          "3s": "har insett",
+          "1p": "har insett",
+          "2p": "har insett",
+          "3p": "har insett"
         },
         "futurum": {
           "1s": "kommer att inse",
@@ -10091,14 +10091,6 @@
           "2p": "släpper",
           "3p": "släpper"
         },
-        "perfekt": {
-          "1s": "har släppt",
-          "2s": "har släppt",
-          "3s": "har släppt",
-          "1p": "har släppt",
-          "2p": "har släppt",
-          "3p": "har släppt"
-        },
         "preteritum": {
           "1s": "släppte",
           "2s": "släppte",
@@ -10106,6 +10098,14 @@
           "1p": "släppte",
           "2p": "släppte",
           "3p": "släppte"
+        },
+        "perfekt": {
+          "1s": "har släppt",
+          "2s": "har släppt",
+          "3s": "har släppt",
+          "1p": "har släppt",
+          "2p": "har släppt",
+          "3p": "har släppt"
         },
         "futurum": {
           "1s": "kommer att släppa",
@@ -10309,14 +10309,6 @@
           "2p": "startar",
           "3p": "startar"
         },
-        "perfekt": {
-          "1s": "har startat",
-          "2s": "har startat",
-          "3s": "har startat",
-          "1p": "har startat",
-          "2p": "har startat",
-          "3p": "har startat"
-        },
         "preteritum": {
           "1s": "startade",
           "2s": "startade",
@@ -10324,6 +10316,14 @@
           "1p": "startade",
           "2p": "startade",
           "3p": "startade"
+        },
+        "perfekt": {
+          "1s": "har startat",
+          "2s": "har startat",
+          "3s": "har startat",
+          "1p": "har startat",
+          "2p": "har startat",
+          "3p": "har startat"
         },
         "futurum": {
           "1s": "kommer att starta",
@@ -10365,14 +10365,6 @@
           "2p": "framför",
           "3p": "framför"
         },
-        "perfekt": {
-          "1s": "har framfört",
-          "2s": "har framfört",
-          "3s": "har framfört",
-          "1p": "har framfört",
-          "2p": "har framfört",
-          "3p": "har framfört"
-        },
         "preteritum": {
           "1s": "framförde",
           "2s": "framförde",
@@ -10380,6 +10372,14 @@
           "1p": "framförde",
           "2p": "framförde",
           "3p": "framförde"
+        },
+        "perfekt": {
+          "1s": "har framfört",
+          "2s": "har framfört",
+          "3s": "har framfört",
+          "1p": "har framfört",
+          "2p": "har framfört",
+          "3p": "har framfört"
         },
         "futurum": {
           "1s": "kommer att framföra",
@@ -10493,14 +10493,6 @@
           "2p": "växer",
           "3p": "växer"
         },
-        "perfekt": {
-          "1s": "har vuxit",
-          "2s": "har vuxit",
-          "3s": "har vuxit",
-          "1p": "har vuxit",
-          "2p": "har vuxit",
-          "3p": "har vuxit"
-        },
         "preteritum": {
           "1s": "växte",
           "2s": "växte",
@@ -10508,6 +10500,14 @@
           "1p": "växte",
           "2p": "växte",
           "3p": "växte"
+        },
+        "perfekt": {
+          "1s": "har vuxit",
+          "2s": "har vuxit",
+          "3s": "har vuxit",
+          "1p": "har vuxit",
+          "2p": "har vuxit",
+          "3p": "har vuxit"
         },
         "futurum": {
           "1s": "kommer att växa",
@@ -10563,14 +10563,6 @@
           "2p": "löser",
           "3p": "löser"
         },
-        "perfekt": {
-          "1s": "har löst",
-          "2s": "har löst",
-          "3s": "har löst",
-          "1p": "har löst",
-          "2p": "har löst",
-          "3p": "har löst"
-        },
         "preteritum": {
           "1s": "löste",
           "2s": "löste",
@@ -10578,6 +10570,14 @@
           "1p": "löste",
           "2p": "löste",
           "3p": "löste"
+        },
+        "perfekt": {
+          "1s": "har löst",
+          "2s": "har löst",
+          "3s": "har löst",
+          "1p": "har löst",
+          "2p": "har löst",
+          "3p": "har löst"
         },
         "futurum": {
           "1s": "kommer att lösa",
@@ -10707,14 +10707,6 @@
           "2p": "hatar",
           "3p": "hatar"
         },
-        "perfekt": {
-          "1s": "har hatat",
-          "2s": "har hatat",
-          "3s": "har hatat",
-          "1p": "har hatat",
-          "2p": "har hatat",
-          "3p": "har hatat"
-        },
         "preteritum": {
           "1s": "hatade",
           "2s": "hatade",
@@ -10722,6 +10714,14 @@
           "1p": "hatade",
           "2p": "hatade",
           "3p": "hatade"
+        },
+        "perfekt": {
+          "1s": "har hatat",
+          "2s": "har hatat",
+          "3s": "har hatat",
+          "1p": "har hatat",
+          "2p": "har hatat",
+          "3p": "har hatat"
         },
         "futurum": {
           "1s": "kommer att hata",
@@ -10784,14 +10784,6 @@
           "2p": "räcker",
           "3p": "räcker"
         },
-        "perfekt": {
-          "1s": "har räckt",
-          "2s": "har räckt",
-          "3s": "har räckt",
-          "1p": "har räckt",
-          "2p": "har räckt",
-          "3p": "har räckt"
-        },
         "preteritum": {
           "1s": "räckte",
           "2s": "räckte",
@@ -10799,6 +10791,14 @@
           "1p": "räckte",
           "2p": "räckte",
           "3p": "räckte"
+        },
+        "perfekt": {
+          "1s": "har räckt",
+          "2s": "har räckt",
+          "3s": "har räckt",
+          "1p": "har räckt",
+          "2p": "har räckt",
+          "3p": "har räckt"
         },
         "futurum": {
           "1s": "kommer att räcka",
@@ -10833,14 +10833,6 @@
           "2p": "stämmer",
           "3p": "stämmer"
         },
-        "perfekt": {
-          "1s": "har stämt",
-          "2s": "har stämt",
-          "3s": "har stämt",
-          "1p": "har stämt",
-          "2p": "har stämt",
-          "3p": "har stämt"
-        },
         "preteritum": {
           "1s": "stämde",
           "2s": "stämde",
@@ -10848,6 +10840,14 @@
           "1p": "stämde",
           "2p": "stämde",
           "3p": "stämde"
+        },
+        "perfekt": {
+          "1s": "har stämt",
+          "2s": "har stämt",
+          "3s": "har stämt",
+          "1p": "har stämt",
+          "2p": "har stämt",
+          "3p": "har stämt"
         },
         "futurum": {
           "1s": "kommer att stämma",
@@ -10882,14 +10882,6 @@
           "2p": "ändrar",
           "3p": "ändrar"
         },
-        "perfekt": {
-          "1s": "har ändrat",
-          "2s": "har ändrat",
-          "3s": "har ändrat",
-          "1p": "har ändrat",
-          "2p": "har ändrat",
-          "3p": "har ändrat"
-        },
         "preteritum": {
           "1s": "ändrade",
           "2s": "ändrade",
@@ -10897,6 +10889,14 @@
           "1p": "ändrade",
           "2p": "ändrade",
           "3p": "ändrade"
+        },
+        "perfekt": {
+          "1s": "har ändrat",
+          "2s": "har ändrat",
+          "3s": "har ändrat",
+          "1p": "har ändrat",
+          "2p": "har ändrat",
+          "3p": "har ändrat"
         },
         "futurum": {
           "1s": "kommer att ändra",
@@ -10959,14 +10959,6 @@
           "2p": "hänger",
           "3p": "hänger"
         },
-        "perfekt": {
-          "1s": "har hängt",
-          "2s": "har hängt",
-          "3s": "har hängt",
-          "1p": "har hängt",
-          "2p": "har hängt",
-          "3p": "har hängt"
-        },
         "preteritum": {
           "1s": "hängde",
           "2s": "hängde",
@@ -10974,6 +10966,14 @@
           "1p": "hängde",
           "2p": "hängde",
           "3p": "hängde"
+        },
+        "perfekt": {
+          "1s": "har hängt",
+          "2s": "har hängt",
+          "3s": "har hängt",
+          "1p": "har hängt",
+          "2p": "har hängt",
+          "3p": "har hängt"
         },
         "futurum": {
           "1s": "kommer att hänga",
@@ -11278,14 +11278,6 @@
           "2p": "kräver",
           "3p": "kräver"
         },
-        "perfekt": {
-          "1s": "har krävt",
-          "2s": "har krävt",
-          "3s": "har krävt",
-          "1p": "har krävt",
-          "2p": "har krävt",
-          "3p": "har krävt"
-        },
         "preteritum": {
           "1s": "krävde",
           "2s": "krävde",
@@ -11293,6 +11285,14 @@
           "1p": "krävde",
           "2p": "krävde",
           "3p": "krävde"
+        },
+        "perfekt": {
+          "1s": "har krävt",
+          "2s": "har krävt",
+          "3s": "har krävt",
+          "1p": "har krävt",
+          "2p": "har krävt",
+          "3p": "har krävt"
         },
         "futurum": {
           "1s": "kommer att kräva",
@@ -11327,14 +11327,6 @@
           "2p": "fixar",
           "3p": "fixar"
         },
-        "perfekt": {
-          "1s": "har fixat",
-          "2s": "har fixat",
-          "3s": "har fixat",
-          "1p": "har fixat",
-          "2p": "har fixat",
-          "3p": "har fixat"
-        },
         "preteritum": {
           "1s": "fixade",
           "2s": "fixade",
@@ -11342,6 +11334,14 @@
           "1p": "fixade",
           "2p": "fixade",
           "3p": "fixade"
+        },
+        "perfekt": {
+          "1s": "har fixat",
+          "2s": "har fixat",
+          "3s": "har fixat",
+          "1p": "har fixat",
+          "2p": "har fixat",
+          "3p": "har fixat"
         },
         "futurum": {
           "1s": "kommer att fixa",
@@ -11427,14 +11427,6 @@
           "2p": "snackar",
           "3p": "snackar"
         },
-        "perfekt": {
-          "1s": "har snackat",
-          "2s": "har snackat",
-          "3s": "har snackat",
-          "1p": "har snackat",
-          "2p": "har snackat",
-          "3p": "har snackat"
-        },
         "preteritum": {
           "1s": "snackade",
           "2s": "snackade",
@@ -11442,6 +11434,14 @@
           "1p": "snackade",
           "2p": "snackade",
           "3p": "snackade"
+        },
+        "perfekt": {
+          "1s": "har snackat",
+          "2s": "har snackat",
+          "3s": "har snackat",
+          "1p": "har snackat",
+          "2p": "har snackat",
+          "3p": "har snackat"
         },
         "futurum": {
           "1s": "kommer att snacka",
@@ -11615,14 +11615,6 @@
           "2p": "räknar",
           "3p": "räknar"
         },
-        "perfekt": {
-          "1s": "har räknat",
-          "2s": "har räknat",
-          "3s": "har räknat",
-          "1p": "har räknat",
-          "2p": "har räknat",
-          "3p": "har räknat"
-        },
         "preteritum": {
           "1s": "räknade",
           "2s": "räknade",
@@ -11630,6 +11622,14 @@
           "1p": "räknade",
           "2p": "räknade",
           "3p": "räknade"
+        },
+        "perfekt": {
+          "1s": "har räknat",
+          "2s": "har räknat",
+          "3s": "har räknat",
+          "1p": "har räknat",
+          "2p": "har räknat",
+          "3p": "har räknat"
         },
         "futurum": {
           "1s": "kommer att räkna",
@@ -11695,14 +11695,6 @@
           "2p": "antar",
           "3p": "antar"
         },
-        "perfekt": {
-          "1s": "har antagit",
-          "2s": "har antagit",
-          "3s": "har antagit",
-          "1p": "har antagit",
-          "2p": "har antagit",
-          "3p": "har antagit"
-        },
         "preteritum": {
           "1s": "antog",
           "2s": "antog",
@@ -11710,6 +11702,14 @@
           "1p": "antog",
           "2p": "antog",
           "3p": "antog"
+        },
+        "perfekt": {
+          "1s": "har antagit",
+          "2s": "har antagit",
+          "3s": "har antagit",
+          "1p": "har antagit",
+          "2p": "har antagit",
+          "3p": "har antagit"
         },
         "futurum": {
           "1s": "kommer att anta",
@@ -11744,14 +11744,6 @@
           "2p": "missar",
           "3p": "missar"
         },
-        "perfekt": {
-          "1s": "har missat",
-          "2s": "har missat",
-          "3s": "har missat",
-          "1p": "har missat",
-          "2p": "har missat",
-          "3p": "har missat"
-        },
         "preteritum": {
           "1s": "missade",
           "2s": "missade",
@@ -11759,6 +11751,14 @@
           "1p": "missade",
           "2p": "missade",
           "3p": "missade"
+        },
+        "perfekt": {
+          "1s": "har missat",
+          "2s": "har missat",
+          "3s": "har missat",
+          "1p": "har missat",
+          "2p": "har missat",
+          "3p": "har missat"
         },
         "futurum": {
           "1s": "kommer att missa",
@@ -11836,14 +11836,6 @@
           "2p": "passar",
           "3p": "passar"
         },
-        "perfekt": {
-          "1s": "har passat",
-          "2s": "har passat",
-          "3s": "har passat",
-          "1p": "har passat",
-          "2p": "har passat",
-          "3p": "har passat"
-        },
         "preteritum": {
           "1s": "passade",
           "2s": "passade",
@@ -11851,6 +11843,14 @@
           "1p": "passade",
           "2p": "passade",
           "3p": "passade"
+        },
+        "perfekt": {
+          "1s": "har passat",
+          "2s": "har passat",
+          "3s": "har passat",
+          "1p": "har passat",
+          "2p": "har passat",
+          "3p": "har passat"
         },
         "futurum": {
           "1s": "kommer att passa",
@@ -11943,14 +11943,6 @@
           "2p": "minskar",
           "3p": "minskar"
         },
-        "perfekt": {
-          "1s": "har minskat",
-          "2s": "har minskat",
-          "3s": "har minskat",
-          "1p": "har minskat",
-          "2p": "har minskat",
-          "3p": "har minskat"
-        },
         "preteritum": {
           "1s": "minskade",
           "2s": "minskade",
@@ -11958,6 +11950,14 @@
           "1p": "minskade",
           "2p": "minskade",
           "3p": "minskade"
+        },
+        "perfekt": {
+          "1s": "har minskat",
+          "2s": "har minskat",
+          "3s": "har minskat",
+          "1p": "har minskat",
+          "2p": "har minskat",
+          "3p": "har minskat"
         },
         "futurum": {
           "1s": "kommer att minska",
@@ -11992,14 +11992,6 @@
           "2p": "kostar",
           "3p": "kostar"
         },
-        "perfekt": {
-          "1s": "har kostat",
-          "2s": "har kostat",
-          "3s": "har kostat",
-          "1p": "har kostat",
-          "2p": "har kostat",
-          "3p": "har kostat"
-        },
         "preteritum": {
           "1s": "kostade",
           "2s": "kostade",
@@ -12007,6 +11999,14 @@
           "1p": "kostade",
           "2p": "kostade",
           "3p": "kostade"
+        },
+        "perfekt": {
+          "1s": "har kostat",
+          "2s": "har kostat",
+          "3s": "har kostat",
+          "1p": "har kostat",
+          "2p": "har kostat",
+          "3p": "har kostat"
         },
         "futurum": {
           "1s": "kommer att kosta",
@@ -12069,14 +12069,6 @@
           "2p": "leder",
           "3p": "leder"
         },
-        "perfekt": {
-          "1s": "har lett",
-          "2s": "har lett",
-          "3s": "har lett",
-          "1p": "har lett",
-          "2p": "har lett",
-          "3p": "har lett"
-        },
         "preteritum": {
           "1s": "ledde",
           "2s": "ledde",
@@ -12084,6 +12076,14 @@
           "1p": "ledde",
           "2p": "ledde",
           "3p": "ledde"
+        },
+        "perfekt": {
+          "1s": "har lett",
+          "2s": "har lett",
+          "3s": "har lett",
+          "1p": "har lett",
+          "2p": "har lett",
+          "3p": "har lett"
         },
         "futurum": {
           "1s": "kommer att leda",
@@ -12118,14 +12118,6 @@
           "2p": "stoppar",
           "3p": "stoppar"
         },
-        "perfekt": {
-          "1s": "har stoppat",
-          "2s": "har stoppat",
-          "3s": "har stoppat",
-          "1p": "har stoppat",
-          "2p": "har stoppat",
-          "3p": "har stoppat"
-        },
         "preteritum": {
           "1s": "stoppade",
           "2s": "stoppade",
@@ -12133,6 +12125,14 @@
           "1p": "stoppade",
           "2p": "stoppade",
           "3p": "stoppade"
+        },
+        "perfekt": {
+          "1s": "har stoppat",
+          "2s": "har stoppat",
+          "3s": "har stoppat",
+          "1p": "har stoppat",
+          "2p": "har stoppat",
+          "3p": "har stoppat"
         },
         "futurum": {
           "1s": "kommer att stoppa",
@@ -12184,14 +12184,6 @@
           "2p": "räddar",
           "3p": "räddar"
         },
-        "perfekt": {
-          "1s": "har räddat",
-          "2s": "har räddat",
-          "3s": "har räddat",
-          "1p": "har räddat",
-          "2p": "har räddat",
-          "3p": "har räddat"
-        },
         "preteritum": {
           "1s": "räddade",
           "2s": "räddade",
@@ -12199,6 +12191,14 @@
           "1p": "räddade",
           "2p": "räddade",
           "3p": "räddade"
+        },
+        "perfekt": {
+          "1s": "har räddat",
+          "2s": "har räddat",
+          "3s": "har räddat",
+          "1p": "har räddat",
+          "2p": "har räddat",
+          "3p": "har räddat"
         },
         "futurum": {
           "1s": "kommer att rädda",
@@ -12240,14 +12240,6 @@
           "2p": "fyller",
           "3p": "fyller"
         },
-        "perfekt": {
-          "1s": "har fyllt",
-          "2s": "har fyllt",
-          "3s": "har fyllt",
-          "1p": "har fyllt",
-          "2p": "har fyllt",
-          "3p": "har fyllt"
-        },
         "preteritum": {
           "1s": "fyllde",
           "2s": "fyllde",
@@ -12255,6 +12247,14 @@
           "1p": "fyllde",
           "2p": "fyllde",
           "3p": "fyllde"
+        },
+        "perfekt": {
+          "1s": "har fyllt",
+          "2s": "har fyllt",
+          "3s": "har fyllt",
+          "1p": "har fyllt",
+          "2p": "har fyllt",
+          "3p": "har fyllt"
         },
         "futurum": {
           "1s": "kommer att fylla",
@@ -12303,14 +12303,6 @@
           "2p": "försvinner",
           "3p": "försvinner"
         },
-        "perfekt": {
-          "1s": "har försvunnit",
-          "2s": "har försvunnit",
-          "3s": "har försvunnit",
-          "1p": "har försvunnit",
-          "2p": "har försvunnit",
-          "3p": "har försvunnit"
-        },
         "preteritum": {
           "1s": "försvann",
           "2s": "försvann",
@@ -12318,6 +12310,14 @@
           "1p": "försvann",
           "2p": "försvann",
           "3p": "försvann"
+        },
+        "perfekt": {
+          "1s": "har försvunnit",
+          "2s": "har försvunnit",
+          "3s": "har försvunnit",
+          "1p": "har försvunnit",
+          "2p": "har försvunnit",
+          "3p": "har försvunnit"
         },
         "futurum": {
           "1s": "kommer att försvinna",
@@ -12352,14 +12352,6 @@
           "2p": "dödar",
           "3p": "dödar"
         },
-        "perfekt": {
-          "1s": "har dödat",
-          "2s": "har dödat",
-          "3s": "har dödat",
-          "1p": "har dödat",
-          "2p": "har dödat",
-          "3p": "har dödat"
-        },
         "preteritum": {
           "1s": "dödade",
           "2s": "dödade",
@@ -12367,6 +12359,14 @@
           "1p": "dödade",
           "2p": "dödade",
           "3p": "dödade"
+        },
+        "perfekt": {
+          "1s": "har dödat",
+          "2s": "har dödat",
+          "3s": "har dödat",
+          "1p": "har dödat",
+          "2p": "har dödat",
+          "3p": "har dödat"
         },
         "futurum": {
           "1s": "kommer att döda",
@@ -12511,14 +12511,6 @@
           "2p": "skaffar",
           "3p": "skaffar"
         },
-        "perfekt": {
-          "1s": "har skaffat",
-          "2s": "har skaffat",
-          "3s": "har skaffat",
-          "1p": "har skaffat",
-          "2p": "har skaffat",
-          "3p": "har skaffat"
-        },
         "preteritum": {
           "1s": "skaffade",
           "2s": "skaffade",
@@ -12526,6 +12518,14 @@
           "1p": "skaffade",
           "2p": "skaffade",
           "3p": "skaffade"
+        },
+        "perfekt": {
+          "1s": "har skaffat",
+          "2s": "har skaffat",
+          "3s": "har skaffat",
+          "1p": "har skaffat",
+          "2p": "har skaffat",
+          "3p": "har skaffat"
         },
         "futurum": {
           "1s": "kommer att skaffa",
@@ -12731,14 +12731,6 @@
           "2p": "testar",
           "3p": "testar"
         },
-        "perfekt": {
-          "1s": "har testat",
-          "2s": "har testat",
-          "3s": "har testat",
-          "1p": "har testat",
-          "2p": "har testat",
-          "3p": "har testat"
-        },
         "preteritum": {
           "1s": "testade",
           "2s": "testade",
@@ -12746,6 +12738,14 @@
           "1p": "testade",
           "2p": "testade",
           "3p": "testade"
+        },
+        "perfekt": {
+          "1s": "har testat",
+          "2s": "har testat",
+          "3s": "har testat",
+          "1p": "har testat",
+          "2p": "har testat",
+          "3p": "har testat"
         },
         "futurum": {
           "1s": "kommer att testa",
@@ -12961,14 +12961,6 @@
           "2p": "funderar",
           "3p": "funderar"
         },
-        "perfekt": {
-          "1s": "har funderat",
-          "2s": "har funderat",
-          "3s": "har funderat",
-          "1p": "har funderat",
-          "2p": "har funderat",
-          "3p": "har funderat"
-        },
         "preteritum": {
           "1s": "funderade",
           "2s": "funderade",
@@ -12976,6 +12968,14 @@
           "1p": "funderade",
           "2p": "funderade",
           "3p": "funderade"
+        },
+        "perfekt": {
+          "1s": "har funderat",
+          "2s": "har funderat",
+          "3s": "har funderat",
+          "1p": "har funderat",
+          "2p": "har funderat",
+          "3p": "har funderat"
         },
         "futurum": {
           "1s": "kommer att fundera",
@@ -13085,14 +13085,6 @@
           "2p": "vänder",
           "3p": "vänder"
         },
-        "perfekt": {
-          "1s": "har vänt",
-          "2s": "har vänt",
-          "3s": "har vänt",
-          "1p": "har vänt",
-          "2p": "har vänt",
-          "3p": "har vänt"
-        },
         "preteritum": {
           "1s": "vände",
           "2s": "vände",
@@ -13100,6 +13092,14 @@
           "1p": "vände",
           "2p": "vände",
           "3p": "vände"
+        },
+        "perfekt": {
+          "1s": "har vänt",
+          "2s": "har vänt",
+          "3s": "har vänt",
+          "1p": "har vänt",
+          "2p": "har vänt",
+          "3p": "har vänt"
         },
         "futurum": {
           "1s": "kommer att vända",
@@ -13148,14 +13148,6 @@
           "2p": "möter",
           "3p": "möter"
         },
-        "perfekt": {
-          "1s": "har mött",
-          "2s": "har mött",
-          "3s": "har mött",
-          "1p": "har mött",
-          "2p": "har mött",
-          "3p": "har mött"
-        },
         "preteritum": {
           "1s": "mötte",
           "2s": "mötte",
@@ -13163,6 +13155,14 @@
           "1p": "mötte",
           "2p": "mötte",
           "3p": "mötte"
+        },
+        "perfekt": {
+          "1s": "har mött",
+          "2s": "har mött",
+          "3s": "har mött",
+          "1p": "har mött",
+          "2p": "har mött",
+          "3p": "har mött"
         },
         "futurum": {
           "1s": "kommer att möta",
@@ -13197,14 +13197,6 @@
           "2p": "vaknar",
           "3p": "vaknar"
         },
-        "perfekt": {
-          "1s": "har vaknat",
-          "2s": "har vaknat",
-          "3s": "har vaknat",
-          "1p": "har vaknat",
-          "2p": "har vaknat",
-          "3p": "har vaknat"
-        },
         "preteritum": {
           "1s": "vaknade",
           "2s": "vaknade",
@@ -13212,6 +13204,14 @@
           "1p": "vaknade",
           "2p": "vaknade",
           "3p": "vaknade"
+        },
+        "perfekt": {
+          "1s": "har vaknat",
+          "2s": "har vaknat",
+          "3s": "har vaknat",
+          "1p": "har vaknat",
+          "2p": "har vaknat",
+          "3p": "har vaknat"
         },
         "futurum": {
           "1s": "kommer att vakna",
@@ -13283,14 +13283,6 @@
           "2p": "faller",
           "3p": "faller"
         },
-        "perfekt": {
-          "1s": "har fallit",
-          "2s": "har fallit",
-          "3s": "har fallit",
-          "1p": "har fallit",
-          "2p": "har fallit",
-          "3p": "har fallit"
-        },
         "preteritum": {
           "1s": "föll",
           "2s": "föll",
@@ -13298,6 +13290,14 @@
           "1p": "föll",
           "2p": "föll",
           "3p": "föll"
+        },
+        "perfekt": {
+          "1s": "har fallit",
+          "2s": "har fallit",
+          "3s": "har fallit",
+          "1p": "har fallit",
+          "2p": "har fallit",
+          "3p": "har fallit"
         },
         "futurum": {
           "1s": "kommer att falla",
@@ -13332,14 +13332,6 @@
           "2p": "beror",
           "3p": "beror"
         },
-        "perfekt": {
-          "1s": "har berott",
-          "2s": "har berott",
-          "3s": "har berott",
-          "1p": "har berott",
-          "2p": "har berott",
-          "3p": "har berott"
-        },
         "preteritum": {
           "1s": "berodde",
           "2s": "berodde",
@@ -13347,6 +13339,14 @@
           "1p": "berodde",
           "2p": "berodde",
           "3p": "berodde"
+        },
+        "perfekt": {
+          "1s": "har berott",
+          "2s": "har berott",
+          "3s": "har berott",
+          "1p": "har berott",
+          "2p": "har berott",
+          "3p": "har berott"
         },
         "futurum": {
           "1s": "kommer att bero",
@@ -13381,14 +13381,6 @@
           "2p": "bjuder",
           "3p": "bjuder"
         },
-        "perfekt": {
-          "1s": "har bjudit",
-          "2s": "har bjudit",
-          "3s": "har bjudit",
-          "1p": "har bjudit",
-          "2p": "har bjudit",
-          "3p": "har bjudit"
-        },
         "preteritum": {
           "1s": "bjöd",
           "2s": "bjöd",
@@ -13396,6 +13388,14 @@
           "1p": "bjöd",
           "2p": "bjöd",
           "3p": "bjöd"
+        },
+        "perfekt": {
+          "1s": "har bjudit",
+          "2s": "har bjudit",
+          "3s": "har bjudit",
+          "1p": "har bjudit",
+          "2p": "har bjudit",
+          "3p": "har bjudit"
         },
         "futurum": {
           "1s": "kommer att bjuda",
@@ -13430,14 +13430,6 @@
           "2p": "bryter",
           "3p": "bryter"
         },
-        "perfekt": {
-          "1s": "har brutit",
-          "2s": "har brutit",
-          "3s": "har brutit",
-          "1p": "har brutit",
-          "2p": "har brutit",
-          "3p": "har brutit"
-        },
         "preteritum": {
           "1s": "bröt",
           "2s": "bröt",
@@ -13445,6 +13437,14 @@
           "1p": "bröt",
           "2p": "bröt",
           "3p": "bröt"
+        },
+        "perfekt": {
+          "1s": "har brutit",
+          "2s": "har brutit",
+          "3s": "har brutit",
+          "1p": "har brutit",
+          "2p": "har brutit",
+          "3p": "har brutit"
         },
         "futurum": {
           "1s": "kommer att bryta",
@@ -13510,14 +13510,6 @@
           "2p": "hoppar",
           "3p": "hoppar"
         },
-        "perfekt": {
-          "1s": "har hoppat",
-          "2s": "har hoppat",
-          "3s": "har hoppat",
-          "1p": "har hoppat",
-          "2p": "har hoppat",
-          "3p": "har hoppat"
-        },
         "preteritum": {
           "1s": "hoppade",
           "2s": "hoppade",
@@ -13525,6 +13517,14 @@
           "1p": "hoppade",
           "2p": "hoppade",
           "3p": "hoppade"
+        },
+        "perfekt": {
+          "1s": "har hoppat",
+          "2s": "har hoppat",
+          "3s": "har hoppat",
+          "1p": "har hoppat",
+          "2p": "har hoppat",
+          "3p": "har hoppat"
         },
         "futurum": {
           "1s": "kommer att hoppa",
@@ -13759,14 +13759,6 @@
           "2p": "hamnar",
           "3p": "hamnar"
         },
-        "perfekt": {
-          "1s": "har hamnat",
-          "2s": "har hamnat",
-          "3s": "har hamnat",
-          "1p": "har hamnat",
-          "2p": "har hamnat",
-          "3p": "har hamnat"
-        },
         "preteritum": {
           "1s": "hamnade",
           "2s": "hamnade",
@@ -13774,6 +13766,14 @@
           "1p": "hamnade",
           "2p": "hamnade",
           "3p": "hamnade"
+        },
+        "perfekt": {
+          "1s": "har hamnat",
+          "2s": "har hamnat",
+          "3s": "har hamnat",
+          "1p": "har hamnat",
+          "2p": "har hamnat",
+          "3p": "har hamnat"
         },
         "futurum": {
           "1s": "kommer att hamna",
@@ -13873,14 +13873,6 @@
           "2p": "äger",
           "3p": "äger"
         },
-        "perfekt": {
-          "1s": "har ägt",
-          "2s": "har ägt",
-          "3s": "har ägt",
-          "1p": "har ägt",
-          "2p": "har ägt",
-          "3p": "har ägt"
-        },
         "preteritum": {
           "1s": "ägde",
           "2s": "ägde",
@@ -13888,6 +13880,14 @@
           "1p": "ägde",
           "2p": "ägde",
           "3p": "ägde"
+        },
+        "perfekt": {
+          "1s": "har ägt",
+          "2s": "har ägt",
+          "3s": "har ägt",
+          "1p": "har ägt",
+          "2p": "har ägt",
+          "3p": "har ägt"
         },
         "futurum": {
           "1s": "kommer att äga",
@@ -14054,14 +14054,6 @@
           "2p": "tackar",
           "3p": "tackar"
         },
-        "perfekt": {
-          "1s": "har tackat",
-          "2s": "har tackat",
-          "3s": "har tackat",
-          "1p": "har tackat",
-          "2p": "har tackat",
-          "3p": "har tackat"
-        },
         "preteritum": {
           "1s": "tackade",
           "2s": "tackade",
@@ -14069,6 +14061,14 @@
           "1p": "tackade",
           "2p": "tackade",
           "3p": "tackade"
+        },
+        "perfekt": {
+          "1s": "har tackat",
+          "2s": "har tackat",
+          "3s": "har tackat",
+          "1p": "har tackat",
+          "2p": "har tackat",
+          "3p": "har tackat"
         },
         "futurum": {
           "1s": "kommer att tacka",
@@ -14124,14 +14124,6 @@
           "2p": "hämtar",
           "3p": "hämtar"
         },
-        "perfekt": {
-          "1s": "har hämtat",
-          "2s": "har hämtat",
-          "3s": "har hämtat",
-          "1p": "har hämtat",
-          "2p": "har hämtat",
-          "3p": "har hämtat"
-        },
         "preteritum": {
           "1s": "hämtade",
           "2s": "hämtade",
@@ -14139,6 +14131,14 @@
           "1p": "hämtade",
           "2p": "hämtade",
           "3p": "hämtade"
+        },
+        "perfekt": {
+          "1s": "har hämtat",
+          "2s": "har hämtat",
+          "3s": "har hämtat",
+          "1p": "har hämtat",
+          "2p": "har hämtat",
+          "3p": "har hämtat"
         },
         "futurum": {
           "1s": "kommer att hämta",
@@ -14223,14 +14223,6 @@
           "2p": "ingår",
           "3p": "ingår"
         },
-        "perfekt": {
-          "1s": "har ingått",
-          "2s": "har ingått",
-          "3s": "har ingått",
-          "1p": "har ingått",
-          "2p": "har ingått",
-          "3p": "har ingått"
-        },
         "preteritum": {
           "1s": "ingick",
           "2s": "ingick",
@@ -14238,6 +14230,14 @@
           "1p": "ingick",
           "2p": "ingick",
           "3p": "ingick"
+        },
+        "perfekt": {
+          "1s": "har ingått",
+          "2s": "har ingått",
+          "3s": "har ingått",
+          "1p": "har ingått",
+          "2p": "har ingått",
+          "3p": "har ingått"
         },
         "futurum": {
           "1s": "kommer att ingå",
@@ -14573,14 +14573,6 @@
           "2p": "kastar",
           "3p": "kastar"
         },
-        "perfekt": {
-          "1s": "har kastat",
-          "2s": "har kastat",
-          "3s": "har kastat",
-          "1p": "har kastat",
-          "2p": "har kastat",
-          "3p": "har kastat"
-        },
         "preteritum": {
           "1s": "kastade",
           "2s": "kastade",
@@ -14588,6 +14580,14 @@
           "1p": "kastade",
           "2p": "kastade",
           "3p": "kastade"
+        },
+        "perfekt": {
+          "1s": "har kastat",
+          "2s": "har kastat",
+          "3s": "har kastat",
+          "1p": "har kastat",
+          "2p": "har kastat",
+          "3p": "har kastat"
         },
         "futurum": {
           "1s": "kommer att kasta",
@@ -14810,14 +14810,6 @@
           "2p": "tar reda på",
           "3p": "tar reda på"
         },
-        "perfekt": {
-          "1s": "har tagit reda på",
-          "2s": "har tagit reda på",
-          "3s": "har tagit reda på",
-          "1p": "har tagit reda på",
-          "2p": "har tagit reda på",
-          "3p": "har tagit reda på"
-        },
         "preteritum": {
           "1s": "tog reda på",
           "2s": "tog reda på",
@@ -14825,6 +14817,14 @@
           "1p": "tog reda på",
           "2p": "tog reda på",
           "3p": "tog reda på"
+        },
+        "perfekt": {
+          "1s": "har tagit reda på",
+          "2s": "har tagit reda på",
+          "3s": "har tagit reda på",
+          "1p": "har tagit reda på",
+          "2p": "har tagit reda på",
+          "3p": "har tagit reda på"
         },
         "futurum": {
           "1s": "kommer att ta reda på",
@@ -14917,14 +14917,6 @@
           "2p": "tappar",
           "3p": "tappar"
         },
-        "perfekt": {
-          "1s": "har tappat",
-          "2s": "har tappat",
-          "3s": "har tappat",
-          "1p": "har tappat",
-          "2p": "har tappat",
-          "3p": "har tappat"
-        },
         "preteritum": {
           "1s": "tappade",
           "2s": "tappade",
@@ -14932,6 +14924,14 @@
           "1p": "tappade",
           "2p": "tappade",
           "3p": "tappade"
+        },
+        "perfekt": {
+          "1s": "har tappat",
+          "2s": "har tappat",
+          "3s": "har tappat",
+          "1p": "har tappat",
+          "2p": "har tappat",
+          "3p": "har tappat"
         },
         "futurum": {
           "1s": "kommer att tappa",
@@ -15117,14 +15117,6 @@
           "2p": "tränar",
           "3p": "tränar"
         },
-        "perfekt": {
-          "1s": "har tränat",
-          "2s": "har tränat",
-          "3s": "har tränat",
-          "1p": "har tränat",
-          "2p": "har tränat",
-          "3p": "har tränat"
-        },
         "preteritum": {
           "1s": "tränade",
           "2s": "tränade",
@@ -15132,6 +15124,14 @@
           "1p": "tränade",
           "2p": "tränade",
           "3p": "tränade"
+        },
+        "perfekt": {
+          "1s": "har tränat",
+          "2s": "har tränat",
+          "3s": "har tränat",
+          "1p": "har tränat",
+          "2p": "har tränat",
+          "3p": "har tränat"
         },
         "futurum": {
           "1s": "kommer att träna",
@@ -15227,14 +15227,6 @@
           "2p": "märker",
           "3p": "märker"
         },
-        "perfekt": {
-          "1s": "har märkt",
-          "2s": "har märkt",
-          "3s": "har märkt",
-          "1p": "har märkt",
-          "2p": "har märkt",
-          "3p": "har märkt"
-        },
         "preteritum": {
           "1s": "märkte",
           "2s": "märkte",
@@ -15242,6 +15234,14 @@
           "1p": "märkte",
           "2p": "märkte",
           "3p": "märkte"
+        },
+        "perfekt": {
+          "1s": "har märkt",
+          "2s": "har märkt",
+          "3s": "har märkt",
+          "1p": "har märkt",
+          "2p": "har märkt",
+          "3p": "har märkt"
         },
         "futurum": {
           "1s": "kommer att märka",
@@ -15314,14 +15314,6 @@
           "2p": "stänger",
           "3p": "stänger"
         },
-        "perfekt": {
-          "1s": "har stängt",
-          "2s": "har stängt",
-          "3s": "har stängt",
-          "1p": "har stängt",
-          "2p": "har stängt",
-          "3p": "har stängt"
-        },
         "preteritum": {
           "1s": "stängde",
           "2s": "stängde",
@@ -15329,6 +15321,14 @@
           "1p": "stängde",
           "2p": "stängde",
           "3p": "stängde"
+        },
+        "perfekt": {
+          "1s": "har stängt",
+          "2s": "har stängt",
+          "3s": "har stängt",
+          "1p": "har stängt",
+          "2p": "har stängt",
+          "3p": "har stängt"
         },
         "futurum": {
           "1s": "kommer att stänga",
@@ -15470,14 +15470,6 @@
           "2p": "rör",
           "3p": "rör"
         },
-        "perfekt": {
-          "1s": "har rört",
-          "2s": "har rört",
-          "3s": "har rört",
-          "1p": "har rört",
-          "2p": "har rört",
-          "3p": "har rört"
-        },
         "preteritum": {
           "1s": "rörde",
           "2s": "rörde",
@@ -15485,6 +15477,14 @@
           "1p": "rörde",
           "2p": "rörde",
           "3p": "rörde"
+        },
+        "perfekt": {
+          "1s": "har rört",
+          "2s": "har rört",
+          "3s": "har rört",
+          "1p": "har rört",
+          "2p": "har rört",
+          "3p": "har rört"
         },
         "futurum": {
           "1s": "kommer att röra",
@@ -15533,14 +15533,6 @@
           "2p": "förstör",
           "3p": "förstör"
         },
-        "perfekt": {
-          "1s": "har förstört",
-          "2s": "har förstört",
-          "3s": "har förstört",
-          "1p": "har förstört",
-          "2p": "har förstört",
-          "3p": "har förstört"
-        },
         "preteritum": {
           "1s": "förstörde",
           "2s": "förstörde",
@@ -15548,6 +15540,14 @@
           "1p": "förstörde",
           "2p": "förstörde",
           "3p": "förstörde"
+        },
+        "perfekt": {
+          "1s": "har förstört",
+          "2s": "har förstört",
+          "3s": "har förstört",
+          "1p": "har förstört",
+          "2p": "har förstört",
+          "3p": "har förstört"
         },
         "futurum": {
           "1s": "kommer att förstöra",
@@ -15603,14 +15603,6 @@
           "2p": "skjuter",
           "3p": "skjuter"
         },
-        "perfekt": {
-          "1s": "har skjutit",
-          "2s": "har skjutit",
-          "3s": "har skjutit",
-          "1p": "har skjutit",
-          "2p": "har skjutit",
-          "3p": "har skjutit"
-        },
         "preteritum": {
           "1s": "sköt",
           "2s": "sköt",
@@ -15618,6 +15610,14 @@
           "1p": "sköt",
           "2p": "sköt",
           "3p": "sköt"
+        },
+        "perfekt": {
+          "1s": "har skjutit",
+          "2s": "har skjutit",
+          "3s": "har skjutit",
+          "1p": "har skjutit",
+          "2p": "har skjutit",
+          "3p": "har skjutit"
         },
         "futurum": {
           "1s": "kommer att skjuta",
@@ -15684,14 +15684,6 @@
           "2p": "dyker upp",
           "3p": "dyker upp"
         },
-        "perfekt": {
-          "1s": "har dykt upp",
-          "2s": "har dykt upp",
-          "3s": "har dykt upp",
-          "1p": "har dykt upp",
-          "2p": "har dykt upp",
-          "3p": "har dykt upp"
-        },
         "preteritum": {
           "1s": "dök upp",
           "2s": "dök upp",
@@ -15699,6 +15691,14 @@
           "1p": "dök upp",
           "2p": "dök upp",
           "3p": "dök upp"
+        },
+        "perfekt": {
+          "1s": "har dykt upp",
+          "2s": "har dykt upp",
+          "3s": "har dykt upp",
+          "1p": "har dykt upp",
+          "2p": "har dykt upp",
+          "3p": "har dykt upp"
         },
         "futurum": {
           "1s": "kommer att dyka upp",
@@ -15752,14 +15752,6 @@
           "2p": "finner",
           "3p": "finner"
         },
-        "perfekt": {
-          "1s": "har funnit",
-          "2s": "har funnit",
-          "3s": "har funnit",
-          "1p": "har funnit",
-          "2p": "har funnit",
-          "3p": "har funnit"
-        },
         "preteritum": {
           "1s": "fann",
           "2s": "fann",
@@ -15767,6 +15759,14 @@
           "1p": "fann",
           "2p": "fann",
           "3p": "fann"
+        },
+        "perfekt": {
+          "1s": "har funnit",
+          "2s": "har funnit",
+          "3s": "har funnit",
+          "1p": "har funnit",
+          "2p": "har funnit",
+          "3p": "har funnit"
         },
         "futurum": {
           "1s": "kommer att finna",
@@ -15947,14 +15947,6 @@
           "2p": "ljuger",
           "3p": "ljuger"
         },
-        "perfekt": {
-          "1s": "har ljugit",
-          "2s": "har ljugit",
-          "3s": "har ljugit",
-          "1p": "har ljugit",
-          "2p": "har ljugit",
-          "3p": "har ljugit"
-        },
         "preteritum": {
           "1s": "ljög",
           "2s": "ljög",
@@ -15962,6 +15954,14 @@
           "1p": "ljög",
           "2p": "ljög",
           "3p": "ljög"
+        },
+        "perfekt": {
+          "1s": "har ljugit",
+          "2s": "har ljugit",
+          "3s": "har ljugit",
+          "1p": "har ljugit",
+          "2p": "har ljugit",
+          "3p": "har ljugit"
         },
         "futurum": {
           "1s": "kommer att ljuga",
@@ -16038,14 +16038,6 @@
           "2p": "består",
           "3p": "består"
         },
-        "perfekt": {
-          "1s": "har bestått",
-          "2s": "har bestått",
-          "3s": "har bestått",
-          "1p": "har bestått",
-          "2p": "har bestått",
-          "3p": "har bestått"
-        },
         "preteritum": {
           "1s": "bestod",
           "2s": "bestod",
@@ -16053,6 +16045,14 @@
           "1p": "bestod",
           "2p": "bestod",
           "3p": "bestod"
+        },
+        "perfekt": {
+          "1s": "har bestått",
+          "2s": "har bestått",
+          "3s": "har bestått",
+          "1p": "har bestått",
+          "2p": "har bestått",
+          "3p": "har bestått"
         },
         "futurum": {
           "1s": "kommer att bestå",
@@ -16087,14 +16087,6 @@
           "2p": "diskuterar",
           "3p": "diskuterar"
         },
-        "perfekt": {
-          "1s": "har diskuterat",
-          "2s": "har diskuterat",
-          "3s": "har diskuterat",
-          "1p": "har diskuterat",
-          "2p": "har diskuterat",
-          "3p": "har diskuterat"
-        },
         "preteritum": {
           "1s": "diskuterade",
           "2s": "diskuterade",
@@ -16102,6 +16094,14 @@
           "1p": "diskuterade",
           "2p": "diskuterade",
           "3p": "diskuterade"
+        },
+        "perfekt": {
+          "1s": "har diskuterat",
+          "2s": "har diskuterat",
+          "3s": "har diskuterat",
+          "1p": "har diskuterat",
+          "2p": "har diskuterat",
+          "3p": "har diskuterat"
         },
         "futurum": {
           "1s": "kommer att diskutera",
@@ -16136,14 +16136,6 @@
           "2p": "skrattar",
           "3p": "skrattar"
         },
-        "perfekt": {
-          "1s": "har skrattat",
-          "2s": "har skrattat",
-          "3s": "har skrattat",
-          "1p": "har skrattat",
-          "2p": "har skrattat",
-          "3p": "har skrattat"
-        },
         "preteritum": {
           "1s": "skrattade",
           "2s": "skrattade",
@@ -16151,6 +16143,14 @@
           "1p": "skrattade",
           "2p": "skrattade",
           "3p": "skrattade"
+        },
+        "perfekt": {
+          "1s": "har skrattat",
+          "2s": "har skrattat",
+          "3s": "har skrattat",
+          "1p": "har skrattat",
+          "2p": "har skrattat",
+          "3p": "har skrattat"
         },
         "futurum": {
           "1s": "kommer att skratta",
@@ -16201,14 +16201,6 @@
           "2p": "styr",
           "3p": "styr"
         },
-        "perfekt": {
-          "1s": "har styrt",
-          "2s": "har styrt",
-          "3s": "har styrt",
-          "1p": "har styrt",
-          "2p": "har styrt",
-          "3p": "har styrt"
-        },
         "preteritum": {
           "1s": "styrde",
           "2s": "styrde",
@@ -16216,6 +16208,14 @@
           "1p": "styrde",
           "2p": "styrde",
           "3p": "styrde"
+        },
+        "perfekt": {
+          "1s": "har styrt",
+          "2s": "har styrt",
+          "3s": "har styrt",
+          "1p": "har styrt",
+          "2p": "har styrt",
+          "3p": "har styrt"
         },
         "futurum": {
           "1s": "kommer att styra",
@@ -16250,14 +16250,6 @@
           "2p": "skyddar",
           "3p": "skyddar"
         },
-        "perfekt": {
-          "1s": "har skyddat",
-          "2s": "har skyddat",
-          "3s": "har skyddat",
-          "1p": "har skyddat",
-          "2p": "har skyddat",
-          "3p": "har skyddat"
-        },
         "preteritum": {
           "1s": "skyddade",
           "2s": "skyddade",
@@ -16265,6 +16257,14 @@
           "1p": "skyddade",
           "2p": "skyddade",
           "3p": "skyddade"
+        },
+        "perfekt": {
+          "1s": "har skyddat",
+          "2s": "har skyddat",
+          "3s": "har skyddat",
+          "1p": "har skyddat",
+          "2p": "har skyddat",
+          "3p": "har skyddat"
         },
         "futurum": {
           "1s": "kommer att skydda",
@@ -16327,14 +16327,6 @@
           "2p": "planerar",
           "3p": "planerar"
         },
-        "perfekt": {
-          "1s": "har planerat",
-          "2s": "har planerat",
-          "3s": "har planerat",
-          "1p": "har planerat",
-          "2p": "har planerat",
-          "3p": "har planerat"
-        },
         "preteritum": {
           "1s": "planerade",
           "2s": "planerade",
@@ -16342,6 +16334,14 @@
           "1p": "planerade",
           "2p": "planerade",
           "3p": "planerade"
+        },
+        "perfekt": {
+          "1s": "har planerat",
+          "2s": "har planerat",
+          "3s": "har planerat",
+          "1p": "har planerat",
+          "2p": "har planerat",
+          "3p": "har planerat"
         },
         "futurum": {
           "1s": "kommer att planera",
@@ -16418,14 +16418,6 @@
           "2p": "tillhör",
           "3p": "tillhör"
         },
-        "perfekt": {
-          "1s": "har tillhört",
-          "2s": "har tillhört",
-          "3s": "har tillhört",
-          "1p": "har tillhört",
-          "2p": "har tillhört",
-          "3p": "har tillhört"
-        },
         "preteritum": {
           "1s": "tillhörde",
           "2s": "tillhörde",
@@ -16433,6 +16425,14 @@
           "1p": "tillhörde",
           "2p": "tillhörde",
           "3p": "tillhörde"
+        },
+        "perfekt": {
+          "1s": "har tillhört",
+          "2s": "har tillhört",
+          "3s": "har tillhört",
+          "1p": "har tillhört",
+          "2p": "har tillhört",
+          "3p": "har tillhört"
         },
         "futurum": {
           "1s": "kommer att tillhöra",
@@ -16784,14 +16784,6 @@
           "2p": "plockar",
           "3p": "plockar"
         },
-        "perfekt": {
-          "1s": "har plockat",
-          "2s": "har plockat",
-          "3s": "har plockat",
-          "1p": "har plockat",
-          "2p": "har plockat",
-          "3p": "har plockat"
-        },
         "preteritum": {
           "1s": "plockade",
           "2s": "plockade",
@@ -16799,6 +16791,14 @@
           "1p": "plockade",
           "2p": "plockade",
           "3p": "plockade"
+        },
+        "perfekt": {
+          "1s": "har plockat",
+          "2s": "har plockat",
+          "3s": "har plockat",
+          "1p": "har plockat",
+          "2p": "har plockat",
+          "3p": "har plockat"
         },
         "futurum": {
           "1s": "kommer att plocka",
@@ -16889,14 +16889,6 @@
           "2p": "bidrar",
           "3p": "bidrar"
         },
-        "perfekt": {
-          "1s": "har bidragit",
-          "2s": "har bidragit",
-          "3s": "har bidragit",
-          "1p": "har bidragit",
-          "2p": "har bidragit",
-          "3p": "har bidragit"
-        },
         "preteritum": {
           "1s": "bidrog",
           "2s": "bidrog",
@@ -16904,6 +16896,14 @@
           "1p": "bidrog",
           "2p": "bidrog",
           "3p": "bidrog"
+        },
+        "perfekt": {
+          "1s": "har bidragit",
+          "2s": "har bidragit",
+          "3s": "har bidragit",
+          "1p": "har bidragit",
+          "2p": "har bidragit",
+          "3p": "har bidragit"
         },
         "futurum": {
           "1s": "kommer att bidra",
@@ -17087,14 +17087,6 @@
           "2p": "upplever",
           "3p": "upplever"
         },
-        "perfekt": {
-          "1s": "har upplevt",
-          "2s": "har upplevt",
-          "3s": "har upplevt",
-          "1p": "har upplevt",
-          "2p": "har upplevt",
-          "3p": "har upplevt"
-        },
         "preteritum": {
           "1s": "upplevde",
           "2s": "upplevde",
@@ -17102,6 +17094,14 @@
           "1p": "upplevde",
           "2p": "upplevde",
           "3p": "upplevde"
+        },
+        "perfekt": {
+          "1s": "har upplevt",
+          "2s": "har upplevt",
+          "3s": "har upplevt",
+          "1p": "har upplevt",
+          "2p": "har upplevt",
+          "3p": "har upplevt"
         },
         "futurum": {
           "1s": "kommer att uppleva",
@@ -17136,14 +17136,6 @@
           "2p": "innehåller",
           "3p": "innehåller"
         },
-        "perfekt": {
-          "1s": "har innehållit",
-          "2s": "har innehållit",
-          "3s": "har innehållit",
-          "1p": "har innehållit",
-          "2p": "har innehållit",
-          "3p": "har innehållit"
-        },
         "preteritum": {
           "1s": "innehöll",
           "2s": "innehöll",
@@ -17151,6 +17143,14 @@
           "1p": "innehöll",
           "2p": "innehöll",
           "3p": "innehöll"
+        },
+        "perfekt": {
+          "1s": "har innehållit",
+          "2s": "har innehållit",
+          "3s": "har innehållit",
+          "1p": "har innehållit",
+          "2p": "har innehållit",
+          "3p": "har innehållit"
         },
         "futurum": {
           "1s": "kommer att innehålla",
@@ -17360,14 +17360,6 @@
           "2p": "skriker",
           "3p": "skriker"
         },
-        "perfekt": {
-          "1s": "har skrikit",
-          "2s": "har skrikit",
-          "3s": "har skrikit",
-          "1p": "har skrikit",
-          "2p": "har skrikit",
-          "3p": "har skrikit"
-        },
         "preteritum": {
           "1s": "skrek",
           "2s": "skrek",
@@ -17375,6 +17367,14 @@
           "1p": "skrek",
           "2p": "skrek",
           "3p": "skrek"
+        },
+        "perfekt": {
+          "1s": "har skrikit",
+          "2s": "har skrikit",
+          "3s": "har skrikit",
+          "1p": "har skrikit",
+          "2p": "har skrikit",
+          "3p": "har skrikit"
         },
         "futurum": {
           "1s": "kommer att skrika",
@@ -17459,14 +17459,6 @@
           "2p": "leker",
           "3p": "leker"
         },
-        "perfekt": {
-          "1s": "har lekt",
-          "2s": "har lekt",
-          "3s": "har lekt",
-          "1p": "har lekt",
-          "2p": "har lekt",
-          "3p": "har lekt"
-        },
         "preteritum": {
           "1s": "lekte",
           "2s": "lekte",
@@ -17474,6 +17466,14 @@
           "1p": "lekte",
           "2p": "lekte",
           "3p": "lekte"
+        },
+        "perfekt": {
+          "1s": "har lekt",
+          "2s": "har lekt",
+          "3s": "har lekt",
+          "1p": "har lekt",
+          "2p": "har lekt",
+          "3p": "har lekt"
         },
         "futurum": {
           "1s": "kommer att leka",
@@ -17508,14 +17508,6 @@
           "2p": "provar",
           "3p": "provar"
         },
-        "perfekt": {
-          "1s": "har provat",
-          "2s": "har provat",
-          "3s": "har provat",
-          "1p": "har provat",
-          "2p": "har provat",
-          "3p": "har provat"
-        },
         "preteritum": {
           "1s": "provade",
           "2s": "provade",
@@ -17523,6 +17515,14 @@
           "1p": "provade",
           "2p": "provade",
           "3p": "provade"
+        },
+        "perfekt": {
+          "1s": "har provat",
+          "2s": "har provat",
+          "3s": "har provat",
+          "1p": "har provat",
+          "2p": "har provat",
+          "3p": "har provat"
         },
         "futurum": {
           "1s": "kommer att prova",
@@ -17664,14 +17664,6 @@
           "2p": "gissar",
           "3p": "gissar"
         },
-        "perfekt": {
-          "1s": "har gissat",
-          "2s": "har gissat",
-          "3s": "har gissat",
-          "1p": "har gissat",
-          "2p": "har gissat",
-          "3p": "har gissat"
-        },
         "preteritum": {
           "1s": "gissade",
           "2s": "gissade",
@@ -17679,6 +17671,14 @@
           "1p": "gissade",
           "2p": "gissade",
           "3p": "gissade"
+        },
+        "perfekt": {
+          "1s": "har gissat",
+          "2s": "har gissat",
+          "3s": "har gissat",
+          "1p": "har gissat",
+          "2p": "har gissat",
+          "3p": "har gissat"
         },
         "futurum": {
           "1s": "kommer att gissa",
@@ -17741,14 +17741,6 @@
           "2p": "beskriver",
           "3p": "beskriver"
         },
-        "perfekt": {
-          "1s": "har beskrivit",
-          "2s": "har beskrivit",
-          "3s": "har beskrivit",
-          "1p": "har beskrivit",
-          "2p": "har beskrivit",
-          "3p": "har beskrivit"
-        },
         "preteritum": {
           "1s": "beskrev",
           "2s": "beskrev",
@@ -17756,6 +17748,14 @@
           "1p": "beskrev",
           "2p": "beskrev",
           "3p": "beskrev"
+        },
+        "perfekt": {
+          "1s": "har beskrivit",
+          "2s": "har beskrivit",
+          "3s": "har beskrivit",
+          "1p": "har beskrivit",
+          "2p": "har beskrivit",
+          "3p": "har beskrivit"
         },
         "futurum": {
           "1s": "kommer att beskriva",
@@ -17947,14 +17947,6 @@
           "2p": "deltar",
           "3p": "deltar"
         },
-        "perfekt": {
-          "1s": "har deltagit",
-          "2s": "har deltagit",
-          "3s": "har deltagit",
-          "1p": "har deltagit",
-          "2p": "har deltagit",
-          "3p": "har deltagit"
-        },
         "preteritum": {
           "1s": "deltog",
           "2s": "deltog",
@@ -17962,6 +17954,14 @@
           "1p": "deltog",
           "2p": "deltog",
           "3p": "deltog"
+        },
+        "perfekt": {
+          "1s": "har deltagit",
+          "2s": "har deltagit",
+          "3s": "har deltagit",
+          "1p": "har deltagit",
+          "2p": "har deltagit",
+          "3p": "har deltagit"
         },
         "futurum": {
           "1s": "kommer att delta",
@@ -18291,14 +18291,6 @@
           "2p": "hanterar",
           "3p": "hanterar"
         },
-        "perfekt": {
-          "1s": "har hanterat",
-          "2s": "har hanterat",
-          "3s": "har hanterat",
-          "1p": "har hanterat",
-          "2p": "har hanterat",
-          "3p": "har hanterat"
-        },
         "preteritum": {
           "1s": "hanterade",
           "2s": "hanterade",
@@ -18306,6 +18298,14 @@
           "1p": "hanterade",
           "2p": "hanterade",
           "3p": "hanterade"
+        },
+        "perfekt": {
+          "1s": "har hanterat",
+          "2s": "har hanterat",
+          "3s": "har hanterat",
+          "1p": "har hanterat",
+          "2p": "har hanterat",
+          "3p": "har hanterat"
         },
         "futurum": {
           "1s": "kommer att hantera",
@@ -18371,14 +18371,6 @@
           "2p": "satsar",
           "3p": "satsar"
         },
-        "perfekt": {
-          "1s": "har satsat",
-          "2s": "har satsat",
-          "3s": "har satsat",
-          "1p": "har satsat",
-          "2p": "har satsat",
-          "3p": "har satsat"
-        },
         "preteritum": {
           "1s": "satsade",
           "2s": "satsade",
@@ -18386,6 +18378,14 @@
           "1p": "satsade",
           "2p": "satsade",
           "3p": "satsade"
+        },
+        "perfekt": {
+          "1s": "har satsat",
+          "2s": "har satsat",
+          "3s": "har satsat",
+          "1p": "har satsat",
+          "2p": "har satsat",
+          "3p": "har satsat"
         },
         "futurum": {
           "1s": "kommer att satsa",
@@ -18499,14 +18499,6 @@
           "2p": "laddar",
           "3p": "laddar"
         },
-        "perfekt": {
-          "1s": "har laddat",
-          "2s": "har laddat",
-          "3s": "har laddat",
-          "1p": "har laddat",
-          "2p": "har laddat",
-          "3p": "har laddat"
-        },
         "preteritum": {
           "1s": "laddade",
           "2s": "laddade",
@@ -18514,6 +18506,14 @@
           "1p": "laddade",
           "2p": "laddade",
           "3p": "laddade"
+        },
+        "perfekt": {
+          "1s": "har laddat",
+          "2s": "har laddat",
+          "3s": "har laddat",
+          "1p": "har laddat",
+          "2p": "har laddat",
+          "3p": "har laddat"
         },
         "futurum": {
           "1s": "kommer att ladda",
@@ -18548,14 +18548,6 @@
           "2p": "besöker",
           "3p": "besöker"
         },
-        "perfekt": {
-          "1s": "har besökt",
-          "2s": "har besökt",
-          "3s": "har besökt",
-          "1p": "har besökt",
-          "2p": "har besökt",
-          "3p": "har besökt"
-        },
         "preteritum": {
           "1s": "besökte",
           "2s": "besökte",
@@ -18563,6 +18555,14 @@
           "1p": "besökte",
           "2p": "besökte",
           "3p": "besökte"
+        },
+        "perfekt": {
+          "1s": "har besökt",
+          "2s": "har besökt",
+          "3s": "har besökt",
+          "1p": "har besökt",
+          "2p": "har besökt",
+          "3p": "har besökt"
         },
         "futurum": {
           "1s": "kommer att besöka",
@@ -18640,14 +18640,6 @@
           "2p": "nämner",
           "3p": "nämner"
         },
-        "perfekt": {
-          "1s": "har nämnt",
-          "2s": "har nämnt",
-          "3s": "har nämnt",
-          "1p": "har nämnt",
-          "2p": "har nämnt",
-          "3p": "har nämnt"
-        },
         "preteritum": {
           "1s": "nämnde",
           "2s": "nämnde",
@@ -18655,6 +18647,14 @@
           "1p": "nämnde",
           "2p": "nämnde",
           "3p": "nämnde"
+        },
+        "perfekt": {
+          "1s": "har nämnt",
+          "2s": "har nämnt",
+          "3s": "har nämnt",
+          "1p": "har nämnt",
+          "2p": "har nämnt",
+          "3p": "har nämnt"
         },
         "futurum": {
           "1s": "kommer att nämna",
@@ -18689,14 +18689,6 @@
           "2p": "vägrar",
           "3p": "vägrar"
         },
-        "perfekt": {
-          "1s": "har vägrat",
-          "2s": "har vägrat",
-          "3s": "har vägrat",
-          "1p": "har vägrat",
-          "2p": "har vägrat",
-          "3p": "har vägrat"
-        },
         "preteritum": {
           "1s": "vägrade",
           "2s": "vägrade",
@@ -18704,6 +18696,14 @@
           "1p": "vägrade",
           "2p": "vägrade",
           "3p": "vägrade"
+        },
+        "perfekt": {
+          "1s": "har vägrat",
+          "2s": "har vägrat",
+          "3s": "har vägrat",
+          "1p": "har vägrat",
+          "2p": "har vägrat",
+          "3p": "har vägrat"
         },
         "futurum": {
           "1s": "kommer att vägra",
@@ -18738,14 +18738,6 @@
           "2p": "trycker",
           "3p": "trycker"
         },
-        "perfekt": {
-          "1s": "har tryckt",
-          "2s": "har tryckt",
-          "3s": "har tryckt",
-          "1p": "har tryckt",
-          "2p": "har tryckt",
-          "3p": "har tryckt"
-        },
         "preteritum": {
           "1s": "tryckte",
           "2s": "tryckte",
@@ -18753,6 +18745,14 @@
           "1p": "tryckte",
           "2p": "tryckte",
           "3p": "tryckte"
+        },
+        "perfekt": {
+          "1s": "har tryckt",
+          "2s": "har tryckt",
+          "3s": "har tryckt",
+          "1p": "har tryckt",
+          "2p": "har tryckt",
+          "3p": "har tryckt"
         },
         "futurum": {
           "1s": "kommer att trycka",
@@ -18957,14 +18957,6 @@
           "2p": "erbjuder",
           "3p": "erbjuder"
         },
-        "perfekt": {
-          "1s": "har erbjudit",
-          "2s": "har erbjudit",
-          "3s": "har erbjudit",
-          "1p": "har erbjudit",
-          "2p": "har erbjudit",
-          "3p": "har erbjudit"
-        },
         "preteritum": {
           "1s": "erbjöd",
           "2s": "erbjöd",
@@ -18972,6 +18964,14 @@
           "1p": "erbjöd",
           "2p": "erbjöd",
           "3p": "erbjöd"
+        },
+        "perfekt": {
+          "1s": "har erbjudit",
+          "2s": "har erbjudit",
+          "3s": "har erbjudit",
+          "1p": "har erbjudit",
+          "2p": "har erbjudit",
+          "3p": "har erbjudit"
         },
         "futurum": {
           "1s": "kommer att erbjuda",
@@ -19019,14 +19019,6 @@
           "2p": "förtjänar",
           "3p": "förtjänar"
         },
-        "perfekt": {
-          "1s": "har förtjänat",
-          "2s": "har förtjänat",
-          "3s": "har förtjänat",
-          "1p": "har förtjänat",
-          "2p": "har förtjänat",
-          "3p": "har förtjänat"
-        },
         "preteritum": {
           "1s": "förtjänade",
           "2s": "förtjänade",
@@ -19034,6 +19026,14 @@
           "1p": "förtjänade",
           "2p": "förtjänade",
           "3p": "förtjänade"
+        },
+        "perfekt": {
+          "1s": "har förtjänat",
+          "2s": "har förtjänat",
+          "3s": "har förtjänat",
+          "1p": "har förtjänat",
+          "2p": "har förtjänat",
+          "3p": "har förtjänat"
         },
         "futurum": {
           "1s": "kommer att förtjäna",
@@ -19082,14 +19082,6 @@
           "2p": "utför",
           "3p": "utför"
         },
-        "perfekt": {
-          "1s": "har utfört",
-          "2s": "har utfört",
-          "3s": "har utfört",
-          "1p": "har utfört",
-          "2p": "har utfört",
-          "3p": "har utfört"
-        },
         "preteritum": {
           "1s": "utförde",
           "2s": "utförde",
@@ -19097,6 +19089,14 @@
           "1p": "utförde",
           "2p": "utförde",
           "3p": "utförde"
+        },
+        "perfekt": {
+          "1s": "har utfört",
+          "2s": "har utfört",
+          "3s": "har utfört",
+          "1p": "har utfört",
+          "2p": "har utfört",
+          "3p": "har utfört"
         },
         "futurum": {
           "1s": "kommer att utföra",
@@ -19234,14 +19234,6 @@
           "2p": "flyr",
           "3p": "flyr"
         },
-        "perfekt": {
-          "1s": "har flytt",
-          "2s": "har flytt",
-          "3s": "har flytt",
-          "1p": "har flytt",
-          "2p": "har flytt",
-          "3p": "har flytt"
-        },
         "preteritum": {
           "1s": "flydde",
           "2s": "flydde",
@@ -19249,6 +19241,14 @@
           "1p": "flydde",
           "2p": "flydde",
           "3p": "flydde"
+        },
+        "perfekt": {
+          "1s": "har flytt",
+          "2s": "har flytt",
+          "3s": "har flytt",
+          "1p": "har flytt",
+          "2p": "har flytt",
+          "3p": "har flytt"
         },
         "futurum": {
           "1s": "kommer att fly",
@@ -19283,14 +19283,6 @@
           "2p": "samlar",
           "3p": "samlar"
         },
-        "perfekt": {
-          "1s": "har samlat",
-          "2s": "har samlat",
-          "3s": "har samlat",
-          "1p": "har samlat",
-          "2p": "har samlat",
-          "3p": "har samlat"
-        },
         "preteritum": {
           "1s": "samlade",
           "2s": "samlade",
@@ -19298,6 +19290,14 @@
           "1p": "samlade",
           "2p": "samlade",
           "3p": "samlade"
+        },
+        "perfekt": {
+          "1s": "har samlat",
+          "2s": "har samlat",
+          "3s": "har samlat",
+          "1p": "har samlat",
+          "2p": "har samlat",
+          "3p": "har samlat"
         },
         "futurum": {
           "1s": "kommer att samla",
@@ -19388,14 +19388,6 @@
           "2p": "utvecklar",
           "3p": "utvecklar"
         },
-        "perfekt": {
-          "1s": "har utvecklat",
-          "2s": "har utvecklat",
-          "3s": "har utvecklat",
-          "1p": "har utvecklat",
-          "2p": "har utvecklat",
-          "3p": "har utvecklat"
-        },
         "preteritum": {
           "1s": "utvecklade",
           "2s": "utvecklade",
@@ -19403,6 +19395,14 @@
           "1p": "utvecklade",
           "2p": "utvecklade",
           "3p": "utvecklade"
+        },
+        "perfekt": {
+          "1s": "har utvecklat",
+          "2s": "har utvecklat",
+          "3s": "har utvecklat",
+          "1p": "har utvecklat",
+          "2p": "har utvecklat",
+          "3p": "har utvecklat"
         },
         "futurum": {
           "1s": "kommer att utveckla",
@@ -19666,14 +19666,6 @@
           "2p": "kämpar",
           "3p": "kämpar"
         },
-        "perfekt": {
-          "1s": "har kämpat",
-          "2s": "har kämpat",
-          "3s": "har kämpat",
-          "1p": "har kämpat",
-          "2p": "har kämpat",
-          "3p": "har kämpat"
-        },
         "preteritum": {
           "1s": "kämpade",
           "2s": "kämpade",
@@ -19681,6 +19673,14 @@
           "1p": "kämpade",
           "2p": "kämpade",
           "3p": "kämpade"
+        },
+        "perfekt": {
+          "1s": "har kämpat",
+          "2s": "har kämpat",
+          "3s": "har kämpat",
+          "1p": "har kämpat",
+          "2p": "har kämpat",
+          "3p": "har kämpat"
         },
         "futurum": {
           "1s": "kommer att kämpa",
@@ -19729,14 +19729,6 @@
           "2p": "accepterar",
           "3p": "accepterar"
         },
-        "perfekt": {
-          "1s": "har accepterat",
-          "2s": "har accepterat",
-          "3s": "har accepterat",
-          "1p": "har accepterat",
-          "2p": "har accepterat",
-          "3p": "har accepterat"
-        },
         "preteritum": {
           "1s": "accepterade",
           "2s": "accepterade",
@@ -19744,6 +19736,14 @@
           "1p": "accepterade",
           "2p": "accepterade",
           "3p": "accepterade"
+        },
+        "perfekt": {
+          "1s": "har accepterat",
+          "2s": "har accepterat",
+          "3s": "har accepterat",
+          "1p": "har accepterat",
+          "2p": "har accepterat",
+          "3p": "har accepterat"
         },
         "futurum": {
           "1s": "kommer att acceptera",
@@ -19886,14 +19886,6 @@
           "2p": "röker",
           "3p": "röker"
         },
-        "perfekt": {
-          "1s": "har rökt",
-          "2s": "har rökt",
-          "3s": "har rökt",
-          "1p": "har rökt",
-          "2p": "har rökt",
-          "3p": "har rökt"
-        },
         "preteritum": {
           "1s": "rökte",
           "2s": "rökte",
@@ -19901,6 +19893,14 @@
           "1p": "rökte",
           "2p": "rökte",
           "3p": "rökte"
+        },
+        "perfekt": {
+          "1s": "har rökt",
+          "2s": "har rökt",
+          "3s": "har rökt",
+          "1p": "har rökt",
+          "2p": "har rökt",
+          "3p": "har rökt"
         },
         "futurum": {
           "1s": "kommer att röka",
@@ -19965,14 +19965,6 @@
           "2p": "beställer",
           "3p": "beställer"
         },
-        "perfekt": {
-          "1s": "har beställt",
-          "2s": "har beställt",
-          "3s": "har beställt",
-          "1p": "har beställt",
-          "2p": "har beställt",
-          "3p": "har beställt"
-        },
         "preteritum": {
           "1s": "beställde",
           "2s": "beställde",
@@ -19980,6 +19972,14 @@
           "1p": "beställde",
           "2p": "beställde",
           "3p": "beställde"
+        },
+        "perfekt": {
+          "1s": "har beställt",
+          "2s": "har beställt",
+          "3s": "har beställt",
+          "1p": "har beställt",
+          "2p": "har beställt",
+          "3p": "har beställt"
         },
         "futurum": {
           "1s": "kommer att beställa",
@@ -20014,14 +20014,6 @@
           "2p": "råkar",
           "3p": "råkar"
         },
-        "perfekt": {
-          "1s": "har råkat",
-          "2s": "har råkat",
-          "3s": "har råkat",
-          "1p": "har råkat",
-          "2p": "har råkat",
-          "3p": "har råkat"
-        },
         "preteritum": {
           "1s": "råkade",
           "2s": "råkade",
@@ -20029,6 +20021,14 @@
           "1p": "råkade",
           "2p": "råkade",
           "3p": "råkade"
+        },
+        "perfekt": {
+          "1s": "har råkat",
+          "2s": "har råkat",
+          "3s": "har råkat",
+          "1p": "har råkat",
+          "2p": "har råkat",
+          "3p": "har råkat"
         },
         "futurum": {
           "1s": "kommer att råka",
@@ -20063,14 +20063,6 @@
           "2p": "sprider",
           "3p": "sprider"
         },
-        "perfekt": {
-          "1s": "har spridit",
-          "2s": "har spridit",
-          "3s": "har spridit",
-          "1p": "har spridit",
-          "2p": "har spridit",
-          "3p": "har spridit"
-        },
         "preteritum": {
           "1s": "spred",
           "2s": "spred",
@@ -20078,6 +20070,14 @@
           "1p": "spred",
           "2p": "spred",
           "3p": "spred"
+        },
+        "perfekt": {
+          "1s": "har spridit",
+          "2s": "har spridit",
+          "3s": "har spridit",
+          "1p": "har spridit",
+          "2p": "har spridit",
+          "3p": "har spridit"
         },
         "futurum": {
           "1s": "kommer att sprida",
@@ -20244,14 +20244,6 @@
           "2p": "rättar",
           "3p": "rättar"
         },
-        "perfekt": {
-          "1s": "har rättat",
-          "2s": "har rättat",
-          "3s": "har rättat",
-          "1p": "har rättat",
-          "2p": "har rättat",
-          "3p": "har rättat"
-        },
         "preteritum": {
           "1s": "rättade",
           "2s": "rättade",
@@ -20259,6 +20251,14 @@
           "1p": "rättade",
           "2p": "rättade",
           "3p": "rättade"
+        },
+        "perfekt": {
+          "1s": "har rättat",
+          "2s": "har rättat",
+          "3s": "har rättat",
+          "1p": "har rättat",
+          "2p": "har rättat",
+          "3p": "har rättat"
         },
         "futurum": {
           "1s": "kommer att rätta",
@@ -20389,14 +20389,6 @@
           "2p": "avslutar",
           "3p": "avslutar"
         },
-        "perfekt": {
-          "1s": "har avslutat",
-          "2s": "har avslutat",
-          "3s": "har avslutat",
-          "1p": "har avslutat",
-          "2p": "har avslutat",
-          "3p": "har avslutat"
-        },
         "preteritum": {
           "1s": "avslutade",
           "2s": "avslutade",
@@ -20404,6 +20396,14 @@
           "1p": "avslutade",
           "2p": "avslutade",
           "3p": "avslutade"
+        },
+        "perfekt": {
+          "1s": "har avslutat",
+          "2s": "har avslutat",
+          "3s": "har avslutat",
+          "1p": "har avslutat",
+          "2p": "har avslutat",
+          "3p": "har avslutat"
         },
         "futurum": {
           "1s": "kommer att avsluta",
@@ -20470,14 +20470,6 @@
           "2p": "pågår",
           "3p": "pågår"
         },
-        "perfekt": {
-          "1s": "har pågått",
-          "2s": "har pågått",
-          "3s": "har pågått",
-          "1p": "har pågått",
-          "2p": "har pågått",
-          "3p": "har pågått"
-        },
         "preteritum": {
           "1s": "pågick",
           "2s": "pågick",
@@ -20485,6 +20477,14 @@
           "1p": "pågick",
           "2p": "pågick",
           "3p": "pågick"
+        },
+        "perfekt": {
+          "1s": "har pågått",
+          "2s": "har pågått",
+          "3s": "har pågått",
+          "1p": "har pågått",
+          "2p": "har pågått",
+          "3p": "har pågått"
         },
         "futurum": {
           "1s": "kommer att pågå",
@@ -20547,14 +20547,6 @@
           "2p": "lyfter",
           "3p": "lyfter"
         },
-        "perfekt": {
-          "1s": "har lyft",
-          "2s": "har lyft",
-          "3s": "har lyft",
-          "1p": "har lyft",
-          "2p": "har lyft",
-          "3p": "har lyft"
-        },
         "preteritum": {
           "1s": "lyfte",
           "2s": "lyfte",
@@ -20562,6 +20554,14 @@
           "1p": "lyfte",
           "2p": "lyfte",
           "3p": "lyfte"
+        },
+        "perfekt": {
+          "1s": "har lyft",
+          "2s": "har lyft",
+          "3s": "har lyft",
+          "1p": "har lyft",
+          "2p": "har lyft",
+          "3p": "har lyft"
         },
         "futurum": {
           "1s": "kommer att lyfta",
@@ -20753,14 +20753,6 @@
           "2p": "firar",
           "3p": "firar"
         },
-        "perfekt": {
-          "1s": "har firat",
-          "2s": "har firat",
-          "3s": "har firat",
-          "1p": "har firat",
-          "2p": "har firat",
-          "3p": "har firat"
-        },
         "preteritum": {
           "1s": "firade",
           "2s": "firade",
@@ -20768,6 +20760,14 @@
           "1p": "firade",
           "2p": "firade",
           "3p": "firade"
+        },
+        "perfekt": {
+          "1s": "har firat",
+          "2s": "har firat",
+          "3s": "har firat",
+          "1p": "har firat",
+          "2p": "har firat",
+          "3p": "har firat"
         },
         "futurum": {
           "1s": "kommer att fira",
@@ -20802,14 +20802,6 @@
           "2p": "smakar",
           "3p": "smakar"
         },
-        "perfekt": {
-          "1s": "har smakat",
-          "2s": "har smakat",
-          "3s": "har smakat",
-          "1p": "har smakat",
-          "2p": "har smakat",
-          "3p": "har smakat"
-        },
         "preteritum": {
           "1s": "smakade",
           "2s": "smakade",
@@ -20817,6 +20809,14 @@
           "1p": "smakade",
           "2p": "smakade",
           "3p": "smakade"
+        },
+        "perfekt": {
+          "1s": "har smakat",
+          "2s": "har smakat",
+          "3s": "har smakat",
+          "1p": "har smakat",
+          "2p": "har smakat",
+          "3p": "har smakat"
         },
         "futurum": {
           "1s": "kommer att smaka",
@@ -20858,14 +20858,6 @@
           "2p": "sköter",
           "3p": "sköter"
         },
-        "perfekt": {
-          "1s": "har skött",
-          "2s": "har skött",
-          "3s": "har skött",
-          "1p": "har skött",
-          "2p": "har skött",
-          "3p": "har skött"
-        },
         "preteritum": {
           "1s": "skötte",
           "2s": "skötte",
@@ -20873,6 +20865,14 @@
           "1p": "skötte",
           "2p": "skötte",
           "3p": "skötte"
+        },
+        "perfekt": {
+          "1s": "har skött",
+          "2s": "har skött",
+          "3s": "har skött",
+          "1p": "har skött",
+          "2p": "har skött",
+          "3p": "har skött"
         },
         "futurum": {
           "1s": "kommer att sköta",
@@ -20921,14 +20921,6 @@
           "2p": "driver",
           "3p": "driver"
         },
-        "perfekt": {
-          "1s": "har drivit",
-          "2s": "har drivit",
-          "3s": "har drivit",
-          "1p": "har drivit",
-          "2p": "har drivit",
-          "3p": "har drivit"
-        },
         "preteritum": {
           "1s": "drev",
           "2s": "drev",
@@ -20936,6 +20928,14 @@
           "1p": "drev",
           "2p": "drev",
           "3p": "drev"
+        },
+        "perfekt": {
+          "1s": "har drivit",
+          "2s": "har drivit",
+          "3s": "har drivit",
+          "1p": "har drivit",
+          "2p": "har drivit",
+          "3p": "har drivit"
         },
         "futurum": {
           "1s": "kommer att driva",
@@ -21043,14 +21043,6 @@
           "2p": "för",
           "3p": "för"
         },
-        "perfekt": {
-          "1s": "har fört",
-          "2s": "har fört",
-          "3s": "har fört",
-          "1p": "har fört",
-          "2p": "har fört",
-          "3p": "har fört"
-        },
         "preteritum": {
           "1s": "förde",
           "2s": "förde",
@@ -21058,6 +21050,14 @@
           "1p": "förde",
           "2p": "förde",
           "3p": "förde"
+        },
+        "perfekt": {
+          "1s": "har fört",
+          "2s": "har fört",
+          "3s": "har fört",
+          "1p": "har fört",
+          "2p": "har fört",
+          "3p": "har fört"
         },
         "futurum": {
           "1s": "kommer att föra",
@@ -21108,14 +21108,6 @@
           "2p": "litar",
           "3p": "litar"
         },
-        "perfekt": {
-          "1s": "har litat",
-          "2s": "har litat",
-          "3s": "har litat",
-          "1p": "har litat",
-          "2p": "har litat",
-          "3p": "har litat"
-        },
         "preteritum": {
           "1s": "litade",
           "2s": "litade",
@@ -21123,6 +21115,14 @@
           "1p": "litade",
           "2p": "litade",
           "3p": "litade"
+        },
+        "perfekt": {
+          "1s": "har litat",
+          "2s": "har litat",
+          "3s": "har litat",
+          "1p": "har litat",
+          "2p": "har litat",
+          "3p": "har litat"
         },
         "futurum": {
           "1s": "kommer att lita",
@@ -21157,14 +21157,6 @@
           "2p": "behåller",
           "3p": "behåller"
         },
-        "perfekt": {
-          "1s": "har behållit",
-          "2s": "har behållit",
-          "3s": "har behållit",
-          "1p": "har behållit",
-          "2p": "har behållit",
-          "3p": "har behållit"
-        },
         "preteritum": {
           "1s": "behöll",
           "2s": "behöll",
@@ -21172,6 +21164,14 @@
           "1p": "behöll",
           "2p": "behöll",
           "3p": "behöll"
+        },
+        "perfekt": {
+          "1s": "har behållit",
+          "2s": "har behållit",
+          "3s": "har behållit",
+          "1p": "har behållit",
+          "2p": "har behållit",
+          "3p": "har behållit"
         },
         "futurum": {
           "1s": "kommer att behålla",
@@ -21206,14 +21206,6 @@
           "2p": "föreslår",
           "3p": "föreslår"
         },
-        "perfekt": {
-          "1s": "har föreslagit",
-          "2s": "har föreslagit",
-          "3s": "har föreslagit",
-          "1p": "har föreslagit",
-          "2p": "har föreslagit",
-          "3p": "har föreslagit"
-        },
         "preteritum": {
           "1s": "föreslog",
           "2s": "föreslog",
@@ -21221,6 +21213,14 @@
           "1p": "föreslog",
           "2p": "föreslog",
           "3p": "föreslog"
+        },
+        "perfekt": {
+          "1s": "har föreslagit",
+          "2s": "har föreslagit",
+          "3s": "har föreslagit",
+          "1p": "har föreslagit",
+          "2p": "har föreslagit",
+          "3p": "har föreslagit"
         },
         "futurum": {
           "1s": "kommer att föreslå",
@@ -21255,14 +21255,6 @@
           "2p": "slänger",
           "3p": "slänger"
         },
-        "perfekt": {
-          "1s": "har slängt",
-          "2s": "har slängt",
-          "3s": "har slängt",
-          "1p": "har slängt",
-          "2p": "har slängt",
-          "3p": "har slängt"
-        },
         "preteritum": {
           "1s": "slängde",
           "2s": "slängde",
@@ -21270,6 +21262,14 @@
           "1p": "slängde",
           "2p": "slängde",
           "3p": "slängde"
+        },
+        "perfekt": {
+          "1s": "har slängt",
+          "2s": "har slängt",
+          "3s": "har slängt",
+          "1p": "har slängt",
+          "2p": "har slängt",
+          "3p": "har slängt"
         },
         "futurum": {
           "1s": "kommer att slänga",
@@ -21380,14 +21380,6 @@
           "2p": "agerar",
           "3p": "agerar"
         },
-        "perfekt": {
-          "1s": "har agerat",
-          "2s": "har agerat",
-          "3s": "har agerat",
-          "1p": "har agerat",
-          "2p": "har agerat",
-          "3p": "har agerat"
-        },
         "preteritum": {
           "1s": "agerade",
           "2s": "agerade",
@@ -21395,6 +21387,14 @@
           "1p": "agerade",
           "2p": "agerade",
           "3p": "agerade"
+        },
+        "perfekt": {
+          "1s": "har agerat",
+          "2s": "har agerat",
+          "3s": "har agerat",
+          "1p": "har agerat",
+          "2p": "har agerat",
+          "3p": "har agerat"
         },
         "futurum": {
           "1s": "kommer att agera",
