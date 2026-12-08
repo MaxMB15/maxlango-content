@@ -3,6 +3,7 @@
 import es_everyday
 import es_fluency
 import es_foundations
+import top1000
 from common import interleave, pack, page, topic
 from es_common import connectors, nouns, verb
 from es_conj import IR
@@ -405,3 +406,4 @@ ITEMS = PAGES + interleave(NOUNS, VERBS, CONNECTIVES + CONJUNCTIONS)
 CORE = pack("es-core-v1", 2, "es", "Español · Lo esencial", ITEMS, DELTA)
 
 PACKS = [CORE, es_foundations.PACK, es_everyday.PACK, es_fluency.PACK]
+top1000.extend(PACKS, "es")

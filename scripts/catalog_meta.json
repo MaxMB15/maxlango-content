@@ -11,6 +11,10 @@
   "fr-fluency-v1": {
     "description": "After A2. Opinions, society and history, everyday idioms, false friends and the French people speak."
   },
+  "fr-top1000-v1": {
+    "description": "The 1000 words that come up most in French, most common first, ten to a unit. A frequency list rather than a course, so it fits beside any level.",
+    "optional": true
+  },
   "nl-core-v1": {
     "description": "A short starter set: everyday nouns, a few key verbs and the words that link sentences, with grammar pages for them."
   },
@@ -22,6 +26,10 @@
   },
   "nl-fluency-v1": {
     "description": "After A2. Opinions, politics and history, Dutch idioms, false friends and the Dutch people speak."
+  },
+  "nl-top1000-v1": {
+    "description": "The 1000 words that come up most in Dutch, most common first, ten to a unit. A frequency list rather than a course, so it fits beside any level.",
+    "optional": true
   },
   "es-core-v1": {
     "description": "A short starter set: everyday nouns, a few key verbs and the words that link sentences, with grammar pages for them."
@@ -35,6 +43,10 @@
   "es-fluency-v1": {
     "description": "After A2. The subjunctive and conditional, society and politics, everyday idioms, false friends and the Spanish people speak in Spain and Latin America."
   },
+  "es-top1000-v1": {
+    "description": "The 1000 words that come up most in Spanish, most common first, ten to a unit. A frequency list rather than a course, so it fits beside any level.",
+    "optional": true
+  },
   "it-core-v1": {
     "description": "A short starter set: everyday nouns, a few key verbs and the words that link sentences, with grammar pages for articles and plurals."
   },
@@ -47,6 +59,10 @@
   "it-fluency-v1": {
     "description": "After A2. The congiuntivo and condizionale, society and feelings, everyday idioms, false friends and the Italian people speak."
   },
+  "it-top1000-v1": {
+    "description": "The 1000 words that come up most in Italian, most common first, ten to a unit. A frequency list rather than a course, so it fits beside any level.",
+    "optional": true
+  },
   "sv-core-v1": {
     "description": "A short starter set: everyday nouns, a few key verbs and the words that link sentences, with grammar pages for en and ett and the plural."
   },
@@ -58,5 +74,9 @@
   },
   "sv-fluency-v1": {
     "description": "After A2. The passive and the conditional, society and history, idioms, lagom and fika, false friends and Swedish as it is spoken."
+  },
+  "sv-top1000-v1": {
+    "description": "The 1000 words that come up most in Swedish, most common first, ten to a unit. A frequency list rather than a course, so it fits beside any level.",
+    "optional": true
   }
 }

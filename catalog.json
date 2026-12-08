@@ -62,6 +62,21 @@
       "description": "After A2. Opinions, society and history, everyday idioms, false friends and the French people speak."
     },
     {
+      "id": "fr-top1000-v1",
+      "language": "fr",
+      "name": "Français · Les 1000 mots les plus fréquents",
+      "version": 1,
+      "url": "packs/fr/fr-top1000-v1.json",
+      "sha256": "cda223caa3379da0ba22dadf428d4ac7843a77b35676365080ea227729d73457",
+      "size": 546012,
+      "items": 1000,
+      "requires": 1,
+      "author": "Max Boksem",
+      "license": "CC-BY-SA-4.0",
+      "description": "The 1000 words that come up most in French, most common first, ten to a unit. A frequency list rather than a course, so it fits beside any level.",
+      "optional": true
+    },
+    {
       "id": "nl-core-v1",
       "language": "nl",
       "name": "Nederlands Kern",
@@ -119,6 +134,21 @@
       "license": "CC-BY-SA-4.0",
       "level": "B1",
       "description": "After A2. Opinions, politics and history, Dutch idioms, false friends and the Dutch people speak."
+    },
+    {
+      "id": "nl-top1000-v1",
+      "language": "nl",
+      "name": "Nederlands · De 1000 meest gebruikte woorden",
+      "version": 1,
+      "url": "packs/nl/nl-top1000-v1.json",
+      "sha256": "86bb37c56a44dda92b81dcb2e652ec1de04482d282c5286802e13e8cdabe8fba",
+      "size": 482015,
+      "items": 1000,
+      "requires": 1,
+      "author": "Max Boksem",
+      "license": "CC-BY-SA-4.0",
+      "description": "The 1000 words that come up most in Dutch, most common first, ten to a unit. A frequency list rather than a course, so it fits beside any level.",
+      "optional": true
     },
     {
       "id": "es-core-v1",
@@ -180,6 +210,21 @@
       "description": "After A2. The subjunctive and conditional, society and politics, everyday idioms, false friends and the Spanish people speak in Spain and Latin America."
     },
     {
+      "id": "es-top1000-v1",
+      "language": "es",
+      "name": "Español · Las 1000 palabras más frecuentes",
+      "version": 1,
+      "url": "packs/es/es-top1000-v1.json",
+      "sha256": "344d65e01981df21a90437c2fecb047dc2d14751c3f4f7ba97ce1149dc99435f",
+      "size": 604988,
+      "items": 1000,
+      "requires": 1,
+      "author": "Max Boksem",
+      "license": "CC-BY-SA-4.0",
+      "description": "The 1000 words that come up most in Spanish, most common first, ten to a unit. A frequency list rather than a course, so it fits beside any level.",
+      "optional": true
+    },
+    {
       "id": "it-core-v1",
       "language": "it",
       "name": "Italiano · L'essenziale",
@@ -239,6 +284,21 @@
       "description": "After A2. The congiuntivo and condizionale, society and feelings, everyday idioms, false friends and the Italian people speak."
     },
     {
+      "id": "it-top1000-v1",
+      "language": "it",
+      "name": "Italiano · Le 1000 parole più comuni",
+      "version": 1,
+      "url": "packs/it/it-top1000-v1.json",
+      "sha256": "958bb9975fea1760177fc944044fbfc8fd45cfadcc3e2c5777273968d6fbe600",
+      "size": 552451,
+      "items": 1000,
+      "requires": 1,
+      "author": "Max Boksem",
+      "license": "CC-BY-SA-4.0",
+      "description": "The 1000 words that come up most in Italian, most common first, ten to a unit. A frequency list rather than a course, so it fits beside any level.",
+      "optional": true
+    },
+    {
       "id": "sv-core-v1",
       "language": "sv",
       "name": "Svenska · Kärnord",
@@ -296,6 +356,21 @@
       "license": "CC-BY-SA-4.0",
       "level": "B1",
       "description": "After A2. The passive and the conditional, society and history, idioms, lagom and fika, false friends and Swedish as it is spoken."
+    },
+    {
+      "id": "sv-top1000-v1",
+      "language": "sv",
+      "name": "Svenska · De 1000 vanligaste orden",
+      "version": 1,
+      "url": "packs/sv/sv-top1000-v1.json",
+      "sha256": "e1f73c38af529c340e64b1b2757c36c416452fdddb2c43f1dabc551f52785d0b",
+      "size": 510527,
+      "items": 1000,
+      "requires": 1,
+      "author": "Max Boksem",
+      "license": "CC-BY-SA-4.0",
+      "description": "The 1000 words that come up most in Swedish, most common first, ten to a unit. A frequency list rather than a course, so it fits beside any level.",
+      "optional": true
     }
   ],
   "lexicons": [

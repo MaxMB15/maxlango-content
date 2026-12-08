@@ -1,0 +1,1003 @@
+# The 1000 most frequent words of Dutch (Netherlands), most frequent first.
+# Ranked by wordfreq (CC BY-SA 4.0), folded to dictionary forms with lexicons/nl.json, checked by hand.
+# form | kind | gloss [| key=value ...]
+de | phrase | the (de-words)
+van | phrase | of, from
+het | phrase | the (het-words); it
+zijn | verb | to be
+een | phrase | a, an; one
+en | conjunction | and
+in | phrase | in, into
+op | phrase | on, at
+ik | phrase | I
+hebben | verb | to have
+voor | phrase | for; before, in front of
+je | phrase | you; your (unstressed)
+te | phrase | to (before a verb); too
+met | phrase | with
+niet | phrase | not
+die | phrase | that, those; who, which
+dat | conjunction | that
+worden | verb | to become
+als | conjunction | if; when
+kunnen | verb | to be able to, can
+er | phrase | there
+maar | conjunction | but
+om | phrase | around; at (a time); in order to
+aan | phrase | on, at, to
+dat | phrase | that (het-words)
+hij | phrase | he
+ook | connective | also, too
+ze | phrase | she, they, them (unstressed)
+door | phrase | through, by
+naar | phrase | to, towards
+uit | phrase | out, out of, from
+bij | phrase | at, near, with
+dan | connective | then
+dit | phrase | this (het-words)
+gaan | verb | to go
+we | phrase | we (unstressed)
+wat | phrase | what; something
+of | conjunction | or; whether
+over | phrase | about, over
+nog | phrase | still, yet; another
+deze | phrase | this, these (de-words)
+moeten | verb | to have to, must
+zijn | phrase | his
+willen | verb | to want
+mijn | phrase | my
+meer | phrase | more
+zo | phrase | so, like this; in a moment
+doen | verb | to do
+goed | adjective | good; well
+maken | verb | to make
+komen | verb | to come
+geen | phrase | no, not a, not any
+al | phrase | already; all
+zien | verb | to see
+wel | phrase | indeed, really (opposite of niet)
+tot | phrase | until, up to
+u | phrase | you (polite)
+nu | phrase | now
+jaar | noun | year
+veel | phrase | much, many, a lot
+me | phrase | me, myself (unstressed)
+mens | noun | person, human being
+zou | phrase | would, should
+haar | phrase | her
+hoe | phrase | how
+vinden | verb | to find; to think (an opinion)
+na | phrase | after
+ons | phrase | us; our (het-words)
+zal | phrase | will, shall
+ander, andere | adjective | other, different
+onze | phrase | our (de-words, plural)
+zeggen | verb | to say
+groot | adjective | big, tall
+zich | phrase | himself, herself, themselves
+laten | verb | to let; to leave
+nieuw | adjective | new
+dag | noun | day
+staan | verb | to stand
+weten | verb | to know (a fact)
+hier | phrase | here
+dus | connective | so
+tegen | phrase | against
+waar | phrase | where
+echt, echte | adjective | real; really
+alleen | phrase | alone; only
+mij | phrase | me
+onder | phrase | under, below; among
+krijgen | verb | to get, to receive
+geven | verb | to give
+hun | phrase | their; them
+twee | phrase | two
+houden | verb | to hold, to keep; (van) to love
+jij | phrase | you (informal)
+eerste | phrase | first
+wij | phrase | we
+man | noun | man; husband
+eens | phrase | once; just (softens a request)
+denken | verb | to think
+daar | phrase | there
+heel | phrase | very, quite
+toch | connective | still, all the same
+tijd | noun | time
+zitten | verb | to sit
+mee | phrase | along, with (it)
+weer | phrase | again
+alle | phrase | all
+zij | phrase | she; they
+zoals | phrase | like, such as
+blijven | verb | to stay
+nemen | verb | to take
+mogen | verb | to be allowed to, may
+kijken | verb | to look, to watch
+iets | phrase | something; a bit
+omdat | conjunction | because
+toen | conjunction | when (one time in the past)
+vragen | verb | to ask
+werken | verb | to work
+hem | phrase | him
+jullie | phrase | you (plural)
+tijdens | phrase | during
+lang | adjective | long; tall
+gewoon, gewone | adjective | ordinary, normal; just, simply
+altijd | phrase | always
+tussen | phrase | between
+kind | noun | child
+ja | phrase | yes
+wie | phrase | who
+gebruiken | verb | to use
+beginnen | verb | to begin
+waarom | phrase | why
+uur | noun | hour; o'clock
+mooi | adjective | beautiful, nice
+keer | noun | time (occasion)
+alles | phrase | everything
+net | phrase | just; exactly
+via | phrase | via, through
+liggen | verb | to lie (be lying down)
+vrouw | noun | woman; wife
+even | phrase | for a moment, just; equally
+terug | phrase | back
+best, beste | adjective | best; quite, rather
+horen | verb | to hear
+af | phrase | off; finished
+zonder | phrase | without
+land | noun | country; land
+steeds | phrase | constantly; more and more
+foto | noun | photo
+zoeken | verb | to look for
+één | phrase | one
+eigen, eigen | adjective | own
+iedereen | phrase | everyone
+oud | adjective | old
+leven | noun | life
+heel, hele | adjective | whole, entire
+iemand | phrase | someone
+snel | adjective | fast
+klein | adjective | small, little
+binnen | phrase | inside, within
+uw | phrase | your (formal)
+huis | noun | house
+nooit | phrase | never
+laatst, laatste | adjective | last; latest
+aantal | noun | number, amount
+lopen | verb | to walk
+drie | phrase | three
+zelf | phrase | (my/your/him…)self
+samen | phrase | together
+stad | noun | town, city
+werk | noun | work, job
+nodig, nodige | adjective | necessary, needed
+toe | phrase | to, towards; shut
+leuk | adjective | nice, fun
+helpen | verb | to help
+spelen | verb | to play
+elkaar | phrase | each other
+vanaf | phrase | from, starting from
+want | conjunction | because, for
+plaatsen | verb | to place, to put; to post
+allemaal | phrase | all (of them), everybody
+erg | phrase | very; awful
+brengen | verb | to bring
+belangrijk | adjective | important
+lijken | verb | to seem; to look like
+volgend, volgende | adjective | next, following
+probleem | noun | problem
+naam | noun | name
+verder | connective | further, apart from that
+zeker, zekere | adjective | sure, certain
+misschien | phrase | maybe
+verschillend, verschillende | adjective | different, various
+volgens | phrase | according to
+enkele | phrase | a few, some
+hoog, hoge | adjective | high, tall
+zetten | verb | to put, to set
+anders | phrase | otherwise; differently
+bestaan | verb | to exist
+vaak | phrase | often
+geleden | phrase | ago
+lezen | verb | to read
+graag | phrase | gladly, with pleasure
+jou | phrase | you (object)
+wanneer | conjunction | when (whenever, or in future)
+stellen | verb | to put; to pose (a question)
+schrijven | verb | to write
+paar | noun | pair, couple (een paar: a few)
+volgen | verb | to follow
+niets | phrase | nothing
+per | phrase | per
+vandaag | phrase | today
+plaats | noun | place
+vraag | noun | question
+eerst | connective | first
+elke | phrase | every, each
+zelfs | phrase | even
+natuurlijk | phrase | of course
+meest | phrase | most
+bekend, bekende | adjective | known, well-known
+deel | noun | part
+wereld | noun | world
+nee | phrase | no
+kennen | verb | to know (a person, a place)
+waar, ware | adjective | true
+meisje | noun | girl
+helemaal | phrase | completely, totally
+leven | verb | to live
+film | noun | film
+hand | noun | hand
+gebeuren | verb | to happen
+leren | verb | to learn; to teach
+vooral | phrase | especially, mainly
+website | noun | website
+jong | adjective | young
+vriend | noun | friend
+proberen | verb | to try
+zorgen | verb | to take care (of), to see to
+Nederlands, Nederlandse | adjective | Dutch
+vrij | adjective | free; quite
+noemen | verb | to name, to call
+zaak | noun | matter, case; shop
+familie | noun | family, relatives
+achter | phrase | behind
+sinds | conjunction | since
+zo'n | phrase | such a; about, around
+manier | noun | way, manner
+weg | phrase | away, gone
+moment | noun | moment
+ding | noun | thing
+bijna | phrase | almost
+boek | noun | book
+groep | noun | group
+halen | verb | to fetch, to get
+mogelijk | adjective | possible
+rond | phrase | around, about
+voelen | verb | to feel
+auto | noun | car
+nieuws | noun | news
+spreken | verb | to speak
+jouw | phrase | your
+vertellen | verb | to tell
+maand | noun | month
+enig, enige | adjective | only; some, any
+soort | noun | kind, sort
+dood, dode | adjective | dead
+verhaal | noun | story
+tweede | phrase | second
+delen | verb | to share; to divide
+gebied | noun | area, region
+water | noun | water
+politie | noun | police
+welke | phrase | which (de-words, plural)
+vast, vaste | adjective | fixed, firm; surely
+einde | noun | end
+buiten | phrase | outside
+artikel | noun | article
+vallen | verb | to fall
+partij | noun | (political) party
+maart | noun | March | pl=- | note=No capital letter, and usually no article: in maart.
+staat | noun | state, country
+klaar, klare | adjective | ready, finished; clear
+september | noun | September | pl=- | note=No capital letter, and usually no article: in september.
+wachten | verb | to wait
+later | phrase | later
+kopen | verb | to buy
+echter | connective | however
+men | phrase | one, people (in general)
+minder | phrase | less, fewer
+nou | phrase | well (so); now
+school | noun | school
+woord | noun | word
+idee | noun | idea
+kiezen | verb | to choose
+gebruik | noun | use
+beetje | noun | bit (een beetje: a little)
+genoeg | phrase | enough
+week | noun | week
+video | noun | video
+vier | phrase | four
+sturen | verb | to send
+haar | noun | hair
+soms | phrase | sometimes
+thuis | phrase | at home
+betalen | verb | to pay
+persoon | noun | person
+geval | noun | case
+bedrijf | noun | company
+winnen | verb | to win
+moeder | noun | mother
+stoppen | verb | to stop; to put (in)
+niks | phrase | nothing (informal)
+juist, juiste | adjective | right, correct; exactly
+praten | verb | to talk
+geld | noun | money
+veranderen | verb | to change, become different
+hen | phrase | them
+terwijl | conjunction | while
+betekenen | verb | to mean
+eigenlijk | phrase | actually, really
+slecht | adjective | bad
+kort | adjective | short
+kans | noun | chance
+vader | noun | father
+gemeente | noun | municipality
+informatie | noun | information | pl=-
+waarin | phrase | in which
+dood | noun | death | pl=-
+Amerikaans, Amerikaanse | adjective | American
+april | noun | April | pl=- | note=No capital letter, and usually no article: in april.
+vanuit | phrase | from, out of
+minuut | noun | minute
+recht | noun | right; law (the subject)
+regio | noun | region
+prijs | noun | price; prize
+vol | adjective | full
+ooit | phrase | ever; once
+zeer | phrase | very
+plan | noun | plan
+zodat | conjunction | so that
+duidelijk, duidelijke | adjective | clear, obvious
+verliezen | verb | to lose
+ouder | noun | parent
+bepalen | verb | to determine, to decide
+team | noun | team
+daarom | connective | that's why
+ongeveer | phrase | about, approximately
+vijf | phrase | five
+eten | verb | to eat
+weg | noun | road, way
+jongen | noun | boy
+miljoen | phrase | million
+oog | noun | eye
+boven | phrase | above; upstairs
+niemand | phrase | nobody
+oktober | noun | October | pl=- | note=No capital letter, and usually no article: in oktober.
+lid | noun | member
+nummer | noun | number
+zorg | noun | care; worry
+hoop | noun | hope
+eerder | phrase | earlier, before; rather
+vergeten | verb | to forget
+wonen | verb | to live (somewhere)
+moeilijk | adjective | difficult
+zoon | noun | son
+november | noun | November | pl=- | note=No capital letter, and usually no article: in november.
+opnieuw | phrase | again, anew
+zwart | adjective | black
+dragen | verb | to wear; to carry
+weinig, weinige | adjective | little, few
+geweldig, geweldige | adjective | great, terrific
+hoofd | noun | head
+begrijpen | verb | to understand
+muziek | noun | music
+naast | phrase | next to, beside
+slechts | phrase | only, merely
+waarbij | phrase | in which, whereby
+leiden | verb | to lead
+vormen | verb | to form
+gevoel | noun | feeling
+punt | noun | point; full stop
+daarna | connective | then, afterwards
+zowel | phrase | both (zowel … als: both … and)
+prachtig, prachtige | adjective | beautiful, splendid
+gelden | verb | to apply, to be valid
+openen | verb | to open
+open, open | adjective | open
+precies, precieze | adjective | exact; exactly
+vorig, vorige | adjective | previous, last
+programma | noun | programme
+lekker | adjective | tasty; nice, pleasant
+blij | adjective | happy, glad
+gratis, gratis | adjective | free (of charge)
+sluiten | verb | to close
+stuk | noun | piece
+onderzoek | noun | research, investigation
+wedstrijd | noun | match, game
+gelijk, gelijke | adjective | equal; right (gelijk hebben)
+beeld | noun | image; statue
+bedanken | verb | to thank
+morgen | phrase | tomorrow; morning
+algemeen, algemene | adjective | general
+organisatie | noun | organisation
+kant | noun | side
+december | noun | December | pl=- | note=No capital letter, and usually no article: in december.
+dezelfde | phrase | the same (de-words)
+sommige | phrase | some
+zoveel | phrase | so much, so many
+plek | noun | place, spot
+bekijken | verb | to look at, to view
+pas | phrase | only just; not until
+kamer | noun | room
+publiceren | verb | to publish
+mei | noun | May | pl=- | note=No capital letter, and usually no article: in mei.
+top | noun | top
+oorlog | noun | war
+bezig, bezige | adjective | busy
+januari | noun | January | pl=- | note=No capital letter, and usually no article: in januari.
+langs | phrase | along, past
+rood | adjective | red
+project | noun | project
+hulp | noun | help | pl=-
+nadat | conjunction | after
+hard, harde | adjective | hard; loud; fast
+kleur | noun | colour
+leggen | verb | to lay, to put (down)
+reden | noun | reason
+bieden | verb | to offer
+bericht | noun | message
+direct, directe | adjective | direct; immediately
+bijvoorbeeld | phrase | for example
+actie | noun | action
+kosten | verb | to cost
+bedoelen | verb | to mean
+verwachten | verb | to expect
+rol | noun | role
+dochter | noun | daughter
+bellen | verb | to call, to ring
+hoeven | verb | to need to (niet hoeven: not have to)
+officieel, officiële | adjective | official
+volledig, volledige | adjective | complete, full
+lichaam | noun | body
+contact | noun | contact
+orde | noun | order
+doel | noun | goal, aim
+speciaal, speciale | adjective | special
+rijden | verb | to drive; to ride
+Europees, Europese | adjective | European
+euro | noun | euro
+begin | noun | beginning, start
+overlijden | verb | to die, to pass away
+gelukkig | phrase | fortunately; happy
+vanwege | phrase | because of
+waardoor | phrase | through which; which is why
+hopen | verb | to hope
+dienst | noun | service
+bouwen | verb | to build
+minister | noun | minister
+fijn, fijne | adjective | nice, fine
+elk | phrase | every, each (het-words)
+tv | noun | TV
+voordat | conjunction | before
+ontvangen | verb | to receive
+Frans, Franse | adjective | French
+passen | verb | to fit, to suit; to try on
+half, halve | adjective | half
+verdienen | verb | to earn; to deserve
+uiteindelijk | connective | in the end
+resultaat | noun | result
+zin | noun | sentence; (zin hebben in) to feel like
+wijk | noun | district, neighbourhood
+aandacht | noun | attention
+anderen | phrase | others, other people
+beide | phrase | both
+geschiedenis | noun | history
+hetzelfde | phrase | the same (het-words)
+juli | noun | July | pl=- | note=No capital letter, and usually no article: in juli.
+midden | noun | middle | pl=-
+vervolgens | phrase | then, next
+waarschijnlijk | phrase | probably
+los, losse | adjective | loose
+persoonlijk, persoonlijke | adjective | personal
+slapen | verb | to sleep
+reactie | noun | reaction, response
+buurt | noun | neighbourhood
+eten | noun | food
+onderzoeken | verb | to investigate, to examine
+februari | noun | February | pl=- | note=No capital letter, and usually no article: in februari.
+juni | noun | June | pl=- | note=No capital letter, and usually no article: in juni.
+zes | phrase | six
+gevolg | noun | consequence, result
+centraal, centrale | adjective | central
+onderdeel | noun | part, component
+site | noun | site, website
+heerlijk, heerlijke | adjective | lovely, delicious
+geloven | verb | to believe
+ontwikkeling | noun | development
+weer | noun | weather
+avond | noun | evening
+veilig, veilige | adjective | safe
+middel | noun | means, remedy
+leeftijd | noun | age
+gebouw | noun | building
+wet | noun | law
+ervan | phrase | of it, from it
+meteen | phrase | immediately
+bereiken | verb | to reach
+heer | noun | gentleman; lord
+god | noun | god
+besluiten | verb | to decide
+redden | verb | to save, to rescue
+rest | noun | rest, remainder
+voorbeeld | noun | example
+zwaar | adjective | heavy
+augustus | noun | August | pl=- | note=No capital letter, and usually no article: in augustus.
+liefde | noun | love
+toekomst | noun | future
+inwoner | noun | inhabitant
+blijken | verb | to turn out, to prove
+hart | noun | heart
+druk | adjective | busy (a place, a person)
+ontstaan | verb | to arise, to come about
+beschermen | verb | to protect
+raken | verb | to hit, to touch; to get (lost…)
+seizoen | noun | season
+sterk, sterke | adjective | strong
+kaart | noun | map; card
+heen | phrase | to, towards (waar ga je heen?)
+ieder | phrase | every, each
+provincie | noun | province
+tien | phrase | ten
+tekst | noun | text
+ver, verre | adjective | far
+bron | noun | source
+eiland | noun | island
+centrum | noun | centre
+dank | noun | thanks
+wit | adjective | white
+slaan | verb | to hit, to beat
+telefoon | noun | telephone
+enorm, enorme | adjective | enormous, huge
+huidig, huidige | adjective | current, present
+vorm | noun | form, shape
+organiseren | verb | to organise
+feit | noun | fact
+broer | noun | brother
+spel | noun | game
+derde | phrase | third
+stemmen | verb | to vote
+bijzonder | adjective | special, unusual
+duren | verb | to last, to take (time)
+straat | noun | street
+bang | adjective | afraid, scared
+president | noun | president
+zichzelf | phrase | himself, herself, itself
+succes | noun | success
+verkeerd, verkeerde | adjective | wrong
+voormalig, voormalige | adjective | former
+genieten | verb | to enjoy
+vertrouwen | verb | to trust
+meter | noun | metre
+dier | noun | animal
+alsof | conjunction | as if
+basis | noun | basis, base
+overal | phrase | everywhere
+politiek | noun | politics | pl=-
+waarvan | phrase | of which
+dorp | noun | village
+belang | noun | importance; interest
+fout | noun | mistake
+taal | noun | language
+richten | verb | to aim, to direct
+ervoor | phrase | for it; before it
+extra, extra | adjective | extra
+hoeveel | phrase | how much, how many
+trekken | verb | to pull, to draw
+Duits, Duitse | adjective | German
+Engels, Engelse | adjective | English
+baan | noun | job; lane
+gesprek | noun | conversation
+lijst | noun | list
+opnemen | verb | to record; to answer (the phone)
+relatie | noun | relationship
+dame | noun | lady
+daarmee | phrase | with that
+omgeving | noun | surroundings, area
+vanavond | phrase | tonight, this evening
+welkom | phrase | welcome
+heten | verb | to be called
+bed | noun | bed
+bank | noun | sofa; bank
+kracht | noun | strength, power
+les | noun | lesson
+leger | noun | army
+nacht | noun | night
+verdwijnen | verb | to disappear
+pagina | noun | page
+verschijnen | verb | to appear
+tonen | verb | to show
+hoewel | conjunction | although
+iedere | phrase | every, each (de-words)
+waarmee | phrase | with which
+waarop | phrase | on which
+universiteit | noun | university
+vriendin | noun | girlfriend; (female) friend
+speler | noun | player
+verkopen | verb | to sell
+gek, gekke | adjective | crazy, mad
+inderdaad | phrase | indeed
+jezelf | phrase | yourself
+rij | noun | row, line
+ervaring | noun | experience
+ziekenhuis | noun | hospital
+serie | noun | series
+geloof | noun | faith, belief
+hond | noun | dog
+koning | noun | king
+leveren | verb | to deliver, to supply
+melden | verb | to report
+ontdekken | verb | to discover
+erop | phrase | on it
+geboren | phrase | born
+helaas | phrase | unfortunately
+totaal, totale | adjective | total; totally
+waaronder | phrase | including; under which
+lief, lieve | adjective | sweet, dear
+verlaten | verb | to leave
+bezoeken | verb | to visit
+openbaar, openbare | adjective | public
+deur | noun | door
+link | noun | link
+versie | noun | version
+regering | noun | government
+afgelopen, afgelopen | adjective | past, last (afgelopen week)
+stem | noun | voice; vote
+diverse | phrase | various
+inmiddels | phrase | by now, meanwhile
+voorbij | phrase | past, over
+bevatten | verb | to contain
+snappen | verb | to get, to understand
+systeem | noun | system
+overheid | noun | government, authorities
+kerk | noun | church
+slachtoffer | noun | victim
+ontwikkelen | verb | to develop
+situatie | noun | situation
+richting | noun | direction
+pakken | verb | to grab, to take
+aanwezig, aanwezige | adjective | present
+meestal | phrase | usually
+pijn | noun | pain
+prima, prima | adjective | great, fine
+starten | verb | to start
+periode | noun | period
+kloppen | verb | to be right; to knock
+luisteren | verb | to listen
+eerlijk | adjective | honest; fair
+actief, actieve | adjective | active
+meerdere | phrase | several
+normaal, normale | adjective | normal
+politiek, politieke | adjective | political
+trots | adjective | proud
+zaterdag | noun | Saturday
+perfect, perfecte | adjective | perfect
+regel | noun | rule; line
+gezicht | noun | face
+activiteit | noun | activity
+student | noun | student
+vroeger | phrase | in the past, formerly
+vermoorden | verb | to murder
+dagelijks, dagelijkse | adjective | daily
+bovendien | connective | moreover
+eindelijk | connective | at last
+ergens | phrase | somewhere
+zee | noun | sea
+mogelijkheid | noun | possibility
+onderwijs | noun | education
+ruimte | noun | space, room
+stap | noun | step
+grens | noun | border, limit
+gisteren | phrase | yesterday
+club | noun | club
+interessant, interessante | adjective | interesting
+drinken | verb | to drink
+oplossing | noun | solution
+reageren | verb | to react, to respond
+daarnaast | phrase | besides, in addition
+hoogte | noun | height
+ondanks | phrase | despite
+tegenwoordig | phrase | nowadays
+wakker, wakkere | adjective | awake
+plaatsvinden | verb | to take place
+betrekken | verb | to involve
+Spaans, Spaanse | adjective | Spanish
+beschikbaar, beschikbare | adjective | available
+missen | verb | to miss
+blauw | adjective | blue
+lukken | verb | to succeed, to work out
+rustig | adjective | calm, quiet
+verkiezing | noun | election
+trouwen | verb | to marry
+markt | noun | market
+eeuw | noun | century
+hotel | noun | hotel
+acht | phrase | eight
+vrijdag | noun | Friday
+val | noun | fall; trap
+antwoord | noun | answer
+bezoek | noun | visit
+cultuur | noun | culture
+onderwerp | noun | subject, topic
+vertrekken | verb | to leave, to depart
+verwijderen | verb | to remove
+energie | noun | energy | pl=-
+helft | noun | half
+sorry | phrase | sorry
+zeven | phrase | seven
+zondag | noun | Sunday
+functie | noun | function; position
+medewerker | noun | employee, staff member
+zich bevinden | verb | to be (located)
+band | noun | band; tie; tyre
+slag | noun | blow, stroke; battle
+gezin | noun | family (household)
+ontmoeten | verb | to meet
+warm | adjective | warm, hot
+dankzij | phrase | thanks to
+geheel | noun | whole
+liever | phrase | rather, preferably
+gooien | verb | to throw
+uitvoeren | verb | to carry out
+kennis | noun | knowledge; acquaintance
+internet | noun | internet
+Russisch, Russische | adjective | Russian
+waard | phrase | worth
+voeren | verb | to conduct, to carry on; to feed
+meid | noun | girl
+radio | noun | radio
+stappen | verb | to step
+grond | noun | ground, soil
+makkelijk | adjective | easy
+invloed | noun | influence
+park | noun | park
+collega | noun | colleague
+winkel | noun | shop
+schuld | noun | guilt, fault; debt
+kunst | noun | art
+klant | noun | customer
+letten | verb | to pay attention (letten op)
+draaien | verb | to turn
+winnaar | noun | winner
+burger | noun | citizen
+opdracht | noun | assignment, task
+regelen | verb | to arrange
+keuze | noun | choice
+plezier | noun | fun, pleasure
+drukken | verb | to press; to print
+groeien | verb | to grow
+reis | noun | trip, journey
+optreden | verb | to perform; to act
+daarvan | phrase | of that
+economie | noun | economy
+ene | phrase | (the) one (de ene … de andere)
+samenwerking | noun | cooperation | pl=-
+product | noun | product
+voet | noun | foot
+locatie | noun | location
+dienen | verb | to serve
+links | phrase | left
+historisch, historische | adjective | historic, historical
+wapen | noun | weapon
+baby | noun | baby
+deelnemer | noun | participant
+serieus | adjective | serious
+muur | noun | wall
+schieten | verb | to shoot
+huwelijk | noun | marriage
+kilometer | noun | kilometre
+fantastisch, fantastische | adjective | fantastic
+gedurende | phrase | during
+lokaal, lokale | adjective | local
+publiek | noun | audience, public | pl=-
+schrijver | noun | writer
+controle | noun | check, control
+reizen | verb | to travel
+vakantie | noun | holiday
+netwerk | noun | network
+beperken | verb | to limit
+bewijzen | verb | to prove
+titel | noun | title
+mening | noun | opinion
+behalve | phrase | except
+eraan | phrase | on it, to it
+museum | noun | museum
+economisch, economische | adjective | economic
+rechter | noun | judge
+festival | noun | festival
+behandelen | verb | to treat
+koffie | noun | coffee
+macht | noun | power
+moeite | noun | effort, trouble | pl=-
+procent | noun | per cent
+burgemeester | noun | mayor
+vechten | verb | to fight
+zingen | verb | to sing
+hangen | verb | to hang
+model | noun | model
+beweging | noun | movement
+beschrijven | verb | to describe
+afstand | noun | distance
+schip | noun | ship
+woning | noun | home, house
+aarde | noun | earth | pl=-
+tevens | phrase | also, as well
+veiligheid | noun | safety, security | pl=-
+waarheid | noun | truth
+gat | noun | hole
+niveau | noun | level
+zich herinneren | verb | to remember
+advocaat | noun | lawyer
+duizend | phrase | thousand
+verklaren | verb | to declare; to explain
+gebruiker | noun | user
+positie | noun | position
+kop | noun | cup; head
+roepen | verb | to call, to shout
+bevolking | noun | population | pl=-
+erbij | phrase | with it, in addition
+mezelf | phrase | myself
+stand | noun | position, state; score
+terecht | phrase | rightly, justly
+sterven | verb | to die
+camera | noun | camera
+volk | noun | people, nation
+rivier | noun | river
+aanbieden | verb | to offer
+raad | noun | advice; council
+ronde | noun | round, lap
+proces | noun | process; trial
+klinken | verb | to sound
+mailen | verb | to email
+betreffen | verb | to concern
+digitaal, digitale | adjective | digital
+Brits, Britse | adjective | British
+doordat | conjunction | because (the cause of a result)
+namelijk | connective | you see, because; namely
+welk | phrase | which (het-words)
+antwoorden | verb | to answer
+kantoor | noun | office
+terugvinden | verb | to find (again)
+veroorzaken | verb | to cause
+danken | verb | to thank; to owe (to)
+risico | noun | risk
+wensen | verb | to wish
+kwijt | phrase | lost, gone
+modern, moderne | adjective | modern
+populair, populaire | adjective | popular
+gang | noun | corridor; (aan de gang) going on
+show | noun | show
+rust | noun | rest, peace | pl=-
+grappig | adjective | funny
+absoluut, absolute | adjective | absolute; absolutely
+uitvinden | verb | to invent; to find out
+blijkbaar | phrase | apparently
+jeugd | noun | youth
+komend, komende | adjective | coming, next
+respect | noun | respect
+leerling | noun | pupil
+opleiding | noun | education, training
+regelmatig, regelmatige | adjective | regular
+verschil | noun | difference
+jaarlijks, jaarlijkse | adjective | annual, yearly
+brief | noun | letter
+type | noun | type
+steunen | verb | to support
+Japans, Japanse | adjective | Japanese
+generaal | noun | general
+vervangen | verb | to replace
+medisch, medische | adjective | medical
+schoen | noun | shoe
+ruim, ruime | adjective | spacious; more than
+bedenken | verb | to think up, to come up with
+lachen | verb | to laugh
+breken | verb | to break
+steken | verb | to stick, to put; to sting
+datum | noun | date
+boos | adjective | angry
+maandag | noun | Monday
+oosten | noun | east
+overzicht | noun | overview
+schade | noun | damage
+stil, stille | adjective | quiet, still
+toegang | noun | access
+blog | noun | blog
+verbeteren | verb | to improve
+soldaat | noun | soldier
+leider | noun | leader
+start | noun | start
+verandering | noun | change
+evenement | noun | event
+agent | noun | police officer; agent
+krant | noun | newspaper
+honderd | phrase | hundred
+daarbij | phrase | in doing so; besides
+daarvoor | phrase | for that; before that
+baseren | verb | to base
+hierdoor | phrase | because of this
+hieronder | phrase | below
+hoi | phrase | hi (informal)
+nergens | phrase | nowhere
+straks | phrase | later, in a bit
+wegens | phrase | because of
+zomaar | phrase | just like that
+boodschap | noun | message; errand
+vrijheid | noun | freedom
+controleren | verb | to check
+arts | noun | doctor
+aanval | noun | attack
+advies | noun | advice
+dicht, dichte | adjective | closed, shut; dense
+partner | noun | partner
+aanvragen | verb | to apply for
+vieren | verb | to celebrate
+eenvoudig, eenvoudige | adjective | simple, easy
+hiermee | phrase | with this
+militair, militaire | adjective | military
+mond | noun | mouth
+verband | noun | connection; bandage
+station | noun | station
+verzamelen | verb | to collect
+zomer | noun | summer
+bevestigen | verb | to confirm
+afbeelding | noun | image, picture
+afspraak | noun | appointment
+rijk, rijke | adjective | rich
+toevoegen | verb | to add
+cijfer | noun | figure; mark (grade)
+vereniging | noun | association, club
+ster | noun | star
+compleet, complete | adjective | complete
+achtergrond | noun | background
+beleid | noun | policy
+eruit | phrase | out (of it)
+verantwoordelijk, verantwoordelijke | adjective | responsible
+weekend | noun | weekend
+technisch, technische | adjective | technical
+zus | noun | sister
+lastig, lastige | adjective | difficult, awkward
+tijdelijk, tijdelijke | adjective | temporary
+steen | noun | stone
+sport | noun | sport
+voorzien | verb | to provide; to foresee
+onafhankelijk, onafhankelijke | adjective | independent
+moord | noun | murder
+politicus | noun | politician
+rusten | verb | to rest
+directeur | noun | director, manager
+gedrag | noun | behaviour
+gezondheid | noun | health
+groen | adjective | green
+mama | noun | mum
+stichting | noun | foundation
+zover | phrase | so far
+tekenen | verb | to draw; to sign
+brand | noun | fire
+wijzen | verb | to point
+afdeling | noun | department
+aannemen | verb | to accept; to assume; to hire
+aardig | adjective | kind, nice
+maatregel | noun | measure
+uniek, unieke | adjective | unique
+ontwerpen | verb | to design
+wijze | noun | way, manner
+slim | adjective | clever
+oorspronkelijk, oorspronkelijke | adjective | original
+finale | noun | final
+uitspraak | noun | statement; pronunciation
+allen | phrase | all (people)
+allerlei | phrase | all kinds of
+rug | noun | back
+voorzitter | noun | chairman, chair
+ziek | adjective | ill, sick
+restaurant | noun | restaurant
+gezond | adjective | healthy
+brug | noun | bridge
+oplossen | verb | to solve
+gevaar | noun | danger
+dollar | noun | dollar
+gevaarlijk, gevaarlijke | adjective | dangerous
+angst | noun | fear
+leiding | noun | leadership, management | pl=-
+app | noun | app
+eisen | verb | to demand
+bezoeker | noun | visitor
+strijd | noun | fight, struggle | pl=-
+verschillen | verb | to differ
+voetbal | noun | football | pl=-
+aflevering | noun | episode
+jammer | phrase | what a pity
+natuur | noun | nature | pl=-
+ongeluk | noun | accident; bad luck
+dubbel, dubbele | adjective | double
+stukje | noun | piece, bit

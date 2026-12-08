@@ -3,6 +3,7 @@
 import fr_everyday
 import fr_fluency
 import fr_foundations
+import top1000
 from common import page
 from core_patch import patch_core
 from fr_conj import agreement_alternatives, conjugate
@@ -318,3 +319,4 @@ CORE = patch_core(
 )
 
 PACKS = [CORE, fr_foundations.PACK, fr_everyday.PACK, fr_fluency.PACK]
+top1000.extend(PACKS, "fr")

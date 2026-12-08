@@ -1,0 +1,1003 @@
+# The 1000 most frequent Swedish words, most frequent first (sv-top1000-v1).
+# Ranked by wordfreq (CC BY-SA 4.0), folded to dictionary forms with lexicons/sv.json, checked by hand.
+# form | kind | gloss [| key=value ...]
+vara | verb | to be
+det | phrase | it, that (ett-word); there (det finns)
+att | conjunction | that; to (before a verb)
+och | conjunction | and
+i | phrase | in, at; for (a time)
+jag | phrase | I
+på | phrase | on; at; in
+en | phrase | a, an (en-word); one
+inte | phrase | not
+som | phrase | who, which, that; as, like
+för | phrase | for; too (för stor = too big)
+för | conjunction | because, for
+med | phrase | with
+ha | verb | to have
+av | phrase | of; by; off
+om | conjunction | if, whether
+om | phrase | about; in (om en vecka = in a week)
+så | connective | so; then
+du | phrase | you (one person)
+till | phrase | to; for; till
+den | phrase | it, that (en-word); the (den stora)
+de | phrase | they; the (de stora)
+ett | phrase | a, an (ett-word); one
+kunna | verb | can, to be able to
+vi | phrase | we
+men | conjunction | but
+man | phrase | one, you, people (in general)
+man | noun | man; husband
+göra | verb | to do, to make
+komma | verb | to come
+bli | verb | to become, to get; will be
+få | verb | to get; may, to be allowed to
+när | conjunction | when
+nu | phrase | now
+vad | phrase | what
+från | phrase | from
+här | phrase | here
+ska | phrase | will, shall; be going to (past: skulle)
+vilja | verb | to want
+gå | verb | to go, to walk
+mig | phrase | me, myself
+se | verb | to see
+bara | phrase | only, just
+eller | conjunction | or
+han | phrase | he
+då | phrase | then; when (in the past)
+ta | verb | to take
+hur | phrase | how
+alla | phrase | all, everyone
+finnas | verb | to exist; there is (det finns)
+sig | phrase | himself, herself, itself, themselves
+där | phrase | there; where
+bra | adjective | good, fine (never changes)
+säga | verb | to say
+ut | phrase | out
+min | phrase | my, mine (en-word)
+lite | phrase | a little, a bit
+dig | phrase | you, yourself (object)
+ju | phrase | after all, as you know
+mycket | phrase | much, a lot; very
+upp | phrase | up
+in | phrase | in, into
+år | noun | year
+tro | verb | to think, to believe
+mer | phrase | more
+veta | verb | to know (a fact)
+än | phrase | than; yet (inte än = not yet)
+efter | phrase | after
+över | phrase | over, above; past (kvart över)
+detta | phrase | this (ett-word)
+ni | phrase | you (more than one)
+bör | phrase | should, ought to (past: borde)
+också | connective | also, too
+allt | phrase | everything, all
+hon | phrase | she
+måste | verb | must, to have to
+även | phrase | also, even
+under | phrase | under, below; during
+andra | phrase | other, others; second
+någon | phrase | someone, anyone; some (en-word)
+något | phrase | something, anything; some (ett-word)
+ja | phrase | yes
+mot | phrase | towards; against
+äta | verb | to eat
+vid | phrase | at, by, beside
+kanske | phrase | maybe, perhaps
+ge | verb | to give
+dag | noun | day
+sen | phrase | then, later (= sedan)
+sen, sent, sena | adjective | late
+ingen | phrase | no, not any (before an en-word); nobody
+två | phrase | two
+varför | phrase | why
+stor | adjective | big, large
+tid | noun | time
+många | phrase | many
+dem | phrase | them
+din | phrase | your, yours (en-word)
+hel, helt, hela | adjective | whole, entire
+sin | phrase | his, her, its, their own (en-word)
+behöva | verb | to need
+helt | phrase | completely, totally
+tycka | verb | to think (have an opinion)
+utan | conjunction | but (rather), after a negative
+utan | phrase | without
+väl | phrase | well; surely, I suppose
+börja | verb | to begin, to start
+oss | phrase | us, ourselves
+tänka | verb | to think
+aldrig | phrase | never
+mitt | phrase | my, mine (ett-word); in the middle
+känna | verb | to know (a person); to feel
+rätt | phrase | right, correct; quite
+hålla | verb | to hold, to keep
+fråga | verb | to ask
+fråga | noun | question
+del | noun | part, share
+sedan | connective | then, after that
+själv | phrase | -self (myself, yourself ...); alone
+nog | phrase | probably; enough
+svenska | noun | Swedish (language); Swedish woman
+fler | phrase | more (in number)
+några | phrase | some, a few; any
+första | phrase | first
+gång | noun | time (occasion) | pl=gånger
+alltid | phrase | always
+folk | noun | people
+hitta | verb | to find
+sak | noun | thing, matter
+riktig, riktigt, riktiga | adjective | real, proper; right
+bättre | phrase | better
+denna | phrase | this (en-word)
+igen | phrase | again
+tack | phrase | thanks, thank you; please
+bäst | phrase | best
+just | phrase | just, exactly
+stå | verb | to stand
+idag | phrase | today
+nej | phrase | no
+barn | noun | child
+inget | phrase | no, not any (before an ett-word); nothing
+liv | noun | life
+sätt | noun | way, manner
+ligga | verb | to lie; to be (somewhere)
+person | noun | person
+förstå | verb | to understand
+människa | noun | person, human being
+innan | conjunction | before
+ner | phrase | down
+nästan | phrase | almost, nearly
+nästa | phrase | next
+viss, visst, vissa | adjective | certain, some
+mina | phrase | my, mine (plural)
+samma | phrase | same
+försöka | verb | to try
+kvinna | noun | woman
+verkligen | phrase | really, truly
+ny | adjective | new
+vilket | phrase | which, what (ett-word)
+annat | phrase | other, else (ett-word)
+höra | verb | to hear
+skriva | verb | to write
+jobb | noun | job, work
+vår | phrase | our, ours (en-word)
+fel | noun | mistake, fault; wrong
+genom | phrase | through; by (means of)
+hans | phrase | his
+spela | verb | to play
+lägga | verb | to put, to lay
+låta | verb | to let; to sound
+hem | phrase | home (to go home)
+jobba | verb | to work
+mellan | phrase | between
+varje | phrase | each, every
+dessa | phrase | these
+ens | phrase | even (inte ens = not even)
+er | phrase | you (plural object); your (en-word)
+precis | phrase | exactly
+sina | phrase | his, her, its, their own (plural)
+sitta | verb | to sit
+köpa | verb | to buy
+sitt | phrase | his, her, its, their own (ett-word)
+väldigt | phrase | very, really
+ändå | connective | still, anyway
+prata | verb | to talk, to chat
+använda | verb | to use
+fram | phrase | forward, ahead
+redan | phrase | already
+svensk, svenskt, svenska | adjective | Swedish
+sluta | verb | to stop, to quit; to end
+kännas | verb | to feel (det känns bra)
+land | noun | country; land
+dock | connective | however
+inga | phrase | no, not any (before a plural)
+inom | phrase | within, inside
+gilla | verb | to like
+läsa | verb | to read; to study
+problem | noun | problem
+vecka | noun | week
+mest | phrase | most; mostly
+ditt | phrase | your, yours (ett-word)
+olika | phrase | different, various
+bild | noun | picture, image
+lära sig | verb | to learn
+mena | verb | to mean
+hända | verb | to happen
+ganska | phrase | quite, fairly
+honom | phrase | him
+tillbaka | phrase | back
+vem | phrase | who
+visa | verb | to show
+väg | noun | road, way
+sätta | verb | to put, to set
+länge | phrase | long, for a long time
+mindre | phrase | smaller; less
+runt | phrase | around
+plats | noun | place; seat, room
+älska | verb | to love
+deras | phrase | their, theirs
+fortfarande | phrase | still
+tre | phrase | three
+vilken | phrase | which, what (en-word)
+typ | phrase | like, about, sort of
+våra | phrase | our, ours (plural)
+lång | adjective | long; tall
+enligt | phrase | according to
+lika | phrase | equally, as; alike
+åka | verb | to go (by car, bus, train), to travel
+klar, klart, klara | adjective | ready, done; clear
+fall | noun | case; fall
+va | phrase | what?, eh?; isn't it?
+verka | verb | to seem
+pengar | phrase | money
+svår | adjective | difficult, hard
+alltså | connective | so, therefore
+annan | phrase | other, another (en-word)
+kolla | verb | to check, to look
+värld | noun | world
+hand | noun | hand
+faktiskt | phrase | actually, in fact
+ur | phrase | out of, from
+hjälpa | verb | to help
+polis | noun | police; police officer
+bland | phrase | among
+enda | phrase | only, single (den enda)
+längre | phrase | longer; any more (inte längre)
+dra | verb | to pull; to go, to leave
+sida | noun | side; page
+vän | noun | friend
+dina | phrase | your, yours (plural)
+säker, säkert, säkra | adjective | sure, certain; safe
+hos | phrase | at (someone's place), with
+hoppas | verb | to hope
+välja | verb | to choose
+dålig | adjective | bad; poorly
+därför | connective | so, that's why
+kvar | phrase | left, remaining
+namn | noun | name
+eftersom | conjunction | because, since
+tidigare | phrase | earlier, before
+följa | verb | to follow
+viktig | adjective | important
+slut | noun | end; over, finished
+gälla | verb | to apply (to), to concern
+köra | verb | to drive
+god | adjective | good, tasty
+fast | phrase | but, though; firm, stuck
+först | connective | first, first of all
+kalla | verb | to call (name)
+sist | phrase | last
+lag | noun | law
+lämna | verb | to leave
+istället | phrase | instead
+film | noun | film
+handla | verb | to shop; to be about (handla om)
+vänta | verb | to wait
+låt | noun | song
+bil | noun | car
+månad | noun | month
+gärna | phrase | gladly, I'd love to
+dö | verb | to die
+hjälp | noun | help | pl=-
+både | phrase | both (både ... och)
+vilka | phrase | which, what; who (plural)
+ord | noun | word
+skola | noun | school
+fortsätta | verb | to continue
+hemma | phrase | at home
+tjej | noun | girl
+vanlig, vanligt, vanliga | adjective | usual, common, ordinary
+död, dött, döda | adjective | dead
+kul | phrase | fun
+ofta | phrase | often
+per | phrase | per
+ute | phrase | out, outside
+betala | verb | to pay
+klara | verb | to manage, to cope (with)
+henne | phrase | her
+snart | phrase | soon
+ännu | phrase | yet, still; even (ännu bättre)
+ibland | phrase | sometimes
+liten | adjective | small, little
+slå | verb | to hit, to beat
+skicka | verb | to send
+tag | noun | while (ett tag); grip
+rolig | adjective | fun; funny
+kommun | noun | municipality, local council
+direkt, direkt, direkta | adjective | direct; directly, right away
+tala | verb | to speak
+sådan, sådant, sådana | adjective | such, like that
+emot | phrase | against; towards
+ihop | phrase | together
+fin | adjective | nice, fine, pretty
+all | phrase | all (en-word)
+helst | phrase | preferably; at all (vem som helst)
+senare | phrase | later
+tillsammans | phrase | together
+lyssna | verb | to listen
+full | adjective | full; drunk
+titta | verb | to look, to watch
+kväll | noun | evening
+familj | noun | family
+söka | verb | to look for; to apply (for)
+berätta | verb | to tell
+mamma | noun | mum, mother
+enkel, enkelt, enkla | adjective | simple, easy
+mat | noun | food; a meal
+förr | phrase | before, in the past
+massa | noun | mass; a lot (en massa)
+område | noun | area
+egen, eget, egna | adjective | own
+samtidigt | phrase | at the same time
+tal | noun | speech; number
+lätt, lätt, lätta | adjective | easy; light
+tv | noun | TV
+ställa | verb | to put, to place (upright)
+bo | verb | to live (somewhere)
+hennes | phrase | her, hers
+okej | phrase | okay
+tills | conjunction | until
+snäll | adjective | kind, nice
+samhälle | noun | society; community
+betyda | verb | to mean
+annars | phrase | otherwise, or else
+heller | phrase | either (inte ... heller)
+vårt | phrase | our, ours (ett-word)
+skapa | verb | to create
+träffa | verb | to meet
+val | noun | election; choice
+må | verb | to feel (hur mår du?)
+företag | noun | company, business
+exempel | noun | example
+minut | noun | minute
+gammal | adjective | old
+nära | phrase | near, close (to)
+kille | noun | guy, boy
+hus | noun | house
+leva | verb | to live, to be alive
+par | noun | pair, couple; a few (ett par)
+svar | noun | answer
+dessutom | connective | besides, what's more
+egentligen | phrase | actually, really
+senaste | phrase | latest, last
+öppna | verb | to open
+antal | noun | number (of)
+mål | noun | goal, aim
+båda | phrase | both
+jo | phrase | yes (to a question with inte)
+trots | phrase | despite, in spite of
+bok | noun | book
+grund | noun | basis, ground (på grund av = because of)
+intressant, intressant, intressanta | adjective | interesting
+svara | verb | to answer
+stark, starkt, starka | adjective | strong
+vinna | verb | to win
+fatta | verb | to grasp, to get; to make (a decision)
+heta | verb | to be called
+fungera | verb | to work, to function
+fyra | phrase | four
+tyvärr | phrase | unfortunately
+vart | phrase | where (to)
+grupp | noun | group
+öka | verb | to increase
+sova | verb | to sleep
+flytta | verb | to move (house)
+ifrån | phrase | from, away from
+sex | phrase | six
+tur | noun | luck; turn
+endast | phrase | only
+hej | phrase | hi, hello
+själva | phrase | themselves; the ... itself
+minst | phrase | least; at least
+införa | verb | to introduce, to bring in
+spel | noun | game
+lyckas | verb | to succeed, to manage
+vatten | noun | water
+dela | verb | to share; to divide
+bygga | verb | to build
+alls | phrase | at all
+bakom | phrase | behind
+vidare | phrase | further, on
+ung | adjective | young
+trevlig, trevligt, trevliga | adjective | nice, pleasant
+nå | verb | to reach
+fantastisk, fantastiskt, fantastiska | adjective | fantastic
+timme | noun | hour
+via | phrase | via, through
+total, totalt, totala | adjective | total
+bruka | verb | to usually (do)
+resa | noun | trip, journey
+dess | phrase | its
+igenom | phrase | through
+utanför | phrase | outside
+undra | verb | to wonder
+kort | adjective | short
+glömma | verb | to forget
+arbete | noun | work, job
+snabb | adjective | fast, quick
+sälja | verb | to sell
+arbeta | verb | to work
+dit | phrase | there (to there)
+varandra | phrase | each other
+sjuk | adjective | ill, sick
+ske | verb | to happen, to take place
+hög, högt, höga | adjective | high, tall; loud
+ringa | verb | to call, to phone
+historia | noun | history; story
+be | verb | to ask (for); to pray
+artikel | noun | article
+natt | noun | night
+dags | phrase | time (det är dags = it's time)
+innebära | verb | to mean, to involve
+match | noun | match, game
+huvud | noun | head
+bry sig | verb | to care (about)
+regering | noun | government
+ej | phrase | not (formal)
+igår | phrase | yesterday
+sann, sant, sanna | adjective | true
+minnas | verb | to remember
+absolut | phrase | absolutely; absolute
+flest | phrase | most (in number)
+plan | noun | plan | g=en
+håll | noun | direction, way (åt alla håll)
+rum | noun | room
+bestämma | verb | to decide
+rösta | verb | to vote
+känsla | noun | feeling
+form | noun | form, shape
+före | phrase | before
+möjlig | adjective | possible
+pappa | noun | dad, father
+byta | verb | to change, to swap
+konstig | adjective | strange, weird
+funka | verb | to work (colloquial)
+dricka | verb | to drink
+politik | noun | politics; policy
+början | noun | beginning, start
+glad | adjective | happy, glad
+medan | conjunction | while
+parti | noun | (political) party
+tanke | noun | thought
+grej | noun | thing, stuff
+sakna | verb | to miss; to lack
+stad | noun | town, city
+fem | phrase | five
+morgon | noun | morning
+förklara | verb | to explain
+politisk, politiskt, politiska | adjective | political
+förälder | noun | parent
+hit | phrase | here (to here)
+stanna | verb | to stay; to stop
+speciell, speciellt, speciella | adjective | special, particular
+otrolig, otroligt, otroliga | adjective | incredible, unbelievable
+förlora | verb | to lose
+kropp | noun | body
+skillnad | noun | difference
+spelare | noun | player
+inse | verb | to realise
+text | noun | text
+släppa | verb | to let go; to release
+underbar, underbart, underbara | adjective | wonderful
+önska | verb | to wish
+pris | noun | price; prize
+säsong | noun | season
+anledning | noun | reason
+ingenting | phrase | nothing
+kring | phrase | around, about
+miljon | phrase | million
+självklart | phrase | of course
+roll | noun | role, part
+starta | verb | to start
+exakt | phrase | exact, exactly
+framföra | verb | to present, to express
+kompis | noun | friend, mate
+idé | noun | idea
+krig | noun | war
+möjlighet | noun | opportunity, possibility
+son | noun | son
+växa | verb | to grow
+inne | phrase | inside, in
+framtid | noun | future
+lösa | verb | to solve
+stöd | noun | support
+gud | noun | god
+musik | noun | music
+perfekt, perfekt, perfekta | adjective | perfect
+ställe | noun | place, spot
+skada | noun | damage, injury, harm
+fort | phrase | fast, quickly
+hata | verb | to hate
+klocka | noun | clock, watch; o'clock (klockan tre)
+serie | noun | series; league
+räcka | verb | to be enough; to pass, to hand
+stämma | verb | to be right (det stämmer)
+ändra | verb | to change
+fara | noun | danger
+lista | noun | list
+hänga | verb | to hang
+extra | phrase | extra
+liksom | phrase | like, kind of (a filler)
+social, socialt, sociala | adjective | social
+hjärta | noun | heart
+beslut | noun | decision
+nyhet | noun | piece of news; novelty
+illa | phrase | badly, bad
+någonsin | phrase | ever
+äldre | phrase | older; elderly
+ansvar | noun | responsibility
+ekonomisk, ekonomiskt, ekonomiska | adjective | economic, financial
+resultat | noun | result
+vänster | phrase | left
+förslag | noun | suggestion, proposal
+poäng | noun | point | def=poängen
+is | noun | ice
+hinna | verb | to have time to, to make it
+utbildning | noun | education, training, course
+kräva | verb | to demand, to require
+fixa | verb | to fix, to sort out
+springa | verb | to run
+snacka | verb | to talk, to chat (colloquial)
+medlem | noun | member
+leta | verb | to look (for), to search
+komma ihåg | verb | to remember
+imorgon | phrase | tomorrow
+kommentar | noun | comment
+räkna | verb | to count; to calculate
+system | noun | system
+hund | noun | dog
+anta | verb | to assume; to adopt
+missa | verb | to miss
+skön, skönt, sköna | adjective | comfortable, lovely
+rest | noun | rest, remainder
+information | noun | information | pl=-
+passa | verb | to fit, to suit
+slippa | verb | to not have to, to get out of
+främst | phrase | mainly, above all
+minska | verb | to decrease, to reduce
+kosta | verb | to cost
+politiker | noun | politician
+råd | noun | advice; council
+leda | verb | to lead
+stoppa | verb | to stop; to put (in)
+pass | noun | passport
+rädda | verb | to save, to rescue
+oavsett | phrase | regardless (of)
+fylla | verb | to fill
+helg | noun | weekend; holiday
+försvinna | verb | to disappear
+döda | verb | to kill
+program | noun | programme
+krona | noun | krona (Swedish money)
+lärare | noun | teacher
+tydlig, tydligt, tydliga | adjective | clear, obvious
+kärlek | noun | love | pl=-
+tidig, tidigt, tidiga | adjective | early
+lägenhet | noun | flat, apartment
+skaffa | verb | to get, to acquire
+hård, hårt, hårda | adjective | hard
+igång | phrase | going, started (sätta igång)
+vi ses | phrase | see you
+åh | phrase | oh
+varm | adjective | warm, hot
+dum, dumt, dumma | adjective | stupid, silly
+hälsa | noun | health
+risk | noun | risk
+video | noun | video
+bort | phrase | away
+kung | noun | king
+försök | noun | attempt, try
+nivå | noun | level
+testa | verb | to test, to try
+engelska | noun | English (language); Englishwoman
+härlig, härligt, härliga | adjective | lovely, wonderful
+sommar | noun | summer
+källa | noun | source; spring (water)
+snygg, snyggt, snygga | adjective | good-looking, nice
+vacker | adjective | beautiful
+våga | verb | to dare
+förutom | phrase | apart from, besides
+ungefär | phrase | about, roughly
+värre | phrase | worse
+röst | noun | voice; vote
+fundera | verb | to think (about), to ponder
+ensam, ensamt, ensamma | adjective | alone, lonely
+koll | noun | check (ha koll på = know about)
+topp | noun | top
+öga | noun | eye
+tips | noun | tip
+vända | verb | to turn
+situation | noun | situation
+möta | verb | to meet
+vakna | verb | to wake up
+kyrka | noun | church
+ikväll | phrase | tonight, this evening
+välkommen | phrase | welcome
+falla | verb | to fall
+bero | verb | to depend (bero på)
+bjuda | verb | to invite; to offer, to treat
+bryta | verb | to break
+telefon | noun | telephone, phone
+läge | noun | situation, position
+hoppa | verb | to jump
+inlägg | noun | post (online); contribution
+alldeles | phrase | quite, completely
+gratis | phrase | free (of charge)
+ont | phrase | pain (ha ont = to hurt)
+klass | noun | class
+by | noun | village
+uppgift | noun | task; information
+regel | noun | rule
+tråkig | adjective | boring; sad (news)
+tydligen | phrase | apparently
+anse | verb | to consider, to be of the opinion
+kaffe | noun | coffee
+tidning | noun | newspaper
+hamna | verb | to end up
+språk | noun | language
+jämföra | verb | to compare
+äga | verb | to own
+mark | noun | ground, land
+ö | noun | island
+någonting | phrase | something, anything
+synd | noun | pity (det är synd); sin
+trött | adjective | tired
+gräns | noun | border, limit
+tjäna | verb | to earn
+tacka | verb | to thank
+faktum | noun | fact
+era | phrase | your, yours (plural; ni)
+hämta | verb | to fetch, to pick up
+värst | phrase | worst
+fri, fritt, fria | adjective | free
+spännande | phrase | exciting
+tio | phrase | ten
+tredje | phrase | third
+ingå | verb | to be included, to be part of
+skatt | noun | tax
+möte | noun | meeting
+påverka | verb | to affect, to influence
+hår | noun | hair
+lycka | noun | happiness; luck (lycka till!) | pl=-
+läkare | noun | doctor
+tjänst | noun | service; favour; job
+chans | noun | chance | g=en | pl=chanser | def=chansen
+knappt | phrase | barely, hardly
+tillräckligt | phrase | enough, sufficiently
+alternativ | noun | alternative, option
+nöjd, nöjt, nöjda | adjective | satisfied, pleased
+ärlig | adjective | honest
+chef | noun | boss, manager
+hemsk, hemskt, hemska | adjective | terrible, awful
+ålder | noun | age
+dotter | noun | daughter
+utveckling | noun | development
+kasta | verb | to throw
+säng | noun | bed
+iväg | phrase | off, away
+plötsligt | phrase | suddenly
+rapport | noun | report
+internationell, internationellt, internationella | adjective | international
+brott | noun | crime
+kontakt | noun | contact
+jobbig, jobbigt, jobbiga | adjective | hard, tiring, annoying
+lösning | noun | solution
+krav | noun | demand, requirement
+förbi | phrase | past, by
+värd, värt, värda | adjective | worth
+ytterligare | phrase | further, additional
+äntligen | phrase | finally, at last
+skog | noun | forest
+ta reda på | verb | to find out
+projekt | noun | project
+stund | noun | moment, while
+privat, privat, privata | adjective | private
+sanning | noun | truth
+tappa | verb | to drop; to lose
+personlig, personligt, personliga | adjective | personal
+elev | noun | pupil, student
+mängd | noun | amount, quantity
+däremot | connective | on the other hand, however
+oftast | phrase | usually, most often
+övriga | phrase | other, remaining
+organisation | noun | organisation
+orka | verb | to have the energy to
+stat | noun | state
+träna | verb | to train, to exercise
+tillfälle | noun | occasion, opportunity
+farlig, farligt, farliga | adjective | dangerous
+omkring | phrase | around, about
+rädd | phrase | afraid, scared
+lön | noun | pay, salary
+märka | verb | to notice
+intresse | noun | interest
+höger | phrase | right (side)
+åsikt | noun | opinion, view
+stänga | verb | to close, to shut
+buss | noun | bus
+nummer | noun | number
+län | noun | county
+ämne | noun | subject, topic
+flicka | noun | girl
+vinst | noun | profit; win, prize
+tåg | noun | train
+röra | verb | to touch; to move, to stir
+ansikte | noun | face
+förstöra | verb | to destroy, to ruin
+samtal | noun | conversation; call
+därmed | phrase | thereby, with that
+skjuta | verb | to shoot; to push; to put off
+dörr | noun | door
+aning | noun | idea, notion (ingen aning)
+dyka upp | verb | to turn up, to appear
+arg | adjective | angry
+finna | verb | to find (formal)
+seriös, seriöst, seriösa | adjective | serious
+uppdrag | noun | assignment, task
+kultur | noun | culture
+dator | noun | computer
+allvarlig, allvarligt, allvarliga | adjective | serious, grave
+sol | noun | sun
+länk | noun | link
+liknande | phrase | similar
+meter | noun | metre
+mobil | noun | mobile phone
+ljuga | verb | to lie (tell lies)
+debatt | noun | debate
+makt | noun | power
+mening | noun | sentence; meaning; opinion
+bestå | verb | to consist (of); to last
+diskutera | verb | to discuss
+skratta | verb | to laugh
+känd, känt, kända | adjective | known, famous
+styra | verb | to steer, to govern
+skydda | verb | to protect
+maj | phrase | May
+uppe | phrase | up (position); awake
+verksamhet | noun | activity, operations; business
+planera | verb | to plan
+djur | noun | animal
+häst | noun | horse
+dam | noun | lady
+tillhöra | verb | to belong to
+jord | noun | earth, soil
+post | noun | post, mail
+hot | noun | threat
+spara | verb | to save (money, time)
+verklighet | noun | reality
+mars | phrase | March
+procent | noun | percent
+svart | adjective | black
+norr | phrase | north
+halv, halvt, halva | adjective | half
+avsnitt | noun | episode; section
+född, fött, födda | adjective | born
+vapen | noun | weapon
+ben | noun | leg; bone
+fotboll | noun | football
+annorlunda | phrase | different(ly)
+el | noun | electricity
+exempelvis | phrase | for example
+vuxen, vuxet, vuxna | adjective | adult, grown-up
+öl | noun | beer | def=ölet
+närhet | noun | vicinity, nearness (i närheten)
+plocka | verb | to pick
+bit | noun | piece, bit
+punkt | noun | point; full stop
+köp | noun | purchase
+behov | noun | need
+bidra | verb | to contribute
+period | noun | period
+bära | verb | to carry; to wear
+universitet | noun | university
+offentlig, offentligt, offentliga | adjective | public
+ekonomi | noun | economy; finances
+erfarenhet | noun | experience
+enorm, enormt, enorma | adjective | enormous, huge
+september | phrase | September
+uppleva | verb | to experience
+innehålla | verb | to contain
+guld | noun | gold
+steg | noun | step
+samband | noun | connection, link
+lova | verb | to promise
+bror | noun | brother
+allvar | noun | seriousness (på allvar = seriously)
+enbart | phrase | only, solely
+såklart | phrase | of course
+överallt | phrase | everywhere
+sekund | noun | second
+middag | noun | dinner
+skrika | verb | to scream, to shout
+höst | noun | autumn
+vår | noun | spring
+smart, smart, smarta | adjective | smart, clever
+leka | verb | to play (as children do)
+prova | verb | to try (on), to test
+förut | phrase | before, previously
+åtminstone | phrase | at least
+laga | verb | to cook (laga mat); to mend
+marknad | noun | market
+ljus | noun | light; candle
+dröm | noun | dream
+gissa | verb | to guess
+gäng | noun | gang, group (of friends)
+journalist | noun | journalist
+beskriva | verb | to describe
+stolt | adjective | proud
+juli | phrase | July
+längs | phrase | along
+säkerhet | noun | safety, security | pl=-
+därefter | phrase | after that, then
+följande | phrase | following
+förstås | phrase | of course
+numera | phrase | nowadays
+oj | phrase | oh, whoa
+grad | noun | degree
+värde | noun | value
+kund | noun | customer
+ungdom | noun | youth; young person
+fredag | noun | Friday
+delta | verb | to take part
+pojke | noun | boy
+minne | noun | memory
+påstå | verb | to claim
+klubb | noun | club
+billig | adjective | cheap
+kontroll | noun | control, check
+kostnad | noun | cost
+april | phrase | April
+hellre | phrase | rather
+intresserad, intresserat, intresserade | adjective | interested
+nuvarande | phrase | current, present
+sju | phrase | seven
+allmän, allmänt, allmänna | adjective | general, public
+syfte | noun | purpose, aim
+effekt | noun | effect
+forskning | noun | research | pl=-
+fest | noun | party
+ursäkt | noun | excuse; apology
+kunskap | noun | knowledge
+hantera | verb | to handle
+version | noun | version
+affär | noun | shop
+satsa | verb | to invest (in), to go for
+sjunga | verb | to sing
+butik | noun | shop
+drog | noun | drug
+ladda | verb | to load; to charge
+besöka | verb | to visit
+duktig, duktigt, duktiga | adjective | good (at), clever, skilled
+kritik | noun | criticism
+bostad | noun | home, housing
+nämna | verb | to mention
+vägra | verb | to refuse
+trycka | verb | to press, to push; to print
+ledig | adjective | free; off work
+förhållande | noun | relationship; conditions
+augusti | phrase | August
+färg | noun | colour; paint
+låna | verb | to borrow (låna ut: to lend)
+bevis | noun | proof, evidence
+miljö | noun | environment
+gift | adjective | married
+nationell, nationellt, nationella | adjective | national
+erbjuda | verb | to offer
+vård | noun | care, healthcare
+förtjäna | verb | to deserve
+rad | noun | row, line
+utföra | verb | to carry out, to perform
+erkänna | verb | to admit
+antingen | phrase | either (antingen ... eller)
+cirka | phrase | about, approximately
+förmodligen | phrase | probably
+naturligtvis | phrase | of course, naturally
+undan | phrase | away, out of the way
+rygg | noun | back
+fly | verb | to flee, to escape
+samla | verb | to collect, to gather
+ordning | noun | order
+bolag | noun | company
+tillgång | noun | access; asset
+kurs | noun | course; rate
+utveckla | verb | to develop
+fängelse | noun | prison
+befolkning | noun | population
+bidrag | noun | contribution; benefit, grant
+personal | noun | staff | pl=-
+gata | noun | street
+katt | noun | cat
+besök | noun | visit
+fot | noun | foot
+individ | noun | individual
+fru | noun | wife
+miljard | phrase | billion (a thousand million)
+omöjlig, omöjligt, omöjliga | adjective | impossible
+redo | phrase | ready
+samtliga | phrase | all (formal)
+strax | phrase | soon, in a moment; just
+varken | phrase | neither (varken ... eller)
+åtta | phrase | eight
+hav | noun | sea
+kämpa | verb | to fight, to struggle
+konto | noun | account
+acceptera | verb | to accept
+bakgrund | noun | background
+kraft | noun | force, power, strength
+flyga | verb | to fly
+straff | noun | punishment; penalty
+skäl | noun | reason
+röka | verb | to smoke
+byggnad | noun | building
+teknisk, tekniskt, tekniska | adjective | technical
+beställa | verb | to order, to book
+råka | verb | to happen to (do)
+sprida | verb | to spread
+ledare | noun | leader
+park | noun | park
+myndighet | noun | authority, agency
+våld | noun | violence
+ledsen | adjective | sad; sorry
+lunch | noun | lunch
+studie | noun | study
+mor | noun | mother
+bank | noun | bank
+rätta | verb | to correct
+hjärna | noun | brain
+naturlig, naturligt, naturliga | adjective | natural
+rejäl, rejält, rejäla | adjective | proper, solid; hefty
+riksdag | noun | parliament (the Riksdag)
+väder | noun | weather
+student | noun | student
+avsluta | verb | to finish, to end
+linje | noun | line
+dyr | adjective | expensive
+pågå | verb | to go on, to be in progress
+nät | noun | net; network
+mord | noun | murder
+lyfta | verb | to lift
+luft | noun | air
+ordförande | noun | chair, chairperson
+framåt | phrase | forward
+grattis | phrase | congratulations; happy birthday
+juni | phrase | June
+närmare | phrase | closer; nearly
+ren | adjective | clean
+band | noun | band; tape
+diskussion | noun | discussion
+lycklig | adjective | happy (deeply, lastingly)
+samarbete | noun | cooperation
+hemsida | noun | website
+fira | verb | to celebrate
+smaka | verb | to taste
+kläder | phrase | clothes
+sköta | verb | to look after, to manage
+energi | noun | energy
+driva | verb | to drive, to run (a business)
+någonstans | phrase | somewhere, anywhere
+oktober | phrase | October
+tvungen | phrase | forced, obliged (vara tvungen att)
+vit | adjective | white
+sjukhus | noun | hospital
+rik, rikt, rika | adjective | rich
+föra | verb | to carry, to bring, to lead
+mänsklig, mänskligt, mänskliga | adjective | human
+lita | verb | to trust (lita på)
+behålla | verb | to keep
+föreslå | verb | to suggest
+slänga | verb | to throw (away)
+handling | noun | action, act; document
+rättighet | noun | right
+händelse | noun | event
+sko | noun | shoe
+herre | noun | gentleman; lord
+agera | verb | to act
+förändring | noun | change
+fokus | noun | focus
+förlåt | phrase | sorry
+jaha | phrase | I see, oh
+slags | phrase | kind, sort (ett slags)

@@ -1,0 +1,1003 @@
+# Spanish: the 1000 most frequent words, most frequent first.
+# Ranked by wordfreq (CC BY-SA 4.0), folded to dictionary forms with lexicons/es.json, checked by hand.
+# form | kind | gloss [| key=value ...]
+de | phrase | of, from
+la | phrase | the (feminine); her, it
+las | phrase | the (feminine plural); them
+el | phrase | the (masculine)
+del | phrase | of the, from the (de + el)
+que | phrase | that, which, who; than
+en | phrase | in, on, at
+y | conjunction | and
+a | phrase | to, at
+los | phrase | the (masculine plural); them
+no | phrase | no; not
+ser | verb | to be (what something is)
+un | phrase | a, an (masculine)
+se | phrase | himself, herself, themselves; one
+por | phrase | for, by, through; because of
+con | phrase | with
+una | phrase | a, an (feminine)
+para | phrase | for; in order to
+lo | phrase | it, him; the (+ adjective)
+su | phrase | his, her, its, their, your (formal)
+estar | verb | to be (where or how something is)
+tener | verb | to have
+al | phrase | to the, at the (a + el)
+como | conjunction | as, like; since
+haber | verb | to have (forming the perfect); there is (hay)
+me | phrase | me, to me, myself
+poder | verb | can, to be able to
+más | phrase | more, most; plus
+hacer | verb | to do; to make
+ir | verb | to go
+si | conjunction | if; whether
+pero | conjunction | but
+te | phrase | you, to you, yourself (informal)
+o | conjunction | or
+todo | phrase | all, everything; every
+toda | phrase | all, the whole (feminine)
+mi | phrase | my
+decir | verb | to say, to tell
+le | phrase | (to) him, (to) her, (to) you (formal)
+este | phrase | this (masculine)
+sus | phrase | his, her, its, their, your (plural)
+esta | phrase | this (feminine)
+ya | phrase | already; now; (no ...) any more
+año | noun | year
+ver | verb | to see; to watch
+querer | verb | to want; to love
+cuando | conjunction | when
+yo | phrase | I
+mucho | phrase | a lot, much
+muchos | phrase | many
+sin | phrase | without
+hay | phrase | there is, there are
+tu | phrase | your (informal)
+muy | phrase | very
+vez | noun | time (occasion); turn
+sobre | phrase | on, over; about
+también | connective | also, too
+todos | phrase | all; everyone
+saber | verb | to know (a fact); to know how to
+dar | verb | to give
+deber | verb | must, should; to owe
+día | noun | day
+eso | phrase | that (neuter)
+nos | phrase | us, to us, ourselves
+porque | conjunction | because
+qué | phrase | what?; how (+ adjective)!
+bien | phrase | well; fine, good
+así | phrase | like this, like that; so
+dos | phrase | two
+uno | phrase | one
+unos | phrase | some, a few (masculine)
+unas | phrase | some, a few (feminine)
+bueno | adjective | good
+entre | phrase | between, among
+desde | phrase | from, since
+hasta | phrase | until, up to; even
+solo | phrase | only, just
+solo, sola, solos, solas | adjective | alone; lonely
+ahora | phrase | now
+esto | phrase | this (neuter)
+persona | noun | person
+nada | phrase | nothing, not anything
+ni | conjunction | nor, not even
+mismo, misma, mismos, mismas | adjective | same; -self (yo mismo)
+tiempo | noun | time; weather
+donde | phrase | where (in a statement)
+algo | phrase | something; somewhat
+vida | noun | life
+nuestro | phrase | our, ours (masculine)
+nuestros | phrase | our (masculine plural)
+seguir | verb | to follow; to keep on
+mejor | adjective | better; best
+tan | phrase | so; as (tan ... como)
+pasar | verb | to happen; to pass; to spend (time)
+llegar | verb | to arrive
+ese | phrase | that (masculine)
+siempre | phrase | always
+país | noun | country
+estado | noun | state; condition
+gente | noun | people
+cada | phrase | each, every
+después | connective | afterwards, then
+algunos | phrase | some, a few (masculine)
+algunas | phrase | some, a few (feminine)
+mundo | noun | world
+esa | phrase | that (feminine)
+poco | phrase | little, not much; un poco: a bit
+pocos | phrase | few
+parte | noun | part
+gracias | phrase | thank you, thanks
+les | phrase | (to) them, (to) you (plural formal)
+tanto | phrase | so much, as much
+encontrar | verb | to find
+lugar | noun | place
+parecer | verb | to seem; to look like
+otro | phrase | other, another (masculine)
+otros | phrase | others, other (masculine)
+nuevo | adjective | new
+otra | phrase | other, another (feminine)
+llevar | verb | to take, to carry; to wear
+quien | phrase | who (in a statement)
+dejar | verb | to leave; to let; to lend
+menos | phrase | less, fewer; minus
+nunca | phrase | never
+mujer | noun | woman; wife
+vivir | verb | to live
+poner | verb | to put; to turn on
+hablar | verb | to speak, to talk
+antes | phrase | before; earlier
+hombre | noun | man
+creer | verb | to believe, to think
+partir | verb | to leave; to split (a partir de: from)
+durante | phrase | during
+ellos | phrase | they (men, or a mixed group)
+cómo | phrase | how?
+aunque | conjunction | although, even though
+contra | phrase | against
+todas | phrase | all (feminine plural)
+ciudad | noun | city, town
+gustar | verb | to please (me gusta: I like)
+momento | noun | moment
+cosa | noun | thing
+estos | phrase | these (masculine)
+cual | phrase | which (el cual, lo cual)
+problema | noun | problem
+él | phrase | he; him (after a preposition)
+volver | verb | to come back, to return
+nacional, nacional, nacionales, nacionales | adjective | national
+último, última, últimos, últimas | adjective | last, latest
+hora | noun | hour; time
+salir | verb | to go out, to leave
+aquí | phrase | here
+ella | phrase | she; her (after a preposition)
+estas | phrase | these (feminine)
+sí | phrase | yes
+venir | verb | to come
+hoy | phrase | today
+trabajar | verb | to work
+quedar | verb | to stay; to be left; to meet up
+trabajo | noun | work; job
+caso | noun | case
+alguien | phrase | someone, somebody
+grupo | noun | group
+primero, primera, primeros, primeras | adjective | first
+mayor | adjective | older; bigger; main
+hecho | noun | fact; event
+historia | noun | history; story
+tres | phrase | three
+necesitar | verb | to need
+grande | adjective | big, large; great
+conocer | verb | to know (a person or place); to meet
+mis | phrase | my (plural)
+general, general, generales, generales | adjective | general
+ley | noun | law
+luego | connective | then, later
+verdad | noun | truth
+tomar | verb | to take; to have (food, drink)
+social, social, sociales, sociales | adjective | social
+derecho | noun | right; law (the subject)
+nuestra | phrase | our, ours (feminine)
+pues | phrase | well; then; since
+esperar | verb | to wait (for); to hope
+gobierno | noun | government
+pensar | verb | to think
+cuenta | noun | bill; account
+mientras | conjunction | while
+nadie | phrase | nobody, no one
+otras | phrase | others, other (feminine)
+forma | noun | form, shape; way
+usar | verb | to use
+propio, propia, propios, propias | adjective | own; typical
+hijo | noun | son; (hijos) children
+casa | noun | house; home
+entonces | connective | so, then
+manera | noun | way, manner
+contar | verb | to count; to tell
+sistema | noun | system
+noche | noun | night
+tal | phrase | such; ¿qué tal?: how are things?
+amigo | noun | friend
+dios | noun | god
+además | connective | besides, on top of that
+partido | noun | match, game; (political) party
+bajo | adjective | low; short
+mal | phrase | badly, wrong; ill
+política | noun | politics; policy
+importante, importante, importantes, importantes | adjective | important
+semana | noun | week
+según | phrase | according to
+familia | noun | family
+único, única, únicos, únicas | adjective | only; unique
+cualquier | phrase | any
+servicio | noun | service
+tipo | noun | type, kind; guy
+sentir | verb | to feel; to be sorry
+foto | noun | photo
+entender | verb | to understand
+fuera | phrase | outside, out
+hacia | phrase | towards
+sino | conjunction | but, rather (after a negative)
+cambiar | verb | to change
+fin | noun | end; aim
+lado | noun | side
+primero | connective | first
+perder | verb | to lose; to miss
+presidente | noun | president
+empezar | verb | to begin, to start
+palabra | noun | word
+punto | noun | point; dot, full stop
+niño | noun | child, boy
+final | noun | end
+cierto, cierta, ciertos, ciertas | adjective | true; certain
+padre | noun | father; (padres) parents
+presentar | verb | to present; to introduce
+llamar | verb | to call
+empresa | noun | company, firm
+existir | verb | to exist
+casi | phrase | almost, nearly
+nosotros | phrase | we; us
+tus | phrase | your (informal, plural)
+formar | verb | to form; to train
+pequeño | adjective | small, little
+número | noun | number
+ahí | phrase | there
+dentro | phrase | inside (dentro de: in, within)
+pedir | verb | to ask for; to order
+mano | noun | hand
+medio | noun | middle; means; (medios) the media
+mes | noun | month
+guerra | noun | war
+aún | phrase | still, yet; even
+ejemplo | noun | example
+ganar | verb | to win; to earn
+millón | noun | million
+terminar | verb | to finish
+nombre | noun | name
+artículo | noun | article
+señor | noun | man, gentleman; Mr; sir
+madre | noun | mother
+esos | phrase | those (masculine)
+leer | verb | to read
+acuerdo | noun | agreement (de acuerdo: agreed)
+información | noun | information
+mañana | noun | morning
+mañana | phrase | tomorrow
+siguiente, siguiente, siguientes, siguientes | adjective | next, following
+alguna | phrase | some, any (feminine)
+favor | noun | favour (por favor: please)
+mil | phrase | thousand
+claro | phrase | of course, sure
+pueblo | noun | village, small town; people
+real, real, reales, reales | adjective | real; royal
+recibir | verb | to receive
+igual, igual, iguales, iguales | adjective | equal, the same
+entrar | verb | to go in, to come in, to enter
+ante | phrase | before, in front of; faced with
+diferente, diferente, diferentes, diferentes | adjective | different
+buscar | verb | to look for
+libro | noun | book
+libre, libre, libres, libres | adjective | free
+dinero | noun | money
+internacional, internacional, internacionales, internacionales | adjective | international
+preguntar | verb | to ask (a question)
+equipo | noun | team; equipment
+jugar | verb | to play (a game, a sport)
+ayudar | verb | to help
+público, pública, públicos, públicas | adjective | public
+tierra | noun | earth; land; soil
+político, política, políticos, políticas | adjective | political
+muerte | noun | death
+ti | phrase | you (after a preposition: para ti)
+unido, unida, unidos, unidas | adjective | united; close
+juego | noun | game; play
+posible, posible, posibles, posibles | adjective | possible
+seguro | adjective | safe; sure
+principal, principal, principales, principales | adjective | main
+cambio | noun | change; exchange
+escribir | verb | to write
+sociedad | noun | society
+razón | noun | reason (tener razón: to be right)
+zona | noun | zone, area
+tratar | verb | to treat; to deal with; tratar de: to try to
+comenzar | verb | to begin, to start
+nivel | noun | level
+permitir | verb | to allow
+mejorar | verb | to improve
+realidad | noun | reality
+tras | phrase | after; behind
+a través de | phrase | through, across
+tú | phrase | you (one person, familiar)
+cuerpo | noun | body
+amor | noun | love
+universidad | noun | university
+proyecto | noun | project
+frente | phrase | front; frente a: facing, opposite
+español | adjective | Spanish
+situación | noun | situation
+realizar | verb | to carry out, to do
+morir | verb | to die
+algún | phrase | some, any (before a masculine noun)
+incluso | connective | even
+joven | adjective | young
+recordar | verb | to remember; to remind
+vídeo | noun | video
+conseguir | verb | to get, to manage to
+quién | phrase | who?
+cuánto | phrase | how much?
+cuatro | phrase | four
+varios | phrase | several (masculine)
+centro | noun | centre
+pasado | noun | past
+ojo | noun | eye
+económico, económica, económicos, económicas | adjective | economic; cheap
+idea | noun | idea
+alto | adjective | tall; high
+imagen | noun | image, picture
+esas | phrase | those (feminine)
+mí | phrase | me (after a preposition)
+orden | noun | order, command
+agua | noun | water
+especial, especial, especiales, especiales | adjective | special
+oficial, oficial, oficiales, oficiales | adjective | official
+cabeza | noun | head
+línea | noun | line
+relación | noun | relationship, relation
+serie | noun | series
+serio | adjective | serious
+acabar | verb | to finish; acabar de: to have just
+tema | noun | subject, topic
+junto, junta, juntos, juntas | adjective | together; junto a: next to
+estudio | noun | study; studio
+a pesar de | phrase | despite, in spite of
+todavía | phrase | still, yet
+clase | noun | class; kind
+unir | verb | to join, to unite
+resultado | noun | result
+mayoría | noun | majority, most
+seguridad | noun | security, safety
+policía | noun | police
+actividad | noun | activity
+fuerte, fuerte, fuertes, fuertes | adjective | strong; loud
+elección | noun | election; choice
+publicar | verb | to publish
+minuto | noun | minute
+pagar | verb | to pay (for)
+necesario | adjective | necessary
+escuchar | verb | to listen to
+medida | noun | measure; size
+película | noun | film
+considerar | verb | to consider
+miembro | noun | member
+mantener | verb | to keep; to support
+rey | noun | king
+aire | noun | air
+plan | noun | plan
+paso | noun | step
+cara | noun | face
+segundo | noun | second (of time)
+sin embargo | connective | however
+importar | verb | to matter; to mind; to import
+educación | noun | education; manners
+comprar | verb | to buy
+local, local, locales, locales | adjective | local
+intentar | verb | to try
+decidir | verb | to decide
+cinco | phrase | five
+ello | phrase | it (neuter: por ello, de ello)
+usted | phrase | you (one person, polite)
+demasiado | phrase | too, too much
+aparecer | verb | to appear
+total, total, totales, totales | adjective | total
+lograr | verb | to achieve, to manage to
+mundial, mundial, mundiales, mundiales | adjective | world, worldwide
+comunidad | noun | community
+comer | verb | to eat; to have lunch
+web | noun | website; the web
+ningún | phrase | no, not any (before a masculine noun)
+realmente | phrase | really
+mirar | verb | to look at, to watch
+difícil | adjective | difficult, hard
+programa | noun | programme
+falta | noun | lack; mistake; foul
+población | noun | population
+tarde | noun | afternoon, evening
+tarde | phrase | late
+precio | noun | price
+página | noun | page
+movimiento | noun | movement
+obra | noun | work (of art); building work
+región | noun | region
+demás | phrase | the rest, the others
+ninguna | phrase | no, none (feminine)
+personal, personal, personales, personales | adjective | personal
+sacar | verb | to take out; to get (a grade)
+respuesta | noun | answer, reply
+actual | adjective | current, present-day
+peor | adjective | worse; worst
+organización | noun | organisation
+luz | noun | light
+caer | verb | to fall
+proceso | noun | process
+voz | noun | voice
+significar | verb | to mean
+hola | phrase | hello, hi
+paz | noun | peace
+salud | noun | health
+aquello | phrase | that (neuter, further away)
+aquellos | phrase | those (further away)
+capital | noun | capital (money); la capital: capital city
+acción | noun | action; share
+militar, militar, militares, militares | adjective | military
+puesto | noun | job, post; stall
+principio | noun | beginning; principle
+fuente | noun | source; fountain
+producto | noun | product
+investigación | noun | research; investigation
+fácil | adjective | easy
+os | phrase | you, to you, yourselves (vosotros)
+uso | noun | use
+modo | noun | way, manner
+bastante | phrase | quite; enough
+consejo | noun | piece of advice; council
+oportunidad | noun | opportunity, chance
+común, común, comunes, comunes | adjective | common
+mensaje | noun | message
+allí | phrase | there
+atención | noun | attention
+julio | noun | July | note=No capital letter, and usually no article: en julio.
+ocurrir | verb | to happen, to occur
+sitio | noun | place; site
+miedo | noun | fear
+canción | noun | song
+inglés, inglesa, ingleses, inglesas | adjective | English
+resultar | verb | to turn out, to prove
+anterior, anterior, anteriores, anteriores | adjective | previous
+cantidad | noun | amount, quantity
+convertir | verb | to turn into, to convert
+mostrar | verb | to show
+fuerza | noun | strength; force
+opinión | noun | opinion
+desarrollar | verb | to develop
+suerte | noun | luck
+varias | phrase | several (feminine)
+distinto, distinta, distintos, distintas | adjective | different, distinct
+servir | verb | to serve; to be useful
+utilizar | verb | to use
+papel | noun | paper; role
+medio, media, medios, medias | adjective | half; average
+suponer | verb | to suppose; to mean
+por supuesto | phrase | of course
+futuro | noun | future
+abrir | verb | to open
+siglo | noun | century
+incluir | verb | to include
+humano, humana, humanos, humanas | adjective | human
+desarrollo | noun | development
+pregunta | noun | question
+libertad | noun | freedom
+cuyo | phrase | whose
+música | noun | music
+vos | phrase | you (familiar; Argentina and elsewhere)
+menor | adjective | younger; smaller
+próximo, próxima, próximos, próximas | adjective | next
+control | noun | control
+arte | noun | art
+chica | noun | girl, young woman
+edad | noun | age
+valor | noun | value; courage
+iglesia | noun | church
+fondo | noun | bottom; back; fund
+puerta | noun | door
+calle | noun | street
+acordarse | verb | to remember
+ofrecer | verb | to offer
+civil, civil, civiles, civiles | adjective | civil
+funcionar | verb | to work (of a machine), to function
+marzo | noun | March | note=No capital letter, and usually no article: en marzo.
+sur | noun | south
+autor | noun | author
+negro | adjective | black
+popular, popular, populares, populares | adjective | popular
+aprender | verb | to learn
+efecto | noun | effect
+jefe | noun | boss
+cerca | phrase | near, close (cerca de)
+completo, completa, completos, completas | adjective | complete; full
+producir | verb | to produce
+corazón | noun | heart
+provincia | noun | province
+natural, natural, naturales, naturales | adjective | natural
+interés | noun | interest
+mesa | noun | table
+justicia | noun | justice
+tampoco | phrase | not ... either, neither
+chico | noun | boy, young man
+camino | noun | way, path, road
+área | noun | area
+sentido | noun | sense; meaning; direction
+hermano | noun | brother
+explicar | verb | to explain
+largo | adjective | long
+ayuda | noun | help
+matar | verb | to kill
+necesidad | noun | need
+escuela | noun | school
+allá | phrase | over there
+diciembre | noun | December | note=No capital letter, and usually no article: en diciembre.
+norte | noun | north
+octubre | noun | October | note=No capital letter, and usually no article: en octubre.
+lleno | adjective | full
+base | noun | base; basis
+sector | noun | sector
+decisión | noun | decision
+compañía | noun | company
+vuelta | noun | turn; return; stroll
+dirección | noun | address; direction; management
+plaza | noun | square
+comentario | noun | comment
+usuario | noun | user
+ambos | phrase | both
+estudiar | verb | to study
+campo | noun | field; countryside
+red | noun | network; net
+blanco | adjective | white
+carrera | noun | race; career; university degree
+apoyar | verb | to support; to lean
+campaña | noun | campaign
+traer | verb | to bring
+lista | noun | list
+obtener | verb | to obtain, to get
+recurso | noun | resource
+abril | noun | April | note=No capital letter, and usually no article: en abril.
+internet | noun | internet
+pobre, pobre, pobres, pobres | adjective | poor
+participar | verb | to take part
+central, central, centrales, centrales | adjective | central
+producción | noun | production
+director | noun | director; head teacher
+junio | noun | June | note=No capital letter, and usually no article: en junio.
+república | noun | republic
+malo | adjective | bad
+viejo | adjective | old
+olvidar | verb | to forget
+banco | noun | bank; bench
+faltar | verb | to be missing, to be lacking
+ciudadano | noun | citizen
+error | noun | mistake, error
+cargo | noun | post, position; charge
+subir | verb | to go up, to climb; to upload
+dato | noun | piece of information; (datos) data
+economía | noun | economy
+dónde | phrase | where?
+noviembre | noun | November | note=No capital letter, and usually no article: en noviembre.
+seis | phrase | six
+simplemente | phrase | simply, just
+carta | noun | letter; menu
+profesor | noun | teacher
+nación | noun | nation
+comunicación | noun | communication
+oficina | noun | office
+término | noun | term; end
+acerca de | phrase | about, concerning
+ellas | phrase | they (women only)
+enero | noun | January | note=No capital letter, and usually no article: en enero.
+ustedes | phrase | you (several, polite; any group in Latin America)
+voto | noun | vote
+fiesta | noun | party; public holiday
+alrededor | phrase | around (alrededor de)
+peso | noun | weight; peso (currency)
+color | noun | colour
+objetivo | noun | aim, objective
+probar | verb | to try; to taste; to test
+muerto, muerta, muertos, muertas | adjective | dead
+negocio | noun | business
+título | noun | title; qualification
+acto | noun | act; ceremony
+llamada | noun | call
+cámara | noun | camera; chamber
+cabo | noun | end; cape (llevar a cabo: to carry out)
+febrero | noun | February | note=No capital letter, and usually no article: en febrero.
+vale | phrase | OK, fine
+hija | noun | daughter
+responder | verb | to answer, to reply
+profesional, profesional, profesionales, profesionales | adjective | professional
+espacio | noun | space
+superior, superior, superiores, superiores | adjective | upper, higher; better
+informar | verb | to inform, to report
+éxito | noun | success
+listo | adjective | ready; clever
+trabajador | noun | worker
+aceptar | verb | to accept
+ciencia | noun | science
+septiembre | noun | September | note=No capital letter, and usually no article: en septiembre.
+ejército | noun | army
+continuar | verb | to continue
+votar | verb | to vote
+unidad | noun | unit; unity
+dólar | noun | dollar
+compartir | verb | to share
+cuál | phrase | which?, what?
+alcanzar | verb | to reach
+interior, interior, interiores, interiores | adjective | inner, inside; domestic
+diario | noun | newspaper; diary
+autoridad | noun | authority
+mar | noun | sea
+calidad | noun | quality
+feliz | adjective | happy
+pronto | phrase | soon; early
+suficiente, suficiente, suficientes, suficientes | adjective | enough, sufficient
+mercado | noun | market
+cultura | noun | culture
+perfecto, perfecta, perfectos, perfectas | adjective | perfect
+aumentar | verb | to increase
+isla | noun | island
+departamento | noun | department; flat (Latin America)
+material | noun | material
+segundo, segunda, segundos, segundas | adjective | second
+noticia | noun | piece of news; (noticias) the news
+antiguo, antigua, antiguos, antiguas | adjective | old, ancient; former
+cultural, cultural, culturales, culturales | adjective | cultural
+entrada | noun | entrance; ticket
+justo, justa, justos, justas | adjective | fair; exact; (adverb) just, exactly
+firmar | verb | to sign
+puerto | noun | port, harbour
+animal | noun | animal
+cumplir | verb | to fulfil, to keep; to turn (an age)
+texto | noun | text
+prueba | noun | test; proof
+respecto a | phrase | regarding, with regard to
+metro | noun | metre; underground
+posibilidad | noun | possibility
+suceder | verb | to happen
+evitar | verb | to avoid
+apoyo | noun | support
+época | noun | time, period
+acá | phrase | here, over here
+encima | connective | on top; on top of that
+vía | noun | way, road; track
+perro | noun | dog
+bajar | verb | to go down; to lower; to download
+meter | verb | to put in
+canal | noun | channel; canal
+viajar | verb | to travel
+estudiante | noun | student
+santo, santa, santos, santas | adjective | holy; saint
+representar | verb | to represent
+rico | adjective | rich; tasty
+propuesta | noun | proposal
+ah | phrase | ah, oh
+ayer | phrase | yesterday
+especialmente | phrase | especially
+mediante | phrase | by means of
+sol | noun | sun
+edificio | noun | building
+médico | noun | doctor
+ministerio | noun | ministry
+reconocer | verb | to recognise; to admit
+encantar | verb | to delight (me encanta: I love it)
+establecer | verb | to establish, to set up
+cortar | verb | to cut
+corto | adjective | short
+construcción | noun | construction, building
+desear | verb | to wish, to want
+descubrir | verb | to discover
+adelante | phrase | forward; come in!
+demostrar | verb | to show, to prove
+opción | noun | option
+asunto | noun | matter, issue
+durar | verb | to last
+duro, dura, duros, duras | adjective | hard; tough
+capacidad | noun | capacity, ability
+banda | noun | band; gang; strip
+defensa | noun | defence
+propiedad | noun | property
+jugador | noun | player
+personaje | noun | character (in a story); figure
+par | noun | pair (un par de: a couple of)
+duda | noun | doubt
+pie | noun | foot
+río | noun | river
+operación | noun | operation
+mayo | noun | May | note=No capital letter, and usually no article: en mayo.
+costa | noun | coast
+posición | noun | position
+conocimiento | noun | knowledge
+tocar | verb | to touch; to play (an instrument)
+vista | noun | view; sight
+práctica | noun | practice
+experiencia | noun | experience
+congreso | noun | congress, conference
+institución | noun | institution
+energía | noun | energy
+arriba | phrase | up, upstairs; above
+lejos | phrase | far (lejos de)
+plata | noun | silver; money (Latin America)
+domingo | noun | Sunday
+interesar | verb | to interest
+elegir | verb | to choose
+loco, loca, locos, locas | adjective | mad, crazy
+compañero | noun | colleague; classmate
+modelo | noun | model
+condición | noun | condition
+hermoso, hermosa, hermosos, hermosas | adjective | beautiful
+contigo | phrase | with you (informal)
+fútbol | noun | football
+interesante, interesante, interesantes, interesantes | adjective | interesting
+evento | noun | event
+tecnología | noun | technology
+recuerdo | noun | memory; souvenir
+venta | noun | sale
+normal, normal, normales, normales | adjective | normal
+dolor | noun | pain, ache
+original, original, originales, originales | adjective | original
+fuego | noun | fire
+conocido, conocida, conocidos, conocidas | adjective | known, well-known
+comisión | noun | commission; committee
+legal, legal, legales, legales | adjective | legal
+nacer | verb | to be born
+señalar | verb | to point out, to point at
+enviar | verb | to send
+cerrar | verb | to close
+ataque | noun | attack
+similar, similar, similares, similares | adjective | similar
+sala | noun | room, hall
+comercial, comercial, comerciales, comerciales | adjective | commercial
+familiar, familiar, familiares, familiares | adjective | family; familiar
+causar | verb | to cause
+administración | noun | administration
+acceso | noun | access
+finalmente | connective | finally, in the end
+siquiera | phrase | at least; ni siquiera: not even
+lengua | noun | tongue; language
+simple, simple, simples, simples | adjective | simple
+resto | noun | rest
+tardar | verb | to take (time); to be long
+causa | noun | cause (a causa de: because of)
+sufrir | verb | to suffer
+niña | noun | girl, child
+raro | adjective | strange, odd
+cualquiera | phrase | anyone; any
+diez | phrase | ten
+mitad | noun | half
+rápido | adjective | fast, quick
+cuestión | noun | question, matter
+particular, particular, particulares, particulares | adjective | particular; private
+ministro | noun | minister
+boca | noun | mouth
+aplicación | noun | application; app
+viaje | noun | trip, journey
+hospital | noun | hospital
+pena | noun | sorrow; penalty (vale la pena: it's worth it)
+participación | noun | participation
+líder | noun | leader
+pareja | noun | couple; partner
+elemento | noun | element
+iniciar | verb | to start, to begin
+salvar | verb | to save, to rescue
+dormir | verb | to sleep
+premio | noun | prize, award
+reunión | noun | meeting
+cien | phrase | a hundred
+dirigir | verb | to direct, to manage
+fecha | noun | date
+origen | noun | origin
+código | noun | code
+dudar | verb | to doubt
+comida | noun | food; lunch
+privado, privada, privados, privadas | adjective | private
+conmigo | phrase | with me
+crisis | noun | crisis
+artista | noun | artist
+enfermedad | noun | illness, disease
+contenido | noun | content
+andar | verb | to walk; to go
+marcar | verb | to mark; to score; to dial
+mente | noun | mind
+versión | noun | version
+aspecto | noun | aspect; look, appearance
+imposible | adjective | impossible
+celebrar | verb | to celebrate
+diferencia | noun | difference
+alma | noun | soul
+juicio | noun | trial; judgement
+caminar | verb | to walk
+maestro | noun | (primary school) teacher; master
+mandar | verb | to send; to order
+motivo | noun | reason, motive
+contrario, contraria, contrarios, contrarias | adjective | opposite (al contrario: on the contrary)
+actualmente | phrase | currently, nowadays
+mamá | noun | mum
+violencia | noun | violence
+cielo | noun | sky; heaven
+cuarto | noun | room; quarter
+riesgo | noun | risk
+función | noun | function; show
+documento | noun | document
+consecuencia | noun | consequence
+territorio | noun | territory
+asociación | noun | association
+federal, federal, federales, federales | adjective | federal
+teléfono | noun | telephone
+exterior, exterior, exteriores, exteriores | adjective | outside, external; foreign
+sueño | noun | dream; sleepiness
+construir | verb | to build
+victoria | noun | victory
+ropa | noun | clothes
+probablemente | phrase | probably
+solamente | phrase | only
+religioso, religiosa, religiosos, religiosas | adjective | religious
+vecino | noun | neighbour
+edición | noun | edition
+cine | noun | cinema
+arma | noun | weapon
+amar | verb | to love
+instituto | noun | secondary school; institute
+asegurar | verb | to ensure; to insure
+agosto | noun | August | note=No capital letter, and usually no article: en agosto.
+género | noun | genre, kind; gender
+juez | noun | judge
+verde | adjective | green
+formación | noun | training; formation
+echar | verb | to throw; to pour; to throw out
+publicación | noun | publication
+televisión | noun | television
+unión | noun | union
+destacar | verb | to stand out; to highlight
+responsabilidad | noun | responsibility
+barrio | noun | neighbourhood, district
+crítica | noun | criticism; review
+solución | noun | solution
+luchar | verb | to fight, to struggle
+responsable, responsable, responsables, responsables | adjective | responsible
+generar | verb | to generate
+anunciar | verb | to announce
+abajo | phrase | down, downstairs; below
+atrás | phrase | back, behind; ago
+capaz, capaz, capaces, capaces | adjective | capable, able
+club | noun | club
+siete | phrase | seven
+técnica | noun | technique
+víctima | noun | victim
+indicar | verb | to indicate, to show
+verdadero, verdadera, verdaderos, verdaderas | adjective | true, real
+lucha | noun | fight, struggle
+estilo | noun | style
+corte | noun | cut; (la corte) court
+análisis | noun | analysis
+apenas | phrase | hardly, barely
+constitución | noun | constitution
+izquierda | noun | left (a la izquierda: on the left)
+quizás | phrase | perhaps, maybe
+totalmente | phrase | totally, completely
+materia | noun | matter; (school) subject
+tribunal | noun | court
+señora | noun | woman, lady; Mrs; madam
+nota | noun | note; mark (grade)
+lindo, linda, lindos, lindas | adjective | pretty, lovely
+muestra | noun | sample; sign; show
+revolución | noun | revolution
+municipal, municipal, municipales, municipales | adjective | municipal, town
+visitar | verb | to visit
+régimen | noun | regime; diet
+extranjero, extranjera, extranjeros, extranjeras | adjective | foreign; (el extranjero) abroad
+importancia | noun | importance
+soler | verb | to usually (do), to tend to
+electoral, electoral, electorales, electorales | adjective | electoral
+cargar | verb | to load; to charge
+francés, francesa, franceses, francesas | adjective | French
+periodista | noun | journalist
+sentimiento | noun | feeling
+diputado | noun | member of parliament
+colegio | noun | school
+robar | verb | to steal, to rob
+independiente, independiente, independientes, independientes | adjective | independent
+hogar | noun | home
+golpe | noun | blow, knock
+representante | noun | representative
+oír | verb | to hear
+jamás | phrase | never
+memoria | noun | memory
+concepto | noun | concept
+mencionar | verb | to mention
+daño | noun | damage, harm
+merecer | verb | to deserve
+curso | noun | course; school year
+doctor | noun | doctor
+declarar | verb | to declare; to testify
+caja | noun | box; till
+esfuerzo | noun | effort
+ganas | phrase | wish, urge (tener ganas de: to feel like)
+correcto, correcta, correctos, correctas | adjective | correct, right
+verano | noun | summer
+salida | noun | exit; departure
+romper | verb | to break
+amplio, amplia, amplios, amplias | adjective | wide, broad
+declaración | noun | statement; declaration
+temporada | noun | season
+ocupar | verb | to occupy, to take up
+escena | noun | scene
+piedra | noun | stone
+básico, básica, básicos, básicas | adjective | basic
+excelente, excelente, excelentes, excelentes | adjective | excellent
+cliente | noun | customer, client
+espera | noun | wait
+tarea | noun | task; homework
+cama | noun | bed
+moderno, moderna, modernos, modernas | adjective | modern
+democracia | noun | democracy
+fe | noun | faith
+ocho | phrase | eight
+candidato | noun | candidate
+rojo | adjective | red
+defender | verb | to defend
+correr | verb | to run
+generación | noun | generation
+proponer | verb | to propose, to suggest
+reír | verb | to laugh
+encuentro | noun | meeting, encounter
+crecer | verb | to grow
+parque | noun | park
+sonar | verb | to sound; to ring
+imaginar | verb | to imagine
+suyo | phrase | his, hers, theirs, yours (formal)
+naturaleza | noun | nature
+protección | noun | protection
+discurso | noun | speech
+herramienta | noun | tool
+cercano, cercana, cercanos, cercanas | adjective | close, nearby
+expresión | noun | expression
+grave, grave, graves, graves | adjective | serious
+deseo | noun | wish, desire
+plazo | noun | period; deadline; instalment
+delito | noun | crime, offence
+teoría | noun | theory
+oro | noun | gold
+expresar | verb | to express
+afectar | verb | to affect
+característica | noun | feature, characteristic
+pensamiento | noun | thought
+enemigo | noun | enemy
+gusto | noun | taste; pleasure (mucho gusto)
+detrás | phrase | behind (detrás de)
+directamente | phrase | directly
+disfrutar | verb | to enjoy
+notar | verb | to notice
+impuesto | noun | tax
+lanzar | verb | to throw; to launch
+triste | adjective | sad
+idioma | noun | language
+actuar | verb | to act
+enorme, enorme, enormes, enormes | adjective | huge, enormous
+agente | noun | agent; police officer
+levantar | verb | to lift, to raise
+organizar | verb | to organise
+vuestro | phrase | your, yours (vosotros)
+inversión | noun | investment
+tradicional, tradicional, tradicionales, tradicionales | adjective | traditional
+conflicto | noun | conflict
+confianza | noun | trust, confidence
+creación | noun | creation
+hambre | noun | hunger
+viernes | noun | Friday
+método | noun | method
+beneficio | noun | benefit; profit
+objeto | noun | object
+escritor | noun | writer
+pago | noun | payment
+suelo | noun | floor, ground
+entregar | verb | to hand over, to deliver
+frase | noun | sentence; phrase
+reducir | verb | to reduce
+vender | verb | to sell
+histórico, histórica, históricos, históricas | adjective | historical; historic
+quitar | verb | to take away, to remove
+ejercicio | noun | exercise
+década | noun | decade
+frontera | noun | border
+ocasión | noun | occasion; chance
+increíble, increíble, increíbles, increíbles | adjective | incredible, amazing
+brazo | noun | arm

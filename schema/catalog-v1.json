@@ -53,6 +53,10 @@
             "type": "string",
             "maxLength": 240,
             "description": "One or two sentences on what the pack teaches and who it is for, shown on its card."
+          },
+          "optional": {
+            "type": "boolean",
+            "description": "True for a pack the app offers but doesn't install with the language; the learner adds it from the Library. Leave it out otherwise."
           }
         }
       }

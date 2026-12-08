@@ -1,0 +1,1003 @@
+# The 1000 most frequent French words, most frequent first: the source of the fr Top 1000 pack.
+# Ranked by wordfreq (CC BY-SA 4.0), folded to dictionary forms with lexicons/fr.json, checked by hand.
+# form | kind | gloss [| key=value ...]; an adjective lists ms, fs, mp, fp; * marks an h aspiré noun.
+de | phrase | of, from
+la | phrase | the (feminine); her, it
+le | phrase | the (masculine); him, it
+et | conjunction | and
+à | phrase | to, at, in
+les | phrase | the (plural); them
+que | phrase | that; than; what
+en | phrase | in; some, of it
+des | phrase | some; of the (plural)
+ce | phrase | this, that; it
+être | verb | to be
+un | phrase | a, an (masculine); one
+je | phrase | I
+avoir | verb | to have
+une | phrase | a, an (feminine); one
+pas | phrase | not
+du | phrase | some; of the (masculine)
+il | phrase | he; it (masculine)
+pour | phrase | for; in order to
+ne | phrase | not (with pas, jamais, rien...)
+dans | phrase | in, inside
+qui | phrase | who; which, that
+au | phrase | to the, at the (masculine)
+sur | phrase | on; about
+se | phrase | oneself, himself, herself, themselves
+par | phrase | by; through; per
+on | phrase | we (spoken); one, people
+plus | phrase | more; no longer, not any more
+si | conjunction | if; so (very); yes (to a negative)
+avec | phrase | with
+faire | verb | to do, to make
+mais | conjunction | but
+me | phrase | me, to me, myself
+pouvoir | verb | to be able to, can
+vous | phrase | you (polite, or more than one person)
+ça | phrase | that, it (spoken)
+tu | phrase | you (one person, informal)
+elle | phrase | she; it (feminine); her
+son | phrase | his, her, its (before a masculine noun)
+y | phrase | there; to it, about it
+ou | conjunction | or
+te | phrase | you, to you, yourself (informal)
+aller | verb | to go
+tout | phrase | all, everything; quite, very
+nous | phrase | we; us
+dire | verb | to say, to tell
+comme | conjunction | like, as; since
+bien | phrase | well; good; really
+ils | phrase | they (masculine or mixed)
+cette | phrase | this, that (feminine)
+même | phrase | same; even; -self
+sa | phrase | his, her, its (before a feminine noun)
+voir | verb | to see
+aux | phrase | to the, at the (plural)
+mon | phrase | my (masculine)
+ses | phrase | his, her, its (plural)
+lui | phrase | him; to him, to her
+aussi | connective | also, too
+deux | phrase | two
+leur | phrase | their; to them
+moi | phrase | me, I (stressed)
+vouloir | verb | to want
+devoir | verb | to have to, must; to owe
+ces | phrase | these, those
+quand | conjunction | when
+après | connective | after; afterwards
+très | phrase | very
+tous | phrase | all, every (masculine plural)
+savoir | verb | to know (a fact, how to)
+sans | phrase | without
+an | noun | year (counting: trois ans)
+non | phrase | no
+où | phrase | where
+prendre | verb | to take
+encore | phrase | still; again; more
+alors | connective | so, then
+entre | phrase | between, among
+temps | noun | time; weather
+jour | noun | day
+autre, autre, autres, autres | adjective | other, another
+ma | phrase | my (feminine)
+là | phrase | there; here
+peu | phrase | little, not much
+bon | adjective | good
+personne | phrase | nobody
+personne | noun | person
+rien | phrase | nothing
+trouver | verb | to find
+il faut | phrase | it is necessary, one must
+venir | verb | to come
+année | noun | year (duration, a school year)
+toujours | phrase | always; still
+parler | verb | to speak, to talk
+mettre | verb | to put; to put on
+contre | phrase | against
+votre | phrase | your (polite or plural)
+avant | phrase | before
+depuis | phrase | since; for (a time)
+donc | conjunction | so, therefore
+vie | noun | life
+homme | noun | man
+chose | noun | thing
+notre | phrase | our
+sous | phrase | under
+grand | adjective | big, tall; great
+jamais | phrase | never
+seul | adjective | alone; only
+moins | phrase | less; minus
+dont | phrase | of which, whose
+toi | phrase | you (stressed, informal)
+dernier | adjective | last
+penser | verb | to think
+déjà | phrase | already
+quoi | phrase | what
+premier | adjective | first
+trop | phrase | too, too much
+femme | noun | woman; wife
+suivre | verb | to follow
+leurs | phrase | their (plural)
+ton | phrase | your (informal, masculine)
+aimer | verb | to like, to love
+toute | phrase | all, the whole (feminine)
+monde | noun | world; people
+juste, juste, justes, justes | adjective | fair; right, exact; (adverb) just
+donner | verb | to give
+chez | phrase | at (someone's home or shop)
+les gens | phrase | people
+oui | phrase | yes
+vraiment | phrase | really
+fois | noun | time (once, twice: une fois)
+ainsi | connective | thus, so; like this
+pays | noun | country
+nouveau | adjective | new
+petit | adjective | small, little
+français, française, français, françaises | adjective | French
+mes | phrase | my (plural)
+passer | verb | to pass; to spend (time)
+croire | verb | to believe
+état | noun | state; condition
+beaucoup | phrase | a lot, much, many
+quelques | phrase | a few, some
+quel | phrase | which, what (masculine)
+ville | noun | town, city
+comprendre | verb | to understand
+partir | verb | to leave
+comment | phrase | how
+politique | noun | politics; policy
+nos | phrase | our (plural)
+parce que | conjunction | because
+cela | phrase | that, it
+trois | phrase | three
+partie | noun | part; game (one round)
+aucun | phrase | no, not any, none
+enfant | noun | child
+droit | noun | right; law (the subject)
+ici | phrase | here
+toutes | phrase | all, every (feminine plural)
+moment | noun | moment
+cas | noun | case
+fin | noun | end
+heure | noun | hour; o'clock
+mal | phrase | badly; (le mal) pain, harm, evil
+arriver | verb | to arrive; to happen
+car | conjunction | for, because (written)
+mieux | phrase | better (adverb)
+pendant | phrase | during
+puis | connective | then
+question | noun | question
+travail | noun | work, job
+jeu | noun | game
+cet | phrase | this, that (masculine, before a vowel)
+ceux | phrase | those (ones)
+elles | phrase | they (all feminine)
+plusieurs | phrase | several
+pourquoi | phrase | why
+ta | phrase | your (informal, feminine)
+lieu | noun | place
+histoire | noun | history; story
+nom | noun | name; surname
+mois | noun | month
+vers | phrase | towards; around (a time)
+rendre | verb | to give back; to make (rendre heureux)
+celle | phrase | the one (feminine)
+service | noun | service; favour
+point | noun | point; dot, full stop
+coup | noun | blow, hit; (un coup de) a go, a bit of
+demander | verb | to ask
+aujourd'hui | phrase | today
+merci | phrase | thank you
+vrai, vraie, vrais, vraies | adjective | true, real
+vos | phrase | your (plural)
+celui | phrase | the one (masculine)
+chaque | phrase | each, every
+mort | noun | death | g=f
+famille | noun | family
+maison | noun | house
+devenir | verb | to become
+rester | verb | to stay
+semaine | noun | week
+permettre | verb | to allow
+raison | noun | reason (avoir raison: to be right)
+prix | noun | price; prize
+également | phrase | also; equally
+sortir | verb | to go out
+société | noun | society; company
+problème | noun | problem
+fille | noun | daughter; girl
+besoin | noun | need (avoir besoin de: to need)
+côté | noun | side (à côté de: next to)
+eux | phrase | them (stressed, masculine)
+lors de | phrase | during, at the time of
+regarder | verb | to watch, to look at
+effet | noun | effect
+tête | noun | head
+selon | phrase | according to
+commencer | verb | to begin, to start
+site | noun | site; website
+article | noun | article
+certain, certaine, certains, certaines | adjective | certain; (plural) some
+tenir | verb | to hold
+place | noun | square; seat; room, space
+vivre | verb | to live (be alive, live a life)
+quelque chose | phrase | something
+tant | phrase | so much, so many
+suite | noun | rest, sequel (tout de suite: at once)
+loi | noun | law
+maintenant | phrase | now
+attendre | verb | to wait (for)
+important | adjective | important
+tel, telle, tels, telles | adjective | such
+fait | noun | fact
+eau | noun | water
+jouer | verb | to play
+projet | noun | plan, project
+laisser | verb | to leave (something); to let
+compte | noun | account; count
+assez | phrase | enough; quite
+main | noun | hand
+général, générale, généraux, générales | adjective | general (en général: generally)
+porter | verb | to wear; to carry
+soir | noun | evening
+meilleur, meilleure, meilleurs, meilleures | adjective | better; best
+part | noun | share, part (de la part de: from)
+film | noun | film
+rapport | noun | report; link, relationship
+mot | noun | word
+ailleurs | phrase | elsewhere
+devant | phrase | in front of
+souvent | phrase | often
+perdre | verb | to lose
+entreprise | noun | company
+ami | noun | friend
+national, nationale, nationaux, nationales | adjective | national
+jusqu'à | phrase | until; up to, as far as
+ni | phrase | nor (ni... ni: neither... nor)
+surtout | phrase | above all, especially
+moyen | noun | means, way
+chercher | verb | to look for
+mère | noun | mother
+différent, différente, différents, différentes | adjective | different
+ensemble | phrase | together
+système | noun | system
+enfin | connective | finally, at last
+seulement | phrase | only
+reste | noun | rest, remainder
+conseil | noun | piece of advice; council
+niveau | noun | level
+utiliser | verb | to use
+père | noun | father
+public, publique, publics, publiques | adjective | public
+gouvernement | noun | government
+cours | noun | lesson, class
+guerre | noun | war
+exemple | noun | example
+groupe | noun | group; band
+près | phrase | near, close (près de)
+quelqu'un | phrase | someone
+tes | phrase | your (informal, plural)
+lire | verb | to read
+sembler | verb | to seem
+d'accord | phrase | OK, agreed
+agir | verb | to act (il s'agit de: it is about)
+appeler | verb | to call
+possible | adjective | possible
+tour | noun | turn; tour, trip | g=m
+connaître | verb | to know (a person, a place)
+dieu | noun | god
+début | noun | beginning, start
+dès | phrase | from, as early as
+face | noun | face, side (face à: facing)
+truc | noun | thing, thingy (informal)
+retrouver | verb | to find again; to meet up with
+jeune | adjective | young
+nombreux, nombreuse, nombreux, nombreuses | adjective | numerous, many
+photo | noun | photo
+chef | noun | boss, head; chef
+autant | phrase | as much, as many
+gros, grosse, gros, grosses | adjective | big, fat
+quatre | phrase | four
+façon | noun | way, manner
+beau | adjective | beautiful, handsome
+compter | verb | to count; to matter
+école | noun | school
+type | noun | type, kind; guy (informal)
+vue | noun | view; sight
+air | noun | air; look (avoir l'air: to seem)
+haut, haute, hauts, hautes | adjective | high, tall; (en haut) up, upstairs
+plan | noun | plan; map (of a town)
+arrêter | verb | to stop; to arrest
+membre | noun | member
+sentir | verb | to feel; to smell
+entendre | verb | to hear
+parti | noun | (political) party
+changer | verb | to change
+œil | noun | eye
+sujet | noun | subject, topic
+but | noun | goal, aim
+demande | noun | request; demand
+étude | noun | study
+travailler | verb | to work
+bas, basse, bas, basses | adjective | low; (en bas) down, downstairs
+loin | phrase | far
+fort, forte, forts, fortes | adjective | strong; loud
+produit | noun | product
+équipe | noun | team
+vidéo | noun | video
+résultat | noun | result
+région | noun | region
+notamment | phrase | notably, in particular
+porte | noun | door
+ordre | noun | order
+genre | noun | kind, type; gender
+saison | noun | season
+mourir | verb | to die
+argent | noun | money; silver
+gagner | verb | to win; to earn
+propre | adjective | clean; own
+art | noun | art
+répondre | verb | to answer
+situation | noun | situation
+dessus | phrase | on top, above
+continuer | verb | to continue
+journée | noun | day (its length)
+long | adjective | long
+aider | verb | to help
+revenir | verb | to come back
+corps | noun | body
+ensuite | connective | then, next
+or | conjunction | now, yet (in an argument)
+plutôt | phrase | rather
+sûr, sûre, sûrs, sûres | adjective | sure; safe
+sens | noun | sense; meaning; direction
+ministre | noun | minister
+tard | phrase | late
+idée | noun | idea
+servir | verb | to serve; to be for
+frère | noun | brother
+européen, européenne, européens, européennes | adjective | European
+matin | noun | morning
+mauvais | adjective | bad
+apprendre | verb | to learn
+retour | noun | return
+exister | verb | to exist
+terme | noun | term; end
+ligne | noun | line
+nombre | noun | number
+simple, simple, simples, simples | adjective | simple
+mec | noun | guy (informal)
+amour | noun | love
+expliquer | verb | to explain
+passé | noun | past
+créer | verb | to create
+manière | noun | way, manner
+afin de | phrase | in order to
+choix | noun | choice
+pièce | noun | room; coin; play
+activité | noun | activity
+nord | noun | north
+valeur | noun | value
+million | phrase | million
+montrer | verb | to show
+plein | adjective | full
+grâce à | phrase | thanks to
+président | noun | president
+pied | noun | foot
+ancien | adjective | old; former (before the noun)
+intérêt | noun | interest
+cinq | phrase | five
+mars | noun | March | note=No capital letter, and usually no article: en mars.
+international, internationale, internationaux, internationales | adjective | international
+affaire | noun | matter, affair; (les affaires) business; things
+nuit | noun | night
+social, sociale, sociaux, sociales | adjective | social
+centre | noun | centre
+cause | noun | cause (à cause de: because of)
+action | noun | action
+acheter | verb | to buy
+information | noun | information; (les informations) the news
+réseau | noun | network
+parfois | phrase | sometimes
+sud | noun | south
+super | phrase | great, super (informal)
+américain, américaine, américains, américaines | adjective | American
+emploi | noun | job; use
+proposer | verb | to suggest, to offer
+train | noun | train
+joueur | noun | player
+match | noun | match, game
+présenter | verb | to present, to introduce
+auteur | noun | author
+siècle | noun | century
+population | noun | population
+forme | noun | shape, form
+gauche | noun | left (side); the left (politics)
+rappeler | verb | to call back; to remind
+oublier | verb | to forget
+condition | noun | condition
+objet | noun | object
+blanc | adjective | white
+espérer | verb | to hope
+titre | noun | title
+lien | noun | link, bond
+longtemps | phrase | a long time
+voilà | phrase | there is, here is; that's it
+cher | adjective | expensive; dear
+club | noun | club
+noir | adjective | black
+environ | phrase | about, around
+chance | noun | luck; chance
+époque | noun | era, time
+fils | noun | son
+manger | verb | to eat
+choisir | verb | to choose
+mouvement | noun | movement
+parent | noun | parent
+rencontrer | verb | to meet
+livre | noun | book
+deuxième, deuxième, deuxièmes, deuxièmes | adjective | second
+juin | noun | June | note=No capital letter, and usually no article: en juin.
+lorsque | conjunction | when (formal)
+mai | noun | May | note=No capital letter, and usually no article: en mai.
+peur | noun | fear
+septembre | noun | September | note=No capital letter, and usually no article: en septembre.
+sécurité | noun | safety, security
+langue | noun | language; tongue
+difficile | adjective | difficult
+culture | noun | culture
+été | noun | summer
+texte | noun | text
+terre | noun | earth; land, ground
+essayer | verb | to try; to try on
+parmi | phrase | among
+presque | phrase | almost
+tellement | phrase | so, so much
+milieu | noun | middle; environment
+roi | noun | king
+fonction | noun | function; post
+économique, économique, économiques, économiques | adjective | economic
+développement | noun | development
+finir | verb | to finish
+rouge | adjective | red
+armée | noun | army
+obtenir | verb | to obtain, to get
+santé | noun | health
+voix | noun | voice; vote
+feu | noun | fire; traffic light
+période | noun | period
+droite | noun | right (side); the right (politics)
+autour | phrase | around (autour de)
+avis | noun | opinion
+cependant | connective | however
+hier | phrase | yesterday
+juillet | noun | July | note=No capital letter, and usually no article: en juillet.
+force | noun | strength, force
+recevoir | verb | to receive
+d'abord | connective | first, at first
+décider | verb | to decide
+page | noun | page
+réponse | noun | answer
+ouais | phrase | yeah
+pourtant | connective | yet, and yet
+cœur | noun | heart
+origine | noun | origin
+mode | noun | fashion
+écrire | verb | to write
+tuer | verb | to kill
+garder | verb | to keep
+libre | adjective | free (not busy)
+message | noun | message
+esprit | noun | mind, spirit
+qualité | noun | quality
+scène | noun | stage; scene
+payer | verb | to pay (for)
+aide | noun | help
+gars | noun | guy, lad (informal)
+laquelle | phrase | which (one) (feminine)
+octobre | noun | October | note=No capital letter, and usually no article: en octobre.
+euro | noun | euro
+tomber | verb | to fall
+base | noun | base, basis
+présent, présente, présents, présentes | adjective | present
+âge | noun | age
+rôle | noun | role, part
+sortie | noun | exit; outing; release
+direction | noun | direction; management
+donnée | noun | piece of data; (les données) data
+particulier, particulière, particuliers, particulières | adjective | particular; private (person)
+proche, proche, proches, proches | adjective | near, close
+chacun | phrase | each one, everyone
+technique | noun | technique
+avril | noun | April | note=No capital letter, and usually no article: en avril.
+janvier | noun | January | note=No capital letter, and usually no article: en janvier.
+rue | noun | street
+association | noun | association, club
+mesure | noun | measure; measurement
+marcher | verb | to walk; to work (a machine)
+salle | noun | room, hall
+formation | noun | training
+marché | noun | market
+actuel | adjective | current, present-day
+plaisir | noun | pleasure
+malgré | phrase | despite
+à propos | phrase | by the way; (à propos de) about
+élection | noun | election
+ouvrir | verb | to open
+recherche | noun | research; search
+série | noun | series
+expérience | noun | experience; experiment
+derrière | phrase | behind
+occasion | noun | opportunity; occasion
+campagne | noun | countryside; campaign
+commune | noun | municipality, town
+quitter | verb | to leave (a place, a person)
+production | noun | production
+position | noun | position
+publier | verb | to publish
+poser | verb | to put down; to ask (a question)
+ajouter | verb | to add
+rentrer | verb | to go home, to come back
+appel | noun | call
+envoyer | verb | to send
+réaliser | verb | to carry out; to realise
+représenter | verb | to represent
+intérieur | noun | inside, interior
+confiance | noun | trust, confidence
+dix | phrase | ten
+décembre | noun | December | note=No capital letter, and usually no article: en décembre.
+novembre | noun | November | note=No capital letter, and usually no article: en novembre.
+six | phrase | six
+assurer | verb | to ensure; to insure
+prêt | adjective | ready
+nécessaire | adjective | necessary
+découvrir | verb | to discover
+organisation | noun | organisation
+couleur | noun | colour
+offrir | verb | to offer; to give (a present)
+août | noun | August | note=No capital letter, and usually no article: en août.
+demain | phrase | tomorrow
+facile | adjective | easy
+compagnie | noun | company
+science | noun | science
+domaine | noun | field, area
+chemin | noun | path, way
+chambre | noun | bedroom
+bureau | noun | office; desk
+attention | noun | attention; (interjection) watch out!
+internet | noun | internet | pl=-
+minute | noun | minute
+musique | noun | music
+voiture | noun | car
+journal | noun | newspaper; diary
+mer | noun | sea
+solution | noun | solution
+bonjour | phrase | hello, good morning
+février | noun | February | note=No capital letter, and usually no article: en février.
+justice | noun | justice
+sinon | phrase | otherwise; if not
+voici | phrase | here is, here are
+réussir | verb | to succeed; to pass (an exam)
+liberté | noun | freedom
+sport | noun | sport
+au sein de | phrase | within
+économie | noun | economy
+décision | noun | decision
+modèle | noun | model
+université | noun | university
+communauté | noun | community
+monsieur | noun | sir, Mr; gentleman
+élément | noun | element
+mondial, mondiale, mondiaux, mondiales | adjective | world, worldwide
+vieux | adjective | old
+courir | verb | to run
+militaire, militaire, militaires, militaires | adjective | military
+passage | noun | passage, way through
+opération | noun | operation
+préférer | verb | to prefer
+matière | noun | subject (at school); material
+pire, pire, pires, pires | adjective | worse; worst
+sauf | phrase | except
+troisième, troisième, troisièmes, troisièmes | adjective | third
+espèce | noun | species; kind
+victoire | noun | victory
+peine | noun | trouble; sorrow; sentence (à peine: hardly)
+création | noun | creation
+image | noun | picture, image
+manquer | verb | to miss; to be lacking
+atteindre | verb | to reach
+souhaiter | verb | to wish
+entrée | noun | entrance; starter (of a meal)
+numéro | noun | number (phone, house)
+valoir | verb | to be worth
+doute | noun | doubt
+programme | noun | programme
+reprendre | verb | to take back; to resume
+durant | phrase | during
+partout | phrase | everywhere
+la plupart | phrase | most (la plupart des gens)
+mariage | noun | marriage; wedding
+relation | noun | relationship
+mission | noun | mission
+tourner | verb | to turn
+directeur | noun | director, manager
+fond | noun | bottom; back; background
+étranger, étrangère, étrangers, étrangères | adjective | foreign; (à l'étranger) abroad
+police | noun | police
+preuve | noun | proof, evidence
+impression | noun | impression
+transport | noun | transport
+erreur | noun | mistake
+hein | phrase | eh?, right? (spoken)
+hors de | phrase | out of, outside
+lequel | phrase | which (one) (masculine)
+accepter | verb | to accept
+risque | noun | risk
+route | noun | road
+source | noun | source; spring
+rencontre | noun | meeting, encounter
+endroit | noun | place, spot
+changement | noun | change
+anglais, anglaise, anglais, anglaises | adjective | English
+commission | noun | commission, committee
+quartier | noun | neighbourhood
+objectif | noun | objective, goal
+éviter | verb | to avoid
+réalité | noun | reality
+occuper | verb | to occupy (s'occuper de: to look after)
+imaginer | verb | to imagine
+prochain, prochaine, prochains, prochaines | adjective | next
+grave, grave, graves, graves | adjective | serious, grave
+client | noun | customer
+contrat | noun | contract
+vente | noun | sale
+terrain | noun | ground, land; pitch
+république | noun | republic
+succès | noun | success
+classe | noun | class; classroom
+seconde | noun | second (of time)
+principal, principale, principaux, principales | adjective | main
+soirée | noun | evening; party
+responsable, responsable, responsables, responsables | adjective | responsible; (noun) person in charge
+nature | noun | nature
+simplement | phrase | simply
+à travers | phrase | through, across
+sol | noun | ground, floor
+médecin | noun | doctor
+animal | noun | animal
+église | noun | church
+principe | noun | principle
+considérer | verb | to consider
+suffire | verb | to be enough
+causer | verb | to cause
+humain, humaine, humains, humaines | adjective | human
+dimanche | noun | Sunday
+lancer | verb | to throw; to launch
+bientôt | phrase | soon
+demi | phrase | half (et demi, une demi-heure)
+présence | noun | presence
+envie | noun | wish, urge (avoir envie de: to feel like)
+vérité | noun | truth
+territoire | noun | territory
+énergie | noun | energy
+vendre | verb | to sell
+divers, diverse, divers, diverses | adjective | various
+personnel, personnelle, personnels, personnelles | adjective | personal
+écouter | verb | to listen (to)
+remettre | verb | to put back; to hand in
+ok | phrase | OK
+courant | noun | current (au courant: informed)
+artiste | noun | artist
+préparer | verb | to prepare
+date | noun | date
+candidat | noun | candidate
+construction | noun | building, construction
+battre | verb | to beat
+pauvre, pauvre, pauvres, pauvres | adjective | poor
+chanson | noun | song
+physique, physique, physiques, physiques | adjective | physical
+bord | noun | edge; side (à bord: on board)
+administration | noun | administration
+vol | noun | flight; theft
+maître | noun | master; primary school teacher
+version | noun | version
+marche | noun | walk; step; march
+personnage | noun | character
+honneur | noun | honour
+officiel, officielle, officiels, officielles | adjective | official
+mesurer | verb | to measure
+soutenir | verb | to support
+accès | noun | access
+puisque | conjunction | since (the reason is known)
+soleil | noun | sun
+taux | noun | rate
+maladie | noun | illness, disease
+signer | verb | to sign
+marquer | verb | to mark; to score
+tenter | verb | to try, to attempt; to tempt
+finale | noun | final (match)
+offre | noun | offer
+lumière | noun | light
+suivant, suivante, suivants, suivantes | adjective | next, following
+hôtel | noun | hotel
+chien | noun | dog
+faible, faible, faibles, faibles | adjective | weak
+liste | noun | list
+bras | noun | arm
+finalement | connective | in the end
+boire | verb | to drink
+secteur | noun | sector
+participer | verb | to take part
+député | noun | member of parliament
+arrivée | noun | arrival
+instant | noun | moment, instant
+étudiant | noun | student
+carte | noun | map; card; menu
+toucher | verb | to touch
+zone | noun | zone, area
+rechercher | verb | to search for, to look for
+poste | noun | job, post; (TV, radio) set | g=m
+allemand, allemande, allemands, allemandes | adjective | German
+différence | noun | difference
+journaliste | noun | journalist
+refuser | verb | to refuse
+village | noun | village
+historique, historique, historiques, historiques | adjective | historic, historical
+île | noun | island
+manque | noun | lack
+habitant | noun | inhabitant
+quant à | phrase | as for
+empêcher | verb | to prevent
+noter | verb | to note, to write down
+profiter | verb | to make the most of, to enjoy (profiter de)
+cadre | noun | frame; setting; executive
+élever | verb | to raise, to bring up
+bout | noun | end, tip; bit
+régler | verb | to settle; to adjust
+événement | noun | event
+raconter | verb | to tell (a story)
+apporter | verb | to bring
+au contraire | connective | on the contrary
+intéressant, intéressante, intéressants, intéressantes | adjective | interesting
+auprès de | phrase | next to; with, from (a person)
+ouest | noun | west
+est | noun | east
+rapidement | phrase | quickly
+sept | phrase | seven
+avion | noun | aeroplane
+autorité | noun | authority
+média | noun | medium; (les médias) the media
+dur, dure, durs, dures | adjective | hard
+fou, folle, fous, folles | adjective | mad, crazy
+privé, privée, privés, privées | adjective | private
+produire | verb | to produce
+bois | noun | wood
+conseiller | verb | to advise
+scientifique, scientifique, scientifiques, scientifiques | adjective | scientific; (noun) scientist
+défense | noun | defence
+œuvre | noun | work (of art, of a writer)
+émission | noun | programme (TV, radio); emission
+fermer | verb | to close
+midi | noun | noon, midday
+moitié | noun | half
+particulièrement | phrase | particularly
+union | noun | union
+dossier | noun | file; issue
+assemblée | noun | assembly
+indiquer | verb | to indicate, to show
+développer | verb | to develop
+établissement | noun | establishment, institution
+soin | noun | care
+partager | verb | to share
+parole | noun | (spoken) word; speech
+unité | noun | unit; unity
+application | noun | application; app
+département | noun | department
+spécial, spéciale, spéciaux, spéciales | adjective | special
+commun, commune, communs, communes | adjective | common, shared
+local, locale, locaux, locales | adjective | local
+édition | noun | edition; publishing
+voter | verb | to vote
+combien | phrase | how much, how many
+heureux | adjective | happy
+impossible, impossible, impossibles, impossibles | adjective | impossible
+samedi | noun | Saturday
+sang | noun | blood
+sérieux | adjective | serious
+constituer | verb | to make up, to form
+pratique, pratique, pratiques, pratiques | adjective | practical; (noun) practice
+riche, riche, riches, riches | adjective | rich
+annoncer | verb | to announce
+joli | adjective | pretty
+augmenter | verb | to increase
+acteur | noun | actor
+prévoir | verb | to plan; to foresee
+terminer | verb | to finish
+organiser | verb | to organise
+secret | noun | secret
+attaquer | verb | to attack
+prison | noun | prison
+désormais | phrase | from now on
+frais | adjective | fresh, cool
+majorité | noun | majority
+paix | noun | peace
+tandis que | conjunction | while, whereas
+revenu | noun | income
+coupe | noun | cup (trophy); haircut
+détail | noun | detail
+large | adjective | wide, broad
+champ | noun | field
+voie | noun | way; lane; track
+mémoire | noun | memory (the faculty)
+soi | phrase | oneself
+mur | noun | wall
+somme | noun | sum
+actuellement | phrase | currently, at present
+total, totale, totaux, totales | adjective | total
+tôt | phrase | early
+risquer | verb | to risk
+rejoindre | verb | to join; to meet up with
+industrie | noun | industry
+radio | noun | radio
+unique, unique, uniques, uniques | adjective | unique; only (fils unique)
+effort | noun | effort
+classique, classique, classiques, classiques | adjective | classic; classical
+adorer | verb | to love, to adore
+espace | noun | space
+agent | noun | agent; officer
+professeur | noun | teacher
+malade | adjective | ill, sick
+charge | noun | load; charge; responsibility
+rire | verb | to laugh
+capable, capable, capables, capables | adjective | capable, able
+traitement | noun | treatment; processing
+préciser | verb | to specify
+album | noun | album
+avenir | noun | future
+dehors | phrase | outside
+directement | phrase | directly
+vendredi | noun | Friday
+éducation | noun | education; upbringing
+déclarer | verb | to declare
+montre | noun | watch
+carrière | noun | career
+contrôle | noun | check, control; test
+sentiment | noun | feeling
+épisode | noun | episode
+ministère | noun | ministry
+camp | noun | camp
+note | noun | note; mark, grade
+entrer | verb | to go in, to enter
+défendre | verb | to defend
+marque | noun | brand; mark
+maire | noun | mayor
+parc | noun | park
+province | noun | province
+côte | noun | coast; rib
+méthode | noun | method
+neuf | phrase | nine
+soutien | noun | support
+ceci | phrase | this
+dos | noun | back
+exactement | phrase | exactly
+huit | phrase | eight
+toutefois | connective | however (formal)
+violence | noun | violence
+souvenir | noun | memory (something remembered)
+nation | noun | nation
+monter | verb | to go up; to get on
+sorte | noun | sort, kind
+hôpital | noun | hospital
+propriétaire | noun | owner
+rare, rare, rares, rares | adjective | rare
+tableau | noun | painting; board; table, chart
+paraître | verb | to seem; to come out (a book)
+concerner | verb | to concern
+commentaire | noun | comment
+annonce | noun | advert; announcement
+visage | noun | face
+religion | noun | religion
+conséquence | noun | consequence
+habitude | noun | habit
+tirer | verb | to pull; to shoot
+complètement | phrase | completely
+via | phrase | via, through
+véritable, véritable, véritables, véritables | adjective | real, genuine
+vin | noun | wine
+moyenne | noun | average
+comité | noun | committee
+document | noun | document
+ouverture | noun | opening
+mener | verb | to lead
+communication | noun | communication
+retourner | verb | to go back; to turn over
+clair, claire, clairs, claires | adjective | clear; light (colour)
+construire | verb | to build
+tendance | noun | trend, tendency
+seigneur | noun | lord
+ouvert, ouverte, ouverts, ouvertes | adjective | open
+peuple | noun | people, nation
+lit | noun | bed
+papier | noun | paper
+célébrer | verb | to celebrate
+avocat | noun | lawyer; avocado
+difficulté | noun | difficulty
+couper | verb | to cut
+critique | noun | criticism; review
+ciel | noun | sky
+concernant | phrase | concerning, about
+limiter | verb | to limit
+reconnaître | verb | to recognise; to admit
+port | noun | port, harbour
+citoyen | noun | citizen
+contact | noun | contact
+réunion | noun | meeting
+durer | verb | to last
+professionnel, professionnelle, professionnels, professionnelles | adjective | professional
+bleu | adjective | blue
+puissance | noun | power
+regard | noun | look, gaze
+fournir | verb | to supply, to provide
+futur | noun | future
+départ | noun | departure
+durée | noun | length (of time), duration
+lundi | noun | Monday
+probablement | phrase | probably
+respect | noun | respect
+les vacances | phrase | holidays
+dollar | noun | dollar
+perte | noun | loss
+pensée | noun | thought
+engager | verb | to hire; to commit
+culturel, culturelle, culturels, culturelles | adjective | cultural
+rapide | adjective | fast
+vitesse | noun | speed
+ouvrage | noun | work (a book)
+caractère | noun | character, temper
+sac | noun | bag
+cheval | noun | horse
+dormir | verb | to sleep
+voyage | noun | trip, journey
+appareil | noun | device; camera
+usage | noun | use
+presse | noun | press
+gestion | noun | management
+normal, normale, normaux, normales | adjective | normal
+poids | noun | weight
+catégorie | noun | category
+pratiquer | verb | to practise (a sport, a job)
+sœur | noun | sister
+posséder | verb | to own
+évolution | noun | development, change
+bébé | noun | baby
+règle | noun | rule; ruler
+imposer | verb | to impose
+juger | verb | to judge
+protéger | verb | to protect
+supérieur, supérieure, supérieurs, supérieures | adjective | upper; higher, superior
+stade | noun | stadium; stage
+goût | noun | taste
+absolument | phrase | absolutely
+bref | phrase | in short, anyway
+protection | noun | protection
+expression | noun | expression
+code | noun | code
+policier | noun | police officer
+soldat | noun | soldier
+ressembler | verb | to look like (ressembler à)
+vent | noun | wind
+accident | noun | accident
+possibilité | noun | possibility
+charger | verb | to load; to charge
+moderne, moderne, modernes, modernes | adjective | modern
+vert | adjective | green
+bâtiment | noun | building
+musée | noun | museum
+respecter | verb | to respect
+téléphone | noun | telephone
+drôle | adjective | funny
+chat | noun | cat
+champion | noun | champion
+victime | noun | victim

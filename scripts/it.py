@@ -7,6 +7,7 @@ none, so its core is built here directly, like the level packs.
 import it_everyday
 import it_fluency
 import it_foundations
+import top1000
 from common import pack, page, topic
 from it_common import connectors, nouns, verb
 
@@ -404,3 +405,4 @@ ITEMS = [ARTICLES] + NOUNS + VERBS + CONNECTIVES + CONJUNCTIONS + CORE_PAGES
 CORE = pack("it-core-v1", 2, "it", "Italiano · L'essenziale", ITEMS, DELTA)
 
 PACKS = [CORE, it_foundations.PACK, it_everyday.PACK, it_fluency.PACK]
+top1000.extend(PACKS, "it")

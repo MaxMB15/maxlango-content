@@ -42,6 +42,19 @@ KNOWN = {
     ("sv", "klä på sig"): "Wiktionary has no entry for the particle verb",
     ("sv", "måste"): "no infinitive, so no table to give",
     ("sv", "gökotta"): "Wiktionary has no entry",
+    # Top 1000 words: the frequent sense of a word with two genders, or a
+    # word Wiktionary's extract lacks.
+    ("fr", "mort"): "la mort (death) and le mort (dead man) are two words",
+    ("fr", "tour"): "le tour (turn, trip) and la tour (tower) are two words",
+    ("fr", "poste"): "le poste (job, set) and la poste (post office) are two words",
+    ("it", "gente"): "Wiktionary has no entry",
+    ("it", "milione"): "Wiktionary has no entry",
+    ("it", "Natale"): "Wiktionary has only lowercase natale (birthday)",
+    ("sv", "gång"): "gånger (times) and gångar (passages) are two words",
+    ("sv", "plan"): "en plan (plan) and ett plan (level, plane) are two words",
+    ("sv", "poäng"): "en poäng takes poängen; Wiktionary gives poänget for both genders",
+    ("sv", "öl"): "Wiktionary gives no definite form",
+    ("sv", "chans"): "Wiktionary has no entry",
 }
 # A pack picks ska or kommer att verb by verb; the lexicon gives every verb
 # kommer att, which fits any verb.

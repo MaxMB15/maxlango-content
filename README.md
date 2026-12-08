@@ -20,7 +20,9 @@ starting from [`catalog.json`](https://maxmb15.github.io/maxlango-content/catalo
 
 1. **Onboarding.** When a learner picks a language, the app downloads
    `catalog.json`, then each of that language's packs in catalog order. It
-   checks every file's SHA-256 against the catalog before importing it.
+   checks every file's SHA-256 against the catalog before importing it. A
+   pack marked `"optional": true` (the Top 1000 packs) is left out; the
+   learner adds it from the Library.
 2. **Checking for updates.** At launch, and when the learner taps *Check for
    updates*, the app asks for the catalog again. It sends the ETag from last
    time, so an unchanged catalog costs one empty `304` reply.
@@ -62,6 +64,33 @@ CI doesn't rebuild the lexicons, since the extract isn't in the repo. It
 checks the committed files against the schema and every pack noun and verb
 against its lexicon. The few standard variants where they differ (*zonen* and
 *zoons*) are listed in `scripts/test_lexicon.py`.
+
+## Top 1000 packs
+
+Beside the course, each language has one optional pack of its 1000 most
+frequent words, most common first, in Units of ten (`es-top1000-v1`, ...). It
+has no pages and no level. The app offers it in the Library and never
+installs it on its own.
+
+The list is `scripts/top1000/<lang>.txt`, one word per line in rank order:
+
+```text
+casa | noun | house, home
+bueno, buena, buenos, buenas | adjective | good
+```
+
+`scripts/top1000.py` turns it into the pack. A word a Base Pack already has
+is copied from it, example sentence and all; any other noun or verb takes its
+gender, plural and tables from the lexicon. Its docstring lists the line
+format and the options. The ranks come from
+[wordfreq](https://github.com/rspeer/wordfreq) word frequencies, folded into
+dictionary forms with the lexicons and checked by hand; the lists are now
+edited by hand like any other source.
+
+```sh
+python3 scripts/top1000.py es       # check one list
+python3 scripts/build.py            # build it with the other packs
+```
 
 ## Changing a pack
 
@@ -169,6 +198,9 @@ Tense ids and roles come from `languages/<lang>/profile.json`.
 | `size`     | no       | Bytes, shown before download                                       |
 | `items`    | no       | Item count, shown before download                                  |
 | `requires` | no       | The pack format the app must know (default `1`)                    |
+| `level`    | no       | The CEFR level the pack teaches, e.g. `A1`                         |
+| `description` | no    | One or two sentences for the pack's card, at most 240 characters   |
+| `optional` | no       | `true` keeps the pack out of onboarding; the learner adds it       |
 
 The catalog's top-level `format` is `1`. A change that older apps can't read
 will be published as a new file (`catalog.v2.json`) next to this one, and a
@@ -183,4 +215,7 @@ pack that needs a newer app gets a higher `requires`, which older apps skip.
   [Wiktionary](https://en.wiktionary.org/) through
   [kaikki.org](https://kaikki.org/), by Wiktionary's contributors, and are
   licensed CC BY-SA 4.0 like their source.
+- The Top 1000 lists (`scripts/top1000/`) are ranked with word frequencies
+  from [wordfreq](https://github.com/rspeer/wordfreq) by Robyn Speer, whose
+  data is licensed CC BY-SA 4.0.
 - The scripts and schemas (`scripts/`, `schema/`) are [MIT](LICENSE-CODE).

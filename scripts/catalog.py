@@ -40,8 +40,10 @@ lexicons/, whichever folder the packs are built into.
 
 `level` is the CEFR level in the pack's name, as in "Nederlands · Basis (A1)",
 and is left out for a pack without one. `description` is one or two sentences
-from catalog_meta.json for the app's pack card. Neither is in the pack file,
-so an app that predates them reads the same packs.
+from catalog_meta.json for the app's pack card. `optional: true`, also from
+catalog_meta.json, marks a pack the app offers in the Library but doesn't
+install with the language (the Top 1000 packs). None of them is in the pack
+file, so an app that predates them reads the same packs.
 """
 
 from __future__ import annotations
@@ -97,6 +99,8 @@ def entry_for(root: Path, pack: dict, meta: dict | None = None) -> dict:
     description = (meta or {}).get("description")
     if description:
         entry["description"] = description
+    if (meta or {}).get("optional") is True:
+        entry["optional"] = True
     return entry
 
 

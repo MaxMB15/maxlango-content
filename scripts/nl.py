@@ -3,6 +3,7 @@
 import nl_everyday
 import nl_fluency
 import nl_foundations
+import top1000
 from common import page
 from core_patch import patch_core
 from nl_conj import conjugate, participle
@@ -346,3 +347,4 @@ CORE = patch_core(
 )
 
 PACKS = [CORE, nl_foundations.PACK, nl_everyday.PACK, nl_fluency.PACK]
+top1000.extend(PACKS, "nl")

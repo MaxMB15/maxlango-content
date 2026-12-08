@@ -9,6 +9,7 @@ Words.
 import sv_everyday
 import sv_fluency
 import sv_foundations
+import top1000
 from common import pack, page, topic
 from sv_common import connectors, nouns, verb
 
@@ -448,3 +449,4 @@ CORE = pack(
 )
 
 PACKS = [CORE, sv_foundations.PACK, sv_everyday.PACK, sv_fluency.PACK]
+top1000.extend(PACKS, "sv")

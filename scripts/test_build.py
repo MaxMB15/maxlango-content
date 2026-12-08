@@ -44,7 +44,7 @@ from common import page, topic  # noqa: E402
 CURRICULUM_ORDER = [
     f"{code}-{level}-v1"
     for code in ("fr", "nl", "es", "it", "sv")
-    for level in ("core", "foundations", "everyday", "fluency")
+    for level in ("core", "foundations", "everyday", "fluency", "top1000")
 ]
 
 
@@ -364,6 +364,11 @@ class BuildOutputTests(unittest.TestCase):
                 self.assertEqual(entry["level"], pack["name"][-3:-1])
             else:
                 self.assertNotIn("level", entry)
+            # The Top 1000 packs wait in the Library; the course installs.
+            if pack["id"].endswith("-top1000-v1"):
+                self.assertIs(entry["optional"], True)
+            else:
+                self.assertNotIn("optional", entry)
 
     def test_the_committed_catalog_is_up_to_date(self):
         self.run_build("1")
@@ -610,6 +615,27 @@ class GapAnswersTests(unittest.TestCase):
         for path in sorted((ROOT / "packs").glob("*/*.json")):
             with self.subTest(pack=path.name):
                 self.assertEqual(check_gap_answers(json.loads(path.read_text())), [])
+
+
+class TopThousandTests(unittest.TestCase):
+    """The app keeps one entry for a word two packs share, and asks the
+    learner to pick a gloss when the packs disagree. A Top 1000 pack copies
+    the Base Pack's Words, so it never makes them pick."""
+
+    def test_a_word_a_base_pack_has_keeps_its_gloss(self):
+        catalog = json.loads((ROOT / "catalog.json").read_text(encoding="utf-8"))
+        packs = [json.loads((ROOT / e["url"]).read_text(encoding="utf-8")) for e in catalog["packs"]]
+        for top in (p for p in packs if p["id"].endswith("-top1000-v1")):
+            glosses: dict[tuple[str, str], set[str]] = {}
+            for base in (p for p in packs if p["language"] == top["language"] and p is not top):
+                for it in base["items"]:
+                    if it["kind"] != "misc":
+                        glosses.setdefault((it["kind"], it["primary_form"]), set()).add(it.get("gloss", ""))
+            for it in top["items"]:
+                base_glosses = glosses.get((it["kind"], it["primary_form"]))
+                if base_glosses:
+                    with self.subTest(pack=top["id"], word=it["primary_form"]):
+                        self.assertIn(it.get("gloss", ""), base_glosses)
 
 
 if __name__ == "__main__":

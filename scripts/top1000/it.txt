@@ -1,0 +1,1003 @@
+# Italian: the 1000 most frequent words, most frequent first.
+# Ranked by wordfreq (CC BY-SA 4.0), folded to dictionary forms with lexicons/it.json, checked by hand.
+# form | kind | gloss [| key=value ...]; an adjective lists ms, fs, mp, fp.
+di | phrase | of; from (di + town); than
+e | conjunction | and
+a | phrase | to, at; in (a + city)
+in | phrase | in, into; to (in + country); by (in treno)
+che | phrase | that, which, who; what; than
+il | phrase | the (masc. singular)
+la | phrase | the (fem. singular); her, it
+non | phrase | not, don't
+un | phrase | a, an (masc.)
+per | phrase | for; through; (+ infinitive) in order to
+essere | verb | to be
+avere | verb | to have
+da | phrase | from; since, for (time); at (someone's place)
+l' | phrase | the (before a vowel)
+del | phrase | of the, from the (di + il)
+i | phrase | the (masc. plural)
+una | phrase | a, an (fem.)
+le | phrase | the (fem. plural); them (fem.); to her
+si | phrase | himself, herself, themselves; one, people
+con | phrase | with
+della | phrase | of the (di + la)
+su | phrase | on; about; up
+ma | conjunction | but
+al | phrase | to the, at the (a + il)
+come | phrase | how; like, as
+ci | phrase | there; us, to us; ourselves
+più | phrase | more, most; (non... più) no longer
+se | conjunction | if, whether
+dei | phrase | of the; some (di + i)
+nel | phrase | in the (in + il)
+potere | verb | can, to be able to
+mi | phrase | me, to me; myself
+fare | verb | to do, to make
+alla | phrase | to the, at the (a + la)
+anche | connective | also, too; even
+lo | phrase | the (masc.: lo studente, lo zio); him, it
+gli | phrase | the (masc. pl.: gli amici, gli zii); to him
+delle | phrase | of the; some (di + le)
+o | conjunction | or
+questo, questa, questi, queste | adjective | this, these; this one
+cosa | noun | thing; what?
+dovere | verb | must, to have to; to owe
+solo | adjective | alone; (adv.) only, just
+dal | phrase | from the; at (dal medico) (da + il)
+io | phrase | I
+nella | phrase | in the (in + la)
+ti | phrase | you, to you; yourself (informal)
+volere | verb | to want
+anno | noun | year
+dire | verb | to say, to tell
+cui | phrase | which, whom (after a preposition); whose
+quando | conjunction | when
+tutto, tutta, tutti, tutte | adjective | all, the whole; (tutto) everything
+andare | verb | to go
+prima | connective | before; first, earlier
+tra | phrase | between, among; in (tra un'ora: in an hour)
+suo, sua, suoi, sue | adjective | his, her, its; your (polite)
+sapere | verb | to know (a fact); to know how to
+loro | phrase | they, them; their, theirs
+perché | conjunction | because; why
+stare | verb | to stay; to be (how you are)
+due | phrase | two
+ai | phrase | to the, at the (a + i)
+ora | noun | hour; (adv.) now
+così | connective | so, like this, that way
+degli | phrase | of the; some (di + gli)
+dalla | phrase | from the (da + la)
+venire | verb | to come
+dopo | connective | after, afterwards, later
+sul | phrase | on the, about the (su + il)
+vedere | verb | to see
+uno | phrase | one; a, an (uno studente, uno zio)
+alle | phrase | to the, at the (a + le)
+ne | phrase | of it, of them, some; from there
+poi | connective | then, afterwards
+quello, quella, quelli, quelle | adjective | that, those; that one (quel, quei + noun)
+sempre | phrase | always; still
+me | phrase | me (after a preposition: per me)
+chi | phrase | who; whoever
+ancora | phrase | still; yet; again; more
+molto, molta, molti, molte | adjective | much, many, a lot of; (adv.) very, a lot
+persona | noun | person
+quanto, quanta, quanti, quante | adjective | how much, how many; as much as
+tempo | noun | time; weather
+parte | noun | part; side
+senza | phrase | without
+mai | phrase | never; ever
+ogni | phrase | every, each
+altro, altra, altri, altre | adjective | other, another; else
+mio, mia, miei, mie | adjective | my, mine
+quale | phrase | which, what; (il quale) who, which
+proprio, propria, propri, proprie | adjective | own; (adv.) just, exactly, really
+tanto | phrase | so much, so many; so; (spoken) anyway
+sulla | phrase | on the, about the (su + la)
+vita | noun | life
+pensare | verb | to think
+stesso, stessa, stessi, stesse | adjective | same; (me stesso) myself
+dove | phrase | where
+volta | noun | time (una volta: once); turn
+no | phrase | no
+nei | phrase | in the (in + i)
+grande | adjective | big, large; great
+già | phrase | already; yes, right
+quindi | conjunction | so, therefore
+casa | noun | house; home
+bene | phrase | well; good, fine
+giorno | noun | day
+primo | adjective | first
+caso | noun | case; chance (per caso: by chance)
+modo | noun | way, manner
+noi | phrase | we
+dai | phrase | from the (da + i); (dai!) come on!
+vi | phrase | you, to you (plural); there
+nelle | phrase | in the (in + le)
+nuovo | adjective | new
+parlare | verb | to speak, to talk
+qui | phrase | here
+te | phrase | you (after a preposition: per te)
+nostro, nostra, nostri, nostre | adjective | our, ours
+prendere | verb | to take; to have (food, drink)
+tu | phrase | you (one person, familiar)
+via | noun | street, way; (adv.) away
+alcuno, alcuna, alcuni, alcune | adjective | (plural) some, a few; (with non) no, not any
+lui | phrase | he, him
+sembrare | verb | to seem, to look
+uomo | noun | man
+donna | noun | woman
+contro | phrase | against
+lavoro | noun | work; job
+secondo, seconda, secondi, seconde | adjective | second; (prep.) according to
+li | phrase | them (masc.)
+mentre | conjunction | while
+lavorare | verb | to work
+storia | noun | history; story
+fine | noun | end
+oggi | phrase | today
+problema | noun | problem
+città | noun | city, town
+certo, certa, certi, certe | adjective | certain, sure; (adv.) of course
+grazie | phrase | thank you, thanks
+sentire | verb | to hear; to feel
+dare | verb | to give
+trovare | verb | to find
+un po' | phrase | a bit, a little
+qualche | phrase | some, a few (+ singular noun)
+capire | verb | to understand
+momento | noun | moment
+piacere | verb | to please (mi piace: I like it)
+nessuno | phrase | nobody, no one; no (nessun libro)
+paese | noun | country; village
+italiano, italiana, italiani, italiane | adjective | Italian
+tre | phrase | three
+tuo, tua, tuoi, tue | adjective | your, yours (one person, familiar)
+dalle | phrase | from the (da + le)
+fino | phrase | until (fino a), as far as; even
+foto | noun | photo
+troppo, troppa, troppi, troppe | adjective | too much, too many; (adv.) too
+chiedere | verb | to ask
+mettere | verb | to put; to put on
+pubblico, pubblica, pubblici, pubbliche | adjective | public; (il pubblico) audience
+meglio | phrase | better; (il meglio) the best
+dello | phrase | of the (di + lo)
+nome | noun | name, first name
+ciò | phrase | this, that (ciò che: what)
+meno | phrase | less, fewer; minus
+però | connective | but, however
+sotto | phrase | under, below; downstairs
+mondo | noun | world
+vero, vera, veri, vere | adjective | true, real
+vivere | verb | to live
+usare | verb | to use
+tipo | phrase | type, kind; guy; (spoken) like, sort of
+leggere | verb | to read
+gruppo | noun | group
+forse | phrase | maybe, perhaps
+invece | connective | instead; on the other hand
+qualcosa | phrase | something; anything
+agli | phrase | to the, at the (a + gli)
+arrivare | verb | to arrive; to reach
+riuscire | verb | to manage, to succeed
+oltre | phrase | beyond; more than; besides
+famiglia | noun | family
+allora | connective | so, then; at that time
+durante | phrase | during
+gente | noun | people | g=f
+niente | phrase | nothing; anything
+fuori | phrase | out, outside
+poco, poca, pochi, poche | adjective | little, few; (adv.) not much, not very
+voi | phrase | you (several people)
+qualcuno | phrase | someone, somebody; anyone
+verso | phrase | towards; around, about (time)
+insieme | phrase | together
+posto | noun | place; seat; job
+comune, comune, comuni, comuni | adjective | common, shared; (il comune) town council
+diritto | noun | right; law (the subject)
+davvero | phrase | really, truly
+lasciare | verb | to leave (something, someone); to let
+sito | noun | site; website
+entrare | verb | to come in, to go in
+politica | noun | politics; policy
+comunque | connective | anyway; however
+lei | phrase | she, her; (Lei) you (polite)
+video | noun | video
+negli | phrase | in the (in + gli)
+credere | verb | to believe; to think
+ragazzo | noun | boy, young man; boyfriend
+male | phrase | badly; (il male) evil, pain
+importante | adjective | important
+amico | noun | friend (male)
+sui | phrase | on the, about the (su + i)
+legge | noun | law
+esempio | noun | example
+nazionale, nazionale, nazionali, nazionali | adjective | national
+scuola | noun | school
+quasi | phrase | almost, nearly
+sì | phrase | yes
+libro | noun | book
+punto | noun | point; full stop
+diventare | verb | to become
+sulle | phrase | on the, about the (su + le)
+alto | adjective | tall; high
+fatto | noun | fact (il fatto che: the fact that)
+guardare | verb | to watch, to look at
+settimana | noun | week
+conoscere | verb | to know (a person, a place); to meet
+servizio | noun | service
+continuare | verb | to continue, to go on
+passare | verb | to pass; to spend (time); to drop by
+società | noun | society; company
+morte | noun | death
+portare | verb | to bring, to carry; to wear
+ragazza | noun | girl, young woman; girlfriend
+nulla | phrase | nothing
+bambino | noun | child; little boy
+tale, tale, tali, tali | adjective | such
+scrivere | verb | to write
+generale, generale, generali, generali | adjective | general
+circa | phrase | about, around, approximately
+mese | noun | month
+guerra | noun | war
+diverso, diversa, diversi, diverse | adjective | different; (plural) several, various
+ecco | phrase | here is, here it is; there you go
+col | phrase | with the (con + il)
+vostro, vostra, vostri, vostre | adjective | your, yours (several people)
+tornare | verb | to come back, to return
+possibile | adjective | possible
+bastare | verb | to be enough (basta!: that's enough!)
+cambiare | verb | to change
+perdere | verb | to lose; to miss (a train, a bus)
+mano | noun | hand
+strada | noun | street, road
+adesso | phrase | now
+serie | noun | series
+migliore, migliore, migliori, migliori | adjective | better; (il migliore) the best
+tenere | verb | to hold, to keep
+base | noun | base, basis
+subito | phrase | immediately, right away
+provare | verb | to try; to try on; to feel
+senso | noun | sense, meaning; direction
+almeno | phrase | at least
+allo | phrase | to the, at the (a + lo)
+bello | adjective | beautiful, lovely; nice
+forza | noun | strength, force; (forza!) come on!
+terra | noun | earth, land; ground
+ricordare | verb | to remember; to remind
+idea | noun | idea
+infatti | connective | indeed, in fact
+rimanere | verb | to stay, to remain
+iniziare | verb | to start, to begin
+film | noun | film
+pure | phrase | also, too; (spoken) go ahead
+spesso | phrase | often
+numero | noun | number
+luogo | noun | place
+giocare | verb | to play
+particolare, particolare, particolari, particolari | adjective | particular, special; (il particolare) detail
+uscire | verb | to go out
+dio | noun | god (Dio: God)
+fra | phrase | between, among; in (fra un'ora: in an hour)
+inoltre | connective | moreover, besides
+presidente | noun | president; chairman
+aspettare | verb | to wait (for)
+appena | conjunction | as soon as
+buono | adjective | good
+ce | phrase | ci before lo, la, ne (ce l'ho: I have it)
+situazione | noun | situation
+lungo | adjective | long
+padre | noun | father
+partire | verb | to leave, to set off
+forte, forte, forti, forti | adjective | strong; loud
+ragione | noun | reason; (avere ragione) to be right
+sociale, sociale, sociali, sociali | adjective | social
+mezzo | noun | half; middle; means (of transport)
+parola | noun | word
+soprattutto | phrase | above all, especially
+occhio | noun | eye
+piccolo | adjective | small, little
+pubblicare | verb | to publish, to post
+domanda | noun | question; application
+sistema | noun | system
+attraverso | phrase | through, across
+governo | noun | government
+genere | noun | kind, type; genre; gender
+figlio | noun | son
+regione | noun | region
+capo | noun | boss; head
+rendere | verb | to make (+ adj.); to give back
+voce | noun | voice
+notte | noun | night
+esistere | verb | to exist
+informazione | noun | piece of information
+realtà | noun | reality
+cercare | verb | to look for
+stato | noun | state; condition
+aiutare | verb | to help
+corpo | noun | body
+periodo | noun | period
+unico, unica, unici, uniche | adjective | only, sole; unique
+effetto | noun | effect
+opera | noun | work; opera
+corso | noun | course; main street
+acqua | noun | water
+studiare | verb | to study
+settembre | noun | September | note=No capital letter, and usually no article: a settembre.
+politico, politica, politici, politiche | adjective | political; (il politico) politician
+risultato | noun | result
+chiesa | noun | church
+bisogno | noun | need (avere bisogno di: to need)
+locale, locale, locali, locali | adjective | local; (il locale) venue, bar
+sperare | verb | to hope
+rispetto | noun | respect; (rispetto a) compared to | pl=-
+causa | noun | cause; (a causa di) because of
+giusto, giusta, giusti, giuste | adjective | right, fair; (adv.) just, exactly
+marzo | noun | March | note=No capital letter, and usually no article: a marzo.
+quattro | phrase | four
+milione | noun | million | g=m | pl=milioni
+vicino, vicina, vicini, vicine | adjective | near, close; (il vicino) neighbour
+madre | noun | mother
+principale, principale, principali, principali | adjective | main, principal
+centro | noun | centre
+forma | noun | form, shape
+termine | noun | term; end
+lingua | noun | language; tongue
+decidere | verb | to decide
+attività | noun | activity
+qualsiasi | phrase | any, whatever
+personale, personale, personali, personali | adjective | personal; (il personale) staff
+porta | noun | door
+aprire | verb | to open
+amore | noun | love
+studio | noun | study; office, studio
+rispondere | verb | to answer, to reply
+difficile | adjective | difficult, hard
+servire | verb | to serve; (mi serve) to need
+maggiore, maggiore, maggiori, maggiori | adjective | bigger, greater; older
+linea | noun | line
+risposta | noun | answer, reply
+inglese, inglese, inglesi, inglesi | adjective | English
+succedere | verb | to happen
+esso | phrase | it (formal, mostly written)
+valore | noun | value
+scelta | noun | choice
+ciao | phrase | hi; bye (informal)
+semplice, semplice, semplici, semplici | adjective | simple
+prova | noun | test; proof; rehearsal
+ufficiale, ufficiale, ufficiali, ufficiali | adjective | official; (l'ufficiale) officer
+finire | verb | to finish
+notizia | noun | piece of news
+scegliere | verb | to choose
+ricevere | verb | to receive, to get
+maggio | noun | May | note=No capital letter, and usually no article: a maggio.
+giornata | noun | day (the whole day)
+esperienza | noun | experience
+successo | noun | success; hit
+partito | noun | (political) party
+internazionale, internazionale, internazionali, internazionali | adjective | international
+progetto | noun | project, plan
+favore | noun | favour (per favore: please)
+simile, simile, simili, simili | adjective | similar
+riguardare | verb | to concern, to be about
+prodotto | noun | product
+considerare | verb | to consider
+questione | noun | question, matter, issue
+nemmeno | phrase | not even
+ormai | phrase | by now; (non... ormai) anymore
+economico, economica, economici, economiche | adjective | economic; cheap
+posizione | noun | position
+zona | noun | area, zone
+presentare | verb | to present; to introduce
+livello | noun | level
+mercato | noun | market
+ottenere | verb | to get, to obtain
+fa | phrase | ago (due anni fa: two years ago)
+avanti | phrase | forward, ahead; (avanti!) come in!
+euro | noun | euro
+sicurezza | noun | safety, security | pl=-
+tuttavia | connective | however
+vista | noun | view; sight
+gioco | noun | game; toy
+giovane | adjective | young
+sera | noun | evening
+ricerca | noun | research; search
+paura | noun | fear
+piano | noun | floor, storey; plan; piano
+parere | verb | to seem (pare che: it seems that)
+cultura | noun | culture
+precedente, precedente, precedenti, precedenti | adjective | previous
+aprile | noun | April | note=No capital letter, and usually no article: a aprile.
+giugno | noun | June | note=No capital letter, and usually no article: a giugno.
+sicuro, sicura, sicuri, sicure | adjective | sure; safe
+immaginare | verb | to imagine
+mangiare | verb | to eat
+seguire | verb | to follow
+ultimo | adjective | last
+luce | noun | light
+fratello | noun | brother
+consiglio | noun | piece of advice; council
+notare | verb | to notice
+azienda | noun | company, firm
+creare | verb | to create
+cioè | phrase | that is, I mean
+lì | phrase | there
+ottobre | noun | October | note=No capital letter, and usually no article: a ottobre.
+sud | noun | south | pl=-
+passato | noun | past
+civile, civile, civili, civili | adjective | civil
+futuro | noun | future
+speciale, speciale, speciali, speciali | adjective | special
+voto | noun | vote; mark, grade
+campo | noun | field; camp
+nascere | verb | to be born
+significare | verb | to mean
+letto | noun | bed
+cinque | phrase | five
+luglio | noun | July | note=No capital letter, and usually no article: a luglio.
+sopra | phrase | on, above; upstairs
+dato | noun | piece of data; (i dati) data
+evento | noun | event
+classe | noun | class
+morire | verb | to die
+cittadino | noun | citizen
+meritare | verb | to deserve
+dietro | phrase | behind
+eh | phrase | eh; huh?
+nord | noun | north | pl=-
+re | noun | king
+restare | verb | to stay, to remain
+ruolo | noun | role
+spiegare | verb | to explain
+pagare | verb | to pay (for)
+piede | noun | foot
+conto | noun | bill; account
+abbastanza | phrase | enough; quite
+possibilità | noun | possibility, chance
+entrambi | phrase | both (fem. entrambe)
+articolo | noun | article
+controllare | verb | to check
+presto | phrase | soon; early
+presente, presente, presenti, presenti | adjective | present
+chiamare | verb | to call
+rete | noun | network; net; goal (football)
+pagina | noun | page
+presso | phrase | at, near; care of (c/o)
+francese, francese, francesi, francesi | adjective | French
+febbraio | noun | February | note=No capital letter, and usually no article: a febbraio.
+ieri | phrase | yesterday
+neanche | phrase | not even; neither
+polizia | noun | police | pl=-
+veramente | phrase | really, truly
+carta | noun | paper; card; map
+felice | adjective | happy
+vecchio | adjective | old
+fronte | noun | forehead; (di fronte a) opposite, facing
+mare | noun | sea; seaside
+territorio | noun | territory
+militare, militare, militari, militari | adjective | military; (il militare) soldier
+arte | noun | art
+permettere | verb | to allow, to let
+secolo | noun | century
+faccia | noun | face
+davanti | phrase | in front; ahead
+dicembre | noun | December | note=No capital letter, and usually no article: a dicembre.
+magari | phrase | maybe; if only!
+nonostante | conjunction | although, despite (+ congiuntivo)
+novembre | noun | November | note=No capital letter, and usually no article: a novembre.
+piuttosto | phrase | rather; quite
+ministro | noun | minister
+autore | noun | author
+reale, reale, reali, reali | adjective | real; royal
+grado | noun | degree (essere in grado di: to be able to)
+libero | adjective | free; vacant
+titolo | noun | title; qualification
+attenzione | noun | attention; (attenzione!) watch out!
+agosto | noun | August | note=No capital letter, and usually no article: a agosto.
+dentro | phrase | inside, in
+probabilmente | phrase | probably
+atto | noun | act, deed
+facile | adjective | easy
+amare | verb | to love
+rappresentare | verb | to represent
+interesse | noun | interest
+incontrare | verb | to meet
+bisogna | phrase | it's necessary, you have to
+mondiale, mondiale, mondiali, mondiali | adjective | world, worldwide; (i Mondiali) World Cup
+accordo | noun | agreement (d'accordo: agreed, OK)
+utilizzare | verb | to use
+testa | noun | head
+popolare, popolare, popolari, popolari | adjective | popular
+genitore | noun | parent
+ah | phrase | ah, oh
+gennaio | noun | January | note=No capital letter, and usually no article: a gennaio.
+né | phrase | neither, nor (né... né)
+ordine | noun | order
+produzione | noun | production
+motivo | noun | reason, motive
+provincia | noun | province
+uso | noun | use
+soldi | phrase | money (always plural: i soldi)
+relativo, relativa, relativi, relative | adjective | relative; related (to)
+media | noun | average; (i media, masc.) the media
+membro | noun | member
+giro | noun | tour, ride; turn; (fare un giro) a stroll
+chiudere | verb | to close
+centrale, centrale, centrali, centrali | adjective | central
+cominciare | verb | to begin, to start
+colpa | noun | fault, blame
+rapporto | noun | relationship; report
+fonte | noun | source
+funzionare | verb | to work, to function
+necessario | adjective | necessary
+contare | verb | to count; to matter
+lettera | noun | letter
+intendere | verb | to mean; to intend
+prossimo, prossima, prossimi, prossime | adjective | next
+codice | noun | code
+mancare | verb | to be missing; to miss (mi manchi)
+basso | adjective | short (in height); low
+raccontare | verb | to tell (a story)
+nota | noun | note
+programma | noun | programme; plan
+relazione | noun | relationship; report
+nero | adjective | black
+soluzione | noun | solution
+sede | noun | headquarters, seat
+vincere | verb | to win
+umano, umana, umani, umane | adjective | human
+pensiero | noun | thought
+azione | noun | action; share (stock)
+immagine | noun | image, picture
+interno, interna, interni, interne | adjective | inside, internal; (l'interno) interior
+auto | noun | car
+oppure | conjunction | or (else)
+qualità | noun | quality
+specie | noun | species; kind (una specie di: a sort of)
+correre | verb | to run
+valere | verb | to be worth; to apply
+presenza | noun | presence
+data | noun | date
+area | noun | area
+papa | noun | pope
+popolazione | noun | population
+pezzo | noun | piece
+festa | noun | party; holiday
+cura | noun | care; cure, treatment
+offrire | verb | to offer
+girare | verb | to turn; to go around; to film
+domani | phrase | tomorrow
+repubblica | noun | republic
+differenza | noun | difference
+storico, storica, storici, storiche | adjective | historic, historical; (lo storico) historian
+rispettare | verb | to respect
+condizione | noun | condition
+versione | noun | version
+libertà | noun | freedom
+metà | noun | half
+vario, varia, vari, varie | adjective | various; varied
+verità | noun | truth
+occasione | noun | opportunity, occasion; bargain
+rosso | adjective | red
+richiesta | noun | request
+sole | noun | sun
+squadra | noun | team
+seguente, seguente, seguenti, seguenti | adjective | following, next
+formazione | noun | training; formation; line-up
+scoprire | verb | to discover, to find out
+bianco | adjective | white
+lato | noun | side
+pace | noun | peace
+dubbio | noun | doubt
+dimostrare | verb | to show, to prove
+raggiungere | verb | to reach; to join
+utente | noun | user
+sei | phrase | six
+controllo | noun | check, control
+animale | noun | animal
+cuore | noun | heart
+passo | noun | step; pass
+stagione | noun | season
+tramite | phrase | through, via
+colore | noun | colour
+salvare | verb | to save
+minuto | noun | minute
+oggetto | noun | object
+scena | noun | scene
+naturale, naturale, naturali, naturali | adjective | natural
+chiaro, chiara, chiari, chiare | adjective | clear; light (colour)
+musica | noun | music
+ricordo | noun | memory (something remembered)
+macchina | noun | car; machine
+materiale | noun | material
+settore | noun | sector
+proposta | noun | proposal, offer
+stile | noun | style
+lontano, lontana, lontani, lontane | adjective | far, distant
+totale, totale, totali, totali | adjective | total
+fuoco | noun | fire
+medico | noun | doctor
+errore | noun | mistake, error
+corte | noun | court; courtyard
+terzo, terza, terzi, terze | adjective | third
+campagna | noun | countryside; campaign
+europeo, europea, europei, europee | adjective | European
+interessare | verb | to interest; to concern
+resto | noun | rest, remainder; change (money)
+personaggio | noun | character (in a story); figure
+aumentare | verb | to increase, to rise
+conseguenza | noun | consequence
+sviluppare | verb | to develop
+morto, morta, morti, morte | adjective | dead
+finale, finale, finali, finali | adjective | final; (la finale) final match
+numeroso, numerosa, numerosi, numerose | adjective | numerous, many
+età | noun | age
+qua | phrase | here
+università | noun | university
+culturale, culturale, culturali, culturali | adjective | cultural
+partecipare | verb | to take part
+aggiungere | verb | to add
+famoso, famosa, famosi, famose | adjective | famous
+studente | noun | student
+cane | noun | dog
+successivo, successiva, successivi, successive | adjective | next, following
+interessante, interessante, interessanti, interessanti | adjective | interesting
+realizzare | verb | to carry out; to realise
+processo | noun | process; trial
+pieno | adjective | full
+risultare | verb | to turn out, to prove
+destra | noun | right (a destra: on the right) | pl=-
+soltanto | phrase | only
+superiore, superiore, superiori, superiori | adjective | upper, higher; superior
+prezzo | noun | price
+sviluppo | noun | development
+vittima | noun | victim
+maniera | noun | way, manner
+aspetto | noun | look, appearance; aspect
+danno | noun | damage, harm
+canzone | noun | song
+normale, normale, normali, normali | adjective | normal
+diretta | noun | live broadcast (in diretta: live)
+aiuto | noun | help
+americano, americana, americani, americane | adjective | American
+sbagliare | verb | to make a mistake, to get wrong
+dieci | phrase | ten
+finalmente | connective | at last
+natura | noun | nature | pl=-
+ovviamente | phrase | obviously
+semplicemente | phrase | simply
+sostenere | verb | to support; to claim
+fondo | noun | bottom; fund (in fondo: after all)
+compagnia | noun | company
+comprendere | verb | to understand; to include
+opinione | noun | opinion
+matrimonio | noun | marriage; wedding
+breve, breve, brevi, brevi | adjective | short, brief
+partita | noun | match, game
+elemento | noun | element
+imparare | verb | to learn
+regola | noun | rule
+attuale | adjective | current, present-day
+comunicazione | noun | communication
+operazione | noun | operation
+aperto, aperta, aperti, aperte | adjective | open
+riferimento | noun | reference
+viaggio | noun | journey, trip
+utile, utile, utili, utili | adjective | useful
+completamente | phrase | completely
+comunità | noun | community
+comprare | verb | to buy
+mandare | verb | to send
+conoscenza | noun | knowledge; acquaintance
+capitale | noun | capital (city)
+spazio | noun | space; room
+piazza | noun | square
+guidare | verb | to drive
+giornale | noun | newspaper
+produrre | verb | to produce
+misura | noun | measure; size
+difesa | noun | defence
+canale | noun | channel; canal
+struttura | noun | structure
+popolo | noun | people, nation
+mente | noun | mind
+spesa | noun | shopping; expense
+commissione | noun | committee; errand
+tecnica | noun | technique
+beh | phrase | well...
+direttamente | phrase | directly
+sangue | noun | blood | pl=-
+richiedere | verb | to require; to request
+fase | noun | phase, stage
+edizione | noun | edition
+metro | noun | metre; (la metro) underground
+bellissimo, bellissima, bellissimi, bellissime | adjective | very beautiful, gorgeous
+moderno, moderna, moderni, moderne | adjective | modern
+movimento | noun | movement
+elezione | noun | election
+evitare | verb | to avoid
+decisione | noun | decision
+scusa | phrase | sorry; excuse me (informal)
+signore | noun | gentleman; Mr (signor); lord
+vittoria | noun | victory
+anzi | connective | on the contrary; or rather
+crisi | noun | crisis
+fortuna | noun | luck; fortune
+intorno | phrase | around (intorno a: around)
+accettare | verb | to accept
+fornire | verb | to provide, to supply
+tardi | phrase | late
+mamma | noun | mum, mom
+impresa | noun | business, firm; feat
+crescere | verb | to grow, to grow up
+moglie | noun | wife
+funzione | noun | function
+proprietà | noun | property; ownership
+sicuramente | phrase | surely, certainly
+solito, solita, soliti, solite | adjective | usual (di solito: usually)
+salute | noun | health
+colpo | noun | blow, hit; shot
+tema | noun | theme, topic; essay
+intervento | noun | intervention; operation (surgery)
+pratica | noun | practice; paperwork; (in pratica) basically
+offerta | noun | offer
+cielo | noun | sky
+associazione | noun | association
+malattia | noun | illness, disease
+messaggio | noun | message
+coppia | noun | couple; pair
+voglia | noun | wish (avere voglia di: to feel like)
+durare | verb | to last
+camera | noun | room, bedroom
+nazione | noun | nation
+infine | connective | finally, lastly
+là | phrase | there (over there)
+qualunque | phrase | any, whatever
+origine | noun | origin
+artista | noun | artist
+costruzione | noun | construction, building
+originale, originale, originali, originali | adjective | original
+trattare | verb | to treat, deal with (si tratta di: it's about)
+cliente | noun | customer, client
+massimo, massima, massimi, massime | adjective | greatest, maximum; (al massimo) at most
+disponibile, disponibile, disponibili, disponibili | adjective | available; willing
+metodo | noun | method
+episodio | noun | episode
+discorso | noun | speech; talk
+attacco | noun | attack
+riconoscere | verb | to recognise
+aria | noun | air
+assolutamente | phrase | absolutely
+oh | phrase | oh
+testo | noun | text; lyrics
+inizio | noun | beginning, start
+speranza | noun | hope
+tradizione | noun | tradition
+strano, strana, strani, strane | adjective | strange, odd
+dimenticare | verb | to forget
+santo, santa, santi, sante | adjective | holy; (il santo) saint
+sinistra | noun | left (a sinistra: on the left) | pl=-
+memoria | noun | memory (the faculty)
+recente, recente, recenti, recenti | adjective | recent
+direzione | noun | direction; management
+materia | noun | subject; matter
+raccolta | noun | collection; harvest
+costruire | verb | to build
+minore, minore, minori, minori | adjective | smaller, lesser; younger
+perfetto, perfetta, perfetti, perfette | adjective | perfect
+difficoltà | noun | difficulty
+singolo, singola, singoli, singole | adjective | single, individual
+categoria | noun | category
+distanza | noun | distance
+palazzo | noun | building; palace
+responsabile, responsabile, responsabili, responsabili | adjective | responsible; person in charge
+ministero | noun | ministry
+figlia | noun | daughter
+uscita | noun | exit; release
+incontro | noun | meeting; match
+contenere | verb | to contain
+sezione | noun | section
+occupare | verb | to occupy (occuparsi di: to deal with)
+sacco | noun | bag, sack (un sacco di: loads of)
+verde | adjective | green
+fondamentale, fondamentale, fondamentali, fondamentali | adjective | fundamental, essential
+scienza | noun | science
+soggetto | noun | subject
+dunque | phrase | so, therefore; well then
+esattamente | phrase | exactly
+gara | noun | race, competition
+ascoltare | verb | to listen (to)
+organizzare | verb | to organise
+costare | verb | to cost
+calcio | noun | football (soccer); kick
+discussione | noun | discussion; argument
+disposizione | noun | provision; (a disposizione) available
+commerciale, commerciale, commerciali, commerciali | adjective | commercial
+lavoratore | noun | worker
+giornalista | noun | journalist
+riportare | verb | to bring back; to report
+povero, povera, poveri, povere | adjective | poor
+tecnologia | noun | technology
+stella | noun | star
+definire | verb | to define
+viaggiare | verb | to travel
+chiunque | phrase | anyone, whoever
+mille | phrase | a thousand
+ovvero | phrase | that is, or rather
+ottimo, ottima, ottimi, ottime | adjective | excellent
+commento | noun | comment
+organizzazione | noun | organisation
+lezione | noun | lesson, class
+fermare | verb | to stop
+vento | noun | wind
+preferire | verb | to prefer
+oro | noun | gold | pl=-
+lista | noun | list
+mantenere | verb | to keep; to maintain
+caratteristica | noun | feature, characteristic
+dolce | adjective | sweet; gentle
+capacità | noun | ability, capacity
+sé | phrase | oneself, himself, herself (da sé, per sé)
+costa | noun | coast
+superare | verb | to overcome; to pass; to overtake
+vivo, viva, vivi, vive | adjective | alive, living; lively
+signora | noun | lady; Mrs
+figura | noun | figure
+contratto | noun | contract
+esame | noun | exam
+temere | verb | to fear, to be afraid
+apparire | verb | to appear
+teatro | noun | theatre
+banca | noun | bank
+affare | noun | deal, bargain; (gli affari) business
+dormire | verb | to sleep
+concetto | noun | concept
+legale, legale, legali, legali | adjective | legal; (il legale) lawyer
+sorella | noun | sister
+energia | noun | energy
+porto | noun | port, harbour
+ritenere | verb | to believe, to consider
+massa | noun | mass
+sette | phrase | seven
+guida | noun | guide; driving
+regionale, regionale, regionali, regionali | adjective | regional
+rosa | adjective | pink; (la rosa) rose
+modello | noun | model
+segno | noun | sign, mark
+carattere | noun | character, personality
+sesso | noun | sex
+mostra | noun | exhibition
+tecnico, tecnica, tecnici, tecniche | adjective | technical; (il tecnico) technician
+economia | noun | economy; economics
+completo, completa, completi, complete | adjective | complete; full (no vacancies)
+stampa | noun | press; printing
+condividere | verb | to share
+scopo | noun | aim, purpose
+passaggio | noun | passage; lift (in a car)
+dollaro | noun | dollar
+bocca | noun | mouth
+peggio | phrase | worse; (il peggio) the worst
+purtroppo | phrase | unfortunately
+teoria | noun | theory
+posta | noun | mail, post; post office
+rischio | noun | risk
+uccidere | verb | to kill
+ufficio | noun | office
+nave | noun | ship
+privato, privata, privati, private | adjective | private
+documento | noun | document
+rischiare | verb | to risk
+proporre | verb | to suggest, to propose
+affrontare | verb | to face, to deal with
+accesso | noun | access
+analisi | noun | analysis; (medical) test
+domenica | noun | Sunday
+poiché | phrase | since, because (formal)
+responsabilità | noun | responsibility
+sport | noun | sport
+scusare | verb | to excuse (mi scusi: excuse me)
+pena | noun | sentence; (vale la pena) it's worth it
+tedesco, tedesca, tedeschi, tedesche | adjective | German
+compagno | noun | companion, mate; partner
+fisico, fisica, fisici, fisiche | adjective | physical; (la fisica) physics
+dedicare | verb | to dedicate, to devote
+religione | noun | religion
+impossibile, impossibile, impossibili, impossibili | adjective | impossible
+altrimenti | phrase | otherwise
+egli | phrase | he (formal, mostly written)
+colpire | verb | to hit, to strike
+fenomeno | noun | phenomenon
+giudice | noun | judge
+ognuno | phrase | everyone, each one
+critica | noun | criticism; review
+dichiarare | verb | to declare, to state
+ricco, ricca, ricchi, ricche | adjective | rich
+cibo | noun | food
+costo | noun | cost
+dolore | noun | pain
+noto, nota, noti, note | adjective | well-known
+femminile, femminile, femminili, femminili | adjective | female, women's; feminine
+risolvere | verb | to solve
+nemico | noun | enemy
+spettacolo | noun | show, performance
+dichiarazione | noun | statement, declaration
+frase | noun | sentence; phrase
+visita | noun | visit
+strumento | noun | instrument, tool
+norma | noun | rule, standard
+scientifico, scientifica, scientifici, scientifiche | adjective | scientific
+abitante | noun | inhabitant
+capello | noun | a hair (i capelli: hair)
+necessità | noun | need, necessity
+roba | noun | stuff, things | pl=-
+museo | noun | museum
+risorsa | noun | resource
+inutile, inutile, inutili, inutili | adjective | useless; unnecessary
+tribunale | noun | court (of law)
+prevedere | verb | to foresee, to expect
+iniziativa | noun | initiative
+agente | noun | agent; police officer
+telefono | noun | telephone
+ulteriore, ulteriore, ulteriori, ulteriori | adjective | further, additional
+assoluto, assoluta, assoluti, assolute | adjective | absolute
+giocatore | noun | player
+anima | noun | soul
+stazione | noun | station
+autorità | noun | authority
+est | noun | east | pl=-
+importanza | noun | importance | pl=-
+insomma | phrase | in short; well; so-so
+proposito | noun | purpose (a proposito: by the way)
+amministrazione | noun | administration
+limite | noun | limit
+pronto | adjective | ready; hello? (on the phone)
+costituire | verb | to constitute, to form
+ampio, ampia, ampi, ampie | adjective | wide, broad
+chiamata | noun | call
+registrare | verb | to record; to register
+togliere | verb | to remove, to take off
+tranquillo, tranquilla, tranquilli, tranquille | adjective | calm, quiet; (tranquillo!) don't worry
+suonare | verb | to play (an instrument); to ring
+smettere | verb | to stop (doing), to quit
+parlamento | noun | parliament
+ambiente | noun | environment; atmosphere
+violenza | noun | violence
+vacanza | noun | holiday
+obiettivo | noun | goal, objective
+costituzione | noun | constitution
+Natale | noun | Christmas | g=m | pl=-
+fiume | noun | river
+tentativo | noun | attempt
+pressione | noun | pressure
+soldato | noun | soldier
+treno | noun | train
+arma | noun | weapon
+attivo, attiva, attivi, attive | adjective | active
+indicare | verb | to indicate, to point to
+scorso, scorsa, scorsi, scorse | adjective | last (l'anno scorso: last year)
+vino | noun | wine
+principe | noun | prince
+direttore | noun | director, manager
+cinema | noun | cinema
+fede | noun | faith
+particolarmente | phrase | particularly
+stasera | phrase | tonight, this evening
+unità | noun | unit; unity
+enorme, enorme, enormi, enormi | adjective | huge, enormous
+vantaggio | noun | advantage
+affermare | verb | to state, to claim
+perdita | noun | loss; leak
+mostrare | verb | to show
+intero, intera, interi, intere | adjective | whole, entire
+stanza | noun | room
+spirito | noun | spirit; wit
+ridere | verb | to laugh
+scrittore | noun | writer
+missione | noun | mission
+cellulare | noun | mobile phone
+comportamento | noun | behaviour
+caro | adjective | expensive; dear
+manifestazione | noun | demonstration, protest; event
+principio | noun | principle; beginning
+straniero, straniera, stranieri, straniere | adjective | foreign; (lo straniero) foreigner
